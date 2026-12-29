@@ -1,0 +1,2636 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,mathtools,microtype}
+\usepackage[margin=27mm]{geometry}
+\usepackage{booktabs,enumitem,tikz}
+\usetikzlibrary{arrows.meta}
+\definecolor{ink}{HTML}{16476B}
+\usepackage[colorlinks,allcolors=ink]{hyperref}
+\newcommand{\PaperTitle}{Universal Hilbert sets from rounded algebraic powers}
+\hypersetup{pdftitle={\PaperTitle},pdfauthor={YURI ODAGIRI},pdfsubject={Preprint}}
+\title{\bfseries \PaperTitle}
+\author{\href{https://orcid.org/0009-0001-2250-1784}{YURI ODAGIRI}}
+\date{Preprint \enspace$\cdot$\enspace 29 December 2026}
+\newtheorem{mainthm}{Theorem}
+\renewcommand{\themainthm}{\Roman{mainthm}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\R}{\mathbb R}
+\newcommand{\C}{\mathbb C}
+\newcommand{\A}{\mathbb A}
+\newcommand{\PP}{\mathbb P}
+\newcommand{\G}{\mathbb G_m}
+\newcommand{\K}{K_*}
+\newcommand{\UH}{\mathrm{UH}}
+\newcommand{\U}{\mathrm U}
+\newcommand{\gc}{(\mathrm G_c)}
+\newcommand{\fl}[1]{\lfloor #1\rfloor}
+\newcommand{\dd}{\mathrm d}
+\newcommand{\vJ}{\mathcal J}
+\newcommand{\vE}{\mathcal E}
+\newcommand{\cI}{\mathcal I}
+\newcommand{\abs}[1]{\lvert #1\rvert}
+\newcommand{\norm}[1]{\lVert #1\rVert}
+\DeclareMathOperator{\Gal}{Gal}
+\DeclareMathOperator{\ord}{ord}
+\DeclareMathOperator{\Spec}{Spec}
+\DeclareMathOperator{\Disc}{Disc}
+\DeclareMathOperator{\Tr}{Tr}
+\DeclareMathOperator{\Div}{div}
+\DeclareMathOperator{\rk}{rank}
+\setlist{itemsep=2pt,topsep=4pt}
+\allowdisplaybreaks[1]
+\setlength{\emergencystretch}{1.4em}
+\raggedbottom
+\begin{document}
+\maketitle
+\vspace{-1em}
+\begin{abstract}
+How many consecutive powers of an algebraic number can one round down
+simultaneously while eventually avoiding every fixed thin set?
+For $X>1$ algebraic we prove that the vectors
+$(\fl{X^m},\ldots,\fl{X^{km}})$ have this property for every $k$
+unless a positive integral power of $X$ is Pisot or Salem. In the latter case
+$k$ must be strictly smaller than the multiplicative rank of the conjugates
+of the first such power, and this suffices.
+For arbitrary tuples of bases we give a criterion using geometric generic
+fibers and finitely many power tests. It also characterizes uniform preservation
+of Galois groups with moving coefficients, number fields and rounding errors.
+We compare local approximations by exchanging basis elements, then use
+the truncated Vojta inequality over a fixed number field and the Subspace
+Theorem to exclude ramification on a cover carrying the approximating points.
+One consequence is that $\fl{X^{2m}}-\fl{X^m}^2$ is eventually never
+a perfect power whenever two coordinates are allowed.
+\end{abstract}
+
+\section{The number of coordinates}
+
+Put $q=(3/2)^m$. The polynomial
+\[
+ x^5+qx^4+q^2x^3+q^3x^2+q^4x+q^5
+ =(x+q)(x^2+qx+q^2)(x^2-qx+q^2)
+\]
+has splitting field $\Q(\sqrt{-3})$. Replace each $q^j$ by $\fl{q^j}$.
+The relative change in that coefficient is less than $(2/3)^{jm}$,
+yet for all sufficiently large $m$ the splitting field has degree $120$
+and the group is $S_5$. No root can then be expressed by radicals
+over $\Q$. We also verify the same conclusion for $1\le m\le 10000$
+in Appendix~\ref{app:checks}. Even the first two coefficients raise a question.
+How often is the discrepancy $\fl{q^2}-\fl{q}^2$ a square? At $m=23$,
+\[
+ 125949925-11222^2=129^2 .
+\]
+We will prove finiteness even if the exponent in the perfect power
+is allowed to vary. Both assertions follow from a single specialization
+property.
+
+Let $K$ be a number field. A \emph{thin set} in $K^k$ is any subset of a
+finite union of sets of the following two kinds. One consists of the
+$K$-points of a proper closed subvariety of $\A^k_K$. The other is the
+image on $K$-points of a dominant generically finite morphism to $\A^k_K$
+of degree at least two from an integral $K$-variety. All varieties and
+maps here are defined over the indicated field. Write $\UH_K(z_\bullet)$
+if, for every fixed thin set $T$, only finitely many indices $m\ge1$
+satisfy $z_m\in T$. This is the \emph{universal Hilbert property}.
+It counts visits, including repeated visits to one point. An integer
+vector is viewed in $K^k$ via $\Q$.
+
+For $X>1$ real algebraic and $k\ge1$ write
+\[
+ a_m=\fl{X^m},\qquad P_{m,k}(X)=(a_m,a_{2m},\ldots,a_{km}).
+\]
+Before rounding, these vectors lie on a parametrized curve. Even when
+the curve is proper in the ambient space, rounding can remove every
+thin-set obstruction. Density estimates for Hilbert irreducibility in
+large boxes alone give no such conclusion for a prescribed sequence
+of exponential growth.
+
+A Pisot number here is a real algebraic integer greater than one whose
+other conjugates all have modulus less than one. This includes the
+integers $2,3,\ldots$. For a Salem number we allow modulus at most one
+for the other conjugates and require equality for at least one of them.
+If possible, take the least $h\ge1$ for which $\beta=X^h$ is Pisot or
+Salem and put $d=[\Q(\beta):\Q]$. Define
+\begin{equation}\label{eq:rank}
+ r(X)=
+ \begin{cases}
+ \infty & \text{if there is no such power},\\
+ d & \text{if $\beta$ is a nonunit Pisot number},\\
+ d-1 & \text{if $\beta$ is a Pisot unit},\\
+ d/2 & \text{if $\beta$ is a Salem number}.
+ \end{cases}
+\end{equation}
+
+\begin{samepage}\begin{mainthm}[Threshold]\label{rph:THRESH}
+For every such $X$ and $k$, the following four conditions are equivalent.
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item $k<r(X)$.
+\item $\UH_{\Q}(P_{\bullet,k}(X))$ holds.
+\item $\UH_K(P_{\bullet,k}(X))$ holds for every number field $K$.
+\item The uniform specialization property $\U(X,X^2,\ldots,X^k)$
+of Definition~\ref{rph:DEF} holds.
+\end{enumerate}
+When finite, $r(X)$ is the rank of the multiplicative group generated
+by all conjugates of $\beta$.
+\end{mainthm}\end{samepage}
+
+In particular the boundary $k=r(X)$ already fails. This means that
+one fixed thin set captures an infinite subsequence. The symbol
+$\infty$ in \eqref{eq:rank} refers only to the threshold. The formula
+uses consecutive exponents. For general lists of exponents we give a
+separate criterion in Theorem~\ref{rph:TUPLE}.
+
+For $X=3/2$ or $X=\sqrt[3]{7/5}$ all $k$ work, since no positive power
+is an algebraic integer. For $\sqrt 2$ the first exceptional power is
+$2$, so even one coordinate fails. The same happens for the golden
+ratio, a quadratic Pisot unit. These two mechanisms exhaust the failures
+in one coordinate, since a Salem number has degree at least four and
+positive powers of a Pisot or Salem number retain its degree and type
+as shown in Section~\ref{sec:class}. In contrast, $1+\sqrt3$ is a
+quadratic Pisot number of norm $-2$. One coordinate works, but for
+every even $m$ the two coordinates satisfy
+\[
+ \frac{(a_m+1)^2-(a_{2m}+1)}2=(2^{m/2})^2 .
+\]
+Section~\ref{rph:EDGE} gives the underlying trace identities.
+The largest real root of $x^4-x^3-x^2-x+1$ has the same threshold
+two. Indeed $y=x+x^{-1}$ satisfies $y^2-y-3=0$ with one root above
+$2$ and the other in $(-2,2)$. The norm of $y^2-4$ in this quadratic
+field is negative, so $x^2-yx+1$ remains irreducible there and gives
+the required Salem conjugates.
+
+\subsection*{Relation to earlier work}
+D\`ebes and Zannier \cite[Theorems 1 and 2]{DZ} proved universality
+for $2^m+m$ and, among other examples, $2^m+5^m$.
+Corvaja and Zannier \cite[Theorem 4 and Corollary 3]{CZ}
+characterized universal Hilbert sets arising from integral power sums
+with positive integral bases, including sums with multiplicatively
+independent bases. In the present problem the error introduced by
+rounding generally has no prescribed recurrence, and several
+coordinates can come from powers of just one base. Zannier's
+theorem on covers satisfying the pullback condition
+\cite[Theorem 1]{Z} gives irreducibility along a coset of finite
+index in a dense cyclic subgroup. Here the aim is to control every
+sufficiently late index of the rounded sequence for each fixed cover.
+
+Exponential proximity to integers forces a Pisot power for a single
+algebraic base by Corvaja and Zannier \cite[Theorem 1]{CZapprox}.
+Kulkarni, Mavraki and Nguyen \cite[Theorem 1.4]{KMN} treat linear
+combinations with coefficients of sublinear logarithmic height.
+We ask when integer approximations within a growing window can lift to
+a finite cover. Even bounded conjugate contributions matter for this
+question, hence the occurrence of Salem numbers.
+
+For rational nonintegral bases, \cite[Corollary 3.1]{YO} proves
+nonvanishing of polynomials of small height in the floors and the
+underlying rational power. We adapt the local change of basis to
+allow different approximations at different places. Nonvanishing
+alone only excludes proper closed sets. To treat covers, we use the
+truncated Vojta inequality \cite[Theorem A]{VJT} on a single model
+of the covering field. A function with a pole on a ramified divisor then
+has small total denominator away from finitely many places. Applying
+the Subspace Theorem to spaces containing powers of this function
+forces the cover to be \'etale on a torus times affine space. This
+reduces the problem to power maps on the torus. The number field in
+this argument stays fixed. Moving fields enter later through a trace
+construction.
+
+\section{Uniform specialization}\label{sec:U}
+Fix real algebraic $a=(a_1,\ldots,a_k)$ with $a_i>1$, allowing repetitions.
+Write $z_m^0=(\fl{a_i^m})_i$. For $z\in\Z^k$ put
+\[
+ L_m(z)=\log\max(1,\max_i\abs{z_i-a_i^m}),\qquad
+ d(K)=\frac{\log\abs{\Disc K}}{[K:\Q]} .
+\]
+We use the absolute logarithmic projective height $h$ of a nonzero
+coefficient vector for a polynomial. For an algebraic number $u$ we
+use $h(u)=h([1:u])$. We distinguish the height function from the
+integer exponent $h$ in \eqref{eq:rank} by its argument.
+
+\begin{definition}\label{rph:DEF}
+Property $\U(a)$ means that for every pair of positive integers $B,D$
+there exist $\eta>0$ and $m_0\ge1$ such that the following holds for
+all integers $m\ge m_0$, all $z\in\Z^k$, all number fields $K$ of
+degree at most $B$ and all $F\in K[Y_1,\ldots,Y_k,H]$ satisfying
+\begin{gather*}
+ 1\le\deg_H F\le\deg F\le D,\quad
+ F\ \text{separable in }K(Y)[H],\\
+ L_m(z)+h(F)+d(K)\le\eta m.
+\end{gather*}
+The polynomial $F(z,H)$ retains its $H$-degree and separability.
+There is a bijection of the two root sets conjugating the image of
+the absolute Galois group of $K(Y)$ onto the image of the absolute
+Galois group of $K$ on the specialized roots.
+\end{definition}
+
+Here $\deg F$ counts all variables together. Reducible and nonmonic
+polynomials are allowed. The identification is of permutation groups,
+with no requirement of equality of splitting fields. We obtain no
+numerical value of $\eta$ or $m_0$.
+
+\begin{proposition}\label{rph:AVOID}
+Suppose $\U(a)$ holds. For every fixed thin set $T\subset K^k$ there
+is $c_T>0$ such that for all sufficiently large $m$,
+\[
+ \inf_{z\in T\cap\Z^k}\max_i\abs{z_i-a_i^m}>\exp(c_T m).
+\]
+The infimum of the empty set is $+\infty$.
+\end{proposition}
+\begin{proof}
+For a nonzero equation $A(Y)$ apply degree preservation to $A(Y)H-1$.
+For a generically finite map in the definition of thinness, cover
+its source by finitely many nonempty affine opens. On each open
+choose a regular function outside $K(Y)$, where $Y$ denotes the
+target coordinates. Such a function exists since otherwise the
+whole fraction field would lie in $K(Y)$. Clear denominators in
+its minimal polynomial. This gives an equation of degree at least
+two in $H$, irreducible over $K(Y)$, which holds on the entire
+open. Each rational lift in this open gives a $K$-root after
+specialization, impossible by preservation of degree and transitivity.
+Conversely, remove the zero locus of the content of such an equation.
+The primitive part defines an integral affine hypersurface by Gauss's
+lemma. Its generic coordinate ring is the field obtained by adjoining
+a root over $K(Y)$, of the indicated degree. This proves thinness
+of the rational-root locus, including the discarded closed set.
+For a finite Galois extension a primitive element realizes the regular
+action, so degree and action preservation apply to this test as well.
+
+Use the finitely many resulting tests and let $\eta>0$ be the
+minimum of their specialization constants. Set $c_T=\eta/4$.
+The fixed heights and $d(K)$ fit in the margin $\eta m/2$ for large
+$m$. Every distance in the infimum then exceeds $\exp(2c_Tm)$,
+giving the strict inequality even after taking the infimum.
+\end{proof}
+
+To prove $\U$ we can work throughout with little-oh bounds.
+If it fails, fix $B,D$ witnessing the failure and choose successively
+$\eta=1/j$ and a lower cutoff greater than the last chosen time.
+The resulting strictly increasing counterexample times satisfy
+\begin{equation}\label{eq:small}
+ L_m(z)=o(m),\qquad h(F_m)=o(m),\qquad d(K_m)=o(m)
+\end{equation}
+by nonnegativity. On every subsequence we retain the actual time $m$
+as denominator. Once the degree and a nonzero coefficient position
+are fixed along a subsequence, scaling that coefficient to one makes
+every coefficient have height $o(m)$.
+\section{A criterion for tuples}\label{sec:criterion}
+
+\subsection{Comparing local approximations}\label{rph:TOR}
+Choose a finite Galois extension $\K/\Q$ inside $\C$ containing all
+conjugates of all $a_i$. For places of a number field $K$ over $p$ use
+absolute values with the usual value on $\Q$ raised to
+$[K_v:\Q_p]/[K:\Q]$, also at infinity. Thus
+$h([x])=\sum_v\log\norm{x}_v$ for the maximum norm, and
+$\sum_v\log|b|_v=0$ for $b\ne0$. Write $\log^+ r=\log\max(1,r)$.
+For fixed rational expressions in finitely many elements of height
+$o(n)$ the resulting heights are $o(n)$ wherever defined. This follows
+from subadditivity for products, invariance under inversion and the
+sum bound with additive constant $\log 2$. We will also use the
+corresponding $O(n)$ statement.
+
+Take a positive multiple $M$ of the exponent of the torsion subgroup
+of the multiplicative group generated by the conjugates. Their $M$-th
+powers generate a free group with basis $g_1,\ldots,g_s$, $s\ge1$.
+Work in a residue class
+\[
+ m=Mn+c,\quad 0\le c<M,\qquad t_n=(g_1^n,\ldots,g_s^n)\in\G^s(\K).
+\]
+For $u\in\Z^s$ abbreviate $\prod_jg_j^{u_j}$ to $g^u$, and use the same
+convention for $t^u$. For each infinite place $v$ of $\K$ represented
+by $\sigma_v\in\Gal(\K/\Q)$ define
+\[
+ (P_v(t))_i=\sigma_v^{-1}(a_i^c)t^{u(i,v)},\qquad
+ g^{u(i,v)}=\sigma_v^{-1}(a_i^M).
+\]
+Either representative of a complex place gives the same expression
+because the $a_i$ are real. At finite places put $P_v=0$.
+For $L_m(z)=o(m)$ the error $z-P_v(t_n)$ has local norm at most
+$e^{o(n)}$ at infinity and at most one at finite places.
+Every term of $P_v$ grows at $v$.
+
+Write $P_v(t)=\sum_u p_{v,u}t^u$, filling missing coefficients by zero.
+At places where the same character grows, compare the coefficients by
+forming the subspace
+\begin{equation}\label{eq:W}
+ W=\operatorname{span}_{\K}
+ \{p_{v,u}-p_{w,u}: |g^u|_v>1,\ |g^u|_w>1\}\ \subset\K^k .
+\end{equation}
+Only exponents occurring at some place and places at infinity or where
+a $g_j$ fails to be a unit need be considered. For $\tau\in\Gal(\K/\Q)$
+let $g^{\tau u}=\tau(g^u)$ and $|x|_{\tau v}=|\tau^{-1}x|_v$.
+The representative $\sigma_v\tau^{-1}$ gives
+$p_{\tau v,\tau u}=\tau(p_{v,u})$. This also holds at finite places.
+Thus $W$ is Galois stable and has a rational basis by uniqueness of
+reduced row echelon form.
+
+Set $l=\dim W$. Choose a rational surjection $\pi:\K^k\to\K^{k-l}$
+with kernel $W$, and extract $l$ original coordinates by $J$ such that
+$J|_W$ is an isomorphism. Then $(\pi,J)$ is invertible. For each
+occurring $u$ let $C_u$ be the common value of $\pi p_{v,u}$ at
+all places of growth. Put
+\[
+ P(t)=\sum_u C_u t^u,\qquad Z_n=Jz.
+\]
+
+\begin{lemma}\label{rph:SMALL}
+For integer vectors $z$ with $L_m(z)=o(m)$,
+\[
+ b_n=\pi z-P(t_n)\in\Q^{k-l},\qquad h([1:b_n])=o(n).
+\]
+For uniformly bounded errors $z_i-a_i^m$, only finitely many $b_n$ occur.
+\end{lemma}
+\begin{proof}
+If $C_u\ne0$, $g^u$ is integral, since growth at a finite place would
+force $C_u=0$. Equivariance makes $P(t_n)$ rational and the finitely
+many coefficients give uniformly bounded denominators. At infinity
+$P(t_n)-\pi P_v(t_n)$ contains only terms of bounded size at $v$.
+This gives the height assertion and, in the bounded case, finiteness.
+\end{proof}
+
+\subsection{The geometric condition}\label{rph:GEOM}
+Write $[N]t=(t_1^N,\ldots,t_s^N)$. For the data in residue class $c$
+consider the condition
+\begin{equation}\tag{$\mathrm G_c$}\label{eq:G}
+ \begin{gathered}
+ \text{For every $N\ge1$, the map $P\circ[N]\colon\G^s\to\A^{k-l}$}\\
+ \text{is dominant with integral geometric generic fiber.}
+ \end{gathered}
+\end{equation}
+The fiber is taken over an algebraic closure of the target function
+field. Equivalently, over algebraically closed constants the pullback
+embeds the target function field as a relatively algebraically closed
+subfield of the source function field. To see this, write $T\subset H$
+for this inclusion in the dominant case. Integrality of the geometric
+generic fiber is equivalent to $H\otimes_T\bar T$ being a domain.
+Indeed scalar extension is flat, so passage from the affine ring to
+its fraction field both preserves and detects this condition.
+
+Work in an algebraic closure of $H$. If $T$ is relatively algebraically
+closed in $H$, a $T$-basis of $H$ stays independent over $\bar T$.
+Otherwise take a shortest dependence and normalize one coefficient to
+one. Subtracting any conjugate over $H$ gives a shorter relation.
+Hence all coefficients are fixed and lie in $H$ by characteristic
+zero. They are therefore in $T$, a contradiction. This independence
+embeds the tensor product in the common overfield. Conversely, a
+proper finite subextension of $H/T$ splits over $\bar T$, giving zero
+divisors in the tensor product. For $l=k$ the target is a point and
+the condition is automatic.
+
+Adding independent variables $Z=(Z_1,\ldots,Z_l)$, translating by
+a constant vector $b$ and changing target coordinates gives the same
+test for
+\begin{equation}\label{eq:Psi}
+ \Psi_b([N]t,Z)=(\pi,J)^{-1}(P([N]t)+b,Z).
+\end{equation}
+Here is a field argument that also permits extension of the
+constants before choosing $b$. Write $Y=P([N]t)$ and start with
+the given embedding of $\K$ in $\C$. Suppose $Y$ is algebraically
+independent over $\C$ and $\C(Y)$ is relatively algebraically closed
+in $\C(t)$. For any field $F$ over $\K$, a proposed polynomial
+relation over $F$ involves just finitely many constants. The subfield
+they generate over $\K$ embeds in $\C$ over $\K$, so the relation is
+trivial. If $x\in F(t)$ is algebraic over $F(Y)$, include the
+coefficients of $x$ and its equation in this subfield, say $B$.
+In $\C(t)$ the image of $x$ is a rational function of $Y$. A coprime
+presentation in $Y$ with one denominator coefficient fixed to $1$
+is unique. Its coefficients are fixed by all automorphisms of $\C$
+over $B$ and hence lie in $B$. Indeed $B$ is countable, so a
+transcendental element can be moved by permuting a transcendence
+basis and an algebraic element outside $B$ has a distinct conjugate.
+It follows that $x\in F(Y)$.
+
+Apply this result with constants $F(Z)$. The coordinates of
+$\Psi_b$ generate $F(Z)(Y)$ over $F$, since the change of variables
+in the target is invertible. They are independent since the $Z_i$
+are free and $Y$ is independent over $F(Z)$. Conversely it suffices
+to assume the test for $\Psi_b$ with $F=\C$ and one prescribed $b$.
+Projection recovers $Y$ after subtraction of $b$, so it is independent.
+An $x\in\C(t)$ algebraic over $\C(Y)$ now lies in $\C(Z)(Y)$.
+Keep the coefficients of $x$ fixed and embed the field generated
+over $\K$ by them and the finitely many coefficients of this
+expression in $Y$ into $\C$. This gives $x\in\C(Y)$.
+Figure~\ref{fig:split} shows how the two parts of $z$ enter this map.
+
+\begin{figure}[!htbp]
+\centering
+\begin{tikzpicture}[font=\small,>=Latex,box/.style={draw=ink,rounded corners=2pt,
+ inner sep=5pt,align=center},every path/.style={line width=.55pt}]
+\node[box] (in) at (0,0) {integer point\\$z$};
+\node[box] (a) at (4.2,.83) {$\pi z=P(t_n)+b_n$\\$h([1:b_n])=o(n)$};
+\node[box] (b) at (4.2,-.83) {$Z_n=Jz$\\local models $JP_v(t_n)$};
+\node[box] (out) at (9.5,0) {$z=\Psi_{b_n}(t_n,Z_n)$};
+\draw[->] (in.east) -- (a.west) node[midway,above left] {$\pi$};
+\draw[->] (in.east) -- (b.west) node[midway,below left] {$J$};
+\draw[->] (a.east) -- (out.west);
+\draw[->] (b.east) -- (out.west);
+\end{tikzpicture}
+\caption{For $m=Mn+c$ and $L_m(z)=o(m)$, projection by $\pi$ makes
+growing coefficients agree. The differences span all $l$ directions
+after applying $J$. The right-hand arrows recombine the two coordinates
+by $(\pi,J)^{-1}$.}\label{fig:split}
+\end{figure}
+
+\begin{samepage}\begin{mainthm}[Tuple criterion]\label{rph:TUPLE}
+For the tuple $a$, the following conditions are equivalent.
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item Condition \eqref{eq:G} holds in every residue class $c$.
+\item $\UH_\Q(z^0_\bullet)$ holds.
+\item $\UH_K(z^0_\bullet)$ holds for every number field $K$.
+\item $\U(a)$ holds.
+\end{enumerate}
+In \textup{(ii)} and \textup{(iii)} one may replace the floors by
+any one sequence of integer vectors with uniformly bounded errors.
+\end{mainthm}\end{samepage}
+We prove necessity below and sufficiency in Section~\ref{sec:uniform}.
+Consequently the test is independent of the auxiliary choices.
+Two cases where it succeeds automatically are given in
+Proposition~\ref{rph:FULL}.
+
+\begin{proposition}[Finite test]\label{rph:KUM}
+In each residue class choose one rational projection with kernel $W$.
+After the test for $N=1$ succeeds, condition \eqref{eq:G} reduces to
+finitely many tests for powers in the function field of that fiber.
+\end{proposition}
+\begin{proof}
+Two choices of projection differ by a change of target coordinates.
+Use $T\subset H$ as above for $N=1$, and set
+$C_0=\bar T$ and $L=\operatorname{Frac}(H\otimes_T C_0)$.
+The pullback of $[N]$ adjoins roots $y_j^N=t_j$ of the torus
+coordinates. Its algebra is free of rank $N^s$ by successive monic
+division and is \'etale since each $Ny_j^{N-1}$ is a unit.
+This description commutes with scalar extension. Over $H$ the algebra
+is the rational function field in the $y_j$. Indeed every nonzero
+polynomial in them divides a nonzero polynomial in the $y_j^N$ by
+taking the product over changes of lifts.
+
+By freeness the algebra on the geometric generic fiber embeds into
+its localization over $L$. Thus it is integral precisely when
+adjoining a tuple of roots to $L$ gives a field of degree $N^s$.
+In fact evaluation at such a tuple is a surjection from the
+localized algebra onto this field. That degree is the order of the
+group acting on the roots, a subgroup of $\mu_N^s$.
+A character $u$ is trivial on the subgroup exactly when $y^u\in L$,
+equivalently when $t^u$ is an $N$-th power in $L$, since $\mu_N\subset L$.
+A proper subgroup has a nontrivial annihilating character.
+This proves the criterion $t^u\in L^{\times N}\Rightarrow u\in N\Z^s$.
+
+It suffices to check injectivity of
+\[
+ (\Z/p\Z)^s\longrightarrow L^\times/L^{\times p},
+ \qquad u\longmapsto t^u
+\]
+for primes $p$. If $p\mid N$ and $t^u=v^N$, write $u=pu'$.
+Then $t^{u'}/v^{N/p}\in\mu_p$ is itself an $(N/p)$-th power
+in $C_0$, allowing induction on $N$.
+
+To reduce to finitely many primes, take as rows of an integer matrix
+the vectors $(v(t_1),\ldots,v(t_s))$ for homomorphisms
+$v\colon L^\times\to\Z$. Their common kernel is $C_0^\times$.
+Constants are divisible. For a nonconstant $x$ extend $x$ to a
+transcendence basis over $C_0$ and let $D$ be generated over $C_0$
+by the remaining elements. The extension $L/D(x)$ is finite.
+Take its norm followed by numerator degree minus denominator degree
+in $x$. This homomorphism takes $x$ to $[L:D(x)]$.
+
+Rank less than $s$ gives a primitive integral relation with constant
+product, so injectivity fails at every prime. Otherwise choose a
+nonzero maximal minor. For primes not dividing it, the selected rows
+already give injectivity modulo $p$. This leaves just the prime
+divisors of the minor and the nonzero vectors in $(\Z/p\Z)^s$ for
+each of them.
+
+Alternatively, take a transcendence basis of $L/C_0$ and use the
+standard affine charts of a product of projective lines, with
+coordinate either $z$ or $1/z$ for each basis element $z$.
+Normalize the polynomial rings of these charts in $L$. Since
+$L$ is finite separable over the rational function field, these
+normalizations are finite and have fraction field $L$. Use one
+row for every height-one prime in every chart. Repetition of a
+divisor does not affect the test.
+
+A function of order zero everywhere belongs to every one of these
+rings by normality. Their intersection is $C_0$. Indeed, every
+valuation ring in $L$ containing $C_0$ contains a whole chart ring
+by the choice between $z$ and $1/z$, hence also its normalization.
+If $x\in L$ is nonconstant it is transcendental over $C_0$.
+A valuation ring of $L$ dominating $C_0[x^{-1}]_{(x^{-1})}$
+exists by \cite[Tag 00IA]{Stacks} and excludes $x$.
+Only finitely many rows are nonzero, since on each chart the primes
+where a function or its inverse has a pole are among the minimal
+primes of their respective denominators. At a remaining prime $p$,
+the product $t^u$ is a $p$-th power exactly when its divisor is divisible
+by $p$ and the quotient divisor is principal. Indeed, dividing by the
+$p$-th power of a function with that divisor leaves a constant.
+\end{proof}
+
+\subsection{Necessity and descent}\label{rph:NEC}
+Suppose \eqref{eq:G} fails for $c,N$. Use any bounded rounding, take
+$n$ divisible by $N$, and pass by Lemma~\ref{rph:SMALL} to an infinite
+subsequence with $b_n=b$. All these points come from
+$V=\G^s\times\A^l$ via $\Phi(t,Z)=\Psi_b([N]t,Z)$, with preimages
+$((g_j^{n/N})_j,Z_n)$. If $\Phi$ is not dominant we have a proper
+closed set. Otherwise $\overline\Q(V)$ contains an element of degree
+at least two over $\overline\Q(Y)$. Choose a number field $K\supseteq\K$
+defining its expression and the coefficients of its minimal polynomial.
+The degree is unchanged over $K(Y)$ by irreducibility over
+$\overline\Q(Y)$. Appendix~\ref{app:checks} gives a direct argument
+that works over $\K$ itself.
+
+Let $C$ be the finite normalization of $K[Y]$ in the resulting
+intermediate field. Each element of $C$ lies in $K(V)$ and is integral
+over $K[V]$ via $\Phi^*$. Since $K[V]$ is normal we have $C\subset K[V]$.
+Thus $\Phi$ factors on \emph{all} of $V$ through $\Spec C$.
+No genericity assumption on the chosen subsequence is needed.
+
+Intersection with $\Q^k$ preserves thinness for a finite extension
+$K/\Q$. For clarity, the restriction of scalars argument of
+\cite[Proposition 3.2.1]{Serre} works as follows. For a closed
+exceptional locus one uses a product of conjugate equations.
+On the resulting open $U$ over $\Q$, take the Weil restriction
+of the finite \'etale cover and pull back along the diagonal from
+$U$. Over a normal closure this is the fiber product of the conjugate
+covers. Rational points of this pullback encode $K$-lifts. In particular,
+a component of degree one would give a rational section of the original
+cover by adjunction, impossible for a nontrivial function field extension.
+
+Appendix~\ref{app:checks} gives a proof for the exact convention on
+integral sources used here, by descent of polynomial tests on all
+rational points. This proves necessity and works with any number
+field in place of $\Q$.
+\section{Genericity from local changes of basis}\label{sec:generic}
+
+Keep $c$ fixed and suppose $L_m(z)=o(m)$. We shall prove that
+$(t_n,Z_n)$ eventually escapes every polynomial relation over a field
+of small parameters. At the same time we will obtain a strictly
+positive weight for every nonunit of the corresponding Laurent ring.
+These two conclusions use the full span of the projected differences
+$J(p_{v,u}-p_{w,u})$ in \eqref{eq:W}.
+
+Choose a finite set $S$ of places of $\K$ containing the archimedean
+places and every place where some $g_j$ is not a unit. We may enlarge
+$S$ by a fixed finite set. Write
+\[
+ \lambda_v(u)=\log|g^u|_v,\qquad Q_v=JP_v,\qquad U_v=Z-Q_v(t).
+\]
+Thus $U_v(t_n,Z_n)$ has norm at most $e^{o(n)}$ at $v$.
+For $l=0$ all multi-indices in these affine variables are empty.
+
+\subsection{Small parameters}\label{rph:PARAM}
+Take a fixed finite tuple of varying parameters $\gamma_n\in\K^b$
+of height $h([1:\gamma_n])=o(n)$. Among the Zariski closures over
+$\K$ of infinite subsequences choose a minimal one by Noetherianity.
+It is integral with reduced structure, since some irreducible component
+contains infinitely many terms. Pass to that subsequence and denote the
+function field of the closure by $E$, taking $E=\K$ when there are no
+parameters. We call a sequence \emph{generic} on a variety if it
+eventually avoids every fixed proper closed subset. Our parameter
+sequence is generic. Each fixed nonzero element of $E$ is therefore
+defined and nonzero eventually, with value of height $o(n)$.
+All evaluations below involve only finitely many such elements at a
+time. There is no evaluation of the entire field at any one point.
+
+\begin{lemma}[Moving bases]\label{rph:MOVE}
+Let $d\ge1$ and let $x_n\in\K^d$ have entries of height $O(n)$ and satisfy
+\[
+ \sum_{v\notin S}\log^+\norm{x_n}_v=o(n).
+\]
+Assume that every fixed nonzero row in $E^d$, evaluated at
+$\gamma_n$, gives an eventually nonzero linear combination of $x_n$.
+For any fixed $A_v\in\mathrm{GL}_d(E)$, $v\in S$,
+\begin{equation}\label{eq:move}
+ \liminf_n\frac1n
+ \sum_{v\in S}\sum_{i=1}^d\log|(A_v(\gamma_n)x_n)_i|_v\ge0 .
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+We derive the form needed here directly from fixed forms. For a
+moving hyperplane formulation in terms of the height of the point,
+see \cite[Theorem 2.8]{GW}. In dimension one the assertion follows
+from the product formula, the outside bound and the small heights of
+the multipliers. For $r\ge2$, the Subspace Theorem in the normalization
+of \cite[\S1.1, (1.1)]{EF} puts all nonzero $X\in\K^r$ satisfying
+\begin{equation}\label{eq:st}
+ \sum_{v\in S,i}\log|L_{v,i}(X)|_v+
+ r\sum_{v\notin S}\log\norm X_v\le -\delta h([X])
+\end{equation}
+in a finite union of proper linear subspaces. Here $\delta>0$ and
+at each $v$ the $r$ independent forms over $\K$ are fixed.
+The plus sign comes from moving $r h([X])$ to the left after
+subtracting $r\log\norm X_v$ at each $v\in S$.
+
+For $u\ge0$ let $V_u$ be the $\K$-span in $E$ of all monomials of
+degree at most $u$ in the matrix entries, including $1$, and put
+$s_u=\dim V_u$. Polynomial growth and monotonicity give
+$s_{u+1}/s_u\to1$ along a subsequence, since a uniform gap would
+give exponential growth. For fixed $u$, form $X$ by multiplying each
+entry of $x_n$ by every evaluated member of a basis of $V_{u+1}$.
+No fixed hyperplane contains infinitely many of these $r=d s_{u+1}$
+dimensional vectors, by basis independence and our assumption on $x_n$.
+
+At $v$ multiply each transformed row by a basis of $V_u$. The resulting
+$d s_u$ forms in $X$ have fixed coefficients in $\K$. They are independent
+by $E$-independence of the rows and $\K$-independence of the multipliers.
+Complete by coordinate forms. The outside positive logarithms still sum
+to $o(n)$ for fixed $u$. If the sum in \eqref{eq:move} before division
+were at most $-\epsilon n$ infinitely often, the limsup along those
+indices of the left side of \eqref{eq:st} divided by $n$ would be at most
+\[
+ -\epsilon s_u+C(s_{u+1}-s_u).
+\]
+Indeed a fixed nonzero multiplier has absolute local log of size $o(n)$
+by the height bounds on it and its inverse. Each extra coordinate has
+only the original entry's $O(n)$ cost to leading order, so $C$ depends
+on $d,S$ and the original height bound, independently of $u$.
+Fix $u$ making this upper bound negative. Since $h([X])=O_u(n)$, a
+sufficiently small fixed $\delta>0$ gives \eqref{eq:st} infinitely
+often, a contradiction.
+\end{proof}
+
+\subsection{One row at a time}\label{rph:EXCH}
+Set $R=E[t_1^{\pm1},\ldots,t_s^{\pm1},Z_1,\ldots,Z_l]$.
+Choose an integer $L\ge1$ at least the largest absolute coordinate
+of any exponent in any $Q_v$. For a multi-index $I\in\Z_{\ge0}^l$
+let $|I|=\sum_i I_i$.
+
+\begin{lemma}[Genericity]\label{rph:GEN}
+Each nonzero element of $R$ is eventually nonzero at $(t_n,Z_n)$,
+with its coefficients evaluated at $\gamma_n$.
+\end{lemma}
+\begin{proof}
+If a relation holds infinitely often, choose a minimal closure of the
+triples $(\gamma_n,t_n,Z_n)$ on that subsequence. It dominates the
+original parameter closure by genericity, so $E$ embeds in its function
+field. In that field take a nontrivial Laurent relation of least total
+$Z$-degree $d$. Choose $B$ so large that the family
+\begin{equation}\label{eq:box}
+ t^u Z^I,\qquad |I|\le d,\qquad
+ \pm u_j+L|I|\le B\quad(1\le j\le s)
+\end{equation}
+contains the whole support. Both substitutions between $Z$ and $U_v$
+preserve the span before imposing relations. Each replacement of a
+factor by a term of $Q_v$ lowers the affine degree by one and increases
+each signed exponent by at most $L$.
+
+Take a basis of the image over $E$ in increasing order of affine degree.
+All rows of degree less than $d$ are independent by minimality. They
+span a space $W_{<d}$ in which their translated rows are another basis,
+by a unitriangular change. Each degree-$d$ row agrees with its translate
+modulo $W_{<d}$. Thus one index set $\mathcal B$ gives a basis in the
+original coordinates and in every translated system. This argument
+requires no invariance of the ideal of relations under translation.
+
+Apply Lemma~\ref{rph:MOVE} with $x_n$ the original basis evaluated on
+the triples. Its entries have height $O(n)$ and are integral outside
+$S$, and every fixed nonzero combination is eventually nonzero by the
+minimal closure. At $v$ the translated row $t^u U_v^I$ has log absolute
+value at most $n\lambda_v(u)+o(n)$ whenever nonzero. The total leading
+coefficient for the common basis vanishes by the product formula.
+
+There is an index $(u_0,I_0)$ outside $\mathcal B$, necessarily of
+degree $d$. Expand its translated row at each place in the local basis.
+If the coefficient of $(u,I)$ is nonzero at $v$ as an element of $E$,
+replace that row at this place alone. This still gives a basis.
+The change in the leading bound is $n(\lambda_v(u_0)-\lambda_v(u))$,
+so \eqref{eq:move} gives
+\begin{equation}\label{eq:exchange}
+ \lambda_v(u)\le\lambda_v(u_0).
+\end{equation}
+For degree-$d$ rows the coefficients are independent of $v$ by
+uniqueness in the quotient by $W_{<d}$. A nonzero one therefore
+satisfies \eqref{eq:exchange} everywhere, with equality outside $S$.
+The product formula forces equality everywhere. Hence $g^{u-u_0}$ is
+a unit with all conjugates of modulus one and is a root of unity
+by Kronecker's theorem. Indeed its powers have bounded integral
+minimal polynomials of bounded degree. Freeness gives $u=u_0$.
+For $d=0$ this would repeat the missing index in the basis, and the
+expansion cannot be empty since $t^{u_0}$ is nonzero.
+
+Now $d>0$. Move the original basis expansion of the missing row to the
+left, dividing by $t^{u_0}$ for notation. We obtain a relation
+\[
+ H_d(Z)+\sum_e t^e H_{e,d-1}(Z)+
+ \text{terms of degree at most $d-2$}=0
+\]
+with homogeneous pieces as indicated, $H_d\ne0$ since the missing row
+has coefficient one. Substitute $Z=U_v+Q_v(t)$ and restore the factor
+$t^{u_0}$. All lower terms belong to \eqref{eq:box} and are basis rows,
+so this is exactly the unique translated expansion. If $\lambda_v(e)>0$,
+the degree-$(d-1)$ terms of exponent $u_0+e$ must vanish by
+\eqref{eq:exchange} in the \emph{original} box. In particular
+\begin{equation}\label{eq:derivative}
+ H_{e,d-1}+\nabla H_d\cdot Jp_{v,e}=0,
+\end{equation}
+where absent coefficients are zero. Subtract at two places where the
+same character grows. The differences in \eqref{eq:W} map onto a
+spanning set under $J$, so $\nabla H_d=0$, impossible in characteristic
+zero. When $l=0$ only the argument for $d=0$ is needed.
+\end{proof}
+
+\begin{lemma}[Positive weight]\label{rph:WEIGHT}
+For $0\ne F\in R$, let $\theta_v(F)$ be the largest $\lambda_v(u)$
+among terms $t^u U_v^I$ of $F(t,U_v+Q_v(t))$, and put
+$w(F)=\sum_{v\in S}\theta_v(F)$. Then $w$ is additive on products,
+nonnegative and satisfies
+\[
+ w(F)=0\quad\Longleftrightarrow\quad F\in E^\times t^{\Z^s}.
+\]
+\end{lemma}
+\begin{proof}
+Top weight parts multiply without vanishing in a domain. Any original
+term $t^{u_0}Z^{I_0}$ of maximal affine degree survives at that degree
+at every place, giving $\theta_v(F)\ge\lambda_v(u_0)$. Their sum is
+therefore nonnegative. Equality forces equality at each place and
+the same argument with every top term forces all their exponents to
+be $u_0$. In positive affine degree divide by $t^{u_0}$ and expand as
+above. The absence of terms of positive weight implies
+\eqref{eq:derivative}, again impossible. In degree zero only one
+monomial remains, and it has total weight zero.
+\end{proof}
+\section{A bound on poles above the approximating points}\label{sec:poles}
+
+We now allow a finite extension $L'/E(t,Z)$. We regard $L'$ as
+the function field of an integral $\K$-variety with the dominant
+generically finite rational map given by the inclusion. Assume the
+triples of Lemma~\ref{rph:GEN} lift infinitely often to $\K$-points
+in the domain of this map, and keep such a subsequence. The goal of
+this section and the next is to show that the normalization over
+$\Spec R$ is \'etale. For the moment suppose it ramifies in codimension
+one. We will bound the denominator of a function with a pole on just
+one ramified divisor over $\Spec R$.
+
+\subsection{A common projective model}\label{rph:MODEL}
+Choose field generators $x_i$ of $E/\K$ and a transcendence basis
+$u_1,\ldots,u_b$ among them. Take a smooth projective model $B_0$ of
+$E$ resolving the closure of these coordinates in a product of
+projective lines. For $E=\K$ use a point. The parameter points $b'_n$
+are eventually defined on this model. Every fixed projective
+embedding gives $h_{B_0}(b'_n)=o(n)$ by the bound for rational
+expressions. The points
+$(b'_n,t_n,Z_n)$ are generic on
+\[
+ X^\circ=B_0\times\G^s\times\A^l .
+\]
+Indeed a proper closed set either fails to dominate $B_0$, or gives
+a nonzero Laurent equation over its generic point, to which
+Lemma~\ref{rph:GEN} applies after clearing denominators. The lifts
+are generic as well, since the image of any proper closed subset
+upstairs intersected with the domain of definition has smaller dimension
+than the base.
+Equivalently, work on affine charts of the source and target.
+Every nonzero element of the source ring divides a nonzero element
+of the target ring, by clearing denominators in a minimal polynomial.
+Its values are therefore eventually nonzero. Evaluation extends to
+the whole function field as a map to germs. This also moves the lifts
+to any fixed birational model with the same projection.
+
+For each $v\in S$ embed $X^\circ$ into
+$X_v=B_0\times(\PP^1)^s\times(\PP^1)^l$ by the coordinates $(t,U_v)$.
+Add an index $0$ with $U_0=Z$. The boundary $D_v^0$ is the reduced
+sum of the zero and infinity divisors of the $t_j$ and the infinity
+divisors of the $(U_v)_i$. Take the closure of the simultaneous graph,
+normalize it in $L'$, resolve and principalize the inverse boundary
+ideal. We use projective resolution and principalization in
+characteristic zero \cite[Theorems 2.4 and 2.5]{RES}, first for
+projective closures of the integral varieties, then on a smooth model
+for the boundary. We obtain a smooth projective integral $Y'$ with
+morphisms $f_v:Y'\to X_v$ and common projection $\pi_B:Y'\to B_0$.
+The reduced divisor
+\[
+ D=(f_v^*D_v^0)_{\mathrm{red}}
+\]
+is independent of $v$ and has geometric simple normal crossings.
+Indeed over $X^\circ$ in any factor the graph is already closed by
+separatedness of the other factors. The inverse images of these
+interiors coincide, and taking inverse images further preserves
+that equality. We include no interior ramification or interior
+exceptional divisors in $D$. Write $y_n$ for the lifted points on
+$Y'$.
+
+\subsection{Logarithmic forms and local heights}\label{rph:LOG}
+Take $\omega_0=\bigwedge_i\dd u_i$ on $B_0$ and
+$A_0=2\sum_i\{u_i=\infty\}$, with pullback multiplicities.
+The equation $\dd u_i=-u_i^2\dd(1/u_i)$ shows that $A_0$ clears the
+poles of $\omega_0$. With pullbacks understood, set
+\[
+ \omega=\omega_0\wedge\bigwedge_j\frac{\dd t_j}{t_j}
+               \wedge\bigwedge_i\dd Z_i
+       =\omega_0\wedge\bigwedge_j\frac{\dd t_j}{t_j}
+               \wedge\bigwedge_i\dd(U_v)_i,\qquad
+ \vJ=\Div(\omega)+D+\pi_B^*A_0 .
+\]
+The extra differentials involve only the $t_j$ and disappear in the
+wedge. The form is nonzero by generic separability. For each chart put
+\begin{equation}\label{eq:effective}
+ H_v=\sum_i f_v^*\{(U_v)_i=\infty\},\qquad
+ \vE_v=\vJ+H_v\ \ge0 .
+\end{equation}
+Here $H_v$ retains all multiplicities. To verify effectivity, at
+infinity use $w=1/(U_v)_i$. Then
+$\dd(U_v)_i=-w^{-1}\dd w/w$, with one extra pole beyond a logarithmic
+one. At finite coordinates the differential is regular. After clearing
+these extra poles and those of $\omega_0$, the form on $X_v$ is
+logarithmic. The pullback of a boundary equation is locally a unit
+times powers of equations for components of $D$. Its logarithmic
+differential is a regular form plus a sum of logarithmic differentials.
+No repeated logarithmic differential survives in the wedge, so reduced
+$D$ suffices for the logarithmic poles. This proves
+\eqref{eq:effective} globally without requiring effectivity of $\vJ$.
+
+We spell out the height conventions for this argument. For a Cartier
+divisor $T$ on a projective variety we use local functions
+$\lambda_{T,v}$, normalized as the negative log norm of the canonical
+rational section of $\mathcal O(T)$. For a globally generated bundle
+with chosen generators take their maximum norm in a local frame to
+define the metric making that maximum one. The resulting global height
+is the projective height of the values of the generators by the product
+formula. Use the tensor product of the squared coordinate pairs
+$[1:u_i]$ for $A_0$. In local frames the product of the first
+coordinates squared has equation $\prod_i p_i^2$, up to a unit,
+where $p_i$ is $1$ or $1/u_i$ according to the chart. In the same
+frames the section for $\vJ$ is the coefficient of $\omega$ in
+a regular top form times a reduced boundary equation times
+$\prod_i p_i^2$. Thus these very sections occur in
+\eqref{eq:effective}. Their norms multiply in tensor products.
+
+For the logarithmic canonical bundle use a metric as in
+\cite[\S1.1]{VJT}. On a projective variety a regular section has
+bounded norm at each fixed place by continuity and compactness of
+the local points. Here is a direct verification for integral model
+metrics and continuous archimedean metrics. If a sequence violates
+the bound, pass to a nonprincipal ultraproduct. The elements bounded
+in absolute value form a valuation ring. Properness gives a center,
+so every function regular there has bounded value. At a finite
+place take the center on the integral model and trivialize the bundle
+there. Any fixed denominators cost a bounded factor. At infinity
+the residue gives a complex point by taking limits of bounded
+coordinates. In a frame near this point the metric is continuous
+and positive. Both conclusions contradict unbounded growth. For
+this argument with several bundles at a finite place one can take
+the closure of the common generic fiber in a product of models.
+
+Outside a single finite $S$ use integral model metrics. More explicitly,
+extend the projective varieties, maps, Cartier divisors, sections and
+identities to $\mathcal O_{\K,S}$, enlarging $S$ if needed. This can
+be done by taking projective closures and spreading out finite affine
+presentations, their transition functions and identities, inverting
+the finitely many primes required for denominators and covers. Include
+the support equalities for the boundary and the fixed data of
+\eqref{eq:polediv} below at this stage. For newly included finite
+places the chart $0$ suffices. Where the generators generate integrally
+their maximum in an integral frame is one, so the construction agrees
+with the model metrics there. Thus all comparison errors are supported
+at finitely many places. In particular $h_T=\sum_v\lambda_{T,v}+O(1)$
+off the support, in the height convention of \cite[\S1.1]{VJT}.
+
+At $v\in S$, \eqref{eq:effective} gives
+\begin{equation}\label{eq:inside}
+ \lambda_{\vJ,v}(y_n)\ge-\lambda_{H_v,v}(y_n)-O_v(1)
+ =-\sum_i\log^+|(U_v)_i(t_n,Z_n)|_v-O_v(1)\ge-o(n)-O_v(1).
+\end{equation}
+At $v\notin S$, properness extends the points over the local ring.
+Under $f_0$ their reductions lie in the interior since $t_n$ has unit
+coordinates and $Z_n$ is integral. Thus the reductions miss the
+boundary upstairs and
+\begin{equation}\label{eq:outside}
+ \lambda_{D,v}(y_n)=\lambda_{H_0,v}(y_n)=0,\qquad
+ \lambda_{\vJ,v}(y_n)=\lambda_{\vE_0,v}(y_n)\ge0 .
+\end{equation}
+
+\subsection{The fixed-field input}\label{rph:COUNT}
+We invoke the truncated height inequality of
+\cite[Theorem A, (1.1)]{VJT} in the following case. For every rational
+$\epsilon>0$, outside a proper closed subset of $Y'$ containing $D$,
+\begin{equation}\label{eq:vojta}
+ h_{K_{Y'}+D}(y)\le N^{(1)}_S(D,y)+\epsilon h_A(y)+O_\epsilon(1),
+ \qquad y\in Y'(\K).
+\end{equation}
+The field of definition is $\K$, the relative degree bound is one,
+and $d(\K)$ is absorbed in the constant. The theorem applies to the
+smooth proper integral variety and reduced normal crossings divisor
+constructed above. For $A$ take the pullback by $f_0$ of the product
+of the coordinate bundles from $x_i,t_j,Z_i$. Its sections include,
+after choosing a common denominator, ratios representing a transcendence
+basis of $L'/\K$. Use the $u_i$, the $t_j$ and the $Z_i$ from the
+coordinate pairs. The monomials in these ratios of total degree at
+most $m$ give independent sections of $A^m$ after clearing that
+denominator to power $m$. This proves bigness. Also
+\[
+ h_A(y_n)=O\bigl(1+h_{B_0}(b'_n)+h([1:t_n])+h([1:Z_n])\bigr)=O(n).
+\]
+In the chosen proper model the count adds
+$\log\#\kappa(v)/[\K:\Q]$ once per prime $v\notin S$ where the reduction
+meets the boundary. It vanishes by \eqref{eq:outside}.
+Genericity avoids the exceptional set eventually for each fixed
+$\epsilon$. Neither the parameter field $E$ nor a varying number
+field is used as the ground field of \eqref{eq:vojta}.
+
+Since $h_{\vJ}(y_n)=h_{K_{Y'}+D}(y_n)+h_{A_0}(b'_n)+O(1)$ and
+$h_{A_0}(b'_n)=o(n)$, subtracting \eqref{eq:inside} gives
+\[
+ 0\le\limsup_n\frac1n\sum_{v\notin S}\lambda_{\vJ,v}(y_n)
+ \le\epsilon\limsup_n\frac{h_A(y_n)}n .
+\]
+The rightmost limsup is bounded independently of $\epsilon$.
+Letting $\epsilon$ decrease to zero yields
+\begin{equation}\label{eq:count}
+ \sum_{v\notin S}\lambda_{\vE_0,v}(y_n)=o(n).
+\end{equation}
+
+\subsection{A pole on one ramified divisor}\label{rph:POLE}
+Let $A'$ be the integral closure of $R$ in $L'$. It is finite over
+$R$ by finiteness of normalization for algebras of finite type over
+a field. Suppose a height-one
+prime $\mathfrak q$ above an irreducible nonunit $F\in R$ has
+ramification index $e>1$. There is $\xi\in L'$ with order $-1$ at
+$\mathfrak q$ and nonnegative order at every other height-one prime
+of $A'$. Start with the inverse of a uniformizer at $\mathfrak q$.
+For each other pole multiply by a sufficient power of an element of
+that prime outside $\mathfrak q$. There are only finitely many.
+
+We claim that some nonnegative integers $C,C'$ and an effective
+Cartier divisor $A_1$ on $B_0$, all fixed, give the following
+inequality on $Y'$.
+\begin{equation}\label{eq:polediv}
+ (\xi)_\infty\le C\vE_0+\pi_B^*A_1+C'D .
+\end{equation}
+It suffices to consider the finitely many prime divisors carrying poles.
+Poles on the boundary are covered by $C'D$. A remaining divisor
+with nondense image in $B_0$ has nondense image in the projective
+closure of the coordinates $x_i$. Take a hypersurface section of this
+closure containing the image but not the generic point. Its pullback
+has positive order there. Sum such pullbacks to $B_0$ with sufficient
+multiplicities to obtain $A_1$, zero if $B_0$ is a point. The resulting
+bundle has generators given by coordinate monomials and its height is
+$o(n)$. Only finitely many sections are involved.
+
+In the interior, $\vE_0=\vJ$ is the zero divisor of the Jacobian of
+$f_0$ plus $\pi_B^*(\Div\omega_0+A_0)$. Consider a pole dominating
+$B_0$. Over its generic point the normalization of the interior is
+$\Spec A'$. A proper birational map to a normal variety is an
+isomorphism over the generic points of divisors, and the finite
+normalization preserves dimensions. Thus if the image in $X_0$ has
+codimension one, the pole is the strict transform of $\mathfrak q$.
+A local parameter downstairs pulls back to a unit times an $e$-th
+power of a parameter, so the Jacobian vanishes to order at least
+$e-1$. If the image has codimension at least two, the differential
+along the divisor has rank at most the dimension of the image at a
+general smooth point of both. Adding one normal direction still gives
+deficient rank. The Jacobian again vanishes. This proves
+\eqref{eq:polediv}, including poles on contracted interior divisors.
+
+On the good models outside $S$, multiplying $\xi$ by a local equation
+for its pole divisor gives a regular function. Consequently
+\[
+ \log^+|\xi(y_n)|_v\le \lambda_{(\xi)_\infty,v}(y_n)
+ \le C\lambda_{\vE_0,v}(y_n)+\lambda_{A_1,v}(b'_n)+C'\lambda_{D,v}(y_n).
+\]
+The last term vanishes. The outside sum for $A_1$ is bounded above by
+$h_{A_1}(b'_n)+O(1)=o(n)$ by the inside lower bounds. Equation
+\eqref{eq:count} now gives the required estimate
+\begin{equation}\label{eq:denom}
+ \sum_{v\notin S}\log^+|\xi(y_n)|_v=o(n).
+\end{equation}
+The choice of one pole on the covering variety avoids any need to
+prescribe which point of a fiber occurs on reduction.
+\section{Excluding ramification}\label{sec:etale}
+
+\begin{theorem}\label{rph:ETALE}
+Under the lift hypothesis of Section~\ref{sec:poles}, the normalization
+of $\Spec R$ in $L'$ is finite \'etale over $\Spec R$.
+\end{theorem}
+
+We continue under the contrary hypothesis of a prime $\mathfrak q$
+as above. Our strategy is to insert a high power of $\xi$ in an
+evaluation space. Its denominator along $F$ forces the removal of
+many high-weight rows when choosing bases. Almost all rows involving
+that power disappear, so its possibly large local size at $S$ is
+harmless.
+
+\subsection{Powers and one denominator}\label{rph:POWER}
+Let $D_0=[L':E(t,Z)]$. Choose a field basis $b_1,\ldots,b_{D_0}$
+integral over $R$ by clearing suitable denominators in a field basis.
+We need no freeness of $A'$ over $R$. Each $b_j(y_n)$ has outside
+positive logarithms summing to $o(n)$. Indeed a root of a monic
+polynomial, if the root has absolute value greater than one at a finite
+place, is
+bounded there by the maximum absolute value of the coefficients.
+The monic equations over $R$ have small parameter coefficients and
+$t_n,Z_n$ are units and integers, respectively, outside $S$.
+
+More generally every fixed element of $L'$ evaluates to height $O(n)$.
+Take a monic equation over $E(t,Z)$, evaluate its coefficients of
+height $O(n)$ using genericity, and use the same bound at finite
+places and twice the maximum including one at infinity, with the
+appropriate local exponent. Fix
+\[
+ C_*=\sum_{v\in S}\limsup_n\frac1n
+       \max_j\log^+|b_j(y_n)|_v<\infty .
+\]
+Both $S$ and $C_*$ are now fixed.
+
+For an arbitrary positive integer $N$, expand $\xi^N$ in the basis.
+Since $R$ is factorial we can clear the parts of the reduced
+denominators away from $F$ by a common multiple $g_N$ prime to $F$, obtaining
+\begin{equation}\label{eq:zeta}
+ \zeta_N=g_N\xi^N=F^{-a}\sum_{j=1}^{D_0} A_j b_j,
+ \qquad g_N,A_j\in R,\qquad F\nmid g_N .
+\end{equation}
+Here $A_j$ denote new coefficients. Take the least nonnegative $a$
+that works. Since $g_N$ is a unit at $\mathfrak q$,
+$-N=\ord_{\mathfrak q}(\zeta_N)\ge-ae$, so $a\ge N/e>0$ and
+$F\nmid A_j$ for at least one $j$. By \eqref{eq:denom} the outside
+positive logarithms of $\zeta_N(y_n)$ sum to $o(n)$ for fixed $N$.
+Those of $g_N$ cost $o(n)$ by the parameter heights, with no enlargement
+of $S$.
+
+\subsection{The exact kernel}\label{rph:BOX}
+Remove the degree cutoff $d$ in \eqref{eq:box}, writing
+$\ell_{j,\pm}(u,I)=\pm u_j+L|I|$ and $\cI_B$ for the indices
+satisfying all $\ell_{j,\pm}\le B$. Write $V_B$ for their monomial
+span over $E$ and $p=s+l$. For integer $B\ge0$,
+\[
+ d_B=\dim V_B=\sum_{L|I|\le B}(2(B-L|I|)+1)^s,\qquad
+ d_B\asymp B^p\quad(B\to\infty).
+\]
+Here $s\ge1$ bounds $|I|$. For the lower bound use $L|I|\le B/2$
+and $|u_j|\le B/2$, and for the upper bound each coordinate is $O(B)$.
+For fixed integer $q\ge0$ we have $d_B-d_{B-q}=O_q(B^{p-1})$.
+Indeed some signed form must lie in $(B-q,B]$ and fixing the other
+$p-1$ coordinates leaves at most $q$ choices for $u_j$. This includes
+$l=0$ and $p=1$.
+
+Consider the $E$-linear map
+\begin{equation}\label{eq:map}
+ V_B^{D_0}\oplus V_B\longrightarrow L',\qquad
+ (f_1,\ldots,f_{D_0},s_0)\longmapsto\sum_j f_j b_j+s_0\zeta_N .
+\end{equation}
+Its kernel consists exactly of the tuples
+\[
+ (-u A_1,\ldots,-u A_{D_0},F^a u)
+\]
+with $u\in R$ making all components lie in $V_B$. In fact
+$F^a f_j=-s_0 A_j$ for every $j$ and one $A_j$ is prime to $F$.
+For any form $\ell=\ell_{j,\pm}$ write $\deg_\ell$ for the largest
+weight in the support, with $\deg_\ell(0)=-\infty$. Top parts multiply
+without vanishing, even at ties. Hence the allowed $u$ form exactly
+the monomial space $V'_B$ with indices
+\[
+ \cI'_B=\{\nu:\ell(\nu)\le B-c_\ell\ \text{for all }\ell\},
+ \qquad
+ c_\ell=\max\bigl(\deg_\ell F^a,\max_j\deg_\ell A_j\bigr).
+\]
+Both translations between $Z$ and $U_v$ are nonincreasing for each
+$\deg_\ell$, hence preserve it. Thus these same indices work in
+all charts.
+
+Some $c_\ell$ can be negative, so we do not assume
+$\cI'_B\subseteq\cI_B$. Instead $q_N=\max(0,\max_\ell c_\ell)$
+gives $V_{B-q_N}\subseteq V'_B$ for $B\ge q_N$, and multiplication
+by $F^a$ embeds $V'_B$ into $V_B$. Consequently
+\begin{equation}\label{eq:width}
+ d_{B-q_N}\le d'_B=\dim V'_B\le d_B,\qquad
+ 0\le d_B-d'_B=O_N(B^{p-1}).
+\end{equation}
+
+\subsection{Choosing the omitted rows}\label{rph:DELETE}
+At $v$ let $\mu_v$ be the leading index of $F^a(t,U_v+Q_v)$
+when maximizing $\lambda_v(u)$, breaking ties by lexicographic
+order on the full index. This order is translation invariant and all
+supports are finite, so leading indices add on products. We write
+$\lambda_v(u,I)=\lambda_v(u)$.
+
+In the translated coordinates keep every monomial in the first $D_0$
+blocks of \eqref{eq:map}. From the last block omit precisely
+$\cI'_B+\mu_v$. This translated set lies in $\cI_B$ since
+$\ell(\mu_v)\le\deg_\ell F^a\le c_\ell$ for all $\ell$, and has
+cardinality $d'_B$. For any nonzero kernel vector the leading index
+of the last entry $F^a u$ belongs to the omitted set. Thus the
+remaining rows are independent in the image. Their number is
+$(D_0+1)d_B-d'_B$, the dimension of the image by the kernel
+calculation. We have obtained bases of the same image space at all
+places, though the omitted indices may differ.
+
+\begin{proof}[Conclusion of the proof of Theorem~\ref{rph:ETALE}]
+Evaluate one basis chosen from the original blocks as $x_n$ in
+Lemma~\ref{rph:MOVE}. Each entry has height $O_{N,B}(n)$ and the
+outside positive logarithms sum to $o(n)$, with $N,B$ fixed.
+Genericity of the lifted points gives eventual nonvanishing for every
+fixed nontrivial combination. The local bases just constructed are
+invertible changes over $E$.
+
+Before omission the monomial weights sum to zero over $S$ by the
+product formula. The omitted weight is
+\[
+ \sum_{v\in S}\sum_{\nu\in\cI'_B}\lambda_v(\nu+\mu_v)
+ =\sum_{\nu\in\cI'_B}\sum_{v\in S}\lambda_v(\nu)
+     +d'_B\sum_{v\in S}a\theta_v(F)=d'_B a w(F).
+\]
+The remaining monomials therefore contribute its negative to the
+upper bound after division by $n$, since the $U_v$ factors contribute
+at most $o(n)$ before division. Put
+$C_N=\sum_{v\in S}\limsup_n n^{-1}\log^+|\zeta_N(y_n)|_v<\infty$.
+The first blocks have at most $D_0d_B C_*$ in additional cost and
+the last at most $(d_B-d'_B)C_N$. Taking $n\to\infty$ in
+\eqref{eq:move} yields
+\[
+ 0\le D_0d_B C_*-d'_B a w(F)+(d_B-d'_B)C_N .
+\]
+Divide by $d_B$ and let $B\to\infty$ at fixed $N$. By
+\eqref{eq:width} we get
+\[
+ \frac{N}{e}w(F)\le a w(F)\le D_0 C_* .
+\]
+Now let $N$ grow. This contradicts Lemma~\ref{rph:WEIGHT} since $F$
+is a nonunit. Thus every height-one ramification index is one.
+Residue extensions are separable in characteristic zero. The finite
+normalization has normal source and regular target with equal local
+dimensions at corresponding points by the dimension formula.
+Purity of the branch locus \cite[Tag 0BMB]{Stacks} gives the theorem.
+\end{proof}
+
+\begin{corollary}\label{rph:SPLIT}
+Over $\overline E$ the cover in Theorem~\ref{rph:ETALE} becomes
+trivial after some map $(t,Z)\mapsto([N]t,Z)$.
+\end{corollary}
+\begin{proof}
+Embed $\overline E$ into $\C$, possible since $E$ is finitely
+generated over a number field. By Riemann existence
+\cite[Exp.~XII, Corollary 2.6 and Theorem 5.1]{SGA}, analytification
+preserves connected components and identifies the finite \'etale
+covers with finite covering spaces. The complex exponential in
+each torus coordinate and the identity on $\C^l$ give a simply
+connected covering space. The group of deck translations is
+$\Z^s$, in units of $2\pi i$. Lifting loops shows that the power
+map multiplies each winding number by $N$, so its image on the
+fundamental group is exactly $N\Z^s$. Take $N$ divisible by the
+orders of all the permutations of the standard generators. The
+pullback has trivial monodromy and is a union of degree-one covers.
+
+This decomposition descends to $\overline E$, since components
+over algebraically closed fields persist under algebraically closed
+extensions and degrees are unchanged. Here is a direct descent.
+Each projection maps an integral element to a Laurent polynomial
+over $\C$ satisfying a fixed monic equation over $\overline E[t^{\pm1},Z]$.
+Thus the polynomial has finite orbit under the automorphisms of
+$\C$ fixing $\overline E$. Each coefficient does too. A transcendental
+coefficient belongs to a transcendence basis, and translation by
+any integer on that basis extends to an automorphism. Consequently
+all coefficients lie in $\overline E$. The descended projections
+give an isomorphism, as extension to $\C$ detects bijectivity.
+The same product decomposition holds at the generic point.
+Projection to any factor embeds the original extension field into
+$\overline E(t,Z)$ over the indicated power substitution. In
+particular any generating polynomial acquires a root.
+\end{proof}
+\section{Recovering uniform specialization}\label{sec:uniform}
+
+Assume \eqref{eq:G} in every residue class. We argue on strictly
+increasing sequences of times with \eqref{eq:small}, keeping degrees
+bounded. In each contradiction we may pass to a subsequence with
+$m=Mn+c$ for one $c$. All little-oh estimates are then equivalent
+with denominator $n$ or $m$. For clarity we first separate the
+problem of finding a root from the problem of preserving the whole
+permutation group.
+
+\subsection{Nonvanishing and rational roots}\label{rph:NONZERO}
+A varying nonzero $A_m\in\Q[Y]$ of bounded degree and height $o(m)$
+is eventually nonzero at $z$. Otherwise take an infinite vanishing
+subsequence, normalize as in Section~\ref{sec:U} and include its
+coefficients and $b_n$ of Lemma~\ref{rph:SMALL} among the small
+parameters. The generic polynomial $A\in E[Y]$ is nonzero and
+$\Psi_b$ of \eqref{eq:Psi} is dominant with $b$ the parameter vector
+for $b_n$. Thus $A(\Psi_b(t,Z))$ is nonzero in $R$. Evaluating gives
+a contradiction by Lemma~\ref{rph:GEN} since
+$\Psi_{b_n}(t_n,Z_n)=z$. The same argument gives genericity of
+$(\gamma_n,z)$ over the parameter closure for any fixed list of small
+parameters containing $b_n$.
+
+\begin{lemma}\label{rph:ROOTQ}
+Let $F_m\in\Q[Y,H]$ be irreducible over $\Q(Y)$ of $H$-degree at
+least two, bounded total degree and height $o(m)$. Then $F_m(z,H)$
+eventually has no rational root.
+\end{lemma}
+\begin{proof}
+Suppose rational roots $r_m$ occur infinitely often. Keep such indices,
+fix the degree and normalize a common coefficient to one. Take the
+coefficients and $b_n$ as parameters. For a minimal closure over
+$\Q$ with function field $E_0$, the closure over $\K$ has function
+field $E=\K E_0$. Indeed on rational parameter points the vanishing
+of a polynomial over $\K$ is equivalent to the vanishing of its
+components in a $\Q$-basis of $\K$. This argument on every subsequence
+also gives genericity over $\K$.
+
+The polynomial $F\in E_0[Y,H]$ is irreducible in $E_0(Y)[H]$.
+Any factorization with positive $H$-degrees would specialize on
+a nonempty parameter open to one over $\Q(Y)$, by retaining one
+nonzero coefficient for each denominator and leading coefficient.
+Factor $F(\Psi_b(t,Z),H)$ over $E(t,Z)$. Genericity excludes zeros
+of denominators, leading coefficients and discriminants eventually.
+One irreducible factor vanishes at the given roots infinitely often.
+Adjoining its root gives an integral model on a suitable affine open
+of the base, since the factor can be made monic there and the quotient
+is free over the base ring and a field generically. This model has
+$\K$-lifts supplied by $r_m$.
+
+By Theorem~\ref{rph:ETALE} and Corollary~\ref{rph:SPLIT},
+$F(\Psi_b([N]t,Z),H)$ has a root in $\overline E(t,Z)$ for some
+fixed $N$. Condition \eqref{eq:G} makes the embedded field
+$\overline E(Y)$ relatively algebraically closed there. Thus the
+root belongs to $\overline E(Y)$.
+
+\smallskip\noindent
+\emph{Descent of constants.}
+The root embeds $L_0=E_0(Y)[H]/(F)$ in $\overline E(Y)$, where
+$\overline E$ is algebraic over $E_0$. Write the image of $H$ as
+$A(Y)/C(Y)$ with $A,C\in\overline E[Y]$, minimizing the number
+of terms of $C\ne0$, and scale one of its coefficients to one.
+Inside an algebraic closure of $L_0$ any automorphism fixing $L_0$
+preserves $\overline E$ and fixes $Y$ and this fraction. It fixes
+$C$, for otherwise subtracting the two representations after
+multiplication by their respective denominators would give the
+same fraction with fewer denominator terms. It then fixes $A$.
+By the fixed field theorem in characteristic zero all these
+coefficients belong to $L_0$.
+
+The original rational points $(\gamma_n,z,r_m)$ are generic on
+the $L_0$ model obtained by inverting the leading coefficient of $F$
+and adjoining its root. Indeed the monic quotient injects into the
+generic field as above, and a proper closed subset cannot dominate
+the base where $(\gamma_n,z)$ is generic. View all coefficients of
+$A,C$ and the inverse of one nonzero coefficient of $C$ as rational
+functions on this model. Eventually all are defined at these rational
+points. Introduce \emph{fresh} indeterminates $T$ and clear denominators
+in $F(T,A(T)/C(T))=0$. Evaluate only the coefficients of this identity
+in $L_0[T]$ at $(\gamma_n,z,r_m)$. This gives $C_m(T)\ne0$ and
+\[
+ F_m(T,A_m(T)/C_m(T))=0\qquad\text{in }\Q(T),
+\]
+contrary to the original irreducibility.
+\end{proof}
+
+\subsection{The field may vary}\label{rph:ROOTK}
+For $[K_m:\Q]\le B$, a nonzero polynomial in $Y$ of bounded
+degree and height $o(m)$ is eventually nonzero at $z$. Divide
+by one nonzero scalar coefficient, multiply the resulting polynomials
+over all embeddings of $K_m$ and apply the rational result. The
+product is rational, and each coefficient has height $o(m)$ by
+the bounded number of sums and products.
+
+Make the same normalization on the \emph{entire} polynomial $F_m$
+in $Y,H$ before making it monic. Write $F_m/b=\sum_{i=0}^d f_i(Y)H^i$
+with $b\in K_m^\times$ one nonzero scalar coefficient of $F_m$.
+Every scalar coefficient of every $f_i$ has height at most $h(F_m)$,
+since each local maximum for the normalized vector includes $1$.
+This step removes any dependence on an arbitrary scalar multiple of
+$F_m$. The leading coefficient $f_d$ and the discriminant of $F_m/b$
+have bounded degree and scalar coefficient heights $o(m)$ by their
+fixed polynomial expressions. When generically nonzero, both therefore
+remain nonzero at $z$. Use the monic model
+\[
+ f_d^{d-1}(F_m/b)(Y,H/f_d)
+   = H^d+\sum_{i<d} f_i(Y)f_d(Y)^{d-1-i}H^i .
+\]
+Its total degree is at most $dD$ if $\deg F_m\le D$, and again all
+scalar coefficients have height $o(m)$. Multiplication of roots by
+$f_d(Y)$ and by $f_d(z)$ gives equivariant bijections for the generic
+and specialized actions, respectively. Their inverses transport any
+comparison back to the original polynomial.
+
+\begin{lemma}\label{lem:field}
+Suppose $[K_m:\Q]\le B$ and $d(K_m)=o(m)$. A monic separable
+polynomial $F_m\in K_m[Y,H]$ of bounded total degree and height
+$o(m)$ without a $K_m(Y)$-root eventually has no $K_m$-root at $z$.
+\end{lemma}
+\begin{proof}
+Write $K=K_m$ and $r=[K:\Q]$. We need a $\Q$-basis $c_1,\ldots,c_r$
+of $K$ of algebraic integers with every conjugate bounded by $e^{o(m)}$.
+This follows from Minkowski's successive minima theorem. We give
+a direct volume argument with constants. In the real embedding space
+record one embedding from each complex pair by its real and imaginary
+parts. The lattice of integers has covolume
+$\Delta=2^{-r_2}\sqrt{|\Disc K|}$, where $r_2$ counts the pairs.
+This is the determinant of the embedding matrix of an integral basis
+after changing each pair of rows to real and imaginary parts.
+Use the maximum of absolute values at the real places and moduli at
+the complex places. Distinct lattice points have distance at least
+one by the nonzero integral norm of their difference.
+
+A translate of a cube of side $T\ge1$ contains at least $T^r/\Delta$
+lattice points, by averaging their count over a fundamental region.
+After subtracting one such point, all differences have norm at most
+$2T$. If they span a proper real subspace of dimension $d$, disjoint
+open balls of radius $1/2$ around them in this subspace fit in the
+ball of radius $2T+1/2$. There are at most $(4T+1)^d\le(5T)^{r-1}$
+of them. For $T=5^B(1+\Delta)$ this is less than $T^r/\Delta$.
+Choose $r$ linearly independent differences. They give a rational
+basis of $K$ consisting of integers, with each conjugate bounded
+by $2T$. Since $\log T=o(m)$, this gives the desired bound.
+
+For each embedding $\sigma:K\to\overline\Q$ choose one root
+$y_\sigma$ of $\sigma F_m$ over the generic point. There is
+$c=\sum_i n_i c_i$ with uniformly bounded integers $n_i$ such that
+\begin{equation}\label{eq:trace}
+ \sum_\sigma \sigma(c)y_\sigma
+\end{equation}
+distinguishes all tuples of choices. Each pair forbids one proper
+hyperplane in the $n_i$ because the embedding matrix
+$(\sigma(c_i))$ is invertible. Take $n_i=t^{i-1}$. Each forbidden
+hyperplane excludes at most $r-1$ integers $t$, and the number of
+pairs is bounded in terms of $B,D$.
+
+Form the monic polynomial with roots \eqref{eq:trace} over all tuples.
+Separate symmetry in the roots of each conjugate polynomial and
+invariance under permutation of the embeddings by Galois give
+coefficients in $\Q[Y]$. The total degree is bounded and coefficient
+heights are $o(m)$ since for each of finitely many degree patterns the
+symmetric expressions are fixed polynomial combinations of the
+coefficients and the $\sigma(c)$. A generic $\Q(Y)$-root would fix the
+corresponding tuple under the absolute Galois group of $\Q(Y)$ by
+uniqueness. The stabilizer of the identity embedding would fix its
+component, giving a $K(Y)$-root. Yet a specialized $K$-root $y$ gives
+the rational root $\Tr_{K/\Q}(cy)$.
+
+Each monic irreducible factor over $\Q(Y)$ has coefficients in
+$\Q[Y]$ by integral closedness. Its height is still $o(m)$.
+Indeed at finite places the coefficient maximum norm is multiplicative
+by Gauss's lemma. At infinity in bounded degrees it is bounded below
+on products by a positive constant times the product of the norms,
+by compactness after normalization and absence of zero divisors.
+Both monic factors have norm at least one at every place. Thus each
+factor has height at most that of the product plus a bounded constant.
+A factor giving the specialized rational root would contradict
+Lemma~\ref{rph:ROOTQ} on any infinite subsequence.
+\end{proof}
+
+\subsection{Preserving the action on roots}\label{rph:UNIFORM}
+We finish the proof of Theorem~\ref{rph:TUPLE}. Suppose we have a
+counterexample sequence \eqref{eq:small}. By
+Section~\ref{rph:ROOTK}, degree and separability persist, and we
+use the monic model formed after scalar normalization.
+For degree one we are done. For $d\ge2$ let $G$ be the generic
+permutation group. Write $A=K_m[Y]$ and let $B$ be its integral
+closure in an algebraic closure of $K_m(Y)$. Choose a homomorphism
+$\rho:B\to\overline K_m$ extending evaluation at $z$. Indeed a prime
+above the evaluation ideal exists by lying over, and its residue
+field is algebraic over $K_m$. The roots of our monic model lie in
+$B$. Applying $\rho$ to their factorization labels the special roots
+bijectively by the generic ones since the special roots are distinct.
+The labels respect any specified monic factors by the same argument.
+
+To see that the special group lies in $G$ in these labels, write
+$\alpha_1,\ldots,\alpha_d$ for the generic roots. Choose a positive
+integer $t$ for which the sums $\sum_i t^{i-1}\rho(\alpha_{\sigma(i)})$
+distinguish the permutations $\sigma$. Each pair excludes only finitely
+many choices. Put $w=\sum_i t^{i-1}\alpha_i$. Its monic minimal
+polynomial over $K_m(Y)$ has coefficients in $A$, since $w$ is
+integral and $A$ is integrally closed. For every
+$\tau\in\Gal(\overline K_m/K_m)$ the element $\tau(\rho(w))$ is a
+root of its specialization. Applying $\rho$ to the factorization of
+this minimal polynomial over $B$ shows that this root equals
+$\rho(\sigma w)$ for some $\sigma\in G$. The choice of $t$ forces
+$\tau(\rho(\alpha_i))=\rho(\alpha_{\sigma(i)})$ for every $i$.
+
+If the special group has order $j<|G|$, we detect this drop by a
+polynomial of bounded complexity. Use
+\[
+ v_\sigma=\sum_{i=1}^d t^{i-1}\alpha_{\sigma(i)},\qquad
+ u_A=\prod_{\sigma\in A}(s-v_\sigma),\qquad
+ R_j(Y,H)=\prod_{\substack{A\subset S_d\\ |A|=j}}(H-u_A).
+\]
+Choose an integer $t$ separating the orderings both generically and
+after specialization. Then choose an integer $s$ separating the subsets
+of size $j$ in both situations.
+Each pair excludes the roots of a nonzero polynomial of bounded
+degree and there are boundedly many pairs, so bounded integers suffice.
+Each coefficient of $R_j$ in $H$ is symmetric in the roots.
+It is thus an integral polynomial in the signed coefficients of the
+monic model. Only finitely many such expressions arise for bounded
+$d,t,s,j$. Expanding in $Y$ gives bounded total degree and scalar
+coefficient heights $o(m)$, hence $R_j\in K_m[Y,H]$ has height
+$o(m)$. These expressions specialize to the same construction on
+the specialized roots. The discriminant is nonzero at $z$, hence
+also generically.
+
+A specialized orbit of orderings has size $j$ and yields a $K_m$-root.
+Generically any invariant subset of orderings has cardinality a
+multiple of $|G|$ by freeness. Distinctness of the $u_A$ therefore
+precludes a generic root. This contradicts Lemma~\ref{lem:field}.
+The subgroup thus equals $G$, proving $\U(a)$.
+Proposition~\ref{rph:AVOID} gives avoidance over every fixed field
+for every bounded rounding. Taking $K=\Q$ and using
+Section~\ref{rph:NEC} closes all implications.\hfill$\square$
+
+\paragraph{Equivalent root tests.}
+The argument gives an alternative formulation of $\U(a)$.
+Keep the quantifiers and bounds in Definition~\ref{rph:DEF}, restrict
+to polynomials monic in $H$ with no $K(Y)$-root, and require only that
+$F(z,H)$ have no $K$-root. This follows from $\U(a)$ since a rational
+root is a fixed point. Conversely, on a sequence as in \eqref{eq:small},
+the restricted test already excludes zeros of every nonzero
+$A_m(Y)$ of bounded degree $D$ and height $o(m)$ over $K_m$. Divide
+by a nonzero coefficient to obtain $A'_m$. If $A_m(z)=0$ then
+$A'_m$ is nonconstant. The separable polynomial $H^{D+1}-A'_m$
+has no generic root, since such a root would be integral over
+$K_m[Y]$, hence polynomial, contradicting the degree bound. Its
+height is $h(A_m)$, and its specialization has the root zero.
+This gives the required nonvanishing for the leading coefficient and
+discriminant. Applying the restricted test once more, to the monic
+resolvent $R_j$, excludes every drop of the permutation group as above.
+
+It suffices to impose this test for $K=\Q$ alone. The trace
+polynomial in Lemma~\ref{lem:field} is monic and separable, has no
+generic rational root and satisfies the same sublinear height bound.
+One can also test just the $F\in\Q[Y,H]$ irreducible over $\Q(Y)$
+of $H$-degree at least two, with no monicity requirement. Indeed
+$\U(a)$ implies this test by transitivity. Conversely, a specialized
+rational root of the trace polynomial would give one on a monic
+irreducible factor of degree at least two, with height still $o(m)$
+by the factor estimate in that lemma. In each rational test the
+positive error constant and the cutoff may depend on $a$ and the
+total degree bound, as in the sequence criterion \eqref{eq:small}.
+
+\section{Computing the threshold}\label{sec:class}
+
+\begin{proposition}\label{rph:FULL}
+Property $\U(a)$ holds if the $a_i$ are distinct and none is an
+algebraic integer. It also holds for $a_i=X^{D_i}$ with distinct
+positive integers $D_i$ when no positive power of $X$ is Pisot or Salem.
+\end{proposition}
+
+\begin{proof}
+At the identity embedding the exponent for $a_i^M$ has coefficient
+$a_i^c e_i$ with $e_i$ the $i$-th coordinate vector. Nonintegrality
+gives a finite place where this character grows but the coefficient
+is zero. Thus $W=\K^k$ and Theorem~\ref{rph:TUPLE} applies.
+
+For the second assertion, if $X$ is nonintegral so is every positive
+power by transitivity of integrality. For integral $X$, conjugates
+arising from different $D_i$ cannot yield the same character. Indeed
+if $\sigma(X^a)=X^b$ and $\sigma$ has order $t$, iteration gives
+$X^{a^t}=X^{b^t}$ and hence $a=b$.
+If a conjugate $X'$ of modulus greater than one has $X'/X$ of infinite
+order, the place sending $X$ to $X'$ sees growth of $X^{M D_i}$ but
+no matching term since equality would require $(X'/X)^{M D_i}=1$.
+Again every coordinate vector belongs to $W$. Otherwise a common
+power makes all conjugates of modulus greater than one coincide,
+producing a Pisot or Salem number.
+\end{proof}
+
+\subsection{The surviving coordinates}\label{rph:CLASS}
+We now have $a_j=X^j$ for $1\le j\le k$ and a finite threshold.
+Then $X$ is integral and all conjugates of modulus greater than one
+have the form $\zeta X$ for roots of unity $\zeta$. Their orders
+have least common multiple exactly $h$ in \eqref{eq:rank}, since
+precisely multiples of this exponent collapse them to one conjugate.
+If $\beta=X^h$ has a unit-circle conjugate then its inverse, being
+its complex conjugate, is also a root of the minimal polynomial.
+The reciprocal polynomial therefore has the same roots. Only
+$\beta^{-1}$ lies inside the circle and the other roots occur in
+reciprocal pairs on it, none equal to $\pm1$. Thus $d$ is even and
+at least four in the Salem case. Two distinct conjugates of $\beta$
+cannot have quotient a root of unity, since moving one to $\beta$ would
+give another conjugate of modulus greater than one. In particular
+positive powers keep the degree, the conjugate type and the unit
+status of $\beta$.
+
+Take $M$ also divisible by $2h$. The character corresponding to
+$X^{jM}$ grows precisely at places with $\sigma X=\zeta X$.
+There $\sigma^{-1}(X^{jM})=X^{jM}$, and the coefficient
+$\sigma^{-1}(X^{jc})$ agrees with the identity coefficient exactly
+when $\zeta^{jc}=1$. Galois translates give the same test on the
+whole orbit. There is no growth at finite places, and different
+$j$ have disjoint sets of exponents by the same iteration. Thus
+\[
+ W=\operatorname{span}_{\K}\{e_j:h\nmid jc\},\qquad
+ u=\frac h{\gcd(h,c)},\qquad p=\fl{k/u}.
+\]
+Choose $\pi$ to retain coordinates $u,2u,\ldots,pu$. For $c=0$
+we have $u=1$. When $p=0$ the criterion is automatic in this class.
+
+Let $\beta_1=\beta,\ldots,\beta_d$ be the conjugates. For $p>0$ set
+$g^{w_i}=\beta_i^{uM/h}$, possible by the presence of the $u$-th
+coordinate and all its conjugates. Then
+\begin{equation}\label{eq:powers}
+ x_i(t)=\beta_i^{uc/h}t^{w_i},\qquad
+ P(t)=\left(\sum_{i=1}^d x_i(t)^j\right)_{1\le j\le p}.
+\end{equation}
+Indeed coordinate $uj$ has precisely the $d$ conjugate terms of
+$\beta^{juc/h}t^{jw_1}$, all distinct by the quotient observation,
+and each is counted only once in forming $P$. In particular
+$x_i(t_n)=\beta_i^{um/h}$.
+
+\subsection{Ranks and monomial coordinates}\label{rph:RANK}
+For Pisot $\beta$ suppose $\prod_i\beta_i^{a_i}$ is a root of unity
+with integral exponents. Send a chosen conjugate to $\beta$ and take
+logarithmic moduli. The coefficient of its exponent is $\log\beta$,
+all others are negative and their absolute values sum to
+$\log\beta-\log|\mathrm N_{\Q(\beta)/\Q}\beta|$. For a nonunit, choosing
+a maximal absolute exponent forces every exponent to vanish. For a
+unit choose a maximal exponent. It equals a positive weighted average
+of all the others, so they all agree. Conversely the product of the
+conjugates is then $\pm1$. The respective ranks are $d$ and $d-1$.
+In the unit case $\prod_i x_i(t)=C$ is constant, equal to
+$(\mathrm N_{\Q(\beta)/\Q}\beta)^{uc/h}$, since $uM/h$ is even.
+
+For Salem $\beta$ take one representative from each reciprocal pair.
+Send each pair in turn to $\{\beta,\beta^{-1}\}$. All other
+representatives have modulus one there, so a relation modulo torsion
+has zero exponent on the selected representative. The rank is $d/2$
+and the sums in \eqref{eq:powers} take the form
+$\sum_i(x_i^j+x_i^{-j})$ on these representatives.
+
+For clarity, write $w_i=u v_i$ in \eqref{eq:powers}, where
+$g^{v_i}=\beta_i^{M/h}$. The $v_i$ generate the character lattice
+by construction, with precisely the relations modulo torsion just
+computed. A basis consists of all of them, all but the last, or one
+per pair, respectively. In the second case the sum relation recovers
+the omitted vector, and in the third each omitted vector is the
+negative of its partner. Thus the selected $r$ vectors span $\Z^r$
+and their monomials give an automorphism of the torus.
+
+After $[N]$ the selected coordinates are $\beta_i^e(t^{v_i})^{uN}$
+with $e=uc/h$. The reduction works for any $e\ge0$ here. Choose
+$\lambda_i^{uN}=\beta_i^e$. In coordinates $y_i=\lambda_i t^{v_i}$
+the only isogeny needed is $[uN]$. The omitted coordinates are
+the inverses in the Salem case. In the unit case the product
+is $C=(\mathrm N_{\Q(\beta)/\Q}\beta)^e$.
+
+\subsection{Power sums after all common powers}\label{rph:NEWTON}
+\begin{samepage}\begin{lemma}\label{lem:sums}
+Over any field of characteristic zero, the following maps with
+coordinates indexed by $1\le j\le p$ are dominant for $p\le r$
+and have integral geometric generic fiber for $p<r$, even after
+every common $N$-th power substitution.
+\[
+\begin{array}{@{}lll@{}}
+\toprule
+\text{Variables} & \text{Coordinate }j & r\\
+\midrule
+ x_1,\ldots,x_d\in\G & \sum_i x_i^j & d\\
+ x_1,\ldots,x_d\in\G,\ \prod_i x_i=C\ne0 & \sum_i x_i^j & d-1\\
+ x_1,\ldots,x_b\in\G & \sum_i(x_i^j+x_i^{-j}) & b\\
+\bottomrule
+\end{array}
+\]
+In the second row put $x_i=y_i^N$ for $i<d$ and recover $x_d$
+from the product. Equivalently, after adjoining any one $\rho$
+with $\rho^N=C$, take $x_i=y_i^N$ for all $i$ and
+$\prod_i y_i=\rho$.
+\end{lemma}\end{samepage}
+
+\begin{proof}
+The case $p=0$ is immediate. Write $e_j$ for the elementary
+symmetric functions and $s_j$ for the power sums, with $e_0=1$.
+Newton's identities
+\[
+   j e_j = \sum_{a=1}^j(-1)^{a-1}e_{j-a}s_a
+\]
+give an invertible triangular change between the two lists through
+index $p$, since the characteristic is zero. These $e_j$, with
+alternating signs, are exactly the first $p$ coefficients below
+the leading term of the monic polynomial with roots $x_i$.
+In the third case put $w_i=x_i+x_i^{-1}$. Then $x_i^j+x_i^{-j}$
+is monic of degree $j$ in $w_i$ by the recurrence
+$T_{j+1}=wT_j-T_{j-1}$ with $T_0=2,T_1=w$. Summing over $i$
+adds only a linear combination of lower power sums and a constant
+to the $j$-th power sum of the $w_i$. Thus in all three cases the
+two lists generate the same algebra and the same function field,
+and algebraic independence of one list is equivalent to that of
+the other.
+
+The map to \emph{all} free coefficients is finite and surjective,
+restricting to nonzero constant term in the first case. The roots
+and their inverses are integral in the first two cases since the
+constant term is a unit, and taking $N$-th roots preserves integrality
+of both. In the third case use $y^{2N}-w y^N+1=0$.
+Every polynomial can be split and the roots lifted, adjusting one
+lift in the second case to give the required product. Indeed
+$y_d=\rho/\prod_{i<d}y_i$ gives $x_d=C/\prod_{i<d}x_i$, the
+same map in the first $d-1$ variables for every choice of $\rho$.
+In particular the $r$ independent variables $y_i$ are algebraic over
+the field generated by the $r$ free coefficients. By transcendence
+degree those coefficients are algebraically independent, as is
+each prefix. This proves dominance even for $p=r$. The assertion
+on geometric generic fibers only concerns $p<r$.
+
+It suffices to work over $\C$ for either assertion. The formulas
+are defined over $\Q$ or $\Q(C)$, which embeds in $\C$.
+Dominance descends, as does geometric integrality of the generic
+fiber, and both persist under extension of constants by the
+argument of Section~\ref{rph:GEOM}. We give two proofs of geometric
+integrality. The first uses specializations that identify two
+roots or fix a lift. The second computes permutations along a line
+and also describes the group in the fixed-product case.
+We first set up the covering description.
+
+Fix the first $p$ coefficients at their geometric generic point.
+In the remaining coefficient space remove collisions and roots at
+the forbidden values, $0$ in the first two cases and $\pm2$ in
+the third. Adjoin one root at a time and divide by its monic
+linear factor. This gives a finite \'etale cover of degree $m!$ for
+the orderings of $m$ distinct roots. Equivalently, the Jacobian
+determinant for the elementary symmetric functions in the roots
+$z_i$ is $\prod_{i<j}(z_i-z_j)$, a unit on this open. In the second
+case take the base change to the prescribed constant term. The lift maps are \'etale
+away from the indicated values, by differentiation. The resulting
+fiber consists of all orderings and one lift per root, subject in
+the second case to the prescribed product. This last condition
+selects a union of components since the product ranges over the
+distinct $N$-th roots of $C$.
+
+It suffices to prove connectedness over this open. Before extending
+the target function field to its algebraic closure the generic fiber
+is integral by localization of a domain. Multiplication by the
+nonzero product defining the open is injective there, and remains so
+by flatness after scalar extension. Thus the full geometric coordinate
+ring injects into its localization. The latter is a domain if the
+cover is connected, being finite \'etale over a smooth integral base.
+Indeed the generic algebra of a finite \'etale cover is a product
+of fields. Its idempotents extend over this normal base since
+integral closure commutes with smooth base change. A connected
+cover therefore has just one generic factor, and flatness embeds
+its coordinate ring in that factor.
+
+We can compute over $\C$ by descending the data including the
+generic top coefficients to a finitely generated field and embedding
+its algebraic closure in $\C$. Geometric integrality is unchanged by
+extension of algebraically closed fields. By \cite[Exp.~XII, Corollary 2.6
+and Theorem 5.1]{SGA} it suffices to show transitivity of the action on these
+choices. We use a line in the remaining coefficient space. The
+noncollision requirements below are open polynomial conditions,
+nonempty by the examples given. Thus the remaining fixed coefficients
+can be chosen with these properties over the geometric generic top
+coefficients. A nonzero polynomial in all the coefficients stays
+nonzero in the remaining ones. A transitive action on the punctured
+line suffices for the whole open. Choose paths to small positive
+circles about the punctures so that the resulting based loops
+generate the fundamental group. One way is to split the plane
+recursively into pairs of convex open regions meeting in a
+puncture-free strip. Take a base point in the overlap, apply
+van Kampen and transport the loops to the desired base point.
+In a region with one puncture use radial retraction onto a small
+circle. The loop at infinity is the inverse product of the
+finite loops in a compatible boundary order. To arrange this order,
+choose a real linear projection separating the punctures and
+cut in the two opposite transverse directions. In the resulting
+two slit planes one may deform the upper and lower arcs of the
+small circles. Between successive cuts the connecting paths cancel,
+leaving a large positive circle. In the coordinate $1/z$ its inverse
+is positive about infinity.
+
+Here is a direct way to use the same loops on function fields.
+Write $T$ for the field of all free coefficients. For an element
+of the source function field algebraic over the first $p$
+coefficients, clear a denominator from those coefficients to make
+the element integral. It is then a Laurent polynomial in the lifted
+coordinates, since their Laurent ring is integrally closed.
+Compare two embeddings of the source field over $T$ into
+$\overline T$. Identify $\overline T$ abstractly with $\C$.
+Both algebraically closed fields have characteristic zero and
+transcendence degree the cardinality of the continuum. This
+identification may move the constants. The free coefficients remain
+independent over the image of the constant field, so the line
+through this point satisfies the open conditions below and its
+starting value is an ordinary one.
+
+The embeddings give two orderings with lifts in the same fiber.
+Transitivity gives a loop taking one list to the other. Continue
+all entries along this loop. The first $p$ coefficients stay fixed
+by the factorization of the moving polynomial. In the second case
+the product of the lifts is continuous and its $N$-th power is
+constant, so the product stays fixed. The Laurent polynomial takes
+values in the finite root set of its integral equation throughout
+the path and hence has equal values at the two ends. Separability
+now puts the original element in $T$. As $T$ is purely transcendental
+over the first $p$ coefficients, the element already belongs to
+their field.
+
+\smallskip\noindent\phantomsection\label{rph:FREE}
+\textit{Free variables.}
+Let $B$ be the polynomial algebra in the first $p$ elementary
+symmetric functions
+of the $y_i^N$. An element of the rational function field algebraic
+over $\operatorname{Frac} B$ becomes integral over $B$ upon
+multiplication by a nonzero element of $B$. Hence it becomes a
+polynomial $P$ in the $y_i$, by integral closedness.
+
+We use the following observation. Let $u$ be a $B$-endomorphism of
+the polynomial ring, and let $\psi$ be a specialization injective
+on $B$ with $\psi u=\psi$. Then $uP=P$. Indeed the difference is
+algebraic over $\operatorname{Frac} B$. If nonzero, it satisfies an
+equation over $B$ with nonzero constant term, a contradiction on
+applying $\psi$.
+
+Set $y_i=0$. The first $d-1$ coefficients remain independent,
+since the remaining $d-1$ variables are algebraic over their field.
+Thus multiplying $y_i$ by any $N$-th root of unity fixes $P$.
+Every exponent is a multiple of $N$, so $P$ is a polynomial in
+the $x_i=y_i^N$. Next identify $x_i=x_j$ for $i\ne j$.
+The common root annihilates the derivative of the monic polynomial
+with these roots, so is algebraic over the first $d-1$ coefficients.
+The root equation now recovers the constant term. Thus all remaining
+variables are algebraic over the first $d-1$ coefficients, which
+are again independent. The observation gives invariance under every
+transposition. By the fundamental theorem of symmetric polynomials,
+$P$ is a polynomial in all $d$ elementary symmetric functions.
+Setting the last $d-p$ of them to zero is an idempotent
+$B$-endomorphism of this polynomial algebra. Using it for both
+$\psi$ and $u$ shows that $P$ belongs to $B$, as required.
+
+The transitivity in the covering description can also be seen
+directly. Vary the constant term, writing the equation as $f(x)=t$.
+The critical points are simple with distinct critical values,
+and $f(0)$ is a regular value, as for $x^d-x$. The finite
+critical loops give transpositions generating $S_d$, since the punctured
+source line is connected. After $x=y^N$ the loop around $f(0)$ cycles
+the $N$ lifts in just one block and fixes all other lifts. Conjugating
+gives independent cycles in each block. Together with the surjection
+onto $S_d$ this gives transitivity on orderings and choices. For related
+wreath products with freely varying sparse coefficients see
+\cite[Theorem 1.5]{EL}.
+
+\smallskip\noindent\phantomsection\label{rph:PRODUCT}
+\textit{Fixed product.}
+For the algebraic argument take the Laurent ring of the torus
+$\prod_i y_i=\rho$, which has $d-1$ independent coordinates.
+Let $B$ again be the algebra of the first $p$ elementary symmetric
+functions of the $x_i$. As before we may multiply by a nonzero
+element of $B$ to obtain a Laurent polynomial $P$ integral over
+$B$. We claim that $P$ is fixed by every interchange
+\[
+   (y_i,y_j)\longmapsto (\zeta y_j,\zeta^{-1}y_i),
+   \qquad \zeta^N=1.
+\]
+Indeed, impose $y_i=\zeta y_j$, keeping $d-2$ independent coordinates
+and using a third index to adjust the product. Such an index exists
+since $1\le p\le d-2$. Write the monic polynomial with roots $x_i$
+as $G(X)+aX$, where $G$ has zero linear coefficient. The repeated
+root $t=x_i=x_j$ satisfies $tG'(t)-G(t)=0$. This equation is
+nontrivial because $G(0)\ne0$, and $a=-G'(t)$. Thus all the $y_i$
+are algebraic over the field of the first $d-2$ coefficients. These
+coefficients remain independent, so the specialization is injective
+on $B$. The observation above proves the claim.
+
+Taking $\zeta=1$ gives ordinary permutations. Composing an interchange
+with its ordinary version multiplies one coordinate by $\zeta$ and
+another by $\zeta^{-1}$. Using the last coordinate for compensation
+gives every change of lifts with the prescribed product. Consequently
+every embedding of the rational function field over the field $T$ of
+all $d-1$ free coefficients gives the same image of $P$. Indeed the
+images of the $x_i$ differ only by a permutation, and the images of
+the $y_i$ are lifts with product $\rho$. The extension is finite
+separable, so $P\in T$. As $P$ is integral over $B$, it belongs to
+the polynomial ring in the $d-1$ free coefficients by integral
+closedness. Setting the last $d-1-p$ coefficients to zero as before
+gives $P\in B$.
+
+For the covering argument vary the linear coefficient by taking
+\[
+ t=-\frac{x^d+c_1x^{d-1}+\cdots+c_{d-2}x^2+C'}{x},
+ \qquad C'=(-1)^d C.
+\]
+The derivative has numerator of degree $d$ with nonzero constant.
+For all intermediate coefficients zero its $d$ zeros satisfy
+$x^d=C'/(d-1)$, with distinct critical values $-d x^{d-1}$.
+Thus generically there are $d$ simple finite branch values.
+Both $0$ and $\infty$ map to infinity. Each finite loop exchanges
+two blocks of lifts under $x=y^N$ by opposite shifts and fixes
+the other blocks. Indeed the local inertia squares to the identity
+and commutes with cyclic multiplication by $\zeta_N$, a fixed
+primitive $N$-th root of unity.
+
+The degree-$d$ rational function has connected punctured source,
+so the transpositions give a connected multigraph on $d$ vertices
+with $d$ edges. Choose a spanning tree and label each block as
+$r_i\zeta_N^a$ for $a\in\Z/N\Z$. Starting at the root of the tree,
+choose the $r_i$ so that along each tree edge the interchange
+preserves the labels. The group contains the pure block permutations
+$S_d$. Just one edge remains, with shifts $h,-h$.
+
+The degree-$Nd$ composite in $y$ also has connected punctured source,
+so it acts transitively on its sheets. Every generator preserves
+the label modulo $\langle h\rangle$, forcing $h$ to generate
+$\Z/N\Z$. Multiplying the last interchange by its pure version
+gives a translation by $h(e_i-e_j)$ up to sign. Conjugating and
+taking powers gives every difference $e_i-e_j$. Every generator
+has shift sum zero, so the full group on sheets is
+\begin{equation}\label{eq:product}
+ \ker\bigl((\Z/N\Z)^d\xrightarrow{\ \sum\ }\Z/N\Z\bigr)\rtimes S_d .
+\end{equation}
+This includes $N=1$ with trivial translation group.
+
+We still need transitivity on simultaneous choices. With
+$R_*=\prod_i r_i$, write $\rho/R_*=\zeta_N^{b_0}$. A choice has
+the prescribed product exactly when its labels sum to $b_0$, which
+need not be zero. After matching the orderings by a pure permutation,
+any two permitted choices differ by a zero-sum translation.
+Equation \eqref{eq:product} proves the required transitivity.
+
+\smallskip\noindent\phantomsection\label{rph:PAIR}
+\textit{Reciprocal pairs.}
+Use the same Laurent ring argument, now with $b$ independent
+coordinates and with the coefficients formed from $w_i=y_i^N+y_i^{-N}$.
+The interchange of $y_i$ and $y_j$ fixes $P$ by the repeated-root
+argument for the first row, since each $y_i$ is algebraic over $w_i$.
+For $\zeta^N=1$ consider also $y_i\mapsto\zeta/y_i$. Specialize
+$y_i$ to a square root of $\zeta$. Now $w_i$ is a known constant
+equal to $2$ or $-2$. The root equation determines the constant
+coefficient from the first $b-1$ coefficients. The other $b-1$
+variables are algebraic over these, so the specialization is again
+injective on $B$. Hence each of these inversions fixes $P$.
+Their products give all multiplications by $N$-th roots of unity.
+These operations and inversion account for all lifts of each $w_i$,
+by the quadratic equation for $y_i^N$. As in the second row,
+invariance under all orderings and choices gives membership in
+the field of all coefficients, and projection gives membership in $B$.
+
+For the covering argument vary the constant term in $f(w)=t$ of degree $b$. The $b-1$ simple
+critical values and $f(2),f(-2)$ are all distinct. For example use
+$f(w)=w^b-\lambda w$ for generic small nonzero $\lambda$. The
+critical values are distinct and tend to zero, while $f(2)$ and
+$f(-2)$ stay away from zero and differ.
+The map $w=y^N+y^{-N}$ has degree $2N$ with finite branch values
+$\pm2$. Multiplication by $\zeta_N$ and inversion generate its
+$2N$ deck transformations, acting regularly on an ordinary fiber,
+also for $N=1$.
+
+The transpositions at the critical values of $f$ give a tree on
+$b$ vertices with $b-1$ edges. Each lifted interchange is a bijection
+between two blocks and its inverse, fixing the others. Transport
+labels along the tree to obtain pure block permutations. Each of
+the two loops at $f(2)$ and $f(-2)$ acts in a single block.
+Move these actions by pure permutations into the \emph{same} block
+and let $H$ be the group they generate there. If $H$ were intransitive,
+copying one proper orbit into every block would give a nonempty
+proper set invariant under all finite loops. This contradicts
+connectedness of the punctured source of the composite rational
+function. Thus $H$ is transitive. Its independent copies in the
+blocks and the pure permutations give transitivity on the orderings
+and all choices.
+\end{proof}
+
+\subsection{The two sides of the boundary}
+\begin{proof}[Proof of Theorem~\ref{rph:THRESH}]
+\phantomsection\label{rph:BELOW}
+For $r(X)=\infty$ use Proposition~\ref{rph:FULL}. For $k<r(X)<\infty$
+one has $p\le k<r(X)$ in every residue class.
+Lemma~\ref{lem:sums} applied to \eqref{eq:powers}, with the coordinates
+of Section~\ref{rph:RANK}, gives \eqref{eq:G} for every $c$.
+Apply Theorem~\ref{rph:TUPLE}.
+
+\phantomsection\label{rph:ABOVE}
+Conversely suppose $k\ge r=r(X)$ is finite. Take $m=2hn$ with $n$
+even and put $x_i=\beta_i^n$. The product in the unit case is now
+one. For $1\le j\le r$ the trace $\sum_i x_i^{2j}$ is a rational
+algebraic integer. Its difference from $X^{jm}$ has absolute value
+at most $d$, since every other conjugate has modulus at most one.
+For any bounded rounding the difference between the first $r$
+rounded coordinates and these traces therefore takes only finitely
+many integral values. We may restrict $n$ to multiples of $M/h$
+and fix the whole difference vector on an infinite subsequence.
+Over the fixed splitting field the first $r$ coordinates then lie
+in one translate of the image on rational points of the torus in
+Lemma~\ref{lem:sums}, with the squaring map precomposed. A
+nondominant image would already be thin. Here the map is dominant
+at $p=r$, so the extension of function fields is finite. Its
+degree is divisible by $2^r$, the degree of the squaring map,
+by multiplicativity in the tower. Thus the image is thin.
+For $k>r$ take the product with affine $(k-r)$-space. Descent
+in Section~\ref{rph:NEC} gives a thin set over $\Q$, proving failure.
+The rank assertion was proved in Section~\ref{rph:RANK}.
+\end{proof}
+\section{Applications and boundary examples}
+
+\subsection{Simultaneous symmetric groups}\label{rph:GROUP}
+Let $2\le k<r(X)$ and put $q=X^m$. For each $2\le d\le k$ let
+\[
+ f_{m,d}(x)=\prod_{i=1}^d(x-iq)
+   =x^d+\sum_{j=1}^d c_{d,j}q^j x^{d-j},\qquad
+ c_{d,j}=(-1)^j e_j(1,\ldots,d),
+\]
+where $e_j$ denotes the elementary symmetric polynomial.
+Floor each coefficient separately, writing
+$\widetilde f_{m,d}(x)=x^d+\sum_{j=1}^d\fl{c_{d,j}q^j}x^{d-j}$.
+
+\begin{corollary}\label{cor:groups}
+For all sufficiently large $m$ the product of these rounded polynomials
+has distinct real roots and
+\begin{equation}\label{eq:direct}
+ \Gal\left(\prod_{d=2}^k\widetilde f_{m,d}\Big/\Q\right)
+ =\prod_{d=2}^k S_d
+\end{equation}
+in the action on the respective root sets. In particular the splitting
+fields at that time are jointly linearly disjoint.
+\end{corollary}
+
+The group assertion holds for arbitrary fixed nonzero integers
+$c_{d,j}$. More generally take any nonempty finite family of copies
+with degrees between $2$ and $k$, allowing some degrees to be absent.
+Use a common integer approximation of each coefficient in that degree
+and add pairwise distinct integer constant shifts to the copies,
+including zero for the original. For some $\epsilon>0$, all coefficient
+errors and all shifts can have absolute value up to $e^{\epsilon m}$,
+with one $S_d$ factor per copy and the same conclusion of separability.
+For reality of all roots it suffices that each limiting polynomial
+$x^d+\sum_j c_{d,j}x^{d-j}$ have simple real roots.
+
+\begin{proof}
+Use $Y_j=\fl{q^j}$ at specialization and express the chosen coefficients
+as $c_{d,j}Y_j+b_{d,j}$, where the integers $b_{d,j}$ have size at most
+$e^{\epsilon m}+O(1)$. Even for floors we must keep this correction
+since $\fl{c_{d,j}q^j}$ can differ from $c_{d,j}\fl{q^j}$.
+First take the $Y_j$ independent, keeping the corrections and shifts
+fixed.
+
+Fix one copy of degree $d$ and introduce independent variables
+$R_1,\ldots,R_d$. Set its coefficients equal to those of
+$\prod_i(x+R_i)$ by solving for $Y_1,\ldots,Y_d$, leaving
+$Y_{d+1},\ldots,Y_k$ free. This substitution is injective on the
+parameter ring by independence of the elementary symmetric functions
+and the assumption $c_{d,j}\ne0$.
+
+We realize any transposition of the $R_i$ while fixing all roots of
+the other copies. On the diagonal of the two variables to be
+exchanged there is a rational point where each other copy separately
+has distinct roots. To see this, consider the discriminants on that
+diagonal. For lower degrees the first $d-1$ elementary symmetric
+functions are still independent by the repeated-root argument of
+Lemma~\ref{lem:sums}. For another copy of degree $d$ take all
+$R_i=0$. Its constant term differs from zero and all other lower
+coefficients vanish. For a higher degree the constant term is still
+free, so only finitely many critical values must be avoided.
+Thus each discriminant restricts to a nonzero polynomial. Their
+product is nonzero and $\Q$ is infinite, giving one point for all
+copies.
+
+Extend evaluation at this point to a homomorphism $\phi$ from the
+integral closure of the new polynomial ring in an algebraic closure
+of its fraction field $D$ to $\overline\Q$. Such an extension exists
+by lying over. Lift the transposition to this algebraic closure and
+compose $\phi$ with the lift, obtaining $\psi$. Both evaluations
+agree on the new polynomial ring.
+
+For a tuple $b$ listing the other roots, the values of $\psi(b)$
+and of all $\phi(\sigma b)$ with $\sigma$ fixing $D$ form a finite
+set of tuples. Choose a rational linear form separating that set.
+Its value on $b$ is integral, and its minimal polynomial over $D$
+has coefficients in the polynomial ring by normality. Factoring this
+polynomial and applying $\phi$ shows that the value under $\psi$
+coincides with one under $\phi\sigma$. Thus $\psi(b)=\phi(\sigma b)$.
+The lift and $\sigma$ permute roots within each other copy. Since
+$\phi$ separates those roots, they act identically on $b$. Composing
+the lift on the left with $\sigma^{-1}$ gives the required
+transposition, fixing all the other roots.
+
+The new field $D$ is finite over the original parameter field.
+Restricting the resulting automorphisms to the splitting field
+therefore gives individual transpositions in the original action.
+A shared root of two factors is impossible, since a transposition
+moving it in one would fix it in the other. These transpositions
+generate the full product.
+
+There is also a geometric argument for this generic group.
+Proceed by increasing $d$. Over an algebraic closure of
+$\Q(Y_1,\ldots,Y_{d-1})$ vary $Y_d$, which enters the new polynomials
+only through the constant term and is absent from every earlier
+degree. The polynomial with its constant term removed has independent
+lower coefficients. Generically its critical points are simple and its
+critical values distinct, and no difference between two critical values
+is a prescribed nonzero difference of shifts. Indeed $x^d-\lambda x$
+has these properties for generic $\lambda\ne0$, since its critical
+values scale by $\lambda^{d/(d-1)}$ after choosing a $(d-1)$-st root.
+Thus different copies have disjoint finite branch sets. Their
+polynomials are pairwise coprime and share no root with earlier degrees,
+since $Y_d$ is transcendental over the earlier splitting field.
+
+A small loop around each finite branch value gives a transposition
+in a single copy. As in Lemma~\ref{lem:sums} these generate $S_d$
+there. To compare with the generic group, embed the algebraic
+closure of the earlier coefficient field in $\C$. Label the
+roots above a base point by specialization from the integral
+closure of $\C[Y_d]$ in an algebraic closure of $\C(Y_d)$.
+Along a loop consider all permutations within the copies that
+make the continued lists specializations of the original labels.
+They form a coset of the generic group, by conjugacy of the
+specializations. For each permutation this condition is closed.
+It is tested by the specialized minimal polynomials of integer
+linear combinations of the roots as in Section~\ref{rph:UNIFORM}.
+The finitely many cosets thus give disjoint closed sets covering
+the path. The initial coset contains the identity, hence so does the
+last one. In particular the simultaneous permutation of the loop
+comes from the generic group.
+
+The resulting geometric group is the full product at this degree,
+so the full new product is still present over the earlier splitting
+field with $Y_d$ adjoined. Restriction onto the earlier group is
+surjective, and adjoining the indeterminate leaves that group
+unchanged. This proves the direct product by induction.
+
+The total degree of the product is bounded in terms of the fixed
+family. Its coefficient height is at most $C\epsilon m+O(1)$ for
+fixed $C$, by expanding a fixed number of products. Apply Theorem
+\ref{rph:THRESH} and Definition~\ref{rph:DEF} with $B=1$ and this
+degree bound, taking $\epsilon$ small enough for the height budget.
+The product stays separable. Its group injects into the product of
+symmetric groups on the actual specialized factors and has the full
+order, proving \eqref{eq:direct} and its extension. Equality of the
+degree of the compositum with the product of the degrees gives the
+claimed disjointness. In fact the other factors generate a field
+of degree at most the product of their degrees as splitting fields.
+Equality for the whole family forces multiplicativity of degrees
+between any one splitting field and the compositum of the others.
+This concerns a fixed finite family at a single time $m$.
+
+Finally take $\epsilon<\log X$. Substituting $x=qy$ and dividing by
+$q^d$ gives coefficientwise convergence to the indicated limiting
+polynomial. Around each simple real root take a small interval with
+opposite signs at its endpoints, disjoint from the other such intervals
+for that polynomial. All sign changes persist, and separability of
+the entire product ensures distinctness across factors.
+\end{proof}
+
+\paragraph{Two quintics.}
+For $X=3/2$ and $c_{d,j}=1$ the unrounded roots are $q$ times the
+nonidentity $(d+1)$-st roots of unity, with splitting field
+$\Q(\zeta_{d+1})$. The rounded quintic from the introduction therefore
+passes from group $C_2$ to $S_5$ for all sufficiently large $m$.
+Equivalently the generic monic quintic has group $S_5$ by the
+fixed field of symmetric functions in five independent roots, and
+Theorem~\ref{rph:THRESH} specializes it. In this example
+$W=\K^5$ by Proposition~\ref{rph:FULL}. Since $S_5$ is
+nonsolvable, no root of this irreducible quintic belongs to a
+radical extension of $\Q$. Indeed, containing one root in such an
+extension would put the splitting field in a solvable normal
+extension.
+
+For the split family the quintic before rounding is
+\[
+ x^5-15qx^4+85q^2x^3-225q^3x^2+274q^4x-120q^5 .
+\]
+For $q=(3/2)^m$ all its roots are rational. The rounded quintic has
+five real roots and group $S_5$ for large $m$. Again none of the
+roots is expressible by radicals. At the initial index, the
+coefficient list at $m=1$ is $(1,-23,191,-760,1387,-912)$, illustrating
+rounding toward $-\infty$ also for negative entries.
+
+\paragraph{A repeated limiting root.}
+Simplicity of the limiting roots is sufficient but unnecessary.
+For $q=(3/2)^m$, flooring the two coefficients of $(x-q)^2$ gives
+$x^2-\lceil2q\rceil x+\fl{q^2}$, with discriminant at least
+$4(q^2-\fl{q^2})>0$ since $q^2$ is nonintegral. On the other hand
+$x^2-2\fl q x+\fl{q^2}$ also has bounded coefficient errors and has
+nonpositive discriminant because $\fl{q}^2\le\fl{q^2}$.
+
+\subsection{Perfect powers with a varying exponent}\label{rph:POWERGAP}
+Suppose $2<r(X)$ and put $D_m=a_{2m}-a_m^2$. For
+$q=X^m=a_m+\theta$, $0\le\theta<1$, we have
+\[
+ D_m=\fl{2a_m\theta+\theta^2},\qquad 0\le D_m<2q .
+\]
+\begin{corollary}\label{cor:gap}
+For all sufficiently large $m$,
+\[
+ D_m\ne y^n\qquad(y\in\Z,\ n\in\Z,\ n\ge2).
+\]
+Only finitely many indices $m$ give Fibonacci numbers $D_m$. For any fixed
+$g\in\Q[H]$ of degree at least two, only finitely many indices
+satisfy $D_m\in g(\Q)$.
+\end{corollary}
+\begin{proof}
+Write $V=Y_2-Y_1^2$, a coordinate after a polynomial change of
+variables. A fixed double cover $H^2=V$ suffices to exclude squares
+eventually. The closed sets $V=0,1$ are also avoided eventually.
+For $D_m>1$ write $D_m=s_m b_m^2$ with $s_m$ positive squarefree.
+The moving polynomial
+\[
+ H^2-s_m V
+\]
+is irreducible generically by Eisenstein at $V$, yet it has the
+specialized rational root $s_m b_m$. Its height is $\log s_m$ and
+the input floors have $L_m=0$. By $\U(X,X^2)$ with fixed degree
+bound there exists $c>0$ such that $\log s_m>cm$ for all late $m$.
+If $D_m=y^n$, every prime of $s_m$ divides $y$. Thus $s_m\le |y|$
+and
+\[
+ n\le\frac{m\log X+\log 2}{cm}.
+\]
+Only finitely many exponents remain, and each is excluded eventually
+by $H^n-V$, Eisenstein at $V$. This order of argument gives a
+single cutoff for all exponents. Alternatively, for odd $n$ one can
+bound $y$ directly by specializing $H^2-yV$ at the root
+$y^{(n+1)/2}$, since even exponents are already excluded by the
+square case.
+
+For the Fibonacci and Lucas numbers $F_j,L_j$, the identity
+$L_j^2-5F_j^2=4(-1)^j$ follows by taking the sum and scaled difference
+of the $j$-th powers of the two roots of $x^2-x-1$. Thus $D_m=F_j$
+would make one of $5D_m^2\pm4$ a square. Both $5V^2\pm4$ have simple
+roots as polynomials in $V$ and hence give nontrivial double covers.
+Finally $g(H)-V$ is irreducible over $\Q(Y)$ by linearity in the
+independent variable $V$ and Gauss's lemma. This excludes all the
+indicated polynomial values, including triangular and pentagonal
+numbers.
+\end{proof}
+
+\subsection{Explicit failures at equality}\label{rph:EDGE}
+For $X=1+\sqrt3$ let $X'=1-\sqrt3$. If $m$ is even then
+$0<(X')^m<1$, so the integral trace gives $a_m+1=X^m+(X')^m$.
+Using this also for $2m$ yields
+\[
+ \frac{(a_m+1)^2-(a_{2m}+1)}{2}=(XX')^m=2^m .
+\]
+The left side in independent variables is linear in the second
+variable, hence nonsquare. All positive even times lie in the
+resulting thin set, while one coordinate succeeds.
+
+For $\varphi=(1+\sqrt5)/2$ the conjugate is $-\varphi^{-1}$.
+The same trace argument gives
+\[
+ \fl{\varphi^{4n}}+3=(\varphi^{2n}+\varphi^{-2n})^2
+ \qquad(n\ge1),
+\]
+with integral square root. This exhibits the obstruction in one
+coordinate.
+
+\subsection{Linear combinations and rational functions}\label{rph:LINEAR}
+Let $a_1,\ldots,a_k>1$ be distinct real algebraic numbers, none an
+algebraic integer, and $A$ a rational matrix with $k$ columns. Any
+integer rounding of $A(a_i^m)_i$ with bounded coordinate errors has
+the universal Hilbert property precisely when $A$ has full row rank.
+Indeed its difference from $A z_m^0$ is bounded with bounded
+denominators and takes finitely many values. For full row rank, the
+inverse image of a thin set under each translated linear projection
+is thin, since after linear changes the projection is a product
+projection and the function field extension is purely transcendental.
+Apply Proposition~\ref{rph:FULL}. Otherwise a nonzero rational left
+null vector gives a linear combination taking finitely many values,
+hence a finite union of proper hyperplanes.
+
+In particular for real algebraic $X>1$ which is not an algebraic
+integer and $R_i\in\Q(T)$ with polynomial parts $P_i$ at infinity,
+\[
+ \UH_\Q\bigl((\fl{R_i(X^m)})_i\bigr)
+ \quad\Longleftrightarrow\quad
+ 1,P_1,\ldots,P_l\ \text{are linearly independent over }\Q .
+\]
+Discard any initial poles. Positive powers of $X$ remain nonintegral
+and distinct, and the constant and proper fraction parts are bounded
+since the latter tend to zero. The rank test on positive-degree
+coefficients gives the assertion, also when they all vanish. For
+example $T$ and $T+1/T$ are independent together with $1$, yet their
+polynomial parts agree and their floors at $X^m$ differ by zero or one.
+
+\appendix
+\section{Finite checks and scope of verification}\label{app:checks}
+
+\paragraph{The geometric-series quintic.}
+For $1\le m\le 10000$ we tested the first quintic of the introduction
+using the coefficients $\fl{3^{jm}/2^{jm}}$ by exact integer division.
+At each index there is a prime giving irreducible reduction and
+another giving squarefree factor degrees $2+3$. At $m=1$ the
+polynomial is $x^5+x^4+2x^3+3x^2+5x+7$ and the two primes are
+$2$ and $5$. Taking the first prime of each kind, the largest one used was
+$271$ at $m=3841$.
+To compare the two reductions, fix the splitting field over $\Q$.
+At a prime of this field above either witness, distinct roots
+remain distinct because the polynomial is monic and its reduction
+is squarefree. A Frobenius element acts on their residues by
+$x\mapsto x^p$. Both permutations are fixed-point free, and their
+fifth and sixth powers, respectively, are trivial. The only possible
+cycle types are therefore $(5)$ and $(2,3)$. Cubing the latter gives
+a transposition. Its conjugates by the $5$-cycle give a connected
+graph since $5$ is prime, so the group is $S_5$ throughout this range.
+Thus none of its complex roots is expressible by radicals over
+$\Q$ at any of these indices.
+
+For reproducibility, scan primes below $300$ in increasing order.
+For a reduction $f$ first require $\gcd(f,x^p-x)=1$. A quintic with
+no linear factor is either irreducible or has distinct factors of
+degrees two and three. The degree of $\gcd(f,x^{p^2}-x)$ is then
+zero or two, respectively. A second calculation evaluated $f$ on
+all residues to rule out linear factors and checked $x^{p^5}=x$
+or $x^{p^6}=x$ modulo $f$. These tests work since $x^{p^j}-x$ is the
+squarefree product of monic irreducibles of degrees dividing $j$.
+The two calculations agreed on every first witness and on the
+following complete list of squares in the same range, using integer
+square roots to test the differences.
+\[
+\begin{array}{@{}rrrr@{}}
+\toprule
+ m&a_m&a_{2m}&D_m\\
+\midrule
+ 1&1&2&1^2\\
+ 2&2&5&1^2\\
+ 4&5&25&0^2\\
+ 23&11222&125949925&129^2\\
+\bottomrule
+\end{array}
+\]
+This calculation concerns only $X=3/2$ and the geometric-series
+quintic. It supplies no test of the split quintic or simultaneous
+groups, and no upper bound for a last exception beyond the tested
+range.
+
+\paragraph{Two finite models.}
+For \eqref{eq:map} take $s=l=L=D_0=1$, $b_1=1$,
+$F=t^2(Z+t+1)$ and $A_1=t^{2a}$. Use the three pairs
+$(\lambda(u),Q)=(u,-t),(-u,t^{-1}),(0,0)$ as a linear algebra test.
+Here $c_+=3a$, $c_-=-a$, and $\cI'_B$ is $\cI_{B-a}$ shifted by
+$(-2a,0)$, empty for $B<a$. The total weight of $F$ is $2-1+0=1$.
+The calculation of the $108$ matrices for $1\le B\le9$ and $1\le a\le4$
+also follows from a formula valid for all $B,a\ge0$.
+After clearing $F^a$, the columns are translates of the coefficients
+of $F^a$ and $t^{2a}$ over the field with $101$ elements.
+The kernel and deletion argument of Section~\ref{sec:etale}
+gives the same column space before and after deletion, of dimension
+$2(B+1)^2-\max(0,B-a+1)^2$. The combined deleted weight is
+$a\max(0,B-a+1)^2$. For \eqref{eq:product}, pure adjacent block
+interchanges and a shift-one interchange of the end blocks gave
+group order $d!N^{d-1}$ for $2\le d\le7$, $1\le N\le9$ in all $54$
+cases. These checks test the finite operations only. The proofs
+above supply the general rank estimates and the actual inertia
+actions.
+
+\paragraph{Descent on all rational points.}
+Let $K/B$ be finite separable. In $B^k$ take the tests given by
+a nonzero equation or by a $B$-root of $F(Y,H)$ irreducible over
+$B(Y)$ with $H$-degree at least two. They characterize thin sets by
+the affine argument in Proposition~\ref{rph:AVOID}. Suppose the
+intersection of a thin set over $K$ with $B^k$ is not thin over $B$.
+Some single basic test over $K$ already has this property. Write
+$T$ for its intersection with $B^k$. There is an ultrafilter on $B^k$
+containing $T$ and avoiding all the tests over $B$, since no finite
+union of those tests covers $T$.
+
+Work in the field of germs of $\overline B$-valued functions modulo
+this ultrafilter. The germs $Y$ of the coordinate functions are
+algebraically independent over $B$ by avoidance of equations, hence
+also over $\overline B$. This rules out the first test. Every
+$B$-valued germ algebraic over $B(Y)$ belongs to $B(Y)$. Indeed if
+its minimal polynomial had degree at least two, clearing denominators
+would give a forbidden root test on a set in the ultrafilter.
+
+For the second test, choose a root $y(z)\in K$ at each $z\in T$,
+extending arbitrarily elsewhere. For each $B$-embedding $\sigma$
+of $K$ into $\overline B$, the germ of $\sigma y$ satisfies the
+nonzero equation $\sigma F$ over $\sigma(K)(Y)$ and hence is algebraic
+over $B(Y)$. For $b\in K$ the sum of the conjugates of $by$ is
+therefore algebraic over $B(Y)$. This trace is $B$-valued, so it
+belongs to $B(Y)$. Taking $b$ in a trace-dual basis recovers all
+$B$-coordinates of $y$, giving $y\in K(Y)$ in contradiction to
+irreducibility. This proves the descent, including its restriction
+to integer inputs for $B=\Q$.
+
+\paragraph{Keeping the original field in the image argument.}
+Here is the direct argument promised in Section~\ref{rph:NEC}.
+Write $K=\K$ and $U=P([N]t)$. In the nondominant case take a nonzero
+complex equation on $U$. Substituting $\pi Y-b$ preserves its
+nonvanishing as a polynomial because the affine projection has a
+section. Applying a $\Q$-linear functional on $\C$ nonzero on one
+coefficient gives a proper rational equation on the integer points.
+
+In the dominant case suppose that $\C(t)$ contains an element
+algebraic over $\C(U)$ but outside that field. Multiplying it by a
+nonzero element of $\C[U]$ makes it integral over $\C[U]$, by clearing
+denominators in the minimal polynomial and scaling by the resulting
+leading coefficient. Now
+\[
+  \C[U]\subseteq (K[t]\setminus\{0\})^{-1}\C[t].
+\]
+This localization is integrally closed. Thus for some nonzero
+$q\in K[t]$ we can take the element to be $p/q$ with $p\in\C[t]$.
+
+Fix $q$. Among all such numerators giving an algebraic element
+outside $\C(U)$, take one with the fewest nonzero terms. Normalize
+one coefficient to $1$. For $\sigma\in\operatorname{Aut}(\C/K)$,
+the difference $r=p-\sigma p$ has smaller support and $r/q$ is
+algebraic over $\C(U)$. Hence $r/q\in\C(U)$. If $r\ne0$, subtract a
+complex multiple of $r$ from $p$ to cancel a term on its support.
+This again gives an algebraic element outside $\C(U)$ with fewer
+terms. Thus $p$ is fixed. The fixed field here is $K$. Indeed a
+scalar outside $K$ can be mapped to a distinct conjugate if algebraic
+and to its translate by $1$ if transcendental. This defines an
+embedding of the field generated by the scalar over $K$ into $\C$.
+It extends to an automorphism by matching transcendence bases and
+then passing to algebraic closures. Both bases have cardinality
+$\abs{\C}$ because their ground fields are countable.
+
+Consequently $p/q\in K(t)$. Choose a nonzero polynomial in $U,H$
+annihilating $p/q$ with the fewest terms and again normalize one
+coefficient to $1$. Its difference from any conjugate is a relation
+with fewer terms and hence zero. This gives a relation over $K$.
+The coordinates of $U$ are algebraically independent, so this proves
+algebraicity over $K(U)$. Membership in $K(U)$ would imply membership
+in $\C(U)$.
+
+Clear the denominators of the minimal polynomial over $K(U)$. Its
+degree is at least two. Substituting $\pi Y-b$ preserves irreducibility
+over $K(Y)$ since the remaining coordinates are freely adjoined.
+The product of the root by the leading coefficient is integral over
+the Laurent polynomial ring, so it lies in that ring and can be
+evaluated at every torus point. Where the leading coefficient stays
+nonzero we can divide back to get a root over $K$. The remaining
+points lie on the proper hypersurface defined by that coefficient.
+This proves thinness of the whole image with the polynomial tests.
+
+
+\paragraph{From sequences to covers.}
+We relate the two intermediate statements about covers to the
+proof. The field of parameters and the
+simple extension generated by a root are mapped to sequences in
+$\K$ modulo eventual equality. For the latter map one may first
+pass to a further subsequence. On $E(t,Z)$ the map is evaluation
+at the parameters and the observed coordinates. A nonzero element
+of a field maps to a unit, hence is eventually nonzero. This is
+a separate assertion for each element.
+
+In \texttt{RPH.Series.LiftEtale}, $E/\K$ is finitely generated,
+its elements have height $o(n)$ on evaluation and $E$ is algebraic
+over its subfield of rational-valued germs. The last restriction
+is specific to the reduction of Section~\ref{rph:NONZERO}, where
+the parameters before extending constants are rational. All these
+properties hold for the chosen field by \texttt{RPH.Series.sample\_field}.
+Theorem~\ref{rph:ETALE} does not require this rationality restriction.
+To recover its lift hypothesis, take finite generators and equations
+on an affine open for the simple extension over an affine parameter
+model, inverting the finitely many denominators needed for the map.
+The equations hold and these denominators are nonzero eventually.
+This supplies the required $\K$-points. The conclusion concerns the
+integral closure of $R$ in the extension, even where the chosen
+equation does not give a normal model. The abstract data also allow
+$s=0$. Then there are no growing characters, $W=0$, $l=0$ and
+$R=E$, so finite separability gives the conclusion directly.
+
+The conclusion \texttt{RPH.Series.EtaleSplits} gives a root over
+$\overline E(t,Z)$ after some positive power substitution in $t$.
+It allows a countable characteristic-zero field $E$ algebraic over
+a subfield $D$, using an embedding into an algebraic closure of $D$.
+The proof of Corollary~\ref{rph:SPLIT} applies since this algebraic
+closure embeds into $\C$. The generic algebra of the pulled-back
+normalization is a product of copies of $\overline E(t,Z)$, so
+projection to one factor gives the root.
+
+\paragraph{The coefficient fields in the threshold argument.}
+For the coefficient maps of Lemma~\ref{lem:sums}, write
+$T=\C(e_1,\ldots,e_p)$ in the $r$ rational variables $y_i$ there,
+taking the elementary symmetric functions of the $w_i$ in the
+reciprocal case. For $0<p<r$ one needs every element of
+$\C(y_1,\ldots,y_r)$ algebraic over $T$ to lie in $T$.
+For $p=0$ this follows from algebraic closedness of the constants.
+For $p=r$, dominance alone would not suffice. For instance,
+$\C(y^2)$ is a proper subfield of $\C(y)$ of index two.
+
+In the geometric proof the cover of coefficient space first
+orders the roots and then lifts them. A loop in that space acts
+on every entry of the ordered list by continuation in the
+single-root cover. Thus it acts simultaneously on the choices,
+with the same permutation of the blocks. In the fixed-product
+case these choices must stay in the prescribed product class.
+Transitivity on single roots alone would give no such conclusion.
+
+\paragraph{Formal verification.}
+The proof files in the accompanying repository use Lean
+4.35.0 with mathlib revision \texttt{56a00585}. The definition
+\texttt{RPH.Uniform} includes the varying field, degree, heights,
+discriminant and both inclusions of permutation images after relabeling.
+The three root tests of Section~\ref{rph:UNIFORM} are equivalent to
+$\U$ by \texttt{RPH.uniform\_iff\_root\_exclusion},
+\texttt{RPH.uniform\_iff\_rational} and
+\texttt{RPH.uniform\_iff\_irreducible}. The proofs include root
+orderings, resolvents, traces and their bounds. Both the power basis
+construction and the volume proof (\texttt{RPH.BasisVolume.reduction})
+give the small basis. The code uses Kronecker substitution with
+Mignotte's bound for monic factors.
+
+On all rational points \texttt{RPH.Pointwise.comparison} identifies
+polynomial tests with thinness for integral schemes, using the degree
+of the induced extension of function fields. Descent holds for finite
+separable extensions in \texttt{RPH.Pointwise.Extension.descent}.
+The proofs include exponential avoidance from $\U$
+(\texttt{RPH.Covers.exponential}), the regular action of a Galois
+group through a primitive element (\texttt{RPH.Primitive.specialization})
+and the necessity argument using the finite normalization
+(\texttt{RPH.Pointwise.necessity}). At and above the finite threshold
+\texttt{RPH.Boundary.threshold} gives the degree obstruction
+and the thin set for an infinite subsequence of even times.
+
+The development constructs the Galois field, torus and rational
+projection, allows each prescribed multiple of the torsion exponent
+(\texttt{RPH.Frame.exists\_at}) and bounds the projected shifts.
+The finite criterion \texttt{RPH.GeometricField.finite\_criterion}
+uses the geometric generic fiber, the finite \'etale algebra of roots
+and the norm argument in Proposition~\ref{rph:KUM}.
+The proof with prime divisors is \texttt{RPH.Kummer.principal\_tests}.
+The translated coordinate criterion is \texttt{RPH.RegularConstants.psi\_iff}.
+The formalization
+\cite{SubspaceLean} gives the fixed Subspace Theorem in the required
+form via \texttt{RPH.Specialization.fixed}. The proofs of genericity
+and dominance are \texttt{RPH.Specialization.generic\_rows} and
+\texttt{RPH.Specialization.dominates}, the latter using \eqref{eq:G}.
+
+Both \texttt{RPH.Main.finite\_tuple} and
+\texttt{RPH.Main.real\_threshold} use five general inputs from the
+literature. The latter uses the complex roots of the minimal polynomial
+to distinguish the Pisot and Salem cases.
+The general inputs include purity and factoriality of regular local
+rings \cite[Tags 0BMB and 0AG0]{Stacks}, and comparison of covers with
+finite permutation actions \cite[Exp.~XII, Theorem 5.1]{SGA}.
+The applications of purity and comparison are
+\texttt{RPH.Series.purity\_of\_branch} and
+\texttt{RPH.Splitting.etale\_splits}. The latter includes the lattice
+calculation, the common power, descent of all the projections and
+passage to the generic point. The other two general inputs give the
+geometric and arithmetic setup and Theorem~A of \cite{VJTLean}.
+
+With that setup, \texttt{RPH.ModelHeight.exists\_big\_cover}
+constructs a resolved model, a big metrized line bundle and
+generating sections. The identification of the boundary for all the
+translated coordinates is \texttt{RPH.ProjectiveLine.common\_boundary}.
+The code constructs compatible local bases, verifies the effective
+Cartier divisors for all the translates
+(\texttt{RPH.LogForm.all\_effective}) and bounds the poles uniformly
+on finitely many charts. The same sections give the local equations
+and the comparison of norms in
+\texttt{RPH.ModelHeight.Cover.logarithmic\_model}.
+The bound on the denominators in \eqref{eq:denom} then follows from
+\texttt{RPH.ModelHeight.pole\_bound\_of\_divisors}.
+For finite extensions the deduction from lifted points is given
+by \texttt{RPH.Main.etale\_of\_points}.
+The deduction of \'etaleness includes the one-denominator calculation,
+the kernels and bases of Section~\ref{sec:etale} and the order of
+the two limits. The finite tests are chosen before the rounding.
+The proof using the product over embeddings, the short basis from
+volume estimates and the local compactness bound for factors is
+\texttt{RPH.Main.by\_conjugates}.
+
+The threshold proof includes \eqref{eq:rank}, \eqref{eq:powers}
+and the algebraic proof of Lemma~\ref{lem:sums} over $\C$
+in \texttt{RPH.FreeClosure.tests}, with transfer to arbitrary
+characteristic-zero fields as in \texttt{RPH.SumFibres.pair}.
+For the second proof the code constructs the ordered \'etale
+covers and the local permutations, proves the boundary relation
+for generating loops and verifies \eqref{eq:product}.
+The path comparison in \texttt{RPH.Ordered.tests} yields
+the same three tests. The threshold obtained this way is
+\texttt{RPH.Main.by\_monodromy}.
+
+The one-coordinate obstruction, the two trace identities,
+the threshold of the Salem quartic, the two discriminants at a
+repeated limiting root and the five distinct real roots for the
+second quintic are checked directly. For $X=3/2$ the code proves
+\eqref{eq:G} in five coordinates. With the inputs above, it gives
+eventual $S_5$ for both quintics. The splitting field before
+rounding, the relative errors and the failure of solvability by
+radicals are included in \texttt{RPH.Radical.transition}.
+For the simultaneous groups the diagonal argument is formalized
+in \texttt{RPH.Joint.generic\_direct}. The specialization, disjointness
+and real-root conclusions are given by \texttt{RPH.Joint.simultaneous},
+\texttt{RPH.Joint.Direct.linearDisjoint} and
+\texttt{RPH.Main.from\_threshold}. The alternative proof by
+varying the constant term includes disjointness of the branch
+sets in \texttt{RPH.Critical.joint\_separate}.
+The comparison on each path is \texttt{RPH.GroupComparison.monodromy}.
+The induction on the degrees and specialization give
+\texttt{RPH.Main.joint\_by\_monodromy}. The same inputs suffice
+for the linear and rational function criteria and for
+\texttt{RPH.Main.gap\_threshold}.
+The code includes both proofs of the exclusion of varying exponents.
+
+For the geometric-series quintic, \texttt{RPH.FinitePrimeFactors.least}
+identifies both least witnesses at every index from $1$ to $10000$,
+and \texttt{RPH.FinitePrimeGroup.all\_rows} proves irreducibility
+and the full symmetric action throughout this interval.
+The conclusion about every complex root is verified in
+\texttt{RPH.ChartCriteria.quintic\_table}.
+The equivalence in \texttt{RPH.FiniteSquares.full\_rows} verifies
+all entries of the square table and excludes every other index
+in the interval. These conclusions are independent of the geometric
+inputs above. The orders of the $54$ finite permutation groups
+follow from \texttt{RPH.FiniteProduct.checks}. The column spaces,
+ranks and weights of the $108$ matrices are verified in
+\texttt{RPH.FiniteMatrix.matrices\_108}.
+The separate verification \cite{Suth} includes the truncated height
+inequality \cite{VJTLean} in Lean 4.34.1 with mathlib revision
+\texttt{d13f23b7}. Our Lean 4.35.0 build uses the original definitions
+and checks the degree-one application, the construction of the counting
+model from coordinate maps and the vanishing of the truncated term.
+The external proof itself is outside this build.
+
+\paragraph{Project and AI assistance.}
+The project repository is
+\url{https://github.com/ixixi/rounded-powers-hilbert}.
+AI tools assisted with proof development and checking, preparation
+of the English manuscript, Lean formalization and the finite
+computations.
+
+\begin{thebibliography}{99}
+\small\raggedright
+\setlength{\itemsep}{1.5pt plus 1pt}
+
+\bibitem{RES}
+A.~Bravo, S.~Encinas and O.~Villamayor U.,
+\emph{A simplified proof of desingularization and applications},
+\href{https://arxiv.org/abs/math/0206244v2}{arXiv:math/0206244v2} (2003).
+
+\bibitem{CZ}
+P.~Corvaja and U.~Zannier,
+\emph{Diophantine equations with power sums and universal Hilbert sets},
+\href{https://doi.org/10.1016/S0019-3577(98)80001-3}
+{Indag. Math. (N.S.) \textbf{9} (1998), 317--332}.
+
+\bibitem{CZapprox}
+P.~Corvaja and U.~Zannier,
+\emph{On the rational approximations to the powers of an algebraic
+number. Solution of two problems of Mahler and Mend\`es France},
+\href{https://arxiv.org/abs/math/0403522v1}{arXiv:math/0403522v1} (2004).
+
+\bibitem{DZ}
+P.~D\`ebes and U.~Zannier, \emph{Universal Hilbert subsets},
+\href{https://doi.org/10.1017/S0305004197001849}
+{Math. Proc. Cambridge Philos. Soc. \textbf{124} (1998), 127--134}.
+
+\bibitem{EL}
+A.~Esterov and L.~Lang, \emph{Sparse polynomial equations and other
+enumerative problems whose Galois groups are wreath products},
+\href{https://arxiv.org/abs/1812.07912v2}{arXiv:1812.07912v2} (2020).
+
+\bibitem{EF}
+J.-H.~Evertse and R.~G.~Ferretti,
+\emph{A further improvement of the Quantitative Subspace Theorem},
+\href{https://doi.org/10.4007/annals.2013.177.2.4}
+{Ann. of Math. (2) \textbf{177} (2013), 513--590}.
+
+\bibitem{GW}
+N.~Grieve and J.~T.-Y.~Wang,
+\emph{Greatest common divisors with moving targets and consequences
+for linear recurrence sequences},
+\href{https://arxiv.org/abs/1902.09109v2}{arXiv:1902.09109v2} (2021).
+
+\bibitem{SGA}
+A.~Grothendieck et al.,
+\emph{Rev\^etements \'etales et groupe fondamental} (SGA~1),
+Lecture Notes in Mathematics \textbf{224}, Springer (1971),
+\href{https://arxiv.org/abs/math/0206203v2}{recomposed edition, arXiv:math/0206203v2} (2004).
+
+\bibitem{KMN}
+A.~Kulkarni, N.~M.~Mavraki and K.~D.~Nguyen,
+\emph{Algebraic approximations to linear combinations of powers:
+an extension of results by Mahler and Corvaja--Zannier},
+\href{https://arxiv.org/abs/1511.08525v1}{arXiv:1511.08525v1} (2015).
+
+\bibitem{YO}
+Y.~Odagiri,
+\emph{Multiscale rigidity and congruence transfer for integer parts of
+rational powers}, preprint, 24 December 2026,
+\href{https://doi.org/10.5281/zenodo.25584540}{doi:10.5281/zenodo.25584540}.
+
+\bibitem{VJT}
+OpenAI, \emph{Vojta's conjecture and strong Bombieri--Lang},
+\href{https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Vojtas-conjecture-and-strong-Bombieri-Lang-December-11-2026/paper.pdf}
+{preprint, 11 December 2026}, Theorem A.
+
+\bibitem{VJTLean}
+OpenAI, formal proof of Theorem A in \href{https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/OAI/NumberTheory/Vojta/Main.lean}
+{\texttt{OAI.NumberTheory.Vojta.Main}},
+declaration
+\texttt{truncated\_height\_inequality},
+\texttt{openai/math}, revision \texttt{d8a83e95f278} (2026).
+
+\bibitem{Serre}
+J.-P.~Serre, \href{https://www.math.mcgill.ca/~darmon/pub/Articles/Serre/c.pdf}
+{\emph{Topics in Galois theory}}, notes by H.~Darmon (1991),
+Proposition 3.2.1, pp.~21--22.
+
+\bibitem{Stacks}
+The Stacks Project Authors,
+\emph{Valuation rings},
+\href{https://stacks.math.columbia.edu/tag/00IA}{Tag 00IA},
+and \emph{Purity of branch locus},
+\href{https://stacks.math.columbia.edu/tag/0BMB}{Tag 0BMB}.
+
+\bibitem{SubspaceLean}
+R.~Stephan,
+\href{https://github.com/rwst/Subspace-Theorems/tree/e345643c2531c6902c38d316c3490f5b55b182cc}
+{\emph{Subspace-Theorems}}, Lean formalization,
+revision \texttt{e345643c2531} (2026).
+
+\bibitem{Suth}
+A.~V.~Sutherland,
+\href{https://math.mit.edu/~drew/vojta/}
+{\emph{Verification files for Lean proofs of Vojta's conjecture and
+related results}}, 15 December 2026.
+
+\bibitem{Z}
+U.~Zannier, \emph{Hilbert irreducibility above algebraic groups},
+\href{https://arxiv.org/abs/1001.3079v1}{arXiv:1001.3079v1} (2010).
+
+\end{thebibliography}
+\end{document}

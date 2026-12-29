@@ -1,0 +1,15 @@
+.lake
+AGENTS.md
+docs/
+paper/*.aux
+paper/*.fdb_latexmk
+paper/*.fls
+paper/*.log
+paper/*.out
+paper/*.synctex.gz
+paper/*.toc
+paper/*.zip
+__pycache__/
+*.pyc
+*.olean
+*.ilean

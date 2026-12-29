@@ -1,0 +1,29 @@
+name = "rounded-powers-hilbert"
+version = "0.1.0"
+defaultTargets = ["RPH"]
+
+[leanOptions]
+autoImplicit = false
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "56a005855ea17e0b0958f73ec801ae140b0a1679"
+
+[[lean_lib]]
+name = "RPH"
+
+[[lean_lib]]
+name = "ArithmeticHeights"
+srcDir = "vendor/subspace"
+globs = ["ArithmeticHeights.+"]
+
+[[lean_lib]]
+name = "DiophantineApproximation"
+srcDir = "vendor/subspace"
+globs = ["DiophantineApproximation.+"]
+
+[[lean_lib]]
+name = "OAI"
+srcDir = "vendor/vojta"
+globs = ["OAI.+"]

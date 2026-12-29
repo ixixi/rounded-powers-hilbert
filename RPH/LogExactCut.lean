@@ -1,0 +1,47 @@
+import RPH.LogExactTensor
+import RPH.LogNeighbours
+
+/-! Coordinates of a generator give exactly the multiplicity of the
+boundary, up to a unit of the local ring. -/
+noncomputable section
+open NumberField AlgebraicGeometry CategoryTheory OAI.NumberTheory.Vojta Module
+open RPH.Projection RPH.ModelHeight RPH.Laurent RPH.Series RPH.ModelHeight.Fibre
+open RPH.ModelHeight.Cover
+open scoped Classical nonZeroDivisors
+namespace RPH.LogForm
+attribute [local instance high] CategoryTheory.CategoryStruct.toQuiver
+attribute [local instance] Cover.ring Cover.alg Cover.ft Cover.dom Cover.integral
+attribute [local instance] Cover.op Cover.sm Cover.proper
+variable {K E Ω : Type} [Field K] [NumberField K] [Field E] [Field Ω]
+    {k p l c : ℕ} {a : Fin k → ℝ} {f : Frame a K} {P : Split (f.W c) p l}
+    [Algebra (RingOf E f.s l) Ω] {ρ : K →+* E} {η : Ω} {V : Cover f P ρ η}
+    {B : V.X.Modules} {σ : V.X.functionField ≃+* Ω} (hσ : Compatible V σ)
+
+def ExactCutValues (σ : V.X.functionField ≃+* Ω) (ψ : StalkCoordinates B) (β : Ω) : Prop :=
+  ∀ (y : V.X) (δ : O y), idealAt V.D y = Ideal.span {δ} →
+    ∃ (U : V.X.Opens) (_ : Nonempty U) (h : y ∈ U) (u : Γ(B,U)) (a : (O y)ˣ), Generates B u y h ∧
+      β = fromStalk σ y (δ * ↑a) * value ψ u V.fieldPoint (field_mem U)
+
+include hσ in
+theorem cut_generators (h : LineOf V.D B) :
+    ∃ (ψ : StalkCoordinates B) (β : Ω), β ≠ 0 ∧ ExactCutValues σ ψ β := by
+  obtain ⟨_,s,hs⟩ := h
+  choose ψ hp hn using hs
+  have ht : Nonempty (⊤ : V.X.Opens) := ⟨⟨supp V.fieldPoint,trivial⟩⟩
+  refine ⟨ψ,value ψ s V.fieldPoint trivial,?_,fun y δ hd => ?_⟩
+  · change evalAt V.fieldPoint (ψ _ (germ B s _ trivial)) ≠ 0
+    exact (map_ne_zero_iff _ (eval_bijective hσ).injective).mpr
+      (nonZeroDivisors.ne_zero (hn _))
+  obtain ⟨U,hu,t,he⟩ := B.presheaf.exists_germ_eq ((ψ y).symm 1)
+  change germ B t y hu = (ψ y).symm 1 at he
+  have : Nonempty U := ⟨⟨_,hu⟩⟩
+  have gt : Generates B t y hu := (generate_test ψ t hu).mpr
+    (by rw [he,LinearEquiv.apply_symm_apply]; exact isUnit_one)
+  obtain ⟨r,hr,hv⟩ := section_at hσ ψ y t s hu trivial gt
+  have he' : ψ y (germ B s y trivial) = r := by
+    rw [hr,map_smul,he,LinearEquiv.apply_symm_apply,smul_eq_mul,mul_one]
+  have hh : Ideal.span {δ} = Ideal.span {r} := by rw [← hd,hp,he']
+  obtain ⟨a,ha⟩ := Ideal.span_singleton_eq_span_singleton.mp hh
+  exact ⟨U,this,hu,t,a,gt,by rw [ha]; exact hv⟩
+
+end RPH.LogForm
