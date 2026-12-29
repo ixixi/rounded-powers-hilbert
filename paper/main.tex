@@ -150,8 +150,9 @@ separate criterion in Theorem~\ref{rph:TUPLE}.
 For $X=3/2$ or $X=\sqrt[3]{7/5}$ all $k$ work, since no positive power
 is an algebraic integer. For $\sqrt 2$ the first exceptional power is
 $2$, so even one coordinate fails. The same happens for the golden
-ratio, a quadratic Pisot unit. These two mechanisms exhaust the failures
-in one coordinate, since a Salem number has degree at least four and
+ratio, a quadratic Pisot unit. One coordinate fails exactly when
+some positive power of $X$ is an integer or a quadratic Pisot unit.
+Indeed a Salem number has degree at least four and
 positive powers of a Pisot or Salem number retain its degree and type
 as shown in Section~\ref{sec:class}. In contrast, $1+\sqrt3$ is a
 quadratic Pisot number of norm $-2$. One coordinate works, but for
@@ -357,12 +358,12 @@ This gives the height assertion and, in the bounded case, finiteness.
 \subsection{The geometric condition}\label{rph:GEOM}
 Write $[N]t=(t_1^N,\ldots,t_s^N)$. For the data in residue class $c$
 consider the condition
-\begin{equation}\tag{$\mathrm G_c$}\label{eq:G}
+\begin{equation*}\tag{$\mathrm G_c$}\label{eq:G}
  \begin{gathered}
  \text{For every $N\ge1$, the map $P\circ[N]\colon\G^s\to\A^{k-l}$}\\
  \text{is dominant with integral geometric generic fiber.}
  \end{gathered}
-\end{equation}
+\end{equation*}
 The fiber is taken over an algebraic closure of the target function
 field. Equivalently, over algebraically closed constants the pullback
 embeds the target function field as a relatively algebraically closed
@@ -929,7 +930,17 @@ whose ratios $s_i/s_0$ include the transcendence basis
 $u_i,t_j,Z_i$ of $L'/\K$. Retain these $r$ ratios. The sections
 $s_0^{m-\sum a_i}\prod_i s_i^{a_i}$ of $A^m$ for $\sum a_i\le m$
 are linearly independent, as division by $s_0^m$ shows. There are
-$\binom{m+r}{r}$ of them, proving bigness. Also
+$\binom{m+r}{r}$ of them, proving bigness.
+
+To compute $h_A$ use all products of one section from each coordinate
+pair. Their maximum norm at each place is the product of the maxima.
+Thus $h_A(y_n)$ is the sum of the heights of the pairs $[1:w]$
+for the individual entries $w$ of $x(b'_n),t_n,Z_n$. The first
+group contributes $o(n)$ by smallness of the parameters. Since
+$g_1$ has infinite order, $h([1:g_1])>0$ by Northcott's theorem, and
+$h([1:t_n])\ge n h([1:g_1])$ eventually dominates this contribution.
+Each other pair has height at most that of its tuple. Both tuple
+heights are $O(n)$, so for any fixed projective embedding of $B_0$
 \[
  h_A(y_n)=O\bigl(1+h_{B_0}(b'_n)+h([1:t_n])+h([1:Z_n])\bigr)=O(n).
 \]
@@ -981,7 +992,8 @@ $o(n)$. Only finitely many sections are involved.
 
 In the interior, $\vE_0=\vJ$ is the zero divisor of the Jacobian of
 $f_0$ plus $\pi_B^*(\Div\omega_0+A_0)$. Consider a pole dominating
-$B_0$. Over its generic point the normalization of the interior is
+$B_0$. Over the generic point of $B_0$, the interior of $X_0$
+has coordinate ring $R$ and its normalization in $L'$ is
 $\Spec A'$. A proper birational map to a normal variety is an
 isomorphism over the generic points of divisors, and the finite
 normalization preserves dimensions. Thus if the image in $X_0$ has
@@ -991,19 +1003,26 @@ power of a parameter, so the Jacobian vanishes to order at least
 $e-1$. If the image has codimension at least two, the differential
 along the divisor has rank at most the dimension of the image at a
 general smooth point of both. Adding one normal direction still gives
-deficient rank. Concretely, two parameters cutting out the image
-pull back to multiples of a uniformizer $\pi$. Their differentials
+deficient rank. Choose two members of a regular system of parameters
+vanishing along the image at a general smooth point. Both pull back
+to multiples of a uniformizer $\pi$. Their differentials
 modulo $\pi$ are both multiples of $d\pi$, so the Jacobian again
 vanishes. This proves
 \eqref{eq:polediv}, including poles on contracted interior divisors.
 
-On the good models outside $S$, multiplying $\xi$ by a local equation
-for its pole divisor gives a regular function. Consequently
+The ideal of functions $a$ with $a\xi$ regular is the ideal of
+$(\xi)_\infty$, as one sees by factoring a reduced denominator in
+each regular local ring. On the good models outside $S$, take a
+generator $p_\xi$ of this ideal at the reduction of $y_n$ and local
+equations $e,b,\delta$ of $\vE_0,\pi_B^*A_1,D$ there. Both
+$\xi p_\xi$ and $e^C b\delta^{C'}/p_\xi$ are regular, the latter
+by \eqref{eq:polediv}. Evaluating these two functions gives
 \[
  \log^+|\xi(y_n)|_v\le \lambda_{(\xi)_\infty,v}(y_n)
  \le C\lambda_{\vE_0,v}(y_n)+\lambda_{A_1,v}(b'_n)+C'\lambda_{D,v}(y_n).
 \]
-The last term vanishes. The outside sum for $A_1$ is bounded above by
+Here $p_\xi$ is integral and $\delta$ is a unit at the point, so
+the last term vanishes. The outside sum for $A_1$ is bounded above by
 $h_{A_1}(b'_n)+O(1)=o(n)$ by the inside lower bounds. Equation
 \eqref{eq:count} now gives the required estimate
 \begin{equation}\label{eq:denom}
@@ -1653,8 +1672,9 @@ integrality. The first uses specializations that identify two
 roots or fix a lift. The second computes permutations along a line
 and also describes the group in the fixed-product case.
 The same permutations will serve two purposes in the second proof.
-They give connectedness of the ordered cover, and they let us
-compare two embeddings of its function field directly. In both
+They give connectedness of the ordered cover. They also compare
+two embeddings of the original source function field over the
+field of all free coefficients. In both
 arguments a single loop must transport the whole ordered list
 of lifts. We first set up the covering description.
 
@@ -1704,8 +1724,9 @@ as abstract fields, moving the original complex constants as well.
 Indeed both are algebraically closed of characteristic zero and
 have the same uncountable cardinality, hence the same transcendence
 degree over $\Q$.
-The remaining coefficient ring with the forbidden product inverted
-then has an injective complex point. Every nonzero idempotent
+Restrict this isomorphism to obtain an injective ring map from the
+localized coefficient ring to $\C$. We keep its restriction to
+the original constants fixed along every path. Every nonzero idempotent
 of the cover takes the value one somewhere in that fiber, since
 flatness keeps it nonzero over the fraction field. Its value is
 constant along each lifted path by continuity. Transitivity thus
@@ -1945,22 +1966,26 @@ For any bounded rounding the difference between the first $r$
 rounded coordinates and these traces therefore takes only finitely
 many integral values. We may restrict $n$ to multiples of $M/h$
 and fix the whole difference vector on an infinite subsequence.
-Over the fixed splitting field the first $r$ coordinates then lie
-in one translate of the image on rational points of the torus in
-Lemma~\ref{lem:sums}, with the squaring map precomposed. All $r$ of
+Write $K$ for the fixed splitting field. The first $r$ coordinates
+then lie in one translate $S$ of the image of \emph{all} $K$-points
+of the torus in Lemma~\ref{lem:sums}, with the squaring map
+precomposed. All $r$ of
 these coordinates survive. The monomial change to the
 standard coordinates is invertible, and the subsequent translation
 preserves algebraic independence. Thus the translated map is
 dominant, and the extension of function fields is finite.
-Extending constants to $\C$ leaves its degree unchanged. Indeed a
-relation of smaller degree for a primitive element would descend
-after clearing denominators, by the minimum-support argument of
-Section~\ref{rph:GEOM} with the same degree bound in that element.
-The same element still generates after
-extension. The tower through the squared coordinates shows that
-$2^r$ divides the degree, so the image is thin.
-For $k>r$ take the product with affine $(k-r)$-space. Descent
-in Section~\ref{rph:NEC} gives a thin set over $\Q$, proving failure.
+Extending constants to $\C$ leaves its degree unchanged. Otherwise,
+after clearing denominators, take a nonzero relation of smaller
+degree in a primitive element with the fewest terms. Normalize one
+coefficient to one. As in the image argument in Appendix~\ref{app:checks},
+subtract a conjugate over $K$. This preserves the degree bound and
+removes the chosen term, so all coefficients lie in $K$, a contradiction.
+The same element still generates after extension. The tower through
+the squared coordinates shows that $2^r$ divides the degree, so $S$
+is thin over $K$. The cylinder $S\times K^{k-r}$ is thin by projection
+onto the first $r$ coordinates. Its intersection with $\Q^k$ is thin by
+Section~\ref{rph:NEC} and contains the rounded tuples at the very same
+times, proving failure.
 The rank assertion was proved in Section~\ref{rph:RANK}.
 \end{proof}
 \section{Applications and boundary examples}
@@ -2482,7 +2507,10 @@ and the necessity argument using the finite normalization
 At and above the finite threshold \texttt{RPH.BoundaryFull.threshold}
 gives dominance, equality of degrees over the splitting field and
 over $\C$, divisibility by $2^r$ and a thin set containing an
-infinite subsequence at even times.
+infinite subsequence at even times. For the same translate,
+\texttt{RPH.BoundaryPoints.threshold} proves thinness of the full
+image on splitting-field points, its cylinder and the restriction
+to rational points.
 
 The development constructs the Galois field, torus and rational
 projection, allows each prescribed multiple of the torsion exponent
@@ -2535,6 +2563,11 @@ The interior Jacobian calculation and the pullbacks of the pole
 corrections enter \texttt{jacobian\_reach} in the same namespace.
 The bound on the denominators in \eqref{eq:denom} then follows from
 \texttt{RPH.ModelHeight.pole\_bound\_over\_base}.
+The proof in \texttt{RPH.ModelHeight.pole\_bound\_three\_heights}
+uses both the comparison of the three heights in Section~\ref{rph:COUNT}
+and the two inequalities through the local height of the pole divisor
+in Section~\ref{rph:POLE}. It gives \texttt{RPH.Main.by\_heights},
+which uses the full torus image for necessity.
 For finite extensions the deduction from lifted points is given
 by \texttt{RPH.Main.etale\_of\_points}.
 The deduction of \'etaleness includes the one-denominator calculation,
