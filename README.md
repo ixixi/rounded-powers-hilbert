@@ -1,6 +1,6 @@
 # Universal Hilbert sets from rounded algebraic powers
 
-Yuri Odagiri · Preprint · 29 December 2026
+Yuri Odagiri · Preprint · 30 December 2026
 
 [Paper (PDF)](paper/main.pdf) · [LaTeX source](paper/main.tex) · [Project repository](https://github.com/ixixi/rounded-powers-hilbert)
 
@@ -39,6 +39,11 @@ The root import is `import RPH`. The verification file inspects declarations, pr
 | `RPH.Newton.regular_iff`, `RPH.Reciprocal.regular_iff`, `RPH.ClosedFibres.remaining_iff` | Conversion to elementary symmetric functions and reduction of the three tests to relative algebraic closedness. |
 | `RPH.SumFibres.free`, `RPH.SumFibres.product`, `RPH.SumFibres.pair` | Integrality over the geometric generic point for all three maps over arbitrary fields of characteristic zero, below the rank. |
 | `RPH.Frame.exists_at`, `RPH.Frame.power_good`, `RPH.Main.power_tuple` | Any positive multiple of the torsion exponent can serve as period. Arbitrary distinct positive exponents at infinite threshold give the geometric condition. The same geometric inputs as below yield uniformity. |
+| `RPH.BoundaryFull.threshold` | For the same translate, algebraic independence, finite extensions of equal degree over the fixed splitting field and over the complex numbers, divisibility by the rank power of two, and infinitely many visits to one thin set. |
+| `RPH.PointAffine.thin_pull`, `RPH.PointAffine.uh_rounded` | Pullback on all field-valued points of a surjective affine projection and the application to roundings. |
+| `RPH.ParameterRational.sample_field`, `RPH.ParameterRational.irreducible_roots` | Minimal rational closure and scalar extension for the same subsequence, followed by the rational root exclusion. |
+| `RPH.Moving.Total.matrix_liminf`, `RPH.IntegralSharp.arch_bound`, `RPH.BoxHalf.kernel_error` | Moving bases of bounded total degree, the archimedean factor two before taking the local exponent and the half-width box estimate. |
+| `RPH.GapBinet.fibonacci_below`, `RPH.GapBinet.trace_cover` | Two proofs of nonsquareness using simple roots and a linear factor, respectively. |
 | `RPH.Boundary.threshold` | At and above the finite threshold, one translate on an infinite subsequence of the even progression, the degree obstruction and a thin set over the rationals. |
 | `RPH.FreeClosure.regular`, `RPH.FreeClosure.regular_product`, `RPH.FreeClosure.regular_pair`, `RPH.FreeClosure.tests` | Algebraic independence and relative algebraic closedness for all three families in Section 8 after every common power. |
 | `RPH.Pointwise.comparison`, `RPH.Pointwise.Extension.descent` | Polynomial tests on all field-valued points of affine space and descent through every finite separable field extension. |
@@ -76,9 +81,9 @@ The entry points `RPH.Main.finite_tuple` and `RPH.Main.real_threshold` depend on
 - `RPH.Splitting.Comparison` describes the comparison of complex finite étale covers with finite permutation actions. The power map on the fundamental group and descent of all projections give `RPH.Splitting.etale_splits`.
 - `Setup` and `RPH.VojtaUse.Truncated` give the geometric and arithmetic setup and the truncated height inequality. This build includes the [original definitions](vendor/vojta/README.md) with their [license](vendor/vojta/LICENSE). It verifies the degree-one application and the vanishing of the truncated term.
 
-The logarithmic canonical bundle and the first auxiliary line now have explicit rational frames. The local equations, the comparison of norms and the pole bound are `RPH.ModelHeight.Cover.logarithmic_model` and `RPH.ModelHeight.pole_bound_of_divisors`. For arbitrary finite extensions, `RPH.Main.etale_of_points` starts with lifted points on an affine chart. The separate argument in Section 7, including the product over embeddings, the volume estimate and local factor bounds, is `RPH.Main.by_conjugates`.
+The parameter sequence on a single smooth model has sublinear height for every fixed projective embedding by `RPH.ModelHeight.parameter_points`. Its agreement with the projected points is `RPH.ModelHeight.OverBase.projected_points`. The common smooth parameter model and its map from the resolved cover are used in `RPH.ModelHeight.pole_bound_over_base`. The proof constructs the simultaneous normalization map, the pullback of the product of coordinate bundles, independent sections of bounded total degree, the interior Jacobian comparison and the pullbacks of both pole corrections. It yields `RPH.Main.uniform_over_base` and `RPH.Main.tuple_over_base`. The logarithmic canonical bundle and the first auxiliary line have explicit rational frames. The local equations, the comparison of norms and the pole bound are `RPH.ModelHeight.Cover.logarithmic_model` and `RPH.ModelHeight.pole_bound_of_divisors`. For arbitrary finite extensions, `RPH.Main.etale_of_points` starts with lifted points on an affine chart. The separate argument in Section 7, including the product over embeddings, the volume estimate and local factor bounds, is `RPH.Main.by_conjugates`.
 
-The proofs include the direct algebraic arguments over any field of characteristic zero for the three power-sum families in Section 8 and the diagonal argument for the generic direct product in Section 9. The alternative arguments using complex monodromy include critical-value separation, complex coverings of punctured lines, generators for their fundamental groups and the finite permutation calculations. For the three ordered covers, `RPH.Ordered.Family.free_loop`, `product_loop` and `pair_loop` lift the same based loop on every sheet. Along each path the fixed coefficients leave an algebraic Laurent expression only finitely many possible values. This gives the relative algebraic closedness tests in `RPH.Ordered.tests`. For simultaneous shifts, `RPH.GroupComparison.monodromy` compares the complex and algebraic actions. The second proofs reach the threshold and the simultaneous direct product in `RPH.Main.by_monodromy` and `RPH.Main.joint_by_monodromy` with the same five inputs.
+The proofs include the direct algebraic arguments over any field of characteristic zero for the three power-sum families in Section 8 and the diagonal argument for the generic direct product in Section 9. The alternative arguments using complex monodromy include critical-value separation, complex coverings of punctured lines, generators for their fundamental groups and the finite permutation calculations. For the three ordered covers, `RPH.Ordered.Family.free_loop`, `product_loop` and `pair_loop` lift the same based loop on every sheet. Along each path the fixed coefficients leave an algebraic Laurent expression only finitely many possible values. This gives the relative algebraic closedness tests in `RPH.Ordered.tests`. For simultaneous shifts, `RPH.GroupComparison.monodromy` compares the complex and algebraic actions. The data over a finitely generated field in `RPH.Ordered.SmallField.systems` and `RPH.Ordered.SmallField.compare_covers` preserve the chosen product and the equations of the open sets. For the three localized geometric generic fibers, `RPH.Ordered.Geometric.tests` uses transitivity to rule out nontrivial idempotents on the ordered covers. This gives `RPH.Main.by_connectedness` and `RPH.Main.joint_by_connectedness`. The algebraic arguments also give a polynomial expression for the same integral multiple in `RPH.FreeClosure.product_ring` and `RPH.FreeClosure.pair_ring`. The root substitution gives a finite field extension in `RPH.Joint.finite_model`. The proofs by direct comparison of embeddings reach the threshold and the simultaneous direct product in `RPH.Main.by_monodromy` and `RPH.Main.joint_by_monodromy` with the same five inputs.
 
 ## Rebuilding the paper
 
@@ -86,7 +91,7 @@ Use a TeX distribution with pdfLaTeX, latexmk, Latin Modern, AMS packages, TikZ,
 
 ```sh
 cd paper
-SOURCE_DATE_EPOCH=1798502400 FORCE_SOURCE_DATE=1 latexmk -pdf -interaction=nonstopmode -halt-on-error main.tex
+SOURCE_DATE_EPOCH=1798588800 FORCE_SOURCE_DATE=1 latexmk -pdf -interaction=nonstopmode -halt-on-error main.tex
 ```
 
 ## Finite computations

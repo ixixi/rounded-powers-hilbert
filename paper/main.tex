@@ -10,7 +10,7 @@
 \hypersetup{pdftitle={\PaperTitle},pdfauthor={YURI ODAGIRI},pdfsubject={Preprint}}
 \title{\bfseries \PaperTitle}
 \author{\href{https://orcid.org/0009-0001-2250-1784}{YURI ODAGIRI}}
-\date{Preprint \enspace$\cdot$\enspace 29 December 2026}
+\date{Preprint \enspace$\cdot$\enspace 30 December 2026}
 \newtheorem{mainthm}{Theorem}
 \renewcommand{\themainthm}{\Roman{mainthm}}
 \newtheorem{theorem}{Theorem}[section]
@@ -87,9 +87,9 @@ How often is the discrepancy $\fl{q^2}-\fl{q}^2$ a square? At $m=23$,
 \[
  125949925-11222^2=129^2 .
 \]
-We will prove finiteness even if the exponent in the perfect power
-is allowed to vary. Both assertions follow from a single specialization
-property.
+Only finitely many indices $m$ give a perfect power, even when its
+exponent may vary with $m$. Both assertions follow from a single
+specialization property.
 
 Let $K$ be a number field. A \emph{thin set} in $K^k$ is any subset of a
 finite union of sets of the following two kinds. One consists of the
@@ -431,10 +431,11 @@ Figure~\ref{fig:split} shows how the two parts of $z$ enter this map.
 \draw[->] (a.east) -- (out.west);
 \draw[->] (b.east) -- (out.west);
 \end{tikzpicture}
-\caption{For $m=Mn+c$ and $L_m(z)=o(m)$, projection by $\pi$ makes
-growing coefficients agree. The differences span all $l$ directions
-after applying $J$. The right-hand arrows recombine the two coordinates
-by $(\pi,J)^{-1}$.}\label{fig:split}
+\caption{For $m=Mn+c$ and $L_m(z)=o(m)$, compare $p_{v,u}$ and
+$p_{w,u}$ for each fixed $u$ such that $g^u$ grows at both places.
+Their differences vanish under $\pi$ and their images under $J$
+span all $l$ directions. The right-hand arrows recombine the two
+coordinates by $(\pi,J)^{-1}$.}\label{fig:split}
 \end{figure}
 
 \begin{samepage}\begin{mainthm}[Tuple criterion]\label{rph:TUPLE}
@@ -593,8 +594,9 @@ parameters. We call a sequence \emph{generic} on a variety if it
 eventually avoids every fixed proper closed subset. Our parameter
 sequence is generic. Each fixed nonzero element of $E$ is therefore
 defined and nonzero eventually, with value of height $o(n)$.
-All evaluations below involve only finitely many such elements at a
-time. There is no evaluation of the entire field at any one point.
+Each fixed finite list of elements of $E$ can be evaluated
+simultaneously for all sufficiently large $n$. We never require
+a common cutoff for all of $E$.
 
 \begin{lemma}[Moving bases]\label{rph:MOVE}
 Let $d\ge1$ and let $x_n\in\K^d$ have entries of height $O(n)$ and satisfy
@@ -627,7 +629,7 @@ The plus sign comes from moving $r h([X])$ to the left after
 subtracting $r\log\norm X_v$ at each $v\in S$.
 
 For $u\ge0$ let $V_u$ be the $\K$-span in $E$ of all monomials of
-degree at most $u$ in the matrix entries, including $1$, and put
+total degree at most $u$ in the matrix entries, including $1$, and put
 $s_u=\dim V_u$. Polynomial growth and monotonicity give
 $s_{u+1}/s_u\to1$ along a subsequence, since a uniform gap would
 give exponential growth. For fixed $u$, form $X$ by multiplying each
@@ -876,15 +878,19 @@ and positive. Both conclusions contradict unbounded growth. For
 this argument with several bundles at a finite place one can take
 the closure of the common generic fiber in a product of models.
 
-Outside a single finite $S$ use integral model metrics. More explicitly,
-extend the projective varieties, maps, Cartier divisors, sections and
-identities to $\mathcal O_{\K,S}$, enlarging $S$ if needed. This can
-be done by taking projective closures and spreading out finite affine
-presentations, their transition functions and identities, inverting
-the finitely many primes required for denominators and covers. Include
-the support equalities for the boundary and the fixed data of
-\eqref{eq:polediv} below at this stage. For newly included finite
-places the chart $0$ suffices. Where the generators generate integrally
+Outside a single finite $S$ use integral model metrics.
+For counting use a proper model carrying the coordinate maps.
+To compare norms take the graph closure over the models of the two
+bundles and the coordinate lines. On these models extend the relevant
+Cartier data, sections and identities to $\mathcal O_{\K,S}$ by
+spreading out their finite affine presentations and transition
+functions. Invert the finitely many primes required for denominators
+and covers.
+Choose $\xi$ and the pole corrections of \eqref{eq:polediv}
+below before fixing the final $S$. Include them and the support
+equalities for the boundary in the data above. No power of $\xi$
+enters the choice of $S$. For newly included finite places chart
+$0$ suffices. Where the generators generate integrally
 their maximum in an integral frame is one, so the construction agrees
 with the model metrics there. Thus all comparison errors are supported
 at finitely many places. In particular $h_T=\sum_v\lambda_{T,v}+O(1)$
@@ -916,12 +922,14 @@ The field of definition is $\K$, the relative degree bound is one,
 and $d(\K)$ is absorbed in the constant. The theorem applies to the
 smooth proper integral variety and reduced normal crossings divisor
 constructed above. For $A$ take the pullback by $f_0$ of the product
-of the coordinate bundles from $x_i,t_j,Z_i$. Its sections include,
-after choosing a common denominator, ratios representing a transcendence
-basis of $L'/\K$. Use the $u_i$, the $t_j$ and the $Z_i$ from the
-coordinate pairs. The monomials in these ratios of total degree at
-most $m$ give independent sections of $A^m$ after clearing that
-denominator to power $m$. This proves bigness. Also
+of the coordinate bundles from $x_i,t_j,Z_i$. In the product
+coordinates, let $s_0$ be the product of the denominators. Replacing
+one denominator at a time by its numerator gives sections $s_i$
+whose ratios $s_i/s_0$ include the transcendence basis
+$u_i,t_j,Z_i$ of $L'/\K$. Retain these $r$ ratios. The sections
+$s_0^{m-\sum a_i}\prod_i s_i^{a_i}$ of $A^m$ for $\sum a_i\le m$
+are linearly independent, as division by $s_0^m$ shows. There are
+$\binom{m+r}{r}$ of them, proving bigness. Also
 \[
  h_A(y_n)=O\bigl(1+h_{B_0}(b'_n)+h([1:t_n])+h([1:Z_n])\bigr)=O(n).
 \]
@@ -983,7 +991,10 @@ power of a parameter, so the Jacobian vanishes to order at least
 $e-1$. If the image has codimension at least two, the differential
 along the divisor has rank at most the dimension of the image at a
 general smooth point of both. Adding one normal direction still gives
-deficient rank. The Jacobian again vanishes. This proves
+deficient rank. Concretely, two parameters cutting out the image
+pull back to multiples of a uniformizer $\pi$. Their differentials
+modulo $\pi$ are both multiples of $d\pi$, so the Jacobian again
+vanishes. This proves
 \eqref{eq:polediv}, including poles on contracted interior divisors.
 
 On the good models outside $S$, multiplying $\xi$ by a local equation
@@ -1028,8 +1039,10 @@ $t_n,Z_n$ are units and integers, respectively, outside $S$.
 More generally every fixed element of $L'$ evaluates to height $O(n)$.
 Take a monic equation over $E(t,Z)$, evaluate its coefficients of
 height $O(n)$ using genericity, and use the same bound at finite
-places and twice the maximum including one at infinity, with the
-appropriate local exponent. Fix
+places and twice the maximum including one at infinity. Indeed, for
+$x^d=\sum_{i<d}a_i x^i$ put $M=\max(1,\max_i |a_i|)$ in the ordinary
+modulus. If $|x|>2M$, then $M\sum_{i<d}|x|^i<|x|^d$, a contradiction.
+Apply the local exponent only after this bound. Fix
 \[
  C_*=\sum_{v\in S}\limsup_n\frac1n
        \max_j\log^+|b_j(y_n)|_v<\infty .
@@ -1072,7 +1085,10 @@ Consider the $E$-linear map
  V_B^{D_0}\oplus V_B\longrightarrow L',\qquad
  (f_1,\ldots,f_{D_0},s_0)\longmapsto\sum_j f_j b_j+s_0\zeta_N .
 \end{equation}
-Its kernel consists exactly of the tuples
+We will omit rows only from the last block. Its remaining rows alone
+incur the cost of $\zeta_N$, and their proportion in that block tends
+to zero as $B$ grows with $N$ fixed.
+The kernel consists exactly of the tuples
 \[
  (-u A_1,\ldots,-u A_{D_0},F^a u)
 \]
@@ -1209,13 +1225,18 @@ parameters. The generic polynomial $A\in E[Y]$ is nonzero and
 $\Psi_b$ of \eqref{eq:Psi} is dominant with $b$ the parameter vector
 for $b_n$. Thus $A(\Psi_b(t,Z))$ is nonzero in $R$. Evaluating gives
 a contradiction by Lemma~\ref{rph:GEN} since
-$\Psi_{b_n}(t_n,Z_n)=z$. The same argument gives genericity of
-$(\gamma_n,z)$ over the parameter closure for any fixed list of small
-parameters containing $b_n$.
+$\Psi_{b_n}(t_n,Z_n)=z$. More generally, for each fixed finite list
+of small parameters containing $b_n$, pass to a subsequence with
+minimal parameter closure $B$ as in Section~\ref{rph:PARAM}.
+The same argument makes $(\gamma_n,z)$ generic on
+$B\times\A^k$ along this subsequence. If the list is enlarged,
+choose the subsequence anew.
 
 \begin{lemma}\label{rph:ROOTQ}
+Assume \eqref{eq:G} in every residue class and
+$L_m(z_m)=o(m)$ along a strictly increasing sequence of times.
 Let $F_m\in\Q[Y,H]$ be irreducible over $\Q(Y)$ of $H$-degree at
-least two, bounded total degree and height $o(m)$. Then $F_m(z,H)$
+least two, bounded total degree and height $o(m)$. Then $F_m(z_m,H)$
 eventually has no rational root.
 \end{lemma}
 \begin{proof}
@@ -1305,9 +1326,11 @@ and specialized actions, respectively. Their inverses transport any
 comparison back to the original polynomial.
 
 \begin{lemma}\label{lem:field}
+Assume \eqref{eq:G} in every residue class and
+$L_m(z_m)=o(m)$ along a strictly increasing sequence of times.
 Suppose $[K_m:\Q]\le B$ and $d(K_m)=o(m)$. A monic separable
 polynomial $F_m\in K_m[Y,H]$ of bounded total degree and height
-$o(m)$ without a $K_m(Y)$-root eventually has no $K_m$-root at $z$.
+$o(m)$ without a $K_m(Y)$-root eventually has no $K_m$-root at $z_m$.
 \end{lemma}
 \begin{proof}
 Write $K=K_m$ and $r=[K:\Q]$. We need a $\Q$-basis $c_1,\ldots,c_r$
@@ -1629,12 +1652,19 @@ argument of Section~\ref{rph:GEOM}. We give two proofs of geometric
 integrality. The first uses specializations that identify two
 roots or fix a lift. The second computes permutations along a line
 and also describes the group in the fixed-product case.
-We first set up the covering description.
+The same permutations will serve two purposes in the second proof.
+They give connectedness of the ordered cover, and they let us
+compare two embeddings of its function field directly. In both
+arguments a single loop must transport the whole ordered list
+of lifts. We first set up the covering description.
 
 Fix the first $p$ coefficients at their geometric generic point.
 In the remaining coefficient space remove collisions and roots at
 the forbidden values, $0$ in the first two cases and $\pm2$ in
-the third. Adjoin one root at a time and divide by its monic
+the third. Explicitly, invert the product of the resultant of the
+monic polynomial and its derivative with the polynomial's value at
+$0$ or its values at $2$ and $-2$, as appropriate. Adjoin one root
+at a time and divide by its monic
 linear factor. This gives a finite \'etale cover of degree $m!$ for
 the orderings of $m$ distinct roots. Equivalently, the Jacobian
 determinant for the elementary symmetric functions in the roots
@@ -1644,7 +1674,11 @@ away from the indicated values, by differentiation. The resulting
 fiber consists of all orderings and one lift per root, subject in
 the second case to the prescribed product. This last condition
 selects a union of components since the product ranges over the
-distinct $N$-th roots of $C$.
+distinct $N$-th roots of $C$. These equations identify the open
+of the original geometric generic fiber with the indicated cover,
+even on points over rings. Indeed, the lifts recover the ordered
+roots by the defining power or reciprocal formulas, and in the
+fixed-product case the product determines the last lift.
 
 It suffices to prove connectedness over this open. Before extending
 the target function field to its algebraic closure the generic fiber
@@ -1664,7 +1698,21 @@ generic top coefficients to a finitely generated field and embedding
 its algebraic closure in $\C$. Geometric integrality is unchanged by
 extension of algebraically closed fields. By \cite[Exp.~XII, Corollary 2.6
 and Theorem 5.1]{SGA} it suffices to show transitivity of the action on these
-choices. We use a line in the remaining coefficient space. The
+choices. This implication can also be seen directly. Identify the
+algebraic closure of the field of the $r$ variables with $\C$
+as abstract fields, moving the original complex constants as well.
+Indeed both are algebraically closed of characteristic zero and
+have the same uncountable cardinality, hence the same transcendence
+degree over $\Q$.
+The remaining coefficient ring with the forbidden product inverted
+then has an injective complex point. Every nonzero idempotent
+of the cover takes the value one somewhere in that fiber, since
+flatness keeps it nonzero over the fraction field. Its value is
+constant along each lifted path by continuity. Transitivity thus
+precludes a nontrivial idempotent, by applying the same argument
+to its complement.
+
+We use a line in the remaining coefficient space. The
 noncollision requirements below are open polynomial conditions,
 nonempty by the examples given. Thus the remaining fixed coefficients
 can be chosen with these properties over the geometric generic top
@@ -1787,10 +1835,10 @@ every embedding of the rational function field over the field $T$ of
 all $d-1$ free coefficients gives the same image of $P$. Indeed the
 images of the $x_i$ differ only by a permutation, and the images of
 the $y_i$ are lifts with product $\rho$. The extension is finite
-separable, so $P\in T$. As $P$ is integral over $B$, it belongs to
-the polynomial ring in the $d-1$ free coefficients by integral
-closedness. Setting the last $d-1-p$ coefficients to zero as before
-gives $P\in B$.
+separable, so $P\in T$. This same $P$ is integral over $B$ and hence
+over the polynomial ring in all $d-1$ free coefficients. Integral
+closedness puts $P$ in that ring. Setting the last $d-1-p$
+coefficients to zero as before gives $P\in B$.
 
 For the covering argument vary the linear coefficient by taking
 \[
@@ -1801,9 +1849,10 @@ The derivative has numerator of degree $d$ with nonzero constant.
 For all intermediate coefficients zero its $d$ zeros satisfy
 $x^d=C'/(d-1)$, with distinct critical values $-d x^{d-1}$.
 Thus generically there are $d$ simple finite branch values.
-Both $0$ and $\infty$ map to infinity. Each finite loop exchanges
-two blocks of lifts under $x=y^N$ by opposite shifts and fixes
-the other blocks. Indeed the local inertia squares to the identity
+Both $0$ and $\infty$ map to infinity. A based meridian about each
+finite branch value exchanges two blocks of lifts under $x=y^N$ by
+opposite shifts and fixes every other lift. Indeed the local
+inertia squares to the identity
 and commutes with cyclic multiplication by $\zeta_N$, a fixed
 primitive $N$-th root of unity.
 
@@ -1898,11 +1947,18 @@ many integral values. We may restrict $n$ to multiples of $M/h$
 and fix the whole difference vector on an infinite subsequence.
 Over the fixed splitting field the first $r$ coordinates then lie
 in one translate of the image on rational points of the torus in
-Lemma~\ref{lem:sums}, with the squaring map precomposed. A
-nondominant image would already be thin. Here the map is dominant
-at $p=r$, so the extension of function fields is finite. Its
-degree is divisible by $2^r$, the degree of the squaring map,
-by multiplicativity in the tower. Thus the image is thin.
+Lemma~\ref{lem:sums}, with the squaring map precomposed. All $r$ of
+these coordinates survive. The monomial change to the
+standard coordinates is invertible, and the subsequent translation
+preserves algebraic independence. Thus the translated map is
+dominant, and the extension of function fields is finite.
+Extending constants to $\C$ leaves its degree unchanged. Indeed a
+relation of smaller degree for a primitive element would descend
+after clearing denominators, by the minimum-support argument of
+Section~\ref{rph:GEOM} with the same degree bound in that element.
+The same element still generates after
+extension. The tower through the squared coordinates shows that
+$2^r$ divides the degree, so the image is thin.
 For $k>r$ take the product with affine $(k-r)$-space. Descent
 in Section~\ref{rph:NEC} gives a thin set over $\Q$, proving failure.
 The rank assertion was proved in Section~\ref{rph:RANK}.
@@ -1934,13 +1990,14 @@ fields at that time are jointly linearly disjoint.
 The group assertion holds for arbitrary fixed nonzero integers
 $c_{d,j}$. More generally take any nonempty finite family of copies
 with degrees between $2$ and $k$, allowing some degrees to be absent.
-Use a common integer approximation of each coefficient in that degree
-and add pairwise distinct integer constant shifts to the copies,
-including zero for the original. For some $\epsilon>0$, all coefficient
+Within each degree use a single integer approximation to each
+coefficient. Give the copies of that degree distinct integer
+shifts of the constant term, with zero for the unshifted copy
+when present. For some $\epsilon>0$, all coefficient
 errors and all shifts can have absolute value up to $e^{\epsilon m}$,
 with one $S_d$ factor per copy and the same conclusion of separability.
 For reality of all roots it suffices that each limiting polynomial
-$x^d+\sum_j c_{d,j}x^{d-j}$ have simple real roots.
+$x^d+\sum_j c_{d,j}x^{d-j}$ have $d$ distinct real roots.
 
 \begin{proof}
 Use $Y_j=\fl{q^j}$ at specialization and express the chosen coefficients
@@ -1990,7 +2047,9 @@ $\phi$ separates those roots, they act identically on $b$. Composing
 the lift on the left with $\sigma^{-1}$ gives the required
 transposition, fixing all the other roots.
 
-The new field $D$ is finite over the original parameter field.
+The tail parameters are unchanged, and the remaining generators
+of $D$ are the negatives of the roots of the selected factor.
+Thus $D$ is finite over the original parameter field.
 Restricting the resulting automorphisms to the splitting field
 therefore gives individual transpositions in the original action.
 A shared root of two factors is impossible, since a transposition
@@ -2418,9 +2477,12 @@ The proofs include exponential avoidance from $\U$
 (\texttt{RPH.Covers.exponential}), the regular action of a Galois
 group through a primitive element (\texttt{RPH.Primitive.specialization})
 and the necessity argument using the finite normalization
-(\texttt{RPH.Pointwise.necessity}). At and above the finite threshold
-\texttt{RPH.Boundary.threshold} gives the degree obstruction
-and the thin set for an infinite subsequence of even times.
+(\texttt{RPH.Pointwise.necessity}). For surjective affine maps
+\texttt{RPH.PointAffine.thin\_pull} treats all rational points.
+At and above the finite threshold \texttt{RPH.BoundaryFull.threshold}
+gives dominance, equality of degrees over the splitting field and
+over $\C$, divisibility by $2^r$ and a thin set containing an
+infinite subsequence at even times.
 
 The development constructs the Galois field, torus and rational
 projection, allows each prescribed multiple of the torsion exponent
@@ -2435,6 +2497,11 @@ The formalization
 form via \texttt{RPH.Specialization.fixed}. The proofs of genericity
 and dominance are \texttt{RPH.Specialization.generic\_rows} and
 \texttt{RPH.Specialization.dominates}, the latter using \eqref{eq:G}.
+For total degree the dimension ratio and the moving bound are
+\texttt{powers\_subsequence} and \texttt{matrix\_liminf}
+in \texttt{Moving.Total}. The rational closure of the parameter
+sequence and its extension to $\K$ are used in
+\texttt{RPH.ParameterRational.irreducible\_roots}.
 
 Both \texttt{RPH.Main.finite\_tuple} and
 \texttt{RPH.Main.real\_threshold} use five general inputs from the
@@ -2447,26 +2514,35 @@ The applications of purity and comparison are
 \texttt{RPH.Series.purity\_of\_branch} and
 \texttt{RPH.Splitting.etale\_splits}. The latter includes the lattice
 calculation, the common power, descent of all the projections and
-passage to the generic point. The other two general inputs give the
-geometric and arithmetic setup and Theorem~A of \cite{VJTLean}.
+passage to the generic point. We use two separate declarations of
+\cite{VJTLean}, \texttt{geometric\_and\_arithmetic\_setup}
+for the general geometry and height theory and
+\texttt{truncated\_height\_inequality} for Theorem~A.
 
-With that setup, \texttt{RPH.ModelHeight.exists\_big\_cover}
-constructs a resolved model, a big metrized line bundle and
-generating sections. The identification of the boundary for all the
-translated coordinates is \texttt{RPH.ProjectiveLine.common\_boundary}.
+In \texttt{ModelHeight}, \texttt{exists\_parameter\_model}
+constructs the fixed smooth base. The proofs in its
+\texttt{OverBase} namespace include
+\texttt{simultaneous\_resolution}, the pullback of the product of
+coordinate bundles in \texttt{target\_bundle}, and the identification
+of the boundary for all the translated coordinates.
 The code constructs compatible local bases, verifies the effective
 Cartier divisors for all the translates
 (\texttt{RPH.LogForm.all\_effective}) and bounds the poles uniformly
 on finitely many charts. The same sections give the local equations
 and the comparison of norms in
-\texttt{RPH.ModelHeight.Cover.logarithmic\_model}.
+\texttt{RPH.ModelHeight.OverBase.logarithmic\_model}.
+The interior Jacobian calculation and the pullbacks of the pole
+corrections enter \texttt{jacobian\_reach} in the same namespace.
 The bound on the denominators in \eqref{eq:denom} then follows from
-\texttt{RPH.ModelHeight.pole\_bound\_of\_divisors}.
+\texttt{RPH.ModelHeight.pole\_bound\_over\_base}.
 For finite extensions the deduction from lifted points is given
 by \texttt{RPH.Main.etale\_of\_points}.
 The deduction of \'etaleness includes the one-denominator calculation,
 the kernels and bases of Section~\ref{sec:etale} and the order of
-the two limits. The finite tests are chosen before the rounding.
+the two limits. The local factor two and the estimates for the
+half-width boxes are proved in \texttt{RPH.IntegralSharp.arch\_bound}
+and \texttt{RPH.BoxHalf.middle\_error}. The finite tests are chosen
+before the rounding.
 The proof using the product over embeddings, the short basis from
 volume estimates and the local compactness bound for factors is
 \texttt{RPH.Main.by\_conjugates}.
@@ -2475,12 +2551,18 @@ The threshold proof includes \eqref{eq:rank}, \eqref{eq:powers}
 and the algebraic proof of Lemma~\ref{lem:sums} over $\C$
 in \texttt{RPH.FreeClosure.tests}, with transfer to arbitrary
 characteristic-zero fields as in \texttt{RPH.SumFibres.pair}.
+In the product and reciprocal cases \texttt{product\_ring} and
+\texttt{pair\_ring} in \texttt{FreeClosure} give polynomial
+representatives of the same integral multiple.
 For the second proof the code constructs the ordered \'etale
 covers and the local permutations, proves the boundary relation
 for generating loops and verifies \eqref{eq:product}.
-The path comparison in \texttt{RPH.Ordered.tests} yields
-the same three tests. The threshold obtained this way is
-\texttt{RPH.Main.by\_monodromy}.
+The open on the geometric generic fiber, the corresponding ordered
+cover and connectedness by transport of all lifts are treated
+together in \texttt{RPH.Ordered.Geometric.tests}. This test
+gives the threshold in \texttt{RPH.Main.by\_connectedness}.
+The direct comparison of embeddings in \texttt{RPH.Ordered.tests}
+gives it independently in \texttt{RPH.Main.by\_monodromy}.
 
 The one-coordinate obstruction, the two trace identities,
 the threshold of the Salem quartic, the two discriminants at a
@@ -2491,7 +2573,8 @@ eventual $S_5$ for both quintics. The splitting field before
 rounding, the relative errors and the failure of solvability by
 radicals are included in \texttt{RPH.Radical.transition}.
 For the simultaneous groups the diagonal argument is formalized
-in \texttt{RPH.Joint.generic\_direct}. The specialization, disjointness
+in \texttt{RPH.Joint.generic\_direct}, with the degree assertion for
+the root substitution in \texttt{RPH.Joint.finite\_model}. The specialization, disjointness
 and real-root conclusions are given by \texttt{RPH.Joint.simultaneous},
 \texttt{RPH.Joint.Direct.linearDisjoint} and
 \texttt{RPH.Main.from\_threshold}. The alternative proof by
@@ -2503,6 +2586,9 @@ The induction on the degrees and specialization give
 for the linear and rational function criteria and for
 \texttt{RPH.Main.gap\_threshold}.
 The code includes both proofs of the exclusion of varying exponents.
+The two-root formula and the double covers in the Fibonacci and
+trace examples are proved in \texttt{RPH.GapBinet.fibonacci\_below}
+and \texttt{RPH.GapBinet.trace\_cover}.
 
 For the geometric-series quintic, \texttt{RPH.FinitePrimeFactors.least}
 identifies both least witnesses at every index from $1$ to $10000$,
@@ -2600,7 +2686,7 @@ OpenAI, \emph{Vojta's conjecture and strong Bombieri--Lang},
 \bibitem{VJTLean}
 OpenAI, formal proof of Theorem A in \href{https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/OAI/NumberTheory/Vojta/Main.lean}
 {\texttt{OAI.NumberTheory.Vojta.Main}},
-declaration
+declarations \texttt{geometric\_and\_arithmetic\_setup} and
 \texttt{truncated\_height\_inequality},
 \texttt{openai/math}, revision \texttt{d8a83e95f278} (2026).
 
@@ -2613,8 +2699,10 @@ Proposition 3.2.1, pp.~21--22.
 The Stacks Project Authors,
 \emph{Valuation rings},
 \href{https://stacks.math.columbia.edu/tag/00IA}{Tag 00IA},
-and \emph{Purity of branch locus},
-\href{https://stacks.math.columbia.edu/tag/0BMB}{Tag 0BMB}.
+\emph{Purity of branch locus},
+\href{https://stacks.math.columbia.edu/tag/0BMB}{Tag 0BMB},
+and \emph{A regular local ring is a UFD},
+\href{https://stacks.math.columbia.edu/tag/0AG0}{Tag 0AG0}.
 
 \bibitem{SubspaceLean}
 R.~Stephan,
