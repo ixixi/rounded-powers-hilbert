@@ -14,7 +14,7 @@ attribute [local instance] Cover.ring Cover.alg Cover.ft Cover.dom Cover.integra
 attribute [local instance] Cover.op Cover.sm Cover.proper
 
 variable {K E Ω : Type} [Field K] [NumberField K] [Field E] [Field Ω]
-    {k p l c : ℕ} {a : Fin k → ℝ} (f : Frame a K) (P : Split (f.W c) p l)
+    {k p l c : ℕ} {a : ℕ → Fin k → ℝ} (f : LocalFrame a K) (P : Split (f.W c) p l)
     [Algebra (RingOf E f.s l) Ω] [Algebra (TorusField E f.s l) Ω]
     [IsScalarTower (RingOf E f.s l) (TorusField E f.s l) Ω]
     [FiniteDimensional (TorusField E f.s l) Ω]
@@ -34,7 +34,7 @@ theorem exists_big_cover (setup : Setup) (ρ : K →+* E) (hρ : FiniteParameter
   exact ⟨fun x => isAlgebraic_algebraMap (⟨x,by simp⟩ : (⊤ : IntermediateField K Ω))⟩
 
 theorem pole_bound_of_log_sections (setup : Setup) (theoremA : Truncated)
-    (h : BranchLogSections f) : PoleBound f := by
+    (h : BranchLogSections f) : PoleBoundAt f := by
   obtain ⟨A⟩ := RPH.ProjectiveLine.pencil
   exact pole_bound_of_log f setup theoremA A h
 

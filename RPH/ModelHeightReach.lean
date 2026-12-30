@@ -14,7 +14,7 @@ attribute [local instance high] CategoryTheory.CategoryStruct.toQuiver
 attribute [local instance] Cover.ring Cover.alg Cover.ft Cover.dom Cover.integral
 attribute [local instance] Cover.op Cover.sm Cover.proper Family.ft
 variable {K E Ω α : Type} [Field K] [NumberField K] [Field E] [Field Ω] [Fintype α]
-    {k p l c : ℕ} {a : Fin k → ℝ} {f : Frame a K} {P : Split (f.W c) p l}
+    {k p l c : ℕ} {a : ℕ → Fin k → ℝ} {f : LocalFrame a K} {P : Split (f.W c) p l}
     [Algebra (RingOf E f.s l) Ω] {ρ : K →+* E} {η : Ω} {V : Cover f P ρ η}
 local notation "κ₀" => RingHom.comp (algebraMap (RingOf E f.s l) Ω)
   (algebraMap E (RingOf E f.s l))

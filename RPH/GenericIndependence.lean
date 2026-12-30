@@ -9,7 +9,7 @@ open RPH.GenericObservations
 open scoped Classical Topology
 namespace RPH.GenericIndependence
 variable {k l p c d s : ℕ} {L B : ℤ} {K E A : Type} [Field K] [Field E]
-    [NumberField K] {a : Fin k → ℝ} (f : Frame a K) {m : ℕ → ℕ}
+    [NumberField K] {a : ℕ → Fin k → ℝ} (f : LocalFrame a K) {m : ℕ → ℕ}
     {S : Finset (FinitePlace K)}
 
 def SmallMap (m : ℕ → ℕ) (φ : E →+* Sequences K) : Prop :=
@@ -77,7 +77,7 @@ theorem box_moving [Fintype A]
     (G : Sequences K →ₗ[K] (ℕ → K)) (hG : ∀ x, emit K (G x) = x)
     (P : Split (f.W c) p l) (z : ℕ → Fin k → ℤ) (hm : StrictMono m)
     (he : Sublinear (fun n => f.M*m n+c)
-      (fun n => logError a (f.M*m n+c) (z (f.M*m n+c))))
+      (fun n => logErrorAt a (f.M*m n+c) (z (f.M*m n+c))))
     (hs : SmallMap m φ) (i : A → Index f.s l)
     (hS : ∀ w ∉ S, ∀ j, w.val (f.value (i j).1) = 1) :
     let _ := φ.toAlgebra
@@ -108,7 +108,7 @@ theorem stable_independent (st : FixedST K) (φ : E →+* Sequences K)
     (hφ : ∀ a : K, φ (algebraMap K E a) = emit K (fun _ => a))
     (P : Split (f.W c) p l) (z : ℕ → Fin k → ℤ) (hm : StrictMono m)
     (he : Sublinear (fun n => f.M*m n+c)
-      (fun n => logError a (f.M*m n+c) (z (f.M*m n+c))))
+      (fun n => logErrorAt a (f.M*m n+c) (z (f.M*m n+c))))
     (hs : SmallMap m φ) :
     let _ := φ.toAlgebra
     let X := mon (tG f m) (zG f P z m)

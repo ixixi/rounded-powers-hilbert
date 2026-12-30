@@ -1,3 +1,4 @@
+import RPH.LocalFrame
 import RPH.Projection
 import RPH.Moving
 
@@ -7,8 +8,8 @@ open NumberField Height Filter Module RPH.Projection RPH.Moving
 open scoped Classical Topology
 namespace RPH.GenericWeights
 
-variable {k d l : ℕ} {K : Type} [Field K] [NumberField K] {a : Fin k → ℝ}
-    (f : Frame a K) {S : Finset (FinitePlace K)} {c : ℕ}
+variable {k d l : ℕ} {K : Type} [Field K] [NumberField K] {a : ℕ → Fin k → ℝ}
+    (f : LocalFrame a K) {S : Finset (FinitePlace K)} {c : ℕ}
 
 theorem value_ne (u : Fin f.s → ℤ) : f.value u ≠ 0 :=
   (f.g (Multiplicative.ofAdd u)).ne_zero
@@ -18,7 +19,7 @@ theorem free_characters (u v : Fin f.s → ℤ) (n : ℕ) (hn : 0 < n)
   rw [div_pow,div_eq_one_iff_eq (pow_ne_zero n (value_ne f v))] at h
   have hv : ∀ z, f.value (n • z) = f.value z ^ n := by
     intro z
-    rw [Frame.value,ofAdd_nsmul,map_pow]
+    rw [LocalFrame.value,ofAdd_nsmul,map_pow]
     rfl
   rw [← hv,← hv] at h
   exact nsmul_right_injective hn.ne' (f.value_injective h)
@@ -80,20 +81,12 @@ theorem local_limit (v : Moving.Place S) {m : ℕ → ℕ} (hm : Tendsto m atTop
     mul_div_cancel_left₀ _ (by exact_mod_cast hn.ne' : (m n:ℝ) ≠ 0)]
 
 theorem support_of_chart {v : RPH.Place K} {x : K}
-    (h : chart f.b f.M c v x ≠ 0) : ∃ u ∈ f.support, f.value u = x := by
-  cases v with
-  | inr => exact (h rfl).elim
-  | inl σ =>
-    have : ∃ i, σ x = f.b i ^ f.M := by
-      by_contra! hn
-      exact h (by funext i; simp [chart,hn i])
-    obtain ⟨i,hi⟩ := this
-    obtain ⟨u,hu,he⟩ := f.covers σ.symm i
-    exact ⟨u,hu,he.trans (by simp [← hi])⟩
+    (h : f.coeff c v x ≠ 0) : ∃ u ∈ f.support, f.value u = x :=
+  f.support_of_chart h
 
 def free_chart (E : Type) [Field E] [Algebra K E] (P : Split (f.W c) d l)
     (v : RPH.Place K) (u : ↥f.support) : Fin l → E :=
-  fun i => algebraMap K E (chart f.b f.M c v (f.value u) (P.pick i))
+  fun i => algebraMap K E (f.coeff c v (f.value u) (P.pick i))
 
 theorem free_span (E : Type) [Field E] [Algebra K E] (P : Split (f.W c) d l) :
     Submodule.span E {y | ∃ (u : ↥f.support) (v w : RPH.Place K),
@@ -108,14 +101,14 @@ theorem free_span (E : Type) [Field E] [Algebra K E] (P : Split (f.W c) d l) :
       map_smul' := by intros; ext; simp [Algebra.smul_def] }
   have hs (x : Fin k → K) (hx : x ∈ f.W c) : J x ∈ Y := by
     have hh : f.W c ≤ (Y.restrictScalars K).comap J := by
-      rw [Frame.W,differences,Submodule.span_le]
+      rw [LocalFrame.W,Submodule.span_le]
       rintro _ ⟨x,v,w,hv,hw,rfl⟩
       by_cases hu : ∃ u ∈ f.support, f.value u = x
       · obtain ⟨u,hu,rfl⟩ := hu
         change J _ ∈ Y
         rw [map_sub]
         exact Submodule.subset_span ⟨⟨u,hu⟩,v,w,hv,hw,rfl⟩
-      · have h (v : RPH.Place K) : chart f.b f.M c v x = 0 := by
+      · have h (v : RPH.Place K) : f.coeff c v x = 0 := by
           by_contra hn
           exact hu (support_of_chart f hn)
         rw [h,h,sub_zero]

@@ -30,7 +30,7 @@ theorem Base.pair_mem {C : Subring E} {u v : E} (h : Infinity C u v) :
   · exact ⟨C.one_mem,by rw [one_mul]; exact h,one_ne_zero⟩
   exact ⟨h,he.symm ▸ C.one_mem,left_ne_zero_of_mul_eq_one he⟩
 
-variable [NumberField K] {k p l c : ℕ} {a : Fin k → ℝ} {f : Frame a K} {P : Split (f.W c) p l}
+variable [NumberField K] {k p l c : ℕ} {a : ℕ → Fin k → ℝ} {f : LocalFrame a K} {P : Split (f.W c) p l}
     [Algebra (RingOf E f.s l) Ω] {η : Ω} {V : Cover f P ρ η}
     {σ : V.X.functionField ≃+* Ω} (τ : OverBase V B)
 local notation "κ₀" => RingHom.comp (algebraMap (RingOf E f.s l) Ω)

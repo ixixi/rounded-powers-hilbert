@@ -27,7 +27,7 @@ theorem simultaneous {X : Scheme.{0}} {ι : Type} [Finite ι] (y : X)
   exact (X.presheaf.germ_res_apply (j i) y hy (r i)).trans (hr i)
 
 variable {K E Ω ι : Type} [Field K] [NumberField K] [Field E] [Field Ω]
-    {k p l c : ℕ} {a : Fin k → ℝ} {f : Frame a K} {P : Split (f.W c) p l}
+    {k p l c : ℕ} {a : ℕ → Fin k → ℝ} {f : LocalFrame a K} {P : Split (f.W c) p l}
     [Algebra (RingOf E f.s l) Ω] {ρ : K →+* E} {η : Ω} {V : Cover f P ρ η}
     {H : V.X.Modules} {σ : V.X.functionField ≃+* Ω} (hσ : Compatible V σ)
 

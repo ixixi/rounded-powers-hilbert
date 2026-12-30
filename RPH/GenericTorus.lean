@@ -6,8 +6,8 @@ noncomputable section
 open NumberField Height Filter Module RPH.Moving RPH.GenericWeights
 open scoped Classical Topology
 namespace RPH.GenericTorus
-variable {k : ℕ} {K J : Type} [Field K] [NumberField K] [Fintype J] {a : Fin k → ℝ}
-    (f : Frame a K) {S : Finset (FinitePlace K)} {m : ℕ → ℕ}
+variable {k : ℕ} {K J : Type} [Field K] [NumberField K] [Fintype J] {a : ℕ → Fin k → ℝ}
+    (f : LocalFrame a K) {S : Finset (FinitePlace K)} {m : ℕ → ℕ}
 
 def evaluate (x : J → K) : Dual K (J → K) :=
   ∑ i, x i • LinearMap.proj i

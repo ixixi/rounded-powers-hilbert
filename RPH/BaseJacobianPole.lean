@@ -13,7 +13,7 @@ attribute [local instance high] CategoryTheory.CategoryStruct.toQuiver
 attribute [local instance] Base.ring Base.alg Base.ft Base.dom Base.integral Base.op Base.proper Base.sm
 attribute [local instance] Cover.ring Cover.alg Cover.ft Cover.dom Cover.integral Cover.op Cover.proper Cover.sm
 variable {K E Ω I : Type} [Field K] [Field E] [Field Ω] {ρ : K →+* E} {x : I → E}
-    {B : Base ρ x} [NumberField K] {k p l c : ℕ} {a : Fin k → ℝ} {f : Frame a K}
+    {B : Base ρ x} [NumberField K] {k p l c : ℕ} {a : ℕ → Fin k → ℝ} {f : LocalFrame a K}
     {P : Split (f.W c) p l} [Algebra (RingOf E f.s l) Ω] {η : Ω} {V : Cover f P ρ η}
     {σ : V.X.functionField ≃+* Ω} {β : B.X.functionField ≃+* E} {τ : OverBase V B}
     [Algebra K E] [Algebra K Ω] [Algebra E Ω] {n : ℕ}

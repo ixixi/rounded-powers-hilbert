@@ -7,12 +7,12 @@ noncomputable section
 open Filter Polynomial Height RPH.Parameters RPH.GenericGerms RPH.Bounds RPH.Constants
 open scoped Classical
 namespace RPH.Series
-variable {k D : ℕ} {a : Fin k → ℝ} {K : Type} [Field K] [NumberField K]
+variable {k D : ℕ} {a : ℕ → Fin k → ℝ} {K : Type} [Field K] [NumberField K]
 
-def Captures (f : Frame a K) : Prop :=
+def Captures (f : LocalFrame a K) : Prop :=
   ∀ c < f.M, ∀ (m : ℕ → ℕ) (z : ℕ → Fin k → ℤ), StrictMono m →
     Sublinear (fun n => f.M*m n+c)
-      (fun n => logError a (f.M*m n+c) (z (f.M*m n+c))) →
+      (fun n => logErrorAt a (f.M*m n+c) (z (f.M*m n+c))) →
     ∀ (ι : Type) [Finite ι] (x : ℕ → ι → K),
     (∀ i, Sublinear m (fun n => logHeight₁ (x n i))) →
     ∃ r : ℕ → ℕ, StrictMono r ∧ ∃ L : Type, ∃ _ : Field L, ∃ φ : L →+* Sequences K,
@@ -27,7 +27,7 @@ theorem restrict_samples {m : ℕ → ℕ} {z : ℕ → Fin k → ℤ}
     fun i => (hs.2.2.2.1 i).restrict hr,fun _ => hs.2.2.2.2.1 _,
     fun _ => hs.2.2.2.2.2.1 _,fun _ => hs.2.2.2.2.2.2 _⟩
 
-theorem capture_sample {f : Frame a K} (hcap : Captures f)
+theorem capture_sample {f : LocalFrame a K} (hcap : Captures f)
     {m : ℕ → ℕ} {z : ℕ → Fin k → ℤ} {Q : ℕ → Family k ℚ} {y : ℕ → ℚ}
     (hs : samples a D m z Q y) :
     ∃ c < f.M, ∃ u t : ℕ → ℕ, StrictMono u ∧ StrictMono t ∧
@@ -40,7 +40,7 @@ theorem capture_sample {f : Frame a K} (hcap : Captures f)
     rw [← congrFun he n]
     exact congrArg z (Function.leftInverse_invFun hs.1.injective _)
   have herr := hs.2.1.restrict hr
-  change Sublinear (m ∘ r) (fun n => logError a ((m ∘ r) n) (z (r n))) at herr
+  change Sublinear (m ∘ r) (fun n => logErrorAt a ((m ∘ r) n) (z (r n))) at herr
   rw [he] at herr
   let x (n : ℕ) (i : ↥(terms k D)) := algebraMap ℚ K (coordinates (Q (r n)) i.val)
   obtain ⟨s,hs',L,_,ρ,hρ,hx⟩ := hcap c hc u w hu (by simp_rw [hw];exact herr)
@@ -49,7 +49,7 @@ theorem capture_sample {f : Frame a K} (hcap : Captures f)
   simp_rw [hw] at hρ
   exact rational_model ρ (Q ∘ (r ∘ s)) (fun _ => hs.2.2.1 _) (z ∘ (r ∘ s)) hρ hx
 
-theorem countermodel {f : Frame a K} (hcap : Captures f) (hu : ¬ Uniform a) :
+theorem countermodel {f : LocalFrame a K} (hcap : Captures f) (hu : ¬ UniformAt a) :
     ∃ (D c : ℕ), c < f.M ∧ ∃ (u : ℕ → ℕ) (z : ℕ → Fin k → ℤ)
       (Q : ℕ → Family k ℚ) (y : ℕ → ℚ), StrictMono u ∧
       samples a D (fun n => f.M*u n+c) z Q y ∧
@@ -58,7 +58,7 @@ theorem countermodel {f : Frame a K} (hcap : Captures f) (hu : ¬ Uniform a) :
       ∀ (C : Type) [Field C] [Algebra E C] [Algebra.IsAlgebraic E C] [IsAlgClosed C]
         (L : Type) [Field L] (ψ : Functions k C →+* L), ClosedImage ψ →
         ∀ w, (generic F).eval₂ (ψ.comp (changeField k (algebraMap E C))) w ≠ 0 := by
-  obtain ⟨D,m,z,Q,y,hs⟩ := counterexample (mt uniform_iff_irreducible.mpr hu)
+  obtain ⟨D,m,z,Q,y,hs⟩ := counterexample (mt uniform_iff_irreducibleAt.mpr hu)
   obtain ⟨c,hc,u,t,hu',ht,he,E,_,φ,hz,F,hF⟩ := capture_sample hcap hs
   have hs' := restrict_samples hs ht
   rw [he] at hs'

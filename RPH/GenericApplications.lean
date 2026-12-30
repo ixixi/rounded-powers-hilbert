@@ -8,7 +8,7 @@ open RPH.Genericity RPH.Laurent
 open scoped Classical Topology
 namespace RPH.GenericApplications
 variable {k p l c : ℕ} {K ι : Type} [Field K] [NumberField K]
-    {a : Fin k → ℝ} (f : Frame a K) {m : ℕ → ℕ}
+    {a : ℕ → Fin k → ℝ} (f : LocalFrame a K) {m : ℕ → ℕ}
 
 def GenericRows (P : Split (f.W c) p l) (z : ℕ → Fin k → ℤ) (m : ℕ → ℕ)
     (x : ℕ → ι → K) : Prop :=
@@ -25,7 +25,7 @@ def GenericRows (P : Split (f.W c) p l) (z : ℕ → Fin k → ℤ) (m : ℕ →
 theorem generic_rows [Finite ι] (st : FixedST K)
     (P : Split (f.W c) p l) (z : ℕ → Fin k → ℤ) (hm : StrictMono m)
     (he : Sublinear (fun n => f.M*m n+c)
-      (fun n => logError a (f.M*m n+c) (z (f.M*m n+c))))
+      (fun n => logErrorAt a (f.M*m n+c) (z (f.M*m n+c))))
     (x : ℕ → ι → K) (hx : ∀ i, Sublinear m (fun n => logHeight₁ (x n i)))
     (h : Generic x) : GenericRows f P z m x := by
   refine ⟨h,?_⟩
@@ -36,7 +36,7 @@ theorem generic_rows [Finite ι] (st : FixedST K)
 theorem generic_subsequence [Finite ι] (st : FixedST K)
     (P : Split (f.W c) p l) (z : ℕ → Fin k → ℤ) (hm : StrictMono m)
     (he : Sublinear (fun n => f.M*m n+c)
-      (fun n => logError a (f.M*m n+c) (z (f.M*m n+c))))
+      (fun n => logErrorAt a (f.M*m n+c) (z (f.M*m n+c))))
     (x : ℕ → ι → K) (hx : ∀ i, Sublinear m (fun n => logHeight₁ (x n i))) :
     ∃ r : ℕ → ℕ, StrictMono r ∧ GenericRows f P z (m ∘ r) (x ∘ r) := by
   obtain ⟨r,hr,h⟩ := minimal_closure x
@@ -57,14 +57,14 @@ theorem tuple_small [Fintype ι] (x : ℕ → ι → K)
 theorem shifted_parameters [Fintype ι] (st : FixedST K)
     (P : Split (f.W c) p l) (z : ℕ → Fin k → ℤ) (hm : StrictMono m)
     (he : Sublinear (fun n => f.M*m n+c)
-      (fun n => logError a (f.M*m n+c) (z (f.M*m n+c))))
+      (fun n => logErrorAt a (f.M*m n+c) (z (f.M*m n+c))))
     (x : ℕ → ι → K)
     (hx : Sublinear m (fun n => logHeight (fun i : Option ι => i.elim 1 (x n)))) :
     ∃ r : ℕ → ℕ, StrictMono r ∧ GenericRows f P z (m ∘ r)
       (fun n => Sum.elim (f.shift P.π c z (m (r n))) (x (r n))) := by
   apply generic_subsequence f st P z hm he (fun n => Sum.elim (f.shift P.π c z (m n)) (x n))
   rintro (i|i)
-  · exact Small.shift_field f P.kernel P.rational z hm.tendsto_atTop he i
+  · exact LocalSmall.shift_field f P.kernel P.rational z hm.tendsto_atTop he i
   · exact tuple_small x hx i
 
 end RPH.GenericApplications

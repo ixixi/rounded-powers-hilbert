@@ -29,7 +29,7 @@ theorem parameter_basis (hρ : FiniteParameters ρ) :
   obtain ⟨T,hT,h⟩ := exists_isTranscendenceBasis_subset (R := K) (↑W : Set E)
   exact ⟨T,(W.finite_toSet.subset hT).fintype,_,h⟩
 
-variable {k p l c : ℕ} {a : Fin k → ℝ} {f : Frame a K} {P : Split (f.W c) p l}
+variable {k p l c : ℕ} {a : ℕ → Fin k → ℝ} {f : LocalFrame a K} {P : Split (f.W c) p l}
     [Algebra (RingOf E f.s l) Ω] {η : Ω}
     [Algebra (TorusField E f.s l) Ω]
     [IsScalarTower (RingOf E f.s l) (TorusField E f.s l) Ω]

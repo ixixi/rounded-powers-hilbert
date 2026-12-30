@@ -9,7 +9,7 @@ theorem by_conjugates (hp : BranchPurity) (hc : Splitting.Comparison)
     (hs : OAI.NumberTheory.Vojta.Setup) (hv : Truncated) (hr : LogForm.RegularFactorial)
     {k : ℕ} {a : Fin k → ℝ} {K : Type} [Field K] [NumberField K]
     (f : Frame a K) (hg : f.Good) : Uniform a :=
-  Factor.uniform f hg (purity_of_branch hp _) (pole_bound_of_divisors f hs hv hp hr)
+  Factor.uniform f hg (purity_of_branch hp _) (pole_bound_of_divisors f.localFrame hs hv hp hr)
     (Splitting.etale_splits hc)
 
 end RPH.Main

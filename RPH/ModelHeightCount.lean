@@ -25,7 +25,7 @@ theorem good_under {w : Primes F} (hw : Good M w) :
   exact hw v hv (congrArg IsDedekindDomain.HeightOneSpectrum.asIdeal
     (FinitePlace.mk_eq_iff.mp e).symm)
 
-variable {k p l c : ℕ} {a : Fin k → ℝ} (f : Frame a K) (P : Split (f.W c) p l)
+variable {k p l c : ℕ} {a : ℕ → Fin k → ℝ} (f : LocalFrame a K) (P : Split (f.W c) p l)
     (z : ℕ → Fin k → ℤ) (m : ℕ → ℕ)
     (i : sp R ⟶ X) (hi : i ≫ π = spMap (algebraMap K R))
     (u : Index f.s l → R) (x : ℕ → R →ₐ[K] K)

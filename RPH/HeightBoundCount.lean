@@ -14,14 +14,14 @@ variable {K E : Type} [Field K] [NumberField K] [Field E]
     {X : Scheme.{0}} {π : X ⟶ sp K} {L B A H : X.Modules}
     (d : Metric π L) (b : Metric π B) (e : Metric π A) (a₀ : Metric π H)
     (x : ℕ → Pt π K) (S : Finset (FinitePlace K))
-    {k p l c : ℕ} {a : Fin k → ℝ} (f : Frame a K) (P : Split (f.W c) p l)
+    {k p l c : ℕ} {a : ℕ → Fin k → ℝ} (f : LocalFrame a K) (P : Split (f.W c) p l)
     (z : ℕ → Fin k → ℤ) (m : ℕ → ℕ) (r s t : ℕ → K) (u : ℕ → K)
 
 variable [AlgebraicGeometry.IsIntegral X] [IsProper π] (setup : Setup)
     (hl : IsLine L) (hb : IsLine B) (ha : IsLine A)
     (hm : StrictMono m)
     (he : Sublinear (fun n => f.M*m n+c)
-      (fun n => logError a (f.M*m n+c) (z (f.M*m n+c))))
+      (fun n => logErrorAt a (f.M*m n+c) (z (f.M*m n+c))))
     {φ : E →+* Sequences K}
     (hs : SmallMap m φ)
     (h₀ : Generators b x S φ) (h₁ : Generators e x S φ)
@@ -82,7 +82,7 @@ attribute [local instance] Base.ring Base.alg Base.ft Base.dom Base.integral Bas
 attribute [local instance] RPH.ProjectiveLine.proper RPH.ProjectiveLine.chart_open
 
 variable {K E Ω I : Type} [Field K] [NumberField K] [Field E] [Field Ω] [Fintype I]
-    {k p l c : ℕ} {a : Fin k → ℝ} {f : Frame a K} {P : Split (f.W c) p l}
+    {k p l c : ℕ} {a : ℕ → Fin k → ℝ} {f : LocalFrame a K} {P : Split (f.W c) p l}
     [Algebra (RingOf E f.s l) Ω] {ρ : K →+* E} {η : Ω} {x : I → E}
     {V : Cover f P ρ η} {B : Base ρ x} (τ : OverBase V B)
     [Algebra (TorusField E f.s l) Ω]
@@ -111,7 +111,7 @@ theorem bounded_specialization (setup : Setup) (theoremA : Truncated) (A : Penci
         (∀ r, φ (ρ r) = emit K (fun _ => r)) → SmallMap m φ →
       ∀ z : ℕ → Fin k → ℤ,
         Sublinear (fun n => f.M*m n+c)
-          (fun n => logError a (f.M*m n+c) (z (f.M*m n+c))) →
+          (fun n => logErrorAt a (f.M*m n+c) (z (f.M*m n+c))) →
       ∀ ψ : Ω →+* Sequences K,
         (∀ v : R₀, ψ (algebraMap R₀ Ω v) = observe f φ P z m v) → Low S m (ψ η) := by
   obtain ⟨_,H,hh,a₀,_,_,_,hbig,_,hlifts⟩ := τ.bounded_target_bundle setup A u hu hj g hb ht hz hpos

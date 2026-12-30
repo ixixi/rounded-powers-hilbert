@@ -51,7 +51,7 @@ theorem coordinate_value (r : Ω) :
       erw [h₀,Iso.inv_hom_id_assoc])) Polynomial.X
   exact he'.trans (by simp [g])
 
-variable {k p l c : ℕ} {a : Fin k → ℝ} {f : Frame a K} {P : Split (f.W c) p l}
+variable {k p l c : ℕ} {a : ℕ → Fin k → ℝ} {f : LocalFrame a K} {P : Split (f.W c) p l}
     [Algebra (RingOf E f.s l) Ω] {ρ : K →+* E} {η : Ω} {V : Cover f P ρ η}
     (σ : V.X.functionField ≃+* Ω) (hσ : Compatible V σ)
     (q : V.X ⟶ line) (r : V.R) (hq : V.i ≫ q = atValue r ≫ RPH.ProjectiveLine.chart)

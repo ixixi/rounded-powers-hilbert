@@ -42,7 +42,7 @@ theorem sum_small {f : I → ℕ → ℝ} (hf : ∀ i, Sublinear m (f i)) :
   unfold Sublinear at *
   simpa [Finset.sum_div] using tendsto_finsetSum Finset.univ (fun i _ => hf i)
 
-variable {k l p c : ℕ} {a : Fin k → ℝ} (f : Frame a K) (P : Split (f.W c) p l)
+variable {k l p c : ℕ} {a : ℕ → Fin k → ℝ} (f : LocalFrame a K) (P : Split (f.W c) p l)
     (z : ℕ → Fin k → ℤ) (S : Finset (FinitePlace K))
 
 def chartIndex (w : Moving.Place S) : RPH.Place K := (represents_all f w).choose
@@ -52,7 +52,7 @@ def penalty (m : ℕ → ℕ) (w : Moving.Place S) (n : ℕ) : ℝ :=
 
 theorem penalty_small (hm : StrictMono m)
     (he : Sublinear (fun n => f.M*m n+c)
-      (fun n => logError a (f.M*m n+c) (z (f.M*m n+c)))) (w : Moving.Place S) :
+      (fun n => logErrorAt a (f.M*m n+c) (z (f.M*m n+c)))) (w : Moving.Place S) :
     Sublinear m (penalty f P z S m w) := by
   unfold penalty
   apply Sublinear.const_mul

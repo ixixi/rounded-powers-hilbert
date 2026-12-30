@@ -41,7 +41,7 @@ def direction {s : ℕ} (j : Fin s × Bool) : Fin s → ℤ :=
 def monomial (E : Type) [Field E] (s l : ℕ) : Index s l → RingOf E s l :=
   Sum.elim (fun j => torusMon E l (direction j)) (affineMon E s)
 
-variable {k l c p : ℕ} {a : Fin k → ℝ} (f : Frame a K) (P : Split (f.W c) p l)
+variable {k l c p : ℕ} {a : ℕ → Fin k → ℝ} (f : LocalFrame a K) (P : Split (f.W c) p l)
   (z : ℕ → Fin k → ℤ) (m : ℕ → ℕ)
 
 def value (n : ℕ) : Index f.s l → K :=

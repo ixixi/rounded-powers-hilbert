@@ -13,7 +13,7 @@ theorem quintic_table {m : ℕ} (hl : 1 ≤ m) (hu : m ≤ 10000) :
   quintic (FinitePrimeGroup.all_rows hl hu).1
 
 theorem transition (hp : BranchPurity) (hc : Splitting.Comparison)
-    (hs : OAI.NumberTheory.Vojta.Setup) (hv : Truncated) (hb : BranchCharts RationalFrame.threeHalves) :
+    (hs : OAI.NumberTheory.Vojta.Setup) (hv : Truncated) (hb : BranchCharts RationalFrame.threeHalves.localFrame) :
     ∀ᶠ m : ℕ in atTop,
       let q := ((3:ℚ)/2)^m
       let p := geometric 5 q

@@ -14,15 +14,15 @@ include hp hc hs hv hr
 variable {k : ℕ} {K : Type} [Field K] [NumberField K] {a : Fin k → ℝ}
   (f : Frame a K) {z : ℕ → Fin k → ℤ}
 
-theorem uniform (hg : f.Good) (hb : LogComparison f) : Uniform a :=
-  Criteria.uniform hp hc f hg (pole_bound_of_comparison f hs hv hp hr hb)
+theorem uniform (hg : f.Good) (hb : LogComparison f.localFrame) : Uniform a :=
+  Criteria.uniform hp hc f hg (pole_bound_of_comparison f.localFrame hs hv hp hr hb)
 
-theorem tuple (hb : LogComparison f) (hz : BoundedRounding a z) :
+theorem tuple (hb : LogComparison f.localFrame) (hz : BoundedRounding a z) :
     (f.Good ↔ UH ℚ z) ∧ (UH ℚ z ↔ AllUH z) ∧ (AllUH z ↔ Uniform a) :=
-  Criteria.tuple hp hc f (pole_bound_of_comparison f hs hv hp hr hb) hz
+  Criteria.tuple hp hc f (pole_bound_of_comparison f.localFrame hs hv hp hr hb) hz
 
 theorem independent {E : Type} [Field E] [NumberField E] (g : Frame a E)
-    (hb : LogComparison f) (hb' : LogComparison g) : f.Good ↔ g.Good :=
+    (hb : LogComparison f.localFrame) (hb' : LogComparison g.localFrame) : f.Good ↔ g.Good :=
   (tuple hp hc hs hv hr f hb (boundedRounding_floor a)).1.trans
     (tuple hp hc hs hv hr g hb' (boundedRounding_floor a)).1.symm
 
@@ -31,7 +31,7 @@ theorem finite_tuple :
       (P : ∀ c : Fin f.M, Split (f.W c) (D c) (L c)) (S : Fin f.M → Finset ℕ),
       (∀ c, D c + L c = k ∧ Module.finrank K (f.W c) = L c ∧ ∀ p ∈ S c, p.Prime) ∧
       (f.Good ↔ ∀ c, checkClass (f.pullback (P c).π c 1) (S c)) ∧
-      (LogComparison f →
+      (LogComparison f.localFrame →
         ∀ u, BoundedRounding a u →
           ((∀ c, checkClass (f.pullback (P c).π c 1) (S c)) ↔ UH ℚ u) ∧
           (UH ℚ u ↔ AllUH u) ∧ (AllUH u ↔ Uniform a)) := by
@@ -43,7 +43,7 @@ theorem threshold {X : ℝ} (hX : 1 < X) (ha : IsAlgebraic ℚ X) (hk : 0 < k) :
     ∃ (L : Type) (_ : Field L) (_ : NumberField L) (g : Frame (consecutive X k) L)
       (x : L), g.incl x = X ∧
       (0 < Rank.collapse g.incl x → 2 * Rank.collapse g.incl x ∣ g.M) ∧
-      (LogComparison g →
+      (LogComparison g.localFrame →
         ∀ u, BoundedRounding (consecutive X k) u →
           (BelowThreshold g.incl x k ↔ UH ℚ u) ∧
           (UH ℚ u ↔ AllUH u) ∧ (AllUH u ↔ Uniform (consecutive X k))) := by
@@ -55,7 +55,7 @@ theorem from_threshold {x : ℝ} {k : ℕ} (hx : 1 < x) (ha : IsAlgebraic ℚ x)
     ∃ (L : Type) (_ : Field L) (_ : NumberField L) (g : Frame (consecutive x k) L)
       (t : L), g.incl t = x ∧
       (0 < Rank.collapse g.incl t → 2 * Rank.collapse g.incl t ∣ g.M) ∧
-      (BelowThreshold g.incl t k → LogComparison g →
+      (BelowThreshold g.incl t k → LogComparison g.localFrame →
         Uniform (consecutive x k) ∧
         ∀ᶠ m : ℕ in atTop,
           Direct (fun i : Set.Icc 2 k => i.val)
@@ -72,7 +72,7 @@ theorem gap_threshold {x : ℝ} (hx : 1 < x) (ha : IsAlgebraic ℚ x) :
     ∃ (L : Type) (_ : Field L) (_ : NumberField L) (g : Frame (consecutive x 2) L)
       (t : L), g.incl t = x ∧
       (0 < Rank.collapse g.incl t → 2 * Rank.collapse g.incl t ∣ g.M) ∧
-      (BelowThreshold g.incl t 2 → LogComparison g →
+      (BelowThreshold g.incl t 2 → LogComparison g.localFrame →
        (∀ᶠ m : ℕ in atTop, ∀ y : ℤ, ∀ n : ℕ, 2 ≤ n → gap x m ≠ y^n) ∧
        (∀ᶠ m : ℕ in atTop, ∀ j : ℕ, gap x m ≠ (Nat.fib j:ℤ)) ∧
        ∀ P : Polynomial ℚ, 2 ≤ P.natDegree → ∀ᶠ m : ℕ in atTop, ∀ y : ℚ, (gap x m : ℚ) ≠ P.eval y) := by
@@ -84,7 +84,7 @@ theorem gap_threshold {x : ℝ} (hx : 1 < x) (ha : IsAlgebraic ℚ x) :
 theorem matrix {l : ℕ} (ha : ∀ i, 1 < a i) (halg : ∀ i, IsAlgebraic ℚ (a i))
     (hi : Function.Injective a) (hni : ∀ i, ¬ IsIntegral ℤ (a i)) :
     ∃ (L : Type) (_ : Field L) (_ : NumberField L) (f : Frame a L),
-      LogComparison f →
+      LogComparison f.localFrame →
       ∀ (A : Matrix (Fin l) (Fin k) ℚ) (w : ℕ → Fin l → ℤ), Linear.RoundedCombination A a w →
         (UH ℚ w ↔ A.rank = l) := by
   obtain ⟨L,_,_,f,H⟩ := Criteria.matrix hp hc ha halg hi hni
@@ -94,7 +94,7 @@ theorem matrix {l : ℕ} (ha : ∀ i, 1 < a i) (halg : ∀ i, IsAlgebraic ℚ (a
 theorem rational {l : ℕ} {x : ℝ} (hx : 1 < x) (ha : IsAlgebraic ℚ x) (hi : ¬ IsIntegral ℤ x)
     (s q : Fin l → Polynomial ℚ) (hq : ∀ i, q i ≠ 0) :
     ∃ (d : ℕ) (L : Type) (_ : Field L) (_ : NumberField L) (f : Frame (consecutive x d) L),
-      LogComparison f →
+      LogComparison f.localFrame →
       ∀ z : ℕ → Fin l → ℤ, (∀ m i, aeval (x^m) (q i) ≠ 0 →
         z m i = ⌊aeval (x^m) (s i) / aeval (x^m) (q i)⌋) →
       (UH ℚ z ↔ LinearIndependent ℚ (fun i : Option (Fin l) =>
@@ -103,12 +103,12 @@ theorem rational {l : ℕ} {x : ℝ} (hx : 1 < x) (ha : IsAlgebraic ℚ x) (hi :
   exact ⟨d,L,inferInstance,inferInstance,f,
     fun hb => H (pole_bound_of_comparison _ hs hv hp hr hb)⟩
 
-theorem full (hb : LogComparison f) (ha : ∀ i, 1 < a i) (hinj : Function.Injective a)
+theorem full (hb : LogComparison f.localFrame) (ha : ∀ i, 1 < a i) (hinj : Function.Injective a)
     (hni : ∀ i, ¬ IsIntegral ℤ (a i)) :
     Uniform a ∧ ∀ u, BoundedRounding a u → AllUH u :=
   Criteria.full hp hc f (pole_bound_of_comparison _ hs hv hp hr hb) ha hinj hni
 
-theorem quintics (hb : LogComparison RationalFrame.threeHalves) :
+theorem quintics (hb : LogComparison RationalFrame.threeHalves.localFrame) :
     ∀ᶠ m : ℕ in atTop,
       SymmetricGroup (fun i : Fin 5 => ⌊((3:ℝ)/2)^((i.val+1)*m)⌋) ∧
       SymmetricGroup (fun i : Fin 5 => ⌊(splitFive i:ℝ)*((3:ℝ)/2)^((i.val+1)*m)⌋) :=

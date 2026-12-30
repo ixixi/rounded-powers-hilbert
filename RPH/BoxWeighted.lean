@@ -6,10 +6,10 @@ open NumberField Filter Module Height RPH.Moving RPH.Parameters RPH.GenericGerms
 open RPH.GenericIndependence RPH.GenericBounds RPH.Laurent RPH.Projection RPH.GenericLaurent
 open scoped Classical Topology
 namespace RPH.Box
-variable {k p l c L : ℕ} {a : Fin k → ℝ} {K E Ω J : Type} [Field K] [NumberField K]
+variable {k p l c L : ℕ} {a : ℕ → Fin k → ℝ} {K E Ω J : Type} [Field K] [NumberField K]
   [Field E] [Algebra K E] [Field Ω] [Fintype J] [Nonempty J]
   {m : ℕ → ℕ} {S : Finset (FinitePlace K)}
-  (f : Frame a K) (P : Split (f.W c) p l)
+  (f : LocalFrame a K) (P : Split (f.W c) p l)
   [Algebra (FractionRing (RingOf E f.s l)) Ω]
 local notation "R₀" => RingOf E f.s l
 local notation "T₀" => FractionRing (RingOf E f.s l)
@@ -36,7 +36,7 @@ theorem weighted_bound (D : Data f.s l E J Ω) (hpos : 0 < f.s) (hs : Weighted.A
     (hm : StrictMono m) (hsmall : SmallMap m φ)
     (z : ℕ → Fin k → ℤ)
     (he : Sublinear (fun n => f.M*m n+c)
-      (fun n => logError a (f.M*m n+c) (z (f.M*m n+c))))
+      (fun n => logErrorAt a (f.M*m n+c) (z (f.M*m n+c))))
     (hu : ∀ F, F ≠ 0 → IsUnit (observe f φ P z m F))
     (θ : Ω →+* Sequences K) (hθ : ∀ x : R₀, θ (algebraMap R₀ Ω x) = observe f φ P z m x)
     (G : Sequences K →ₗ[K] (ℕ → K)) (hG : ∀ x, emit K (G x) = x)

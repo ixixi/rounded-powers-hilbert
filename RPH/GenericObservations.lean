@@ -19,7 +19,7 @@ theorem emit_mon (t : ℕ → (Fin s → ℤ) → K) (z : ℕ → Fin l → K) (
   funext n
   simp [Finset.prod_apply]
 
-variable [NumberField K] {S : Finset (FinitePlace K)} {a : Fin k → ℝ} (f : Frame a K)
+variable [NumberField K] {S : Finset (FinitePlace K)} {a : ℕ → Fin k → ℝ} (f : LocalFrame a K)
 
 def tG (m : ℕ → ℕ) (u : Fin f.s → ℤ) : Sequences K := emit K (fun n => atT f (m n) u)
 
@@ -28,7 +28,7 @@ def zG (P : Split (f.W c) p l) (z : ℕ → Fin k → ℤ) (m : ℕ → ℕ) (j 
 
 theorem tG_mul (m : ℕ → ℕ) (u v : Fin f.s → ℤ) : tG f m (u + v) = tG f m u * tG f m v := by
   have h : f.value (u+v) = f.value u * f.value v := by
-    rw [Frame.value,ofAdd_add,map_mul]; rfl
+    rw [LocalFrame.value,ofAdd_add,map_mul]; rfl
   rw [tG,tG,tG,← map_mul]
   congr 1
   funext n
@@ -44,7 +44,7 @@ theorem emit_shift [Algebra K E] (φ : E →+* Sequences K)
   funext j
   rw [shift,zG]
   have hh (e : ↥f.support) : free_chart f E P v e j • tG f m e =
-      emit K (fun n => chart f.b f.M c v (f.value e) (P.pick j) * f.value e ^ m n) := by
+      emit K (fun n => f.coeff c v (f.value e) (P.pick j) * f.value e ^ m n) := by
     rw [Algebra.smul_def]
     change φ (algebraMap K E _) * _ = _
     rw [h,tG,← map_mul]; rfl
@@ -71,7 +71,7 @@ theorem observed_growth [Fintype A]
     (G : Sequences K →ₗ[K] (ℕ → K)) (hG : ∀ x, emit K (G x) = x)
     (P : Split (f.W c) p l) (z : ℕ → Fin k → ℤ) (hm : StrictMono m)
     (he : Sublinear (fun n => f.M*m n+c)
-      (fun n => logError a (f.M*m n+c) (z (f.M*m n+c)))) (i : A → Index f.s l) :
+      (fun n => logErrorAt a (f.M*m n+c) (z (f.M*m n+c)))) (i : A → Index f.s l) :
     ∃ C : ℝ, 0 < C ∧ ∀ᶠ n in atTop, ∀ j,
       logHeight₁ (G (mon (tG f m) (zG f P z m) (i j)) n) / (m n:ℝ) ≤ C := by
   have h (j : A) := emit_eq.mp ((hG _).trans (emit_mon (fun n => atT f (m n))
@@ -89,7 +89,7 @@ theorem observed_upper [Algebra K E] (st : FixedST K)
     (G : Sequences K →ₗ[K] (ℕ → K)) (hG : ∀ x, emit K (G x) = x)
     (P : Split (f.W c) p l) (z : ℕ → Fin k → ℤ) (hm : StrictMono m)
     (he : Sublinear (fun n => f.M*m n+c)
-      (fun n => logError a (f.M*m n+c) (z (f.M*m n+c))))
+      (fun n => logErrorAt a (f.M*m n+c) (z (f.M*m n+c))))
     (w : Moving.Place S) (v : RPH.Place K) (hw : absolute w = placeOf f v)
     (i : Index f.s l) {ε : ℝ} (hε : 0 < ε) :
     let _ := φ.toAlgebra

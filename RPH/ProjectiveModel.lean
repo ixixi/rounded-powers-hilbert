@@ -40,7 +40,7 @@ theorem transfer {I A R : Type} [Finite I] [CommRing A] [CommRing R] [Algebra A 
     (ht _ hc ha b) ⟨y,hy⟩
 
 variable {K E Ω : Type} [Field K] [NumberField K] [Field E] [Field Ω]
-    {k p l c : ℕ} {a : Fin k → ℝ} {f : Frame a K} {P : Split (f.W c) p l}
+    {k p l c : ℕ} {a : ℕ → Fin k → ℝ} {f : LocalFrame a K} {P : Split (f.W c) p l}
     [Algebra (RingOf E f.s l) Ω] {ρ : K →+* E} {η : Ω}
     (V : Cover f P ρ η) (v : RPH.Place K)
 

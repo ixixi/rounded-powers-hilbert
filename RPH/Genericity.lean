@@ -11,7 +11,7 @@ open RPH.GenericObservations RPH.GenericIndependence
 open scoped Classical Topology
 namespace RPH.Genericity
 variable {k p l c s : ℕ} {K E ι : Type} [Field K] [NumberField K] [Field E]
-    {a : Fin k → ℝ} (f : Frame a K) {m : ℕ → ℕ}
+    {a : ℕ → Fin k → ℝ} (f : LocalFrame a K) {m : ℕ → ℕ}
 
 theorem small_restrict (φ : E →+* Sequences K) (hs : SmallMap m φ)
     {r : ℕ → ℕ} (hr : StrictMono r) :
@@ -31,7 +31,7 @@ theorem nonzero [Countable E] [CharZero E] [Algebra K E]
     (hφ : ∀ a : K, φ (algebraMap K E a) = emit K (fun _ => a))
     (P : Split (f.W c) p l) (z : ℕ → Fin k → ℤ) (hm : StrictMono m)
     (he : Sublinear (fun n => f.M*m n+c)
-      (fun n => logError a (f.M*m n+c) (z (f.M*m n+c))))
+      (fun n => logErrorAt a (f.M*m n+c) (z (f.M*m n+c))))
     (hs : SmallMap m φ)
     (F : Index f.s l →₀ E) (hF : F ≠ 0)
     (y : Index f.s l → ℕ → K) (hy : ∀ i ∈ F.support, φ (F i) = emit K (y i)) :
@@ -93,7 +93,7 @@ theorem countable_field [Countable ι] (I : Ideal (MvPolynomial ι K)) [I.IsPrim
 theorem parameter_nonzero [Finite ι] (st : FixedST K)
     (P : Split (f.W c) p l) (z : ℕ → Fin k → ℤ) (hm : StrictMono m)
     (he : Sublinear (fun n => f.M*m n+c)
-      (fun n => logError a (f.M*m n+c) (z (f.M*m n+c))))
+      (fun n => logErrorAt a (f.M*m n+c) (z (f.M*m n+c))))
     (x : ℕ → ι → K) (hx : ∀ i, Sublinear m (fun n => logHeight₁ (x n i))) (h : Generic x) :
     let _ := prime x h
     ∃ φ : FractionRing (MvPolynomial ι K ⧸ equations x) →+* Sequences K,

@@ -10,9 +10,9 @@ open NumberField Filter Module RPH.Moving RPH.Parameters RPH.GenericGerms
 open RPH.GenericIndependence RPH.Laurent RPH.Projection RPH.GenericLaurent RPH.DivisorOrder
 open scoped Classical Topology
 namespace RPH.Box
-variable {k p l c : ℕ} {a : Fin k → ℝ} {K E Ω : Type} [Field K] [NumberField K]
+variable {k p l c : ℕ} {a : ℕ → Fin k → ℝ} {K E Ω : Type} [Field K] [NumberField K]
   [Field E] [Algebra K E] [Field Ω] {m : ℕ → ℕ} {S : Finset (FinitePlace K)}
-  (f : Frame a K) (P : Split (f.W c) p l)
+  (f : LocalFrame a K) (P : Split (f.W c) p l)
 
 include P in
 /-- A prime Laurent factor forces a nontrivial torus, including when the
@@ -62,7 +62,7 @@ theorem branch_criterion
     (hm : StrictMono m) (hsmall : SmallMap m φ)
     (z : ℕ → Fin k → ℤ)
     (he : Sublinear (fun n => f.M*m n+c)
-      (fun n => logError a (f.M*m n+c) (z (f.M*m n+c))))
+      (fun n => logErrorAt a (f.M*m n+c) (z (f.M*m n+c))))
     (hu : ∀ F, F ≠ 0 → IsUnit (observe f φ P z m F))
     (θ : Ω →+* Sequences K) (hθ : ∀ x : R₀, θ (algebraMap R₀ Ω x) = observe f φ P z m x)
     (hpure : Pure f.s l E Ω)

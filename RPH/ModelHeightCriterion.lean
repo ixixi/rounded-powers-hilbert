@@ -12,7 +12,7 @@ open scoped Classical
 namespace RPH.ModelHeight
 attribute [local instance high] CategoryTheory.CategoryStruct.toQuiver
 variable {K E Ω : Type} [Field K] [NumberField K] [Field E] [Field Ω]
-    {k p l c : ℕ} {a : Fin k → ℝ} (f : Frame a K) (P : Split (f.W c) p l)
+    {k p l c : ℕ} {a : ℕ → Fin k → ℝ} (f : LocalFrame a K) (P : Split (f.W c) p l)
     [Algebra (RingOf E f.s l) Ω]
 local notation "R₀" => RingOf E f.s l
 local notation "κ₀" => RingHom.comp (algebraMap R₀ Ω) (algebraMap E R₀)
@@ -57,7 +57,7 @@ def BranchCharts : Prop :=
 
 set_option maxHeartbeats 1000000 in
 theorem pole_bound (setup : Setup) (theoremA : Truncated)
-    (models : BranchCharts f) : PoleBound f := by
+    (models : BranchCharts f) : PoleBoundAt f := by
   intro c hc p l P z m hm he E _ ρ φ hfg hφ hs Ω _ _ _ _ _ τ hτ q hq hh hb v hv η hη hother
   obtain ⟨R,hR,hKR,hft,hR',X,T,π,hsm,hpr,hX,hT,i,hi',hi,ι,hι,hc',u,tor,hu,ht,
     Q,j,hj,hQ,D,hD,hd,B,A,H,hB,hA,hH,hbig,d,b,e,a₀,S,hS,h₀,h₁,h₂,r,s,t,ξ,C,M,N,hM,hξη,h⟩ :=

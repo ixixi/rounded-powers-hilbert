@@ -8,29 +8,22 @@ open RPH.GenericLaurent RPH.GenericIndependence RPH.Laurent RPH.Box
 open RPH.ModelHeight RPH.VojtaUse RPH.Series
 open scoped Classical
 namespace RPH.Main
-variable {k p l c : ℕ} {a : Fin k → ℝ} {K E : Type} [Field K] [NumberField K] [Field E]
-  (f : Frame a K) (P : Split (f.W c) p l)
+variable {k p l c : ℕ} {a : ℕ → Fin k → ℝ} {K E : Type} [Field K] [NumberField K] [Field E]
+  (f : LocalFrame a K) (P : Split (f.W c) p l)
 
 include P in
 theorem rank_zero (hs : f.s = 0) :
     f.W c = ⊥ ∧ l = 0 ∧ Nonempty (RingOf E f.s l ≃ₐ[E] E) := by
-  have h (i : Fin k) : f.b i ^ f.M = 1 := by
-    obtain ⟨u,_,hu⟩ := f.covers 1 i
+  have z (x : K) (v : Place K) (hv : grows f.incl v x) : f.coeff c v x = 0 := by
+    by_contra he
+    obtain ⟨u,_,hu⟩ := f.support_of_chart he
     have h0 : Multiplicative.ofAdd u = 1 := by
       apply Multiplicative.toAdd.injective
       funext j
       exact (j.isLt.not_ge (by omega)).elim
-    rw [h0,map_one] at hu
-    exact hu.symm
-  have z (x : K) (v : Place K) (hv : grows f.incl v x) : chart f.b f.M c v x = 0 := by
-    cases v with
-    | inr w => rfl
-    | inl σ =>
-      funext i
-      have hh : σ x ≠ 1 := by
-        intro e
-        simp [grows,e] at hv
-      simp [chart,h,hh]
+    rw [LocalFrame.value,h0,map_one] at hu
+    subst x
+    cases v <;> simp [grows] at hv
   have hw : f.W c = ⊥ := by
     apply bot_unique
     apply Submodule.span_le.mpr
@@ -55,7 +48,7 @@ variable (hp : BranchPurity) (hs : OAI.NumberTheory.Vojta.Setup)
 include hp hs hv hr
 variable (hc : c < f.M) (z : ℕ → Fin k → ℤ) (m : ℕ → ℕ) (hm : StrictMono m)
   (he : Sublinear (fun n => f.M*m n+c)
-    (fun n => logError a (f.M*m n+c) (z (f.M*m n+c))))
+    (fun n => logErrorAt a (f.M*m n+c) (z (f.M*m n+c))))
   (ρ : K →+* E) (φ : E →+* Sequences K)
   (hg : FiniteParameters ρ) (hcφ : ∀ x, φ (ρ x) = emit K (fun _ => x)) (hφ : SmallMap m φ)
 include hc hm he hg hcφ hφ

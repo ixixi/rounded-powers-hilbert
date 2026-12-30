@@ -8,13 +8,13 @@ open Filter Height RPH.Moving RPH.Projection RPH.Parameters RPH.Series
 open RPH.GenericGerms RPH.GenericLaurent RPH.Bounds
 open scoped Classical
 namespace RPH.ParameterRational
-variable {k p l c D : ℕ} {a : Fin k → ℝ} {m : ℕ → ℕ}
+variable {k p l c D : ℕ} {a : ℕ → Fin k → ℝ} {m : ℕ → ℕ}
     {K : Type} [Field K] [NumberField K]
 
-theorem sample_field (f : Frame a K) (st : FixedST K) (P : Split (f.W c) p l)
+theorem sample_field (f : LocalFrame a K) (st : FixedST K) (P : Split (f.W c) p l)
     (z : ℕ → Fin k → ℤ) (hm : StrictMono m)
     (he : Sublinear (fun n => f.M*m n+c)
-      (fun n => logError a (f.M*m n+c) (z (f.M*m n+c))))
+      (fun n => logErrorAt a (f.M*m n+c) (z (f.M*m n+c))))
     (Q : ℕ → Family k ℚ) (hd : ∀ n, totalDegree (Q n) ≤ D)
     (hx : ∀ i, Sublinear m (fun n => logHeight₁ (algebraMap ℚ K (coordinates (Q n) i)))) :
     ∃ r : ℕ → ℕ, StrictMono r ∧ ∃ L : Type, ∃ _ : Field L, ∃ φ : L →+* Sequences K,

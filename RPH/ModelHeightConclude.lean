@@ -13,7 +13,7 @@ variable {K E Ω : Type} [Field K] [NumberField K] [Field E] [Field Ω]
     {X : Scheme.{0}} {π : X ⟶ sp K} {L B A H : X.Modules}
     (d : Metric π L) (b : Metric π B) (e : Metric π A) (a₀ : Metric π H)
     (x : ℕ → Pt π K) (S : Finset (FinitePlace K))
-    {k p l c : ℕ} {a : Fin k → ℝ} (f : Frame a K) (P : Split (f.W c) p l)
+    {k p l c : ℕ} {a : ℕ → Fin k → ℝ} (f : LocalFrame a K) (P : Split (f.W c) p l)
     (z : ℕ → Fin k → ℤ) (m : ℕ → ℕ) (r s t : ℕ → K) (u : ℕ → K)
 
 /-- Pointwise regularity and norm bounds. The constant at each of the
@@ -28,7 +28,7 @@ variable [AlgebraicGeometry.IsIntegral X] [IsProper π] (setup : Setup)
     (hl : IsLine L) (hb : IsLine B) (ha : IsLine A) (hh : IsLine H)
     (hm : StrictMono m)
     (he : Sublinear (fun n => f.M*m n+c)
-      (fun n => logError a (f.M*m n+c) (z (f.M*m n+c))))
+      (fun n => logErrorAt a (f.M*m n+c) (z (f.M*m n+c))))
     {φ : E →+* Sequences K} {τ : Ω →+* Sequences K}
     (hs : SmallMap m φ) (hg : ∀ w, Growth m (τ w))
     (h₀ : Generators b x S φ) (h₁ : Generators e x S φ) (h₂ : Generators a₀ x S τ)

@@ -14,7 +14,7 @@ attribute [local instance] Base.ring Base.alg Base.ft Base.dom Base.integral Bas
 attribute [local instance] Cover.ring Cover.alg Cover.ft Cover.dom Cover.integral Cover.op
 
 variable {K E Ω I : Type} [Field K] [NumberField K] [Field E] [Field Ω]
-    {k p l c : ℕ} {a : Fin k → ℝ} {f : Frame a K} {P : Split (f.W c) p l}
+    {k p l c : ℕ} {a : ℕ → Fin k → ℝ} {f : LocalFrame a K} {P : Split (f.W c) p l}
     [Algebra (RingOf E f.s l) Ω] {ρ : K →+* E} {η : Ω} {x : I → E}
     {V : Cover f P ρ η} {B : Base ρ x} (τ : OverBase V B)
 

@@ -16,7 +16,7 @@ attribute [local instance] Cover.op Cover.sm Cover.proper
 attribute [local instance] Base.ring Base.alg Base.ft Base.dom Base.integral Base.op
 
 variable {K E Ω I : Type} [Field K] [NumberField K] [Field E] [Field Ω] [Fintype I]
-    {k p l c : ℕ} {a : Fin k → ℝ} {f : Frame a K} {P : Split (f.W c) p l}
+    {k p l c : ℕ} {a : ℕ → Fin k → ℝ} {f : LocalFrame a K} {P : Split (f.W c) p l}
     [Algebra (RingOf E f.s l) Ω] {ρ : K →+* E} {η : Ω} {x : I → E}
     {V : Cover f P ρ η} {B : Base ρ x} (τ : OverBase V B)
 
@@ -33,7 +33,7 @@ def BoundedLifts {H : V.X.Modules} (d : Metric V.π H) : Prop :=
     ∃ b : ℕ → B.R →ₐ[K] K, B.Realizes φ b ∧
       ∀ (z : ℕ → Fin k → ℤ),
         Sublinear (fun n => f.M*m n+c)
-          (fun n => logError a (f.M*m n+c) (z (f.M*m n+c))) →
+          (fun n => logErrorAt a (f.M*m n+c) (z (f.M*m n+c))) →
       ∀ ψ : Ω →+* Sequences K,
         (∀ v : R₀, ψ (algebraMap R₀ Ω v) = observe f φ P z m v) →
       ∃ y : ℕ → V.R →ₐ[K] K,

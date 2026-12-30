@@ -8,23 +8,23 @@ open Filter Height RPH.Moving RPH.Projection RPH.Parameters RPH.Series
 open RPH.GenericGerms RPH.GenericApplications RPH.GenericLaurent RPH.Bounds
 open scoped Classical
 namespace RPH.ParameterRational
-variable {k p l c D : ℕ} {a : Fin k → ℝ} {m : ℕ → ℕ}
+variable {k p l c D : ℕ} {a : ℕ → Fin k → ℝ} {m : ℕ → ℕ}
     {K : Type} [Field K] [NumberField K]
 
-def data (f : Frame a K) (P : Split (f.W c) p l) (z : ℕ → Fin k → ℤ)
+def data (f : LocalFrame a K) (P : Split (f.W c) p l) (z : ℕ → Fin k → ℤ)
     (m : ℕ → ℕ) (D : ℕ) (Q : ℕ → Family k ℚ) (n : ℕ) :
     Fin p ⊕ ↥(terms k D) → ℚ :=
-  Sum.elim (rationalShift f P.kernel P.rational z (m n)) (fun i => coordinates (Q n) i.val)
+  Sum.elim (LocalProjection.rationalShift f P.kernel P.rational z (m n)) (fun i => coordinates (Q n) i.val)
 
-theorem shift_row (f : Frame a K) (P : Split (f.W c) p l) (z : ℕ → Fin k → ℤ)
+theorem shift_row (f : LocalFrame a K) (P : Split (f.W c) p l) (z : ℕ → Fin k → ℤ)
     (m : ℕ → ℕ) (D : ℕ) (Q : ℕ → Family k ℚ) (n : ℕ) (j : Fin p) :
     rows K (data f P z m D Q) n (.inl j) = f.shift P.π c z (m n) j :=
-  rationalShift_eq f P.kernel P.rational z (m n) j
+  LocalProjection.rationalShift_eq f P.kernel P.rational z (m n) j
 
-theorem sample (f : Frame a K) (st : FixedST K) (P : Split (f.W c) p l)
+theorem sample (f : LocalFrame a K) (st : FixedST K) (P : Split (f.W c) p l)
     (z : ℕ → Fin k → ℤ) (hm : StrictMono m)
     (he : Sublinear (fun n => f.M*m n+c)
-      (fun n => logError a (f.M*m n+c) (z (f.M*m n+c))))
+      (fun n => logErrorAt a (f.M*m n+c) (z (f.M*m n+c))))
     (Q : ℕ → Family k ℚ) (hd : ∀ n, totalDegree (Q n) ≤ D)
     (hx : ∀ i, Sublinear m (fun n => logHeight₁ (algebraMap ℚ K (coordinates (Q n) i)))) :
     ∃ r : ℕ → ℕ, StrictMono r ∧
@@ -42,7 +42,7 @@ theorem sample (f : Frame a K) (st : FixedST K) (P : Split (f.W c) p l)
   have hu : ∀ i, Sublinear m (fun n => logHeight₁ (rows K u n i)) := by
     rintro (i|i)
     · simp only [u,shift_row]
-      exact Small.shift_field f P.kernel P.rational z hm.tendsto_atTop he i
+      exact LocalSmall.shift_field f P.kernel P.rational z hm.tendsto_atTop he i
     · exact hx i.val
   obtain ⟨r,hr,h₀⟩ := minimal_closure u
   let x := u ∘ r

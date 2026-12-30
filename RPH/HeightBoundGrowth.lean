@@ -43,7 +43,7 @@ theorem affine_growth (hm : StrictMono m) (v : ℕ → I → K)
   linear_mono (IntegralObservation.sum_linear hm (u := fun i n => logHeight₁ (v n i)) h)
     (fun _ => affine_le _)
 
-variable {k l p c : ℕ} {a : Fin k → ℝ} (f : Frame a K) (P : Split (f.W c) p l)
+variable {k l p c : ℕ} {a : ℕ → Fin k → ℝ} (f : LocalFrame a K) (P : Split (f.W c) p l)
 
 def torus (n : ℕ) (i : Fin f.s) : K := atT f n (direction (i,true))
 
@@ -65,7 +65,7 @@ theorem generator_pos (i : Fin f.s) : 0 < logHeight₁ (f.value (direction (i,tr
     exact mul_nonpos_of_nonneg_of_nonpos (Nat.cast_nonneg _) h
   obtain ⟨n,_,r,_,hnr,he⟩ := Set.infinite_univ.exists_ne_map_eq_of_mapsTo ht hf
   have hu (d : ℕ) : f.value (d • u) = f.value u ^ d := by
-    rw [Frame.value,ofAdd_nsmul,map_pow]
+    rw [LocalFrame.value,ofAdd_nsmul,map_pow]
     rfl
   rw [← hu,← hu] at he
   have hc := congrFun (f.value_injective he) i
@@ -117,7 +117,7 @@ theorem compare (b x h : ℝ) (t : U → K) (z : W → K)
 theorem cost_growth (hm : StrictMono m) {b : ℕ → ℝ} (hb : Sublinear m b)
     (z : ℕ → Fin k → ℤ)
     (he : Sublinear (fun n => f.M*m n+c)
-      (fun n => logError a (f.M*m n+c) (z (f.M*m n+c)))) :
+      (fun n => logErrorAt a (f.M*m n+c) (z (f.M*m n+c)))) :
     linearGrowth m (fun n => cost (b n) (torus f (m n)) (atZ f P z (m n))) := by
   have hdiv {x : ℕ → ℝ} (h : linearGrowth m x) :
       linearGrowth m (fun n => x n / (Module.finrank ℚ K : ℝ)) := by

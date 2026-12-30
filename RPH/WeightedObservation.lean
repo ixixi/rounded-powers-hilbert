@@ -10,7 +10,7 @@ open AddMonoidAlgebra
 open scoped Classical Topology
 namespace RPH.WeightedObservation
 variable {k p l c : ℕ} {K E : Type} [Field K] [NumberField K] [Field E] [Algebra K E]
-    {a : Fin k → ℝ} (f : Frame a K) (P : Split (f.W c) p l)
+    {a : ℕ → Fin k → ℝ} (f : LocalFrame a K) (P : Split (f.W c) p l)
     {S : Finset (FinitePlace K)} (φ : E →+* Sequences K)
     (z : ℕ → Fin k → ℤ) {m : ℕ → ℕ}
 
@@ -50,7 +50,7 @@ theorem local_value (hφ : ∀ a, φ (algebraMap K E a) = emit K (fun _ => a))
 theorem local_upper (hφ : ∀ a, φ (algebraMap K E a) = emit K (fun _ => a))
     (hm : StrictMono m)
     (he : Sublinear (fun n => f.M*m n+c)
-      (fun n => logError a (f.M*m n+c) (z (f.M*m n+c))))
+      (fun n => logErrorAt a (f.M*m n+c) (z (f.M*m n+c))))
     (hu : ∀ F, F ≠ 0 → IsUnit (observe f φ P z m F))
     (w : Moving.Place S) (x : Exponent f.s l)
     {y : ℕ → K} (hy : emit K y = observe f φ P z m ((transform f E P w).symm (single x 1)))

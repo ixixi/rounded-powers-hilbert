@@ -36,7 +36,7 @@ theorem Graph.birational_of_coordinates [Algebra K Ω] {v : I → Ω}
   exact birational_over_normalization p U ha hu (algebraic_affine p hc hv h U ha hu) b q hq
 
 namespace OverBase
-variable {k p l c : ℕ} {a : Fin k → ℝ} {f : Frame a K} {P : Split (f.W c) p l}
+variable {k p l c : ℕ} {a : ℕ → Fin k → ℝ} {f : LocalFrame a K} {P : Split (f.W c) p l}
     [Algebra (RingOf E f.s l) Ω] [Algebra (TorusField E f.s l) Ω]
     [IsScalarTower (RingOf E f.s l) (TorusField E f.s l) Ω]
     [FiniteDimensional (TorusField E f.s l) Ω] {ρ : K →+* E} {η : Ω} {x : I → E}

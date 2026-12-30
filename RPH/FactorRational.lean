@@ -9,7 +9,7 @@ namespace RPH.Factor
 open Series Bounds
 variable {k : ℕ} {a : Fin k → ℝ} {K : Type} [Field K] [NumberField K]
 
-theorem rational_nonzero {f : Frame a K} (hcap : Captures f) : RationalNonzero a := by
+theorem rational_nonzero {f : Frame a K} (hcap : Captures f.localFrame) : RationalNonzero a := by
   by_contra h
   unfold RationalNonzero at h
   push Not at h

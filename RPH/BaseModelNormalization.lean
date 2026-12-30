@@ -32,7 +32,7 @@ theorem normal_bijective {R S : Type} [CommRing R] [CommRing S] [Algebra R S]
       ((show _root_.IsIntegral R x.val from x.property).map g)
     exact ⟨r,Subtype.ext (ht ((he r).trans hr))⟩
 
-variable {k p l c : ℕ} {a : Fin k → ℝ} {f : Frame a K} {P : Split (f.W c) p l}
+variable {k p l c : ℕ} {a : ℕ → Fin k → ℝ} {f : LocalFrame a K} {P : Split (f.W c) p l}
     [Algebra (RingOf E f.s l) Ω] {ρ : K →+* E} {η : Ω}
     (V : Cover f P ρ η)
 

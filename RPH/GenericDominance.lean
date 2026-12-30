@@ -9,7 +9,7 @@ open RPH.GenericBack RPH.GenericFields RPH.GenericApplications RPH.Series
 open scoped Classical
 namespace RPH.GenericDominance
 variable {k p l c : ℕ} {K E ι : Type} [Field K] [NumberField K] [Field E]
-    {a : Fin k → ℝ} (f : Frame a K) {m : ℕ → ℕ}
+    {a : ℕ → Fin k → ℝ} (f : LocalFrame a K) {m : ℕ → ℕ}
 
 theorem factor (P : Split (f.W c) p l) (ρ : K →+* E)
     (φ : E →+* Sequences K) (hφ : ∀ a, φ (ρ a) = emit K (fun _ => a))
@@ -71,7 +71,7 @@ theorem with_shift [Finite ι] (P : Split (f.W c) p l) (z : ℕ → Fin k → �
 theorem small_parameters [Finite ι] (st : FixedST K) (h : f.GoodAt c)
     (P : Split (f.W c) p l) (z : ℕ → Fin k → ℤ) (hm : StrictMono m)
     (he : Sublinear (fun n => f.M*m n+c)
-      (fun n => logError a (f.M*m n+c) (z (f.M*m n+c))))
+      (fun n => logErrorAt a (f.M*m n+c) (z (f.M*m n+c))))
     (x : ℕ → ι → K) (hx : ∀ i, Sublinear m (fun n => logHeight₁ (x n i))) :
     ∃ r : ℕ → ℕ, StrictMono r ∧ ∃ L : Type, ∃ _ : Field L, ∃ φ : L →+* Sequences K,
       dominates φ (fun n => z (f.M*m (r n)+c)) ∧
@@ -79,7 +79,7 @@ theorem small_parameters [Finite ι] (st : FixedST K) (h : f.GoodAt c)
   let X := fun n => Sum.elim (f.shift P.π c z (m n)) (x n)
   have hX : ∀ i, Sublinear m (fun n => logHeight₁ (X n i)) := by
     rintro (i|i)
-    · exact Small.shift_field f P.kernel P.rational z hm.tendsto_atTop he i
+    · exact LocalSmall.shift_field f P.kernel P.rational z hm.tendsto_atTop he i
     · exact hx i
   obtain ⟨r,hr,hg⟩ := generic_subsequence f st P z hm he X hX
   exact ⟨r,hr,with_shift f P z (m ∘ r) h (x ∘ r) hg⟩

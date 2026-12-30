@@ -12,11 +12,11 @@ namespace RPH.ModelHeight
 attribute [local instance high] CategoryTheory.CategoryStruct.toQuiver
 attribute [local instance] Cover.ring Cover.alg Cover.ft Cover.dom Cover.integral
 attribute [local instance] Cover.op Cover.sm Cover.proper
-variable {K : Type} [Field K] [NumberField K] {k : ℕ} {a : Fin k → ℝ} (f : Frame a K)
+variable {K : Type} [Field K] [NumberField K] {k : ℕ} {a : ℕ → Fin k → ℝ} (f : LocalFrame a K)
 
 set_option maxHeartbeats 3000000 in
 theorem pole_bound_three_heights (setup : Setup) (theoremA : Truncated) (h : BranchPurity)
-    (hreg : RegularFactorial) : PoleBound f := by
+    (hreg : RegularFactorial) : PoleBoundAt f := by
   intro c _ p l P z m hm herr E _ ρ φ hρ hc hsml Ω _ _ _ _ _ ψ hψ q _ hq hn _ _ η _ hr
   obtain ⟨I,hI,x,n,u,j,B,hx,hu,hj,_,_⟩ := exists_parameter_model setup ρ hρ
   let κ := (algebraMap (RingOf E f.s l) Ω).comp (algebraMap E (RingOf E f.s l))

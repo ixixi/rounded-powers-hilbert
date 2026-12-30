@@ -68,10 +68,10 @@ theorem eval_affine (φ : E →+* R) (t : (Fin s → ℤ) → R) (z : Fin l → 
   · intro i _ hi; simp [hi]
   · simp
 
-variable [NumberField K] {a : Fin k → ℝ} (f : Frame a K)
+variable [NumberField K] {a : ℕ → Fin k → ℝ} (f : LocalFrame a K)
 
 theorem tG_one (m : ℕ → ℕ) : tG f m 0 = 1 := by
-  simp [tG,atT,Frame.value]; rfl
+  simp [tG,atT,LocalFrame.value]; rfl
 
 def observe (φ : E →+* Sequences K) (P : Split (f.W c) p l)
     (z : ℕ → Fin k → ℤ) (m : ℕ → ℕ) : RingOf E f.s l →+* Sequences K :=

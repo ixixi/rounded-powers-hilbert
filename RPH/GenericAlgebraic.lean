@@ -9,7 +9,7 @@ open RPH.GenericGerms RPH.GenericApplications RPH.GenericLaurent RPH.Series
 open scoped Classical
 namespace RPH.GenericAlgebraic
 variable {k p l c : ℕ} {K ι : Type} [Field K] [NumberField K]
-    {a : Fin k → ℝ} (f : Frame a K) {m : ℕ → ℕ}
+    {a : ℕ → Fin k → ℝ} (f : LocalFrame a K) {m : ℕ → ℕ}
 
 theorem algebraic (x : ℕ → ι → K)
     (hx : ∀ i, ∃ y : ℕ → ℚ, ∀ n, algebraMap ℚ K (y n) = x n i) [(equations x).IsPrime]
@@ -79,7 +79,7 @@ theorem parameter_heights (x : ℕ → ι → K) (hx : Generic x) [(equations x)
 theorem rational_parameters [Finite ι] (st : FixedST K) (h : f.GoodAt c)
     (P : Split (f.W c) p l) (z : ℕ → Fin k → ℤ) (hm : StrictMono m)
     (he : Sublinear (fun n => f.M*m n+c)
-      (fun n => logError a (f.M*m n+c) (z (f.M*m n+c))))
+      (fun n => logErrorAt a (f.M*m n+c) (z (f.M*m n+c))))
     (x : ℕ → ι → ℚ)
     (hx : ∀ i, Sublinear m (fun n => logHeight₁ (algebraMap ℚ K (x n i)))) :
     ∃ r : ℕ → ℕ, StrictMono r ∧ ∃ L : Type, ∃ _ : Field L, ∃ φ : L →+* Sequences K,
@@ -94,7 +94,7 @@ theorem rational_parameters [Finite ι] (st : FixedST K) (h : f.GoodAt c)
   let X := fun n => Sum.elim (f.shift P.π c z (m n)) (algebraMap ℚ K ∘ x n)
   have hX : ∀ i, Sublinear m (fun n => logHeight₁ (X n i)) := by
     rintro (i|i)
-    · exact Small.shift_field f P.kernel P.rational z hm.tendsto_atTop he i
+    · exact LocalSmall.shift_field f P.kernel P.rational z hm.tendsto_atTop he i
     · exact hx i
   obtain ⟨r,hr,hg⟩ := generic_subsequence f st P z hm he X hX
   obtain ⟨hx',φ,hφ,hu⟩ := observed_units f P z (m ∘ r) (X ∘ r) hg
@@ -121,7 +121,7 @@ theorem rational_parameters [Finite ι] (st : FixedST K) (h : f.GoodAt c)
     inferInstance,parameter_heights (X ∘ r) hx' (hm.comp hr) (fun i => (hX i).restrict hr) φ hφ,
     ρ,(fun j => q (MvPolynomial.X (.inl j))),hc,(fun j => hq (.inl j)),hu⟩
   rintro (i|i)
-  · exact ⟨_,fun n => rationalShift_eq f P.kernel P.rational z (m (r n)) i⟩
+  · exact ⟨_,fun n => LocalProjection.rationalShift_eq f P.kernel P.rational z (m (r n)) i⟩
   · exact ⟨fun n => x (r n) i,fun _ => rfl⟩
 
 end RPH.GenericAlgebraic

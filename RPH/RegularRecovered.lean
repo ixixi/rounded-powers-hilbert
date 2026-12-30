@@ -7,7 +7,7 @@ open IntermediateField RPH.Constants RPH.Projection RPH.GeometricField
 namespace RPH.RegularConstants
 
 variable {k p l c N : ℕ} {K F : Type} [Field K] [NumberField K] [Field F]
-  {a : Fin k → ℝ} (f : Frame a K) (P : Split (f.W c) p l)
+  {a : ℕ → Fin k → ℝ} (f : LocalFrame a K) (P : Split (f.W c) p l)
 
 def psiTest (ρ : K →+* F) (b : Fin p → F) (N : ℕ) : Prop :=
   let B := Functions l F
@@ -20,21 +20,21 @@ theorem psi_iff (b : Fin p → ℂ) :
     f.GoodAt c ↔ ∀ N : ℕ, 0 < N → psiTest f P f.incl.toRingHom b N := by
   refine ⟨fun h _ hn => psi_regular f P h f.incl.toRingHom b hn,?_⟩
   intro h
-  rw [one_projection f c P]
+  rw [one_projectionAt f c P]
   intro n hn
   let B := Functions l ℂ
   let ι := algebraMap ℂ B
   let σ := f.incl.toRingHom
-  let Y := Image.overField f P.π c n (RingHom.id K)
+  let Y := Image.overFieldAt f P.π c n (RingHom.id K)
   have he : (fun j => changeField f.s (ι.comp σ) (Y j)) =
-      Image.overField f P.π c n (ι.comp σ) := by
+      Image.overFieldAt f P.π c n (ι.comp σ) := by
     funext j
-    simp only [Y,Image.overField,Image.coordinates,Image.laurent_generic,
+    simp only [Y,Image.overFieldAt,Image.coordinatesAt,Image.laurent_generic,
       map_sum,map_mul,map_prod,change_scalar,map_zpow₀,map_pow,RingHom.id_apply]
     simp only [show ∀ j : Fin f.s, changeField f.s (ι.comp σ) (pol (MvPolynomial.X j)) =
       pol (MvPolynomial.X j) from fun j => by rw [change_pol,MvPolynomial.map_X]]
-  rw [← map_pullback f P.π c n]
-  exact reflect P σ ι b Y (Image.overField f P.π c n (ι.comp σ)) he
+  rw [← map_pullbackAt f P.π c n]
+  exact reflect P σ ι b Y (Image.overFieldAt f P.π c n (ι.comp σ)) he
     (GenericCoordinate.free ℂ l) (h n hn).1 (h n hn).2
 
 theorem psi_all :

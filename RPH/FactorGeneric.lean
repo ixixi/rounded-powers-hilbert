@@ -1,3 +1,4 @@
+import RPH.LocalPower
 import RPH.RootLink
 
 /-! Rational nonvanishing from the genericity of the integer points
@@ -34,7 +35,7 @@ theorem model_nonzero {E : Type} [Field E] {φ : E →+* Sequences ℚ}
   rw [hc] at hu
   exact unit_nonzero hu
 
-theorem nonzero_subsequence {f : Frame a K} (hcap : Captures f)
+theorem nonzero_subsequence {f : Frame a K} (hcap : Captures f.localFrame)
     {m : ℕ → ℕ} {z : ℕ → Fin k → ℤ} {Q : ℕ → Params k ℚ}
     (hm : StrictMono m) (he : Sublinear m (fun n => logError a (m n) (z n)))
     (hD : ∀ n, totalDegree (C (Q n)) ≤ D) (hn : ∀ n, Q n ≠ 0)
@@ -56,7 +57,9 @@ theorem nonzero_subsequence {f : Frame a K} (hcap : Captures f)
     have hb := Small.rescale f.pos hu.tendsto_atTop (fun _ => Parameters.log_nonneg _) hr'
     exact ((hb.add hb).const_mul (Module.finrank ℚ K)).mono
       (fun _ => Parameters.log_nonneg _) (fun _ => rat_bound K _)
-  obtain ⟨s,hs,L,_,ρ,hρ,hx⟩ := hcap c hc u w hu (by simp_rw [hw];exact herr) _ x hsmall
+  obtain ⟨s,hs,L,_,ρ,hρ,hx⟩ := hcap c hc u w hu
+    (by change Sublinear (fun n => f.M*u n+c) (fun n => logError a (f.M*u n+c) (w (f.M*u n+c))); simp_rw [hw];exact herr) _ x hsmall
+  change dominates ρ (fun n => w (f.M*u (s n)+c)) at hρ
   simp_rw [hw] at hρ
   obtain ⟨E,_,φ,hφ,F,hF⟩ := rational_model ρ (fun n => C (Q (r (s n))))
     (fun _ => hD _) (z ∘ (r ∘ s)) hρ hx

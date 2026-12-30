@@ -37,30 +37,11 @@ theorem in_image [Fintype A] {u : A → Fin s → ℤ} {I : A → Fin l → ℕ}
   obtain ⟨z,hz,he⟩ := hh
   exact U.subtype_injective he ▸ hz
 
-variable [Field K] [NumberField K] {a : Fin k → ℝ} (f : Frame a K)
-
-theorem real_embedding {σ τ : K ≃ₐ[ℚ] K}
-    (h : placeOf f (.inl σ) = placeOf f (.inl τ)) (i : Fin k) (n : ℕ) (x : K) :
-    σ x = f.b i ^ n ↔ τ x = f.b i ^ n := by
-  let φ := f.incl.toRingHom.comp σ.toRingEquiv.toRingHom
-  let ψ := f.incl.toRingHom.comp τ.toRingEquiv.toRingHom
-  have hh : InfinitePlace.mk φ = InfinitePlace.mk ψ := Subtype.ext h
-  have hσ : σ x = f.b i ^ n ↔ φ x = (a i : ℂ)^n := by
-    rw [← f.lift i,← map_pow]
-    exact (f.incl.injective.eq_iff).symm
-  have hτ : τ x = f.b i ^ n ↔ ψ x = (a i : ℂ)^n := by
-    rw [← f.lift i,← map_pow]
-    exact (f.incl.injective.eq_iff).symm
-  rw [hσ,hτ]
-  rcases InfinitePlace.mk_eq_iff.mp hh with e|e
-  · rw [e]
-  · rw [← e]
-    change φ x = _ ↔ star (φ x) = _
-    simpa using (star_injective.eq_iff (a := φ x) (b := (a i : ℂ)^n)).symm
+variable [Field K] [NumberField K] {a : ℕ → Fin k → ℝ} (f : LocalFrame a K)
 
 theorem chart_eq {v v' : RPH.Place K}
     (h : placeOf f v = placeOf f v') (c : ℕ) (x : K) :
-    chart f.b f.M c v x = chart f.b f.M c v' x := by
+    f.coeff c v x = f.coeff c v' x := by
   cases v with
   | inr p =>
     cases v' with
@@ -71,13 +52,7 @@ theorem chart_eq {v v' : RPH.Place K}
     cases v' with
     | inr p => exact (different_kinds
         (InfinitePlace.mk (f.incl.toRingHom.comp σ.toRingEquiv.toRingHom)) (FinitePlace.mk p) h).elim
-    | inl τ =>
-      funext i
-      have he : σ.symm (f.b i ^ c) = τ.symm (f.b i ^ c) := by
-        apply τ.injective
-        rw [τ.apply_symm_apply]
-        exact (real_embedding f h i c _).mp (σ.apply_symm_apply _)
-      simp [chart,real_embedding f h i f.M x,he]
+    | inl τ => exact f.same σ τ (fun y => DFunLike.congr_fun h y) c x
 
 variable [Algebra K E]
 

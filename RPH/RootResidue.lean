@@ -51,7 +51,7 @@ theorem select_residue {m : ℕ → ℕ} (hm : StrictMono m) (hM : 0 < M) :
   rw [eq,eq] at ht
   exact lt_of_not_ge (fun h => ht.not_ge (Nat.add_le_add_right (Nat.mul_le_mul_left M h) _))
 
-theorem sample_parameters {a : Fin k → ℝ} {m : ℕ → ℕ} {z : ℕ → Fin k → ℤ}
+theorem sample_parameters {a : ℕ → Fin k → ℝ} {m : ℕ → ℕ} {z : ℕ → Fin k → ℤ}
     {Q : ℕ → Family k ℚ} {y : ℕ → ℚ} (hs : samples a D m z Q y) (K : Type)
     [Field K] [NumberField K] {r u : ℕ → ℕ} (hr : StrictMono r) (hu : StrictMono u)
     (hM : 0 < M) {c : ℕ} (he : m ∘ r = fun n => M*u n+c) (i : Index k) :

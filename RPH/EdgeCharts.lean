@@ -11,7 +11,7 @@ namespace RPH.ChartCriteria
 
 def ChartSuccess (a : ℝ) (k : ℕ) : Prop :=
   ∃ (L : Type) (_ : Field L) (_ : NumberField L) (f : Frame (consecutive a k) L),
-    f.Good ∧ (BranchCharts f →
+    f.Good ∧ (BranchCharts f.localFrame →
       Uniform (consecutive a k) ∧ ∀ u, BoundedRounding (consecutive a k) u → AllUH u)
 
 variable (hp : BranchPurity) (hc : Splitting.Comparison)
@@ -21,17 +21,17 @@ include hp hc hs hv
 theorem positive {a : ℝ} {k : ℕ} (ha : Success a k) : ChartSuccess a k := by
   obtain ⟨L,_,_,f,hg,H⟩ := ha
   exact ⟨L,inferInstance,inferInstance,f,hg,fun hb => H (Specialization.fixed L)
-    (purity_of_branch hp _) (pole_bound f hs hv hb) (Splitting.etale_splits hc)⟩
+    (purity_of_branch hp _) (pole_bound f.localFrame hs hv hb) (Splitting.etale_splits hc)⟩
 
 theorem one_criterion {a : ℝ} (ha : 1 < a) (halg : IsAlgebraic ℚ a) :
     ∃ (L : Type) (_ : Field L) (_ : NumberField L) (f : Frame (consecutive a 1) L),
       (f.Good ↔ ¬Obstruction a) ∧
-      (BranchCharts f → ∀ u, BoundedRounding (consecutive a 1) u →
+      (BranchCharts f.localFrame → ∀ u, BoundedRounding (consecutive a 1) u →
           (¬UH ℚ u ↔ Obstruction a) ∧ (UH ℚ u ↔ Uniform (consecutive a 1)) ∧
           (UH ℚ u ↔ AllUH u)) := by
   obtain ⟨L,_,_,f,hg,H⟩ := Edge.one_criterion ha halg
   exact ⟨L,inferInstance,inferInstance,f,hg,fun hb => H (Specialization.fixed L)
-    (purity_of_branch hp _) (pole_bound f hs hv hb) (Splitting.etale_splits hc)⟩
+    (purity_of_branch hp _) (pole_bound f.localFrame hs hv hb) (Splitting.etale_splits hc)⟩
 
 theorem examples :
     Failure (Real.sqrt 2) 1 ∧ Failure Real.goldenRatio 1 ∧

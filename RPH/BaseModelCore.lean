@@ -44,7 +44,7 @@ structure Base (ρ : K →+* E) (x : I → E) where
 
 attribute [local instance] Base.ring Base.alg Base.ft Base.dom Base.integral Base.op
 
-variable {k p l c : ℕ} {a : Fin k → ℝ} {f : Frame a K} {P : Split (f.W c) p l}
+variable {k p l c : ℕ} {a : ℕ → Fin k → ℝ} {f : LocalFrame a K} {P : Split (f.W c) p l}
     [Algebra (RingOf E f.s l) Ω] {ρ : K →+* E} {η : Ω} {x : I → E}
 local notation "κ₀" => RingHom.comp (algebraMap (RingOf E f.s l) Ω)
   (algebraMap E (RingOf E f.s l))

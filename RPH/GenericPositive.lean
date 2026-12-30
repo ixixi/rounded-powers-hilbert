@@ -10,7 +10,7 @@ open RPH.GenericWeights RPH.GenericJet RPH.GenericLinear
 open scoped Classical Topology
 namespace RPH.GenericPositive
 variable {k p l c d : ℕ} {K A E V : Type}
-    [Field K] [NumberField K] {a : Fin k → ℝ} (f : Frame a K)
+    [Field K] [NumberField K] {a : ℕ → Fin k → ℝ} (f : LocalFrame a K)
     [Field E] [CharZero E] [Algebra K E] [AddCommGroup V] [Module E V]
     [Fintype A] {S : Finset (FinitePlace K)}
 
@@ -46,7 +46,7 @@ theorem growth_step {w : Moving.Place S} {v : RPH.Place K}
     (hw : absolute w = placeOf f v) (i e : Fin f.s → ℤ) (hg : grows f.incl v (f.value e)) :
     localLog w (f.value i) < localLog w (f.value (i+e)) := by
   have hu : f.value (i+e) = f.value i * f.value e := by
-    rw [Frame.value,ofAdd_add,map_mul]
+    rw [LocalFrame.value,ofAdd_add,map_mul]
     rfl
   have hp : 0 < weight w := by
     cases w with

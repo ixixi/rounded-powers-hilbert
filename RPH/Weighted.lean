@@ -9,7 +9,7 @@ open Multiplicative AddMonoidAlgebra
 open scoped Classical
 namespace RPH.Weighted
 variable {k p l c : ℕ} {K E : Type} [Field K] [NumberField K] [Field E]
-    {a : Fin k → ℝ} (f : Frame a K) {S : Finset (FinitePlace K)}
+    {a : ℕ → Fin k → ℝ} (f : LocalFrame a K) {S : Finset (FinitePlace K)}
 
 def Admissible (S : Finset (FinitePlace K)) : Prop := ∀ v ∉ S, ∀ u, v.val (f.value u) = 1
 
@@ -24,7 +24,7 @@ theorem admissible_of_basis (h : ∀ v ∉ S, ∀ j, v.val (f.value (Pi.single j
     funext i
     rw [Finset.sum_apply]
     exact Fintype.sum_pi_single i u
-  rw [← hu,Frame.value,ofAdd_sum,map_prod,show
+  rw [← hu,LocalFrame.value,ofAdd_sum,map_prod,show
     (↑(∏ j, f.g (ofAdd (u j • (Pi.single j 1 : Fin f.s → ℤ)))) : K) =
       ∏ j, (f.g (ofAdd (u j • (Pi.single j 1 : Fin f.s → ℤ))) : K) from
         map_prod (Units.coeHom _) _ _,map_prod]
@@ -41,10 +41,10 @@ theorem admissible_exists : ∃ S, Admissible f S := by
 
 def lambda (v : Moving.Place S) : (Fin f.s → ℤ) →+ ℝ where
   toFun u := localLog v (f.value u)
-  map_zero' := by simp [Frame.value,localLog]
+  map_zero' := by simp [LocalFrame.value,localLog]
   map_add' u w := by
     have he : f.value (u+w) = f.value u * f.value w := by
-      rw [Frame.value,ofAdd_add,map_mul]
+      rw [LocalFrame.value,ofAdd_add,map_mul]
       rfl
     rw [he,localLog_mul _ (value_ne f _) (value_ne f _)]
 

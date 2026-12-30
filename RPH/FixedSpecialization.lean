@@ -73,11 +73,11 @@ section Generic
 open Filter NumberField Height
 open RPH.Moving RPH.Projection RPH.Parameters RPH.GenericGerms RPH.GenericLaurent
 variable {k p l c : ℕ} {K ι : Type} [Field K] [NumberField K] [Finite ι]
-    {a : Fin k → ℝ} (f : Frame a K) {m : ℕ → ℕ}
+    {a : ℕ → Fin k → ℝ} (f : LocalFrame a K) {m : ℕ → ℕ}
 
 theorem generic_rows (P : Split (f.W c) p l) (z : ℕ → Fin k → ℤ) (hm : StrictMono m)
     (he : Sublinear (fun n => f.M*m n+c)
-      (fun n => logError a (f.M*m n+c) (z (f.M*m n+c))))
+      (fun n => logErrorAt a (f.M*m n+c) (z (f.M*m n+c))))
     (x : ℕ → ι → K) (hx : ∀ i, Sublinear m (fun n => logHeight₁ (x n i))) (h : Generic x) :
     GenericApplications.GenericRows f P z m x :=
   GenericApplications.generic_rows f (fixed K) P z hm he x hx h
@@ -85,7 +85,7 @@ theorem generic_rows (P : Split (f.W c) p l) (z : ℕ → Fin k → ℤ) (hm : S
 theorem dominates (h : f.GoodAt c) (P : Split (f.W c) p l)
     (z : ℕ → Fin k → ℤ) (hm : StrictMono m)
     (he : Sublinear (fun n => f.M*m n+c)
-      (fun n => logError a (f.M*m n+c) (z (f.M*m n+c))))
+      (fun n => logErrorAt a (f.M*m n+c) (z (f.M*m n+c))))
     (x : ℕ → ι → K) (hx : ∀ i, Sublinear m (fun n => logHeight₁ (x n i))) :
     ∃ r : ℕ → ℕ, StrictMono r ∧ ∃ L : Type, ∃ _ : Field L, ∃ φ : L →+* Sequences K,
       Series.dominates φ (fun n => z (f.M*m (r n)+c)) ∧
@@ -95,7 +95,7 @@ theorem dominates (h : f.GoodAt c) (P : Split (f.W c) p l)
 theorem rational_parameters (h : f.GoodAt c)
     (P : Split (f.W c) p l) (z : ℕ → Fin k → ℤ) (hm : StrictMono m)
     (he : Sublinear (fun n => f.M*m n+c)
-      (fun n => logError a (f.M*m n+c) (z (f.M*m n+c))))
+      (fun n => logErrorAt a (f.M*m n+c) (z (f.M*m n+c))))
     (x : ℕ → ι → ℚ)
     (hx : ∀ i, Sublinear m (fun n => logHeight₁ (algebraMap ℚ K (x n i)))) :
     ∃ r : ℕ → ℕ, StrictMono r ∧ ∃ L : Type, ∃ _ : Field L, ∃ φ : L →+* Sequences K,

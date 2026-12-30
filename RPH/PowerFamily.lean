@@ -64,7 +64,7 @@ theorem power_tuple (hp : BranchPurity) (hc : Splitting.Comparison)
     (hi : Function.Injective D) {n : ℕ} (hn : 0 < n) :
     ∃ (L : Type) (_ : Field L) (_ : NumberField L) (f : Frame (powerTuple X D) L)
       (x : L), f.incl x = X ∧ n ∣ f.M ∧
-      ((¬ ∃ m, Exceptional f.incl x m) → BranchLogSections f →
+      ((¬ ∃ m, Exceptional f.incl x m) → BranchLogSections f.localFrame →
        Uniform (powerTuple X D) ∧ ∀ u, BoundedRounding (powerTuple X D) u → AllUH u) := by
   obtain ⟨L,_,_,_,s,b,hb⟩ := Frame.field_of_algebraic (k := 1) (fun _ => X) (fun _ => ha)
   let x := b 0

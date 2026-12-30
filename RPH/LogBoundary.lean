@@ -30,7 +30,7 @@ theorem ideal_on_affine (U : X.affineOpens) (hy : y ∈ U.1) :
   exact le_iSup₂_of_le U hy le_rfl
 
 variable {K E Ω : Type} [Field K] [NumberField K] [Field E] [Field Ω]
-    {k p l c : ℕ} {a : Fin k → ℝ} {f : Frame a K} {P : Split (f.W c) p l}
+    {k p l c : ℕ} {a : ℕ → Fin k → ℝ} {f : LocalFrame a K} {P : Split (f.W c) p l}
     [Algebra (RingOf E f.s l) Ω] {ρ : K →+* E} {η : Ω} (V : Cover f P ρ η)
 
 theorem boundary_frame (setup : Setup) (x : V.X) :

@@ -14,7 +14,7 @@ attribute [local instance] Cover.op Cover.sm Cover.proper
 attribute [local instance] RPH.ProjectiveLine.proper RPH.ProjectiveLine.chart_open
 
 variable {K E Ω : Type} [Field K] [NumberField K] [Field E] [Field Ω]
-    {k p l c : ℕ} {a : Fin k → ℝ} {f : Frame a K} {P : Split (f.W c) p l}
+    {k p l c : ℕ} {a : ℕ → Fin k → ℝ} {f : LocalFrame a K} {P : Split (f.W c) p l}
     [Algebra (RingOf E f.s l) Ω] {ρ : K →+* E} {η : Ω}
 local notation "κ₀" => RingHom.comp (algebraMap (RingOf E f.s l) Ω)
   (algebraMap E (RingOf E f.s l))
@@ -48,7 +48,7 @@ end Cover
 
 /-- One can prescribe an additional finite family of functions, for
 example generators of the field of parameters, before the resolution. -/
-def BranchSections (f : Frame a K) : Prop :=
+def BranchSections (f : LocalFrame a K) : Prop :=
   ∀ (c : ℕ), c < f.M → ∀ (p l : ℕ) (P : Split (f.W c) p l)
     (E : Type) [Field E] (ρ : K →+* E), FiniteParameters ρ →
   ∀ (Ω : Type) [Field Ω] [Algebra (RingOf E f.s l) Ω] [Algebra (TorusField E f.s l) Ω]
@@ -63,7 +63,7 @@ def BranchSections (f : Frame a K) : Prop :=
     ∃ W : Finset Ω, ∀ V : Cover f P ρ ξ, V.extendsOn W →
       ∃ (r : V.R) (hr : r ≠ 0), (V.localize r hr).Sections
 
-theorem charts_of_sections (f : Frame a K) (setup : Setup) (h : BranchSections f) :
+theorem charts_of_sections (f : LocalFrame a K) (setup : Setup) (h : BranchSections f) :
     BranchCharts f := by
   intro c hc p l P E _ ρ hρ Ω _ _ _ _ _ q _ hq hb v hv ξ hξ ho
   obtain ⟨W,hW⟩ := h c hc p l P E ρ hρ Ω q hq hb v hv ξ hξ ho
@@ -71,8 +71,8 @@ theorem charts_of_sections (f : Frame a K) (setup : Setup) (h : BranchSections f
   obtain ⟨r,hr,hs⟩ := hW V hV
   exact (V.localize r hr).to_chart setup hs
 
-theorem pole_bound_of_sections (f : Frame a K) (setup : Setup) (theoremA : Truncated)
-    (h : BranchSections f) : PoleBound f :=
+theorem pole_bound_of_sections (f : LocalFrame a K) (setup : Setup) (theoremA : Truncated)
+    (h : BranchSections f) : PoleBoundAt f :=
   pole_bound f setup theoremA (charts_of_sections f setup h)
 
 end RPH.ModelHeight

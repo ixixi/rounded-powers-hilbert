@@ -1,3 +1,4 @@
+import RPH.LocalRegularity
 import RPH.RegularField
 import RPH.GenericCoordinate
 
@@ -7,27 +8,27 @@ noncomputable section
 open scoped Classical TensorProduct
 open IntermediateField RPH.Constants RPH.Projection RPH.GeometricField
 namespace RPH.RegularConstants
-variable {k p l c N : ℕ} {a : Fin k → ℝ}
-  {K F : Type} [Field K] [NumberField K] [Field F] (f : Frame a K)
+variable {k p l c N : ℕ} {a : ℕ → Fin k → ℝ}
+  {K F : Type} [Field K] [NumberField K] [Field F] (f : LocalFrame a K)
   (P : Split (f.W c) p l)
 
 theorem projected_any (h : f.GoodAt c) (ρ : K →+* F) (hN : 0 < N) :
-    let Y := Image.overField f P.π c N ρ
+    let Y := Image.overFieldAt f P.π c N ρ
     AlgebraicIndependent F Y ∧
     ∀ x : Functions f.s F, IsAlgebraic (adjoin F (Set.range Y)) x → x ∈ adjoin F (Set.range Y) := by
   let _ : Countable K := Finsupp.Countable.of_moduleFinite (R := ℚ)
-  let Y := Image.overField f P.π c N (RingHom.id K)
+  let Y := Image.overFieldAt f P.π c N (RingHom.id K)
   have he (E : Type) [Field E] (τ : K →+* E) :
-      (fun i => changeField f.s τ (Y i)) = Image.overField f P.π c N τ := by
+      (fun i => changeField f.s τ (Y i)) = Image.overFieldAt f P.π c N τ := by
     funext i
-    simp only [Y,Image.overField,Image.coordinates,Image.laurent_generic,
+    simp only [Y,Image.overFieldAt,Image.coordinatesAt,Image.laurent_generic,
       map_sum,map_mul,map_prod,change_scalar,map_zpow₀,map_pow,RingHom.id_apply]
     simp only [show ∀ j : Fin f.s, changeField f.s τ (pol (MvPolynomial.X j)) =
       pol (MvPolynomial.X j) from fun j => by rw [change_pol,MvPolynomial.map_X]]
   have hg : RegularMap (fun i => changeField f.s f.incl.toRingHom (Y i)) := by
-    have hx : Image.overField f P.π c N f.incl.toRingHom = f.pullback P.π c N := by
+    have hx : Image.overFieldAt f P.π c N f.incl.toRingHom = f.pullback P.π c N := by
       funext i
-      simp only [Image.overField,Image.coordinates,Image.laurent_generic,Frame.pullback]
+      simp only [Image.overFieldAt,Image.coordinatesAt,Image.laurent_generic,LocalFrame.pullback]
       rfl
     rw [he,hx]
     exact h _ _ P.onto P.rational P.kernel N hN
@@ -40,7 +41,7 @@ local notation "AA" => Functions f.s B
 
 def psi (ρ : K →+* F) (b : Fin p → F) (N : ℕ) : Fin k → AA :=
   let α := (algebraMap F B).comp ρ
-  let Y := Image.overField f P.π c N α
+  let Y := Image.overFieldAt f P.π c N α
   GenericBack.recover P ((algebraMap B AA).comp α)
     (fun j => Y j + algebraMap B AA (algebraMap F B (b j)))
     (fun i => algebraMap B AA (pol (MvPolynomial.X i)))
@@ -52,7 +53,7 @@ theorem psi_regular (h : f.GoodAt c) (ρ : K →+* F) (b : Fin p → F) (hN : 0 
   let _ : Algebra F AA := ((algebraMap B AA).comp (algebraMap F B)).toAlgebra
   let _ := IsScalarTower.of_algebraMap_eq (R := F) (S := B) (A := AA) fun _ => rfl
   let α := (algebraMap F B).comp ρ
-  let Y := Image.overField f P.π c N α
+  let Y := Image.overFieldAt f P.π c N α
   obtain ⟨hy,hr⟩ := projected_any f P h α hN
   obtain ⟨hx,he⟩ := GenericCoordinate.recovered P ρ b Y hy
   refine ⟨hx,fun x ha => ?_⟩

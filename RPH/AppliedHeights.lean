@@ -20,7 +20,7 @@ theorem by_heights (hp : BranchPurity) (hcomp : Splitting.Comparison)
   rw [threshold_iff he hX,uh_iff,all_iff]
   have st := Specialization.fixed L
   obtain ⟨h₁,h₂,h₃⟩ := H st (Series.lift f st (purity_of_branch hp _)
-    (pole_bound_three_heights f hs hv hp hr)) (Splitting.etale_splits hcomp) u hu
+    (pole_bound_three_heights f.localFrame hs hv hp hr)) (Splitting.etale_splits hcomp) u hu
   refine ⟨⟨h₁.mp,?_⟩,⟨fun h => h₃ (h₂.mp h),fun h => h ℚ⟩,⟨fun h => h₂.mp (h ℚ),h₃⟩⟩
   intro hz h hm
   exact lt_of_not_ge fun hle =>
@@ -45,10 +45,10 @@ variable {k : ℕ} {K : Type} [Field K] [NumberField K] {a : Fin k → ℝ}
   (f : Frame a K) {z : ℕ → Fin k → ℤ}
 
 theorem uniform_by_heights (hg : f.Good) : Uniform a :=
-  Criteria.uniform hp hc f hg (pole_bound_three_heights f hs hv hp hr)
+  Criteria.uniform hp hc f hg (pole_bound_three_heights f.localFrame hs hv hp hr)
 
 theorem tuple_by_heights (hz : BoundedRounding a z) :
     (f.Good ↔ UH ℚ z) ∧ (UH ℚ z ↔ AllUH z) ∧ (AllUH z ↔ Uniform a) :=
-  Criteria.tuple hp hc f (pole_bound_three_heights f hs hv hp hr) hz
+  Criteria.tuple hp hc f (pole_bound_three_heights f.localFrame hs hv hp hr) hz
 
 end RPH.Main

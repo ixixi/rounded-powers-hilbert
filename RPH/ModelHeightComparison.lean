@@ -14,7 +14,7 @@ namespace RPH.ModelHeight
 attribute [local instance high] CategoryTheory.CategoryStruct.toQuiver
 attribute [local instance] Cover.ring Cover.alg Cover.ft Cover.dom Cover.integral
 attribute [local instance] Cover.op Cover.sm Cover.proper
-variable {K : Type} [Field K] [NumberField K] {k : ℕ} {a : Fin k → ℝ} (f : Frame a K)
+variable {K : Type} [Field K] [NumberField K] {k : ℕ} {a : ℕ → Fin k → ℝ} (f : LocalFrame a K)
 
 set_option maxHeartbeats 1200000 in
 theorem log_comparison (setup : Setup) : LogComparison f := by
@@ -41,7 +41,7 @@ theorem branch_log_sections (setup : Setup) (h : BranchPurity) (hreg : RegularFa
   log_of_comparison f setup h hreg (log_comparison f setup)
 
 theorem pole_bound_of_geometry (setup : Setup) (theoremA : Truncated)
-    (h : BranchPurity) (hreg : RegularFactorial) : PoleBound f :=
+    (h : BranchPurity) (hreg : RegularFactorial) : PoleBoundAt f :=
   pole_bound_of_comparison f setup theoremA h hreg (log_comparison f setup)
 
 end RPH.ModelHeight

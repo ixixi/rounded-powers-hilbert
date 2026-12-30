@@ -91,14 +91,14 @@ theorem sum (hm : StrictMono m) (s : Finset I) (w : I → Sequences K)
     rw [Finset.sum_insert hi]
     exact ⟨growth_add hm (h i).1 ih.1, low_add (h i).2 ih.2⟩
 
-variable {k p l c : ℕ} {a : Fin k → ℝ} {E : Type} [Field E]
-  (f : Frame a K) (P : Split (f.W c) p l)
+variable {k p l c : ℕ} {a : ℕ → Fin k → ℝ} {E : Type} [Field E]
+  (f : LocalFrame a K) (P : Split (f.W c) p l)
 
 theorem laurent (hs : Weighted.Admissible f S) (φ : E →+* Sequences K)
     (hm : StrictMono m) (hsmall : SmallMap m φ)
     (z : ℕ → Fin k → ℤ)
     (he : Sublinear (fun n => f.M*m n+c)
-      (fun n => logError a (f.M*m n+c) (z (f.M*m n+c))))
+      (fun n => logErrorAt a (f.M*m n+c) (z (f.M*m n+c))))
     (F : RingOf E f.s l) :
     Growth m (observe f φ P z m F) ∧ Low S m (observe f φ P z m F) := by
   rw [observe,evaluate]

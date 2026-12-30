@@ -10,7 +10,7 @@ namespace RPH.LogForm.LocalData
 attribute [local instance high] CategoryTheory.CategoryStruct.toQuiver
 attribute [local instance] Cover.ring Cover.alg Cover.ft Cover.dom Cover.integral Cover.op Cover.proper Cover.sm
 variable {K E Ω : Type} [Field K] [Field E] [Field Ω] {ρ : K →+* E}
-    [NumberField K] {k p l c : ℕ} {a : Fin k → ℝ} {f : Frame a K}
+    [NumberField K] {k p l c : ℕ} {a : ℕ → Fin k → ℝ} {f : LocalFrame a K}
     {P : Split (f.W c) p l} [Algebra (RingOf E f.s l) Ω] {η : Ω} {V : Cover f P ρ η}
     [Algebra K E] [Algebra K Ω] [Algebra E Ω] {y : V.X} (L : LocalData V y)
 

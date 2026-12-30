@@ -11,7 +11,7 @@ open Filter Polynomial RPH.Parameters RPH.GenericGerms RPH.GenericLaurent
 open RPH.Laurent RPH.Projection RPH.GenericIndependence
 open scoped Classical
 namespace RPH.Series
-variable {k s p l c : ℕ} {a : Fin k → ℝ}
+variable {k s p l c : ℕ} {a : ℕ → Fin k → ℝ}
   {K E C : Type} [Field K] [NumberField K] [Field E] [Field C]
 
 abbrev TorusField (E : Type) [Field E] (s l : ℕ) := FractionRing (RingOf E s l)
@@ -30,11 +30,11 @@ def Powered (j : E →+* C) (N : ℕ)
   ∀ i, θ (torusIn (affineMon E s i)) =
     algebraMap (Functions l C) _ (Constants.pol (MvPolynomial.X i))
 
-def phiBase (f : Frame a K) (P : Split (f.W c) p l) (ρ : K →+* E)
+def phiBase (f : LocalFrame a K) (P : Split (f.W c) p l) (ρ : K →+* E)
     (b : Fin p → E) (D : Subfield E) : Params k D →+* RingOf E f.s l :=
   (GenericBack.substitution f P ρ b).comp (MvPolynomial.map D.subtype)
 
-def RegularAfterPower (f : Frame a K) : Prop :=
+def RegularAfterPower (f : LocalFrame a K) : Prop :=
   ∀ (c : ℕ), c < f.M → f.GoodAt c →
   ∀ (p l : ℕ) (P : Split (f.W c) p l) (E : Type) [Field E] [Countable E]
     (ρ : K →+* E) (b : Fin p → E) (D : Subfield E), Algebra.IsAlgebraic D E →
@@ -61,11 +61,11 @@ def EtaleSplits (s : ℕ) : Prop :=
     (D : Subfield E), Algebra.IsAlgebraic D E →
   ∀ Q : (TorusField E s l)[X], Irreducible Q → EtaleCover Q → SplitsAtPower D Q
 
-def LiftEtale (f : Frame a K) : Prop :=
+def LiftEtaleAt (f : LocalFrame a K) : Prop :=
   ∀ (c : ℕ), c < f.M → ∀ (p l : ℕ) (P : Split (f.W c) p l)
     (z : ℕ → Fin k → ℤ) (m : ℕ → ℕ), StrictMono m →
     Sublinear (fun n => f.M*m n+c)
-      (fun n => logError a (f.M*m n+c) (z (f.M*m n+c))) →
+      (fun n => logErrorAt a (f.M*m n+c) (z (f.M*m n+c))) →
   ∀ (E : Type) [Field E] [Countable E] (ρ : K →+* E) (φ : E →+* Sequences K),
     FiniteParameters ρ → (∀ x, φ (ρ x) = emit K (fun _ => x)) → SmallMap m φ →
     Algebra.IsAlgebraic (descended (algebraMap ℚ K) φ) E →

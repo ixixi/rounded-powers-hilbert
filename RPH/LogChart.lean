@@ -9,7 +9,7 @@ open Module RPH.Box RPH.Moving RPH.Projection RPH.ModelHeight
 open RPH.Laurent RPH.GenericLaurent
 namespace RPH.LogForm
 variable {K E L R C α β : Type} [Field K] [NumberField K] [Field E] [Field L]
-    {k p l c : ℕ} {a : Fin k → ℝ} (f : Frame a K) (P : Split (f.W c) p l)
+    {k p l c : ℕ} {a : ℕ → Fin k → ℝ} (f : LocalFrame a K) (P : Split (f.W c) p l)
     [Algebra K L] [Algebra (RingOf E f.s l) L]
     [CommRing R] [Algebra K R] (ι : R →+* L) (u : ModelHeight.Index f.s l → R)
     (tor : (Fin f.s → ℤ) → R) (hc : ∀ r, ι (algebraMap K R r) = algebraMap K L r)
@@ -17,7 +17,7 @@ variable {K E L R C α β : Type} [Field K] [NumberField K] [Field E] [Field L]
     (ht : ∀ b ∈ f.support, ι (tor b) = algebraMap (RingOf E f.s l) L (torusMon E l b))
 
 def chartCoefficients (v : RPH.Place K) (b : Fin f.s → ℤ) (j : Fin l) : K :=
-  chart f.b f.M c v (f.value b) (P.pick j)
+  f.coeff c v (f.value b) (P.pick j)
 
 include hc hu ht in
 theorem chart_translation (v : RPH.Place K) (j : Fin l) :

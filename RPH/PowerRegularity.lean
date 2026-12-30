@@ -7,10 +7,10 @@ noncomputable section
 open IntermediateField RPH.Constants RPH.Series RPH.Projection RPH.GenericLaurent
 open scoped Classical
 namespace RPH.RegularConstants
-variable {k p l c : ℕ} {a : Fin k → ℝ}
+variable {k p l c : ℕ} {a : ℕ → Fin k → ℝ}
   {K E F : Type} [Field K] [NumberField K] [Field E] [Field F]
 
-theorem powered_base (f : Frame a K) (P : Split (f.W c) p l) (ρ : K →+* E)
+theorem powered_base (f : LocalFrame a K) (P : Split (f.W c) p l) (ρ : K →+* E)
     (b : Fin p → E) (D : Subfield E) (hi : Function.Injective (phiBase f P ρ b D))
     (j : E →+* F) (ι : D →+* F) (hj : j.comp D.subtype = ι) (N : ℕ)
     (θ : TorusField E f.s l →+* Ambient F f.s l) (hθ : Powered j N θ)
@@ -39,7 +39,7 @@ theorem powered_base (f : Frame a K) (P : Split (f.W c) p l) (ρ : K →+* E)
     rw [hm,ht,MvPolynomial.map_X,MvPolynomial.aeval_X,phiBase,RingHom.comp_apply,
       MvPolynomial.map_X,GenericBack.substitution,MvPolynomial.eval₂Hom_X',he]
 
-theorem regular_after_power (f : Frame a K) : RegularAfterPower f := by
+theorem regular_after_power (f : LocalFrame a K) : RegularAfterPower f := by
   intro c _ hg p l P E _ _ ρ b D _ hi j hj N hN θ hθ
   let F := AlgebraicClosure D
   let B := Functions l F
@@ -50,7 +50,7 @@ theorem regular_after_power (f : Frame a K) : RegularAfterPower f := by
   let _ : Countable B := functions_countable l F
   let ι := (algebraMap F B).comp (j.comp ρ)
   let _ : CharZero B := charZero_of_injective_ringHom ι.injective
-  let Y := Image.overField f P.π c N ι
+  let Y := Image.overFieldAt f P.π c N ι
   obtain ⟨hy,ht⟩ := projected f hg P ι hN
   obtain ⟨hx,he⟩ := GenericCoordinate.recovered P (j.comp ρ) (j ∘ b) Y hy
   exact ⟨entry hx,closed_entry hx he ht,powered_base f P ρ b D hi j _ hj N θ hθ (fun _ => rfl) _ hx

@@ -6,8 +6,8 @@ noncomputable section
 open NumberField Height Filter Module RPH.Moving RPH.GenericWeights RPH.GenericTorus
 open scoped Classical Topology
 namespace RPH.GenericLocal
-variable {k : ℕ} {K : Type} [Field K] [NumberField K] {a : Fin k → ℝ}
-    (f : Frame a K) {m : ℕ → ℕ}
+variable {k : ℕ} {K : Type} [Field K] [NumberField K] {a : ℕ → Fin k → ℝ}
+    (f : LocalFrame a K) {m : ℕ → ℕ}
 
 theorem parameter_sum (st : FixedST K) (hm : StrictMono m)
     {ι : Type} (x : ℕ → ι → K)

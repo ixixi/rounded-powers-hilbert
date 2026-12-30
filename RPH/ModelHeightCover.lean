@@ -17,7 +17,7 @@ local notation "P₁" => RPH.ProjectiveLine.line
 local notation "j₀" => RPH.ProjectiveLine.chart
 
 variable {K E Ω : Type} [Field K] [NumberField K] [Field E] [Field Ω]
-    {k p l c : ℕ} {a : Fin k → ℝ} (f : Frame a K) (P : Split (f.W c) p l)
+    {k p l c : ℕ} {a : ℕ → Fin k → ℝ} (f : LocalFrame a K) (P : Split (f.W c) p l)
     [Algebra (RingOf E f.s l) Ω]
 local notation "R₀" => RingOf E f.s l
 local notation "κ₀" => RingHom.comp (algebraMap R₀ Ω) (algebraMap E R₀)
@@ -62,7 +62,7 @@ theorem translate_map {A B : Type} [CommRing A] [Algebra K A] [CommRing B] [Alge
   simp only [translated,map_sub,map_sum,map_mul,AlgHom.commutes,Function.comp_apply]
 
 /-- Additional prescribed rational functions extending to the projective line. -/
-def Cover.extendsOn {f : Frame a K} {P : Split (f.W c) p l}
+def Cover.extendsOn {f : LocalFrame a K} {P : Split (f.W c) p l}
     [Algebra (RingOf E f.s l) Ω] {ρ : K →+* E} {η : Ω}
     (V : Cover f P ρ η) (W : Finset Ω) : Prop :=
   let _ := V.ring
@@ -119,7 +119,7 @@ theorem cover_extra (setup : Setup) (ρ : K →+* E) (hρ : FiniteParameters ρ)
       exact hv (.inl (σ,j))
     | inr p =>
       refine ⟨q (.inr j),?_⟩
-      simp [translated,chart]
+      simp [translated,LocalFrame.coeff]
       exact hq (.inr j)
 
 theorem cover (setup : Setup) (ρ : K →+* E) (hρ : FiniteParameters ρ) (η : Ω) :

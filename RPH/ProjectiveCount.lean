@@ -23,7 +23,7 @@ theorem infinity {I : Type} {Y : Scheme.{0}} (q : I → (Y ⟶ line)) :
 
 variable {K R : Type} [Field K] [NumberField K] [CommRing R] [Algebra K R]
     {X : Scheme.{0}} {π : X ⟶ sp K} (M : CountingModel π)
-    {k p l c : ℕ} {a : Fin k → ℝ} (f : Frame a K) (P : Split (f.W c) p l)
+    {k p l c : ℕ} {a : ℕ → Fin k → ℝ} (f : LocalFrame a K) (P : Split (f.W c) p l)
     (z : ℕ → Fin k → ℤ) (m : ℕ → ℕ)
     (i : sp R ⟶ X) (hi : i ≫ π = spMap (algebraMap K R))
     (u : Index f.s l → R) (x : ℕ → R →ₐ[K] K)

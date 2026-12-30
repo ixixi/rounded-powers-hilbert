@@ -41,7 +41,7 @@ theorem recover_apply (P : Split W p l) (φ : K →+* R) (x : Fin k → K) (i : 
     map_sum,map_mul] at he
   simpa only [recover,y,z,Function.comp_apply,mul_comm] using he
 
-variable {a : Fin k → ℝ} (f : Frame a K)
+variable {a : ℕ → Fin k → ℝ} (f : LocalFrame a K)
 
 def projected (P : Split (f.W c) p l) (ρ : K →+* E) (j : Fin p) : RingOf E f.s l :=
   ∑ u ∈ f.support, algebraMap E _ (ρ (f.projected P.π c u j)) * torusMon E l u
@@ -67,7 +67,7 @@ theorem observe_projected (P : Split (f.W c) p l) (ρ : K →+* E)
   simp only [← map_mul,← map_sum]
   congr 1
   funext n
-  simp [atT,Frame.projectedValue,Finset.sum_apply,mul_comm]
+  simp [atT,LocalFrame.projectedValue,Finset.sum_apply,mul_comm]
 
 theorem observe_coordinates (P : Split (f.W c) p l) (ρ : K →+* E)
     (φ : E →+* Sequences K) (hφ : ∀ a, φ (ρ a) = emit K (fun _ => a))
@@ -87,7 +87,7 @@ theorem observe_coordinates (P : Split (f.W c) p l) (ρ : K →+* E)
     rw [map_add,hsc,hb,observe_projected f P ρ φ hφ z m j,← map_add]
     congr 1
     funext n
-    simp [Frame.shift,y]
+    simp [LocalFrame.shift,y]
   have hz (j : Fin l) :
       ψ (affineMon E f.s j) = emit K (fun n => y n (P.pick j)) := eval_affine _ _ _ _ _ _
   unfold ψ at hy hz

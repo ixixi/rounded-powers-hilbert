@@ -15,7 +15,7 @@ attribute [local instance] Cover.ring Cover.alg Cover.ft Cover.dom Cover.integra
 variable {K E Ω I : Type} [Field K] [Field E] [Field Ω] {ρ : K →+* E} {x : I → E}
     {B : Base ρ x} {β : B.X.functionField ≃+* E}
 
-variable [NumberField K] {k p l c : ℕ} {a : Fin k → ℝ} {f : Frame a K} {P : Split (f.W c) p l}
+variable [NumberField K] {k p l c : ℕ} {a : ℕ → Fin k → ℝ} {f : LocalFrame a K} {P : Split (f.W c) p l}
     [Algebra (RingOf E f.s l) Ω] {η : Ω} {V : Cover f P ρ η}
     {σ : V.X.functionField ≃+* Ω} (τ : OverBase V B)
 local notation "κ₀" => RingHom.comp (algebraMap (RingOf E f.s l) Ω)

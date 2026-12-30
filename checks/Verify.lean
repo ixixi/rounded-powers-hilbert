@@ -2732,6 +2732,250 @@ import RPH
 #print RPH.Box.branch_criterion
 #print axioms RPH.Box.branch_criterion
 
+#check RPH.Visits.chart_add
+#print RPH.Visits.chart_add
+#print axioms RPH.Visits.chart_add
+
+#check RPH.Visits.translate
+#print RPH.Visits.translate
+#print axioms RPH.Visits.translate
+
+#check RPH.Visits.pullback_bad
+#print RPH.Visits.pullback_bad
+#print axioms RPH.Visits.pullback_bad
+
+#check RPH.Visits.finite_union
+#print RPH.Visits.finite_union
+#print axioms RPH.Visits.finite_union
+
+#check RPH.Visits.capture_block
+#print RPH.Visits.capture_block
+#print axioms RPH.Visits.capture_block
+
+#check RPH.Visits.capture_one
+#print RPH.Visits.capture_one
+#print axioms RPH.Visits.capture_one
+
+#check RPH.Visits.window
+#print RPH.Visits.window
+#print axioms RPH.Visits.window
+
+#check RPH.Visits.capture
+#print RPH.Visits.capture
+#print axioms RPH.Visits.capture
+
+#check RPH.Visits.capture_rounded
+#print RPH.Visits.capture_rounded
+#print axioms RPH.Visits.capture_rounded
+
+#check RPH.Visits.all_windows
+#print RPH.Visits.all_windows
+#print axioms RPH.Visits.all_windows
+
+#check RPH.floorSeqAt
+#print RPH.floorSeqAt
+#print axioms RPH.floorSeqAt
+
+#check RPH.BoundedRoundingAt
+#print RPH.BoundedRoundingAt
+#print axioms RPH.BoundedRoundingAt
+
+#check RPH.boundedRoundingAt_floor
+#print RPH.boundedRoundingAt_floor
+#print axioms RPH.boundedRoundingAt_floor
+
+#check RPH.errorSizeAt
+#print RPH.errorSizeAt
+#print axioms RPH.errorSizeAt
+
+#check RPH.logErrorAt
+#print RPH.logErrorAt
+#print axioms RPH.logErrorAt
+
+#check RPH.one_le_errorSizeAt
+#print RPH.one_le_errorSizeAt
+#print axioms RPH.one_le_errorSizeAt
+
+#check RPH.abs_le_errorSizeAt
+#print RPH.abs_le_errorSizeAt
+#print axioms RPH.abs_le_errorSizeAt
+
+#check RPH.logErrorAt_nonneg
+#print RPH.logErrorAt_nonneg
+#print axioms RPH.logErrorAt_nonneg
+
+#check RPH.BoundedRoundingAt.logErrorAt_le
+#print RPH.BoundedRoundingAt.logErrorAt_le
+#print axioms RPH.BoundedRoundingAt.logErrorAt_le
+
+#check RPH.costAt
+#print RPH.costAt
+#print axioms RPH.costAt
+
+#check RPH.UniformAt
+#print RPH.UniformAt
+#print axioms RPH.UniformAt
+
+#check RPH.logErrorAt_floor
+#print RPH.logErrorAt_floor
+#print axioms RPH.logErrorAt_floor
+
+#check RPH.UniformOn
+#print RPH.UniformOn
+#print axioms RPH.UniformOn
+
+#check RPH.BoundedDiff
+#print RPH.BoundedDiff
+#print axioms RPH.BoundedDiff
+
+#check RPH.boundedRoundingAt_powers
+#print RPH.boundedRoundingAt_powers
+#print axioms RPH.boundedRoundingAt_powers
+
+#check RPH.uniformAt_powers
+#print RPH.uniformAt_powers
+#print axioms RPH.uniformAt_powers
+
+#check RPH.Covers.distanceAt
+#print RPH.Covers.distanceAt
+#print axioms RPH.Covers.distanceAt
+
+#check RPH.Covers.error_le_at
+#print RPH.Covers.error_le_at
+#print axioms RPH.Covers.error_le_at
+
+#check RPH.Covers.exponential_on
+#print RPH.Covers.exponential_on
+#print axioms RPH.Covers.exponential_on
+
+#check RPH.UniformOn.fixed
+#print RPH.UniformOn.fixed
+#print axioms RPH.UniformOn.fixed
+
+#check RPH.UniformOn.exclusion
+#print RPH.UniformOn.exclusion
+#print axioms RPH.UniformOn.exclusion
+
+#check RPH.UniformOn.avoid
+#print RPH.UniformOn.avoid
+#print axioms RPH.UniformOn.avoid
+
+#check RPH.UniformAt.avoid
+#print RPH.UniformAt.avoid
+#print axioms RPH.UniformAt.avoid
+
+#check RPH.MovingNonzeroAt
+#print RPH.MovingNonzeroAt
+#print axioms RPH.MovingNonzeroAt
+
+#check RPH.regular_of_nonzeroAt
+#print RPH.regular_of_nonzeroAt
+#print axioms RPH.regular_of_nonzeroAt
+
+#check RPH.Bounds.nonvanishingAt
+#print RPH.Bounds.nonvanishingAt
+#print axioms RPH.Bounds.nonvanishingAt
+
+#check RPH.RegularSpecializationsAt
+#print RPH.RegularSpecializationsAt
+#print axioms RPH.RegularSpecializationsAt
+
+#check RPH.RootExclusionAt
+#print RPH.RootExclusionAt
+#print axioms RPH.RootExclusionAt
+
+#check RPH.Conjugate.RationalRootsAt
+#print RPH.Conjugate.RationalRootsAt
+#print axioms RPH.Conjugate.RationalRootsAt
+
+#check RPH.Conjugate.root_exclusionAt
+#print RPH.Conjugate.root_exclusionAt
+#print axioms RPH.Conjugate.root_exclusionAt
+
+#check RPH.IrreducibleRootsAt
+#print RPH.IrreducibleRootsAt
+#print axioms RPH.IrreducibleRootsAt
+
+#check RPH.rational_of_irreducibleAt
+#print RPH.rational_of_irreducibleAt
+#print axioms RPH.rational_of_irreducibleAt
+
+#check RPH.irreducible_of_uniformAt
+#print RPH.irreducible_of_uniformAt
+#print axioms RPH.irreducible_of_uniformAt
+
+#check RPH.BoundedDiff.symm
+#print RPH.BoundedDiff.symm
+#print axioms RPH.BoundedDiff.symm
+
+#check RPH.BoundedDiff.trans
+#print RPH.BoundedDiff.trans
+#print axioms RPH.BoundedDiff.trans
+
+#check RPH.BoundedDiff.boundedRoundingAt_iff
+#print RPH.BoundedDiff.boundedRoundingAt_iff
+#print axioms RPH.BoundedDiff.boundedRoundingAt_iff
+
+#check RPH.BoundedDiff.log_le
+#print RPH.BoundedDiff.log_le
+#print axioms RPH.BoundedDiff.log_le
+
+#check RPH.UniformAt.onSet
+#print RPH.UniformAt.onSet
+#print axioms RPH.UniformAt.onSet
+
+#check RPH.uniformOn_univ
+#print RPH.uniformOn_univ
+#print axioms RPH.uniformOn_univ
+
+#check RPH.UniformOn.of_subset
+#print RPH.UniformOn.of_subset
+#print axioms RPH.UniformOn.of_subset
+
+#check RPH.UniformOn.union
+#print RPH.UniformOn.union
+#print axioms RPH.UniformOn.union
+
+#check RPH.UniformOn.finite_union
+#print RPH.UniformOn.finite_union
+#print axioms RPH.UniformOn.finite_union
+
+#check RPH.UniformOn.perturb
+#print RPH.UniformOn.perturb
+#print axioms RPH.UniformOn.perturb
+
+#check RPH.BoundedDiff.uniformOn_iff
+#print RPH.BoundedDiff.uniformOn_iff
+#print axioms RPH.BoundedDiff.uniformOn_iff
+
+#check RPH.BoundedDiff.uniformAt_iff
+#print RPH.BoundedDiff.uniformAt_iff
+#print axioms RPH.BoundedDiff.uniformAt_iff
+
+#check RPH.uniformOn_of_refinement
+#print RPH.uniformOn_of_refinement
+#print axioms RPH.uniformOn_of_refinement
+
+#check RPH.uniformAt_progression
+#print RPH.uniformAt_progression
+#print axioms RPH.uniformAt_progression
+
+#check RPH.uniform_iff_root_exclusionAt
+#print RPH.uniform_iff_root_exclusionAt
+#print axioms RPH.uniform_iff_root_exclusionAt
+
+#check RPH.uniform_iff_rationalAt
+#print RPH.uniform_iff_rationalAt
+#print axioms RPH.uniform_iff_rationalAt
+
+#check RPH.uniform_from_resolventsAt
+#print RPH.uniform_from_resolventsAt
+#print axioms RPH.uniform_from_resolventsAt
+
+#check RPH.uniform_iff_irreducibleAt
+#print RPH.uniform_iff_irreducibleAt
+#print axioms RPH.uniform_iff_irreducibleAt
+
 #check RPH.CharacterChange.expansion
 #print RPH.CharacterChange.expansion
 #print axioms RPH.CharacterChange.expansion
@@ -3007,6 +3251,754 @@ import RPH
 #check RPH.ClosedFibres.threshold
 #print RPH.ClosedFibres.threshold
 #print axioms RPH.ClosedFibres.threshold
+
+#check RPH.Coeff.center
+#print RPH.Coeff.center
+#print axioms RPH.Coeff.center
+
+#check RPH.Coeff.independent
+#print RPH.Coeff.independent
+#print axioms RPH.Coeff.independent
+
+#check RPH.Coeff.space
+#print RPH.Coeff.space
+#print axioms RPH.Coeff.space
+
+#check RPH.Coeff.mem_space
+#print RPH.Coeff.mem_space
+#print axioms RPH.Coeff.mem_space
+
+#check RPH.Coeff.good
+#print RPH.Coeff.good
+#print axioms RPH.Coeff.good
+
+#check RPH.Coeff.projection
+#print RPH.Coeff.projection
+#print axioms RPH.Coeff.projection
+
+#check RPH.Coeff.adjacent
+#print RPH.Coeff.adjacent
+#print axioms RPH.Coeff.adjacent
+
+#check RPH.Coeff.adjacent_center
+#print RPH.Coeff.adjacent_center
+#print axioms RPH.Coeff.adjacent_center
+
+#check RPH.Coeff.adjacent_space
+#print RPH.Coeff.adjacent_space
+#print axioms RPH.Coeff.adjacent_space
+
+#check RPH.Coeff.coordinate_rank
+#print RPH.Coeff.coordinate_rank
+#print axioms RPH.Coeff.coordinate_rank
+
+#check RPH.Coeff.adjacent_rank
+#print RPH.Coeff.adjacent_rank
+#print axioms RPH.Coeff.adjacent_rank
+
+#check RPH.Coeff.count_iff
+#print RPH.Coeff.count_iff
+#print axioms RPH.Coeff.count_iff
+
+#check RPH.Coeff.adjacent_infinite
+#print RPH.Coeff.adjacent_infinite
+#print axioms RPH.Coeff.adjacent_infinite
+
+#check RPH.Coeff.adjacent_finite
+#print RPH.Coeff.adjacent_finite
+#print axioms RPH.Coeff.adjacent_finite
+
+#check RPH.Coeff.affine
+#print RPH.Coeff.affine
+#print axioms RPH.Coeff.affine
+
+#check RPH.Coeff.times
+#print RPH.Coeff.times
+#print axioms RPH.Coeff.times
+
+#check RPH.Coeff.affine_center
+#print RPH.Coeff.affine_center
+#print axioms RPH.Coeff.affine_center
+
+#check RPH.Coeff.affine_alg
+#print RPH.Coeff.affine_alg
+#print axioms RPH.Coeff.affine_alg
+
+#check RPH.Coeff.block
+#print RPH.Coeff.block
+#print axioms RPH.Coeff.block
+
+#check RPH.Coeff.distinct
+#print RPH.Coeff.distinct
+#print axioms RPH.Coeff.distinct
+
+#check RPH.Coeff.block_sum
+#print RPH.Coeff.block_sum
+#print axioms RPH.Coeff.block_sum
+
+#check RPH.Coeff.affine_independent
+#print RPH.Coeff.affine_independent
+#print axioms RPH.Coeff.affine_independent
+
+#check RPH.Coeff.shifted
+#print RPH.Coeff.shifted
+#print axioms RPH.Coeff.shifted
+
+#check RPH.Coeff.piece
+#print RPH.Coeff.piece
+#print axioms RPH.Coeff.piece
+
+#check RPH.Coeff.shifted_sum
+#print RPH.Coeff.shifted_sum
+#print axioms RPH.Coeff.shifted_sum
+
+#check RPH.Coeff.affine_rank
+#print RPH.Coeff.affine_rank
+#print axioms RPH.Coeff.affine_rank
+
+#check RPH.Coeff.affine_good
+#print RPH.Coeff.affine_good
+#print axioms RPH.Coeff.affine_good
+
+#check RPH.Coeff.affine_times
+#print RPH.Coeff.affine_times
+#print axioms RPH.Coeff.affine_times
+
+#check RPH.Coeff.conclusion
+#print RPH.Coeff.conclusion
+#print axioms RPH.Coeff.conclusion
+
+#check RPH.Coeff.fractions
+#print RPH.Coeff.fractions
+#print axioms RPH.Coeff.fractions
+
+#check RPH.Coeff.rational_functions
+#print RPH.Coeff.rational_functions
+#print axioms RPH.Coeff.rational_functions
+
+#check RPH.Coeff.times_infinite
+#print RPH.Coeff.times_infinite
+#print axioms RPH.Coeff.times_infinite
+
+#check RPH.Coeff.times_finite
+#print RPH.Coeff.times_finite
+#print axioms RPH.Coeff.times_finite
+
+#check RPH.Coeff.leading_digits
+#print RPH.Coeff.leading_digits
+#print axioms RPH.Coeff.leading_digits
+
+#check RPH.Coeff.irrational_independent
+#print RPH.Coeff.irrational_independent
+#print axioms RPH.Coeff.irrational_independent
+
+#check RPH.Coeff.digits_exclusion
+#print RPH.Coeff.digits_exclusion
+#print axioms RPH.Coeff.digits_exclusion
+
+#check RPH.Coeff.mixed
+#print RPH.Coeff.mixed
+#print axioms RPH.Coeff.mixed
+
+#check RPH.Coeff.fixed
+#print RPH.Coeff.fixed
+#print axioms RPH.Coeff.fixed
+
+#check RPH.Coeff.arithmetic_all
+#print RPH.Coeff.arithmetic_all
+#print axioms RPH.Coeff.arithmetic_all
+
+#check RPH.Coeff.arithmetic
+#print RPH.Coeff.arithmetic
+#print axioms RPH.Coeff.arithmetic
+
+#check RPH.Coeff.standard
+#print RPH.Coeff.standard
+#print axioms RPH.Coeff.standard
+
+#check RPH.Coeff.Mixed
+#print RPH.Coeff.Mixed
+#print axioms RPH.Coeff.Mixed
+
+#check RPH.Coeff.Fixed
+#print RPH.Coeff.Fixed
+#print axioms RPH.Coeff.Fixed
+
+#check RPH.Coeff.reindex
+#print RPH.Coeff.reindex
+#print axioms RPH.Coeff.reindex
+
+#check RPH.Coeff.free_regular
+#print RPH.Coeff.free_regular
+#print axioms RPH.Coeff.free_regular
+
+#check RPH.Coeff.pair_regular
+#print RPH.Coeff.pair_regular
+#print axioms RPH.Coeff.pair_regular
+
+#check RPH.Coeff.product_regular
+#print RPH.Coeff.product_regular
+#print axioms RPH.Coeff.product_regular
+
+#check RPH.Coeff.nat_linear
+#print RPH.Coeff.nat_linear
+#print axioms RPH.Coeff.nat_linear
+
+#check RPH.Coeff.adjacent_criterion
+#print RPH.Coeff.adjacent_criterion
+#print axioms RPH.Coeff.adjacent_criterion
+
+#check RPH.Coeff.fractions_criterion
+#print RPH.Coeff.fractions_criterion
+#print axioms RPH.Coeff.fractions_criterion
+
+#check RPH.Coeff.rational_functions_criterion
+#print RPH.Coeff.rational_functions_criterion
+#print axioms RPH.Coeff.rational_functions_criterion
+
+#check RPH.Coeff.times_infinite_criterion
+#print RPH.Coeff.times_infinite_criterion
+#print axioms RPH.Coeff.times_infinite_criterion
+
+#check RPH.Coeff.times_finite_criterion
+#print RPH.Coeff.times_finite_criterion
+#print axioms RPH.Coeff.times_finite_criterion
+
+#check RPH.Coeff.leading_digits_criterion
+#print RPH.Coeff.leading_digits_criterion
+#print axioms RPH.Coeff.leading_digits_criterion
+
+#check RPH.Coeff.digits_exclusion_criterion
+#print RPH.Coeff.digits_exclusion_criterion
+#print axioms RPH.Coeff.digits_exclusion_criterion
+
+#check RPH.Coeff.affine_criterion
+#print RPH.Coeff.affine_criterion
+#print axioms RPH.Coeff.affine_criterion
+
+#check RPH.Coeff.quartic_frequency
+#print RPH.Coeff.quartic_frequency
+#print axioms RPH.Coeff.quartic_frequency
+
+#check RPH.Digits.decimal
+#print RPH.Digits.decimal
+#print axioms RPH.Digits.decimal
+
+#check RPH.Coeff.criterion
+#print RPH.Coeff.criterion
+#print axioms RPH.Coeff.criterion
+
+#check RPH.Coeff.passes
+#print RPH.Coeff.passes
+#print axioms RPH.Coeff.passes
+
+#check RPH.Coeff.frequency
+#print RPH.Coeff.frequency
+#print axioms RPH.Coeff.frequency
+
+#check RPH.Coeff.progression
+#print RPH.Coeff.progression
+#print axioms RPH.Coeff.progression
+
+#check RPH.Main.sparse_frequency
+#print RPH.Main.sparse_frequency
+#print axioms RPH.Main.sparse_frequency
+
+#check RPH.Coeff.First
+#print RPH.Coeff.First
+#print axioms RPH.Coeff.First
+
+#check RPH.Coeff.first_collapse
+#print RPH.Coeff.first_collapse
+#print axioms RPH.Coeff.first_collapse
+
+#check RPH.Coeff.power_mem_iff
+#print RPH.Coeff.power_mem_iff
+#print axioms RPH.Coeff.power_mem_iff
+
+#check RPH.Coeff.norm_power
+#print RPH.Coeff.norm_power
+#print axioms RPH.Coeff.norm_power
+
+#check RPH.Coeff.relative_degree
+#print RPH.Coeff.relative_degree
+#print axioms RPH.Coeff.relative_degree
+
+#check RPH.Coeff.degree
+#print RPH.Coeff.degree
+#print axioms RPH.Coeff.degree
+
+#check RPH.Coeff.powers_independent
+#print RPH.Coeff.powers_independent
+#print axioms RPH.Coeff.powers_independent
+
+#check RPH.Coeff.quarticBase
+#print RPH.Coeff.quarticBase
+#print axioms RPH.Coeff.quarticBase
+
+#check RPH.Coeff.quarticBase_sq
+#print RPH.Coeff.quarticBase_sq
+#print axioms RPH.Coeff.quarticBase_sq
+
+#check RPH.Coeff.quarticBase_large
+#print RPH.Coeff.quarticBase_large
+#print axioms RPH.Coeff.quarticBase_large
+
+#check RPH.Coeff.quarticBase_alg
+#print RPH.Coeff.quarticBase_alg
+#print axioms RPH.Coeff.quarticBase_alg
+
+#check RPH.Coeff.quarticBase_outside
+#print RPH.Coeff.quarticBase_outside
+#print axioms RPH.Coeff.quarticBase_outside
+
+#check RPH.Coeff.quarticBase_type
+#print RPH.Coeff.quarticBase_type
+#print axioms RPH.Coeff.quarticBase_type
+
+#check RPH.Coeff.quarticBase_first
+#print RPH.Coeff.quarticBase_first
+#print axioms RPH.Coeff.quarticBase_first
+
+#check RPH.Coeff.quarticBase_degree
+#print RPH.Coeff.quarticBase_degree
+#print axioms RPH.Coeff.quarticBase_degree
+
+#check RPH.Coeff.quarticBase_two
+#print RPH.Coeff.quarticBase_two
+#print axioms RPH.Coeff.quarticBase_two
+
+#check RPH.Coeff.quarticBase_three
+#print RPH.Coeff.quarticBase_three
+#print axioms RPH.Coeff.quarticBase_three
+
+#check RPH.Coeff.quarticBase_ranks
+#print RPH.Coeff.quarticBase_ranks
+#print axioms RPH.Coeff.quarticBase_ranks
+
+#check RPH.Coeff.quarticBase_rate
+#print RPH.Coeff.quarticBase_rate
+#print axioms RPH.Coeff.quarticBase_rate
+
+#check RPH.Coeff.quarticBase_bad
+#print RPH.Coeff.quarticBase_bad
+#print axioms RPH.Coeff.quarticBase_bad
+
+#check RPH.Coeff.three_halves_dependent
+#print RPH.Coeff.three_halves_dependent
+#print axioms RPH.Coeff.three_halves_dependent
+
+#check RPH.Coeff.three_halves_bound
+#print RPH.Coeff.three_halves_bound
+#print axioms RPH.Coeff.three_halves_bound
+
+#check RPH.Coeff.parts
+#print RPH.Coeff.parts
+#print axioms RPH.Coeff.parts
+
+#check RPH.Coeff.parts_alg
+#print RPH.Coeff.parts_alg
+#print axioms RPH.Coeff.parts_alg
+
+#check RPH.Coeff.parts_rat
+#print RPH.Coeff.parts_rat
+#print axioms RPH.Coeff.parts_rat
+
+#check RPH.Coeff.eval_part
+#print RPH.Coeff.eval_part
+#print axioms RPH.Coeff.eval_part
+
+#check RPH.Coeff.proper
+#print RPH.Coeff.proper
+#print axioms RPH.Coeff.proper
+
+#check RPH.Coeff.poles
+#print RPH.Coeff.poles
+#print axioms RPH.Coeff.poles
+
+#check RPH.Coeff.bounded_fractions
+#print RPH.Coeff.bounded_fractions
+#print axioms RPH.Coeff.bounded_fractions
+
+#check RPH.Coeff.Data
+#print RPH.Coeff.Data
+#print axioms RPH.Coeff.Data
+
+#check RPH.Coeff.Data.mk
+#print RPH.Coeff.Data.mk
+#print axioms RPH.Coeff.Data.mk
+
+#check RPH.Coeff.Data.f
+#print RPH.Coeff.Data.f
+#print axioms RPH.Coeff.Data.f
+
+#check RPH.Coeff.Data.x
+#print RPH.Coeff.Data.x
+#print axioms RPH.Coeff.Data.x
+
+#check RPH.Coeff.Data.a
+#print RPH.Coeff.Data.a
+#print axioms RPH.Coeff.Data.a
+
+#check RPH.Coeff.Data.large
+#print RPH.Coeff.Data.large
+#print axioms RPH.Coeff.Data.large
+
+#check RPH.Coeff.Data.base
+#print RPH.Coeff.Data.base
+#print axioms RPH.Coeff.Data.base
+
+#check RPH.Coeff.Data.lift
+#print RPH.Coeff.Data.lift
+#print axioms RPH.Coeff.Data.lift
+
+#check RPH.Coeff.Data.period
+#print RPH.Coeff.Data.period
+#print axioms RPH.Coeff.Data.period
+
+#check RPH.Coeff.exists_data
+#print RPH.Coeff.exists_data
+#print axioms RPH.Coeff.exists_data
+
+#check RPH.Coeff.Data.growth
+#print RPH.Coeff.Data.growth
+#print axioms RPH.Coeff.Data.growth
+
+#check RPH.Coeff.Data.nonzero
+#print RPH.Coeff.Data.nonzero
+#print axioms RPH.Coeff.Data.nonzero
+
+#check RPH.Coeff.Data.monomial
+#print RPH.Coeff.Data.monomial
+#print axioms RPH.Coeff.Data.monomial
+
+#check RPH.Coeff.Data.coefficient
+#print RPH.Coeff.Data.coefficient
+#print axioms RPH.Coeff.Data.coefficient
+
+#check RPH.Coeff.Data.seed
+#print RPH.Coeff.Data.seed
+#print axioms RPH.Coeff.Data.seed
+
+#check RPH.Coeff.Data.covers
+#print RPH.Coeff.Data.covers
+#print axioms RPH.Coeff.Data.covers
+
+#check RPH.Coeff.Data.in_support
+#print RPH.Coeff.Data.in_support
+#print axioms RPH.Coeff.Data.in_support
+
+#check RPH.Coeff.Data.orbit
+#print RPH.Coeff.Data.orbit
+#print axioms RPH.Coeff.Data.orbit
+
+#check RPH.Coeff.Data.monomial_injective
+#print RPH.Coeff.Data.monomial_injective
+#print axioms RPH.Coeff.Data.monomial_injective
+
+#check RPH.Coeff.Data.seed_eq
+#print RPH.Coeff.Data.seed_eq
+#print axioms RPH.Coeff.Data.seed_eq
+
+#check RPH.Coeff.Data.evaluates
+#print RPH.Coeff.Data.evaluates
+#print axioms RPH.Coeff.Data.evaluates
+
+#check RPH.Coeff.Data.frame
+#print RPH.Coeff.Data.frame
+#print axioms RPH.Coeff.Data.frame
+
+#check RPH.Coeff.full_of_no_row
+#print RPH.Coeff.full_of_no_row
+#print axioms RPH.Coeff.full_of_no_row
+
+#check RPH.Coeff.Data.projected_full
+#print RPH.Coeff.Data.projected_full
+#print axioms RPH.Coeff.Data.projected_full
+
+#check RPH.Coeff.Data.conjugated_full
+#print RPH.Coeff.Data.conjugated_full
+#print axioms RPH.Coeff.Data.conjugated_full
+
+#check RPH.Coeff.Data.conjugated_eq
+#print RPH.Coeff.Data.conjugated_eq
+#print axioms RPH.Coeff.Data.conjugated_eq
+
+#check RPH.Coeff.space_mod
+#print RPH.Coeff.space_mod
+#print axioms RPH.Coeff.space_mod
+
+#check RPH.Coeff.Data.exceptional_set
+#print RPH.Coeff.Data.exceptional_set
+#print axioms RPH.Coeff.Data.exceptional_set
+
+#check RPH.Coeff.Data.first
+#print RPH.Coeff.Data.first
+#print axioms RPH.Coeff.Data.first
+
+#check RPH.Coeff.admissibleTime
+#print RPH.Coeff.admissibleTime
+#print axioms RPH.Coeff.admissibleTime
+
+#check RPH.Coeff.Data.admissible_progression
+#print RPH.Coeff.Data.admissible_progression
+#print axioms RPH.Coeff.Data.admissible_progression
+
+#check RPH.Coeff.agrees
+#print RPH.Coeff.agrees
+#print axioms RPH.Coeff.agrees
+
+#check RPH.Coeff.agrees_at_one
+#print RPH.Coeff.agrees_at_one
+#print axioms RPH.Coeff.agrees_at_one
+
+#check RPH.Coeff.Data.simple_primes
+#print RPH.Coeff.Data.simple_primes
+#print axioms RPH.Coeff.Data.simple_primes
+
+#check RPH.Coeff.simple_primes
+#print RPH.Coeff.simple_primes
+#print axioms RPH.Coeff.simple_primes
+
+#check RPH.Coeff.Data.simple_full
+#print RPH.Coeff.Data.simple_full
+#print axioms RPH.Coeff.Data.simple_full
+
+#check RPH.Coeff.simple_infinite
+#print RPH.Coeff.simple_infinite
+#print axioms RPH.Coeff.simple_infinite
+
+#check RPH.Coeff.combine
+#print RPH.Coeff.combine
+#print axioms RPH.Coeff.combine
+
+#check RPH.Coeff.combine_apply
+#print RPH.Coeff.combine_apply
+#print axioms RPH.Coeff.combine_apply
+
+#check RPH.Coeff.combine_injective
+#print RPH.Coeff.combine_injective
+#print axioms RPH.Coeff.combine_injective
+
+#check RPH.Coeff.combine_range
+#print RPH.Coeff.combine_range
+#print axioms RPH.Coeff.combine_range
+
+#check RPH.Coeff.quotient_dimension
+#print RPH.Coeff.quotient_dimension
+#print axioms RPH.Coeff.quotient_dimension
+
+#check RPH.Coeff.Data.dimension
+#print RPH.Coeff.Data.dimension
+#print axioms RPH.Coeff.Data.dimension
+
+#check RPH.Coeff.Data.rank_eq
+#print RPH.Coeff.Data.rank_eq
+#print axioms RPH.Coeff.Data.rank_eq
+
+#check RPH.Coeff.Data.rank_pos
+#print RPH.Coeff.Data.rank_pos
+#print axioms RPH.Coeff.Data.rank_pos
+
+#check RPH.Coeff.Data.necessary_dimension
+#print RPH.Coeff.Data.necessary_dimension
+#print axioms RPH.Coeff.Data.necessary_dimension
+
+#check RPH.Coeff.Data.coeff_zero
+#print RPH.Coeff.Data.coeff_zero
+#print axioms RPH.Coeff.Data.coeff_zero
+
+#check RPH.Coeff.Data.needs_independence
+#print RPH.Coeff.Data.needs_independence
+#print axioms RPH.Coeff.Data.needs_independence
+
+#check RPH.Coeff.space_le
+#print RPH.Coeff.space_le
+#print axioms RPH.Coeff.space_le
+
+#check RPH.Coeff.good_of_space_zero
+#print RPH.Coeff.good_of_space_zero
+#print axioms RPH.Coeff.good_of_space_zero
+
+#check RPH.Coeff.rationalMatrix
+#print RPH.Coeff.rationalMatrix
+#print axioms RPH.Coeff.rationalMatrix
+
+#check RPH.Coeff.rational_good
+#print RPH.Coeff.rational_good
+#print axioms RPH.Coeff.rational_good
+
+#check RPH.Coeff.rational_independent
+#print RPH.Coeff.rational_independent
+#print axioms RPH.Coeff.rational_independent
+
+#check RPH.Coeff.positiveCoeffs
+#print RPH.Coeff.positiveCoeffs
+#print axioms RPH.Coeff.positiveCoeffs
+
+#check RPH.Coeff.rational_polynomial
+#print RPH.Coeff.rational_polynomial
+#print axioms RPH.Coeff.rational_polynomial
+
+#check RPH.Coeff.integer_base
+#print RPH.Coeff.integer_base
+#print axioms RPH.Coeff.integer_base
+
+#check RPH.Coeff.linear
+#print RPH.Coeff.linear
+#print axioms RPH.Coeff.linear
+
+#check RPH.Coeff.linear_center
+#print RPH.Coeff.linear_center
+#print axioms RPH.Coeff.linear_center
+
+#check RPH.Coeff.linear_independent
+#print RPH.Coeff.linear_independent
+#print axioms RPH.Coeff.linear_independent
+
+#check RPH.Coeff.digits
+#print RPH.Coeff.digits
+#print axioms RPH.Coeff.digits
+
+#check RPH.Coeff.Data.sufficient
+#print RPH.Coeff.Data.sufficient
+#print axioms RPH.Coeff.Data.sufficient
+
+#check RPH.Coeff.Data.residue
+#print RPH.Coeff.Data.residue
+#print axioms RPH.Coeff.Data.residue
+
+#check RPH.Coeff.Data.criterion
+#print RPH.Coeff.Data.criterion
+#print axioms RPH.Coeff.Data.criterion
+
+#check RPH.Coeff.reduction
+#print RPH.Coeff.reduction
+#print axioms RPH.Coeff.reduction
+
+#check RPH.Coeff.restrictions
+#print RPH.Coeff.restrictions
+#print axioms RPH.Coeff.restrictions
+
+#check RPH.Coeff.rational_space
+#print RPH.Coeff.rational_space
+#print axioms RPH.Coeff.rational_space
+
+#check RPH.Coeff.rational_rank
+#print RPH.Coeff.rational_rank
+#print axioms RPH.Coeff.rational_rank
+
+#check RPH.Coeff.Data.robust_finite
+#print RPH.Coeff.Data.robust_finite
+#print axioms RPH.Coeff.Data.robust_finite
+
+#check RPH.Coeff.Data.robust
+#print RPH.Coeff.Data.robust
+#print axioms RPH.Coeff.Data.robust
+
+#check RPH.Coeff.row
+#print RPH.Coeff.row
+#print axioms RPH.Coeff.row
+
+#check RPH.Coeff.row_apply
+#print RPH.Coeff.row_apply
+#print axioms RPH.Coeff.row_apply
+
+#check RPH.Coeff.row_commutes
+#print RPH.Coeff.row_commutes
+#print axioms RPH.Coeff.row_commutes
+
+#check RPH.Coeff.row_single
+#print RPH.Coeff.row_single
+#print axioms RPH.Coeff.row_single
+
+#check RPH.Coeff.transfer
+#print RPH.Coeff.transfer
+#print axioms RPH.Coeff.transfer
+
+#check RPH.Coeff.fixed_iff
+#print RPH.Coeff.fixed_iff
+#print axioms RPH.Coeff.fixed_iff
+
+#check RPH.Coeff.Data.row_coeff
+#print RPH.Coeff.Data.row_coeff
+#print axioms RPH.Coeff.Data.row_coeff
+
+#check RPH.Coeff.Data.space_iff
+#print RPH.Coeff.Data.space_iff
+#print axioms RPH.Coeff.Data.space_iff
+
+#check RPH.Coeff.Data.grows_monomial
+#print RPH.Coeff.Data.grows_monomial
+#print axioms RPH.Coeff.Data.grows_monomial
+
+#check RPH.Coeff.Data.annihilates_iff
+#print RPH.Coeff.Data.annihilates_iff
+#print axioms RPH.Coeff.Data.annihilates_iff
+
+#check RPH.Coeff.Data.grows_iff
+#print RPH.Coeff.Data.grows_iff
+#print axioms RPH.Coeff.Data.grows_iff
+
+#check RPH.Coeff.Data.multiple
+#print RPH.Coeff.Data.multiple
+#print axioms RPH.Coeff.Data.multiple
+
+#check RPH.Coeff.Data.fixes_monomial
+#print RPH.Coeff.Data.fixes_monomial
+#print axioms RPH.Coeff.Data.fixes_monomial
+
+#check RPH.Coeff.Data.finite_iff
+#print RPH.Coeff.Data.finite_iff
+#print axioms RPH.Coeff.Data.finite_iff
+
+#check RPH.Coeff.Data.infinite_zero
+#print RPH.Coeff.Data.infinite_zero
+#print axioms RPH.Coeff.Data.infinite_zero
+
+#check RPH.Coeff.Data.independent_iff
+#print RPH.Coeff.Data.independent_iff
+#print axioms RPH.Coeff.Data.independent_iff
+
+#check RPH.Coeff.rational_rows
+#print RPH.Coeff.rational_rows
+#print axioms RPH.Coeff.rational_rows
+
+#check RPH.Coeff.Data.infinite
+#print RPH.Coeff.Data.infinite
+#print axioms RPH.Coeff.Data.infinite
+
+#check RPH.Coeff.Data.infinite_good
+#print RPH.Coeff.Data.infinite_good
+#print axioms RPH.Coeff.Data.infinite_good
+
+#check RPH.Coeff.family
+#print RPH.Coeff.family
+#print axioms RPH.Coeff.family
+
+#check RPH.Coeff.Data.formula
+#print RPH.Coeff.Data.formula
+#print axioms RPH.Coeff.Data.formula
+
+#check RPH.Coeff.capture_width
+#print RPH.Coeff.capture_width
+#print axioms RPH.Coeff.capture_width
+
+#check RPH.Coeff.dependent_window
+#print RPH.Coeff.dependent_window
+#print axioms RPH.Coeff.dependent_window
+
+#check RPH.Coeff.dependent
+#print RPH.Coeff.dependent
+#print axioms RPH.Coeff.dependent
+
+#check RPH.Coeff.no_exceptional
+#print RPH.Coeff.no_exceptional
+#print axioms RPH.Coeff.no_exceptional
+
+#check RPH.Coeff.uniform_passes
+#print RPH.Coeff.uniform_passes
+#print axioms RPH.Coeff.uniform_passes
 
 #check RPH.Coefficient.FiniteSurjective
 #print RPH.Coefficient.FiniteSurjective
@@ -4411,6 +5403,386 @@ import RPH
 #check RPH.not_uniform_iff
 #print RPH.not_uniform_iff
 #print axioms RPH.not_uniform_iff
+
+#check RPH.Digits.variableTerm
+#print RPH.Digits.variableTerm
+#print axioms RPH.Digits.variableTerm
+
+#check RPH.Digits.variable_prime
+#print RPH.Digits.variable_prime
+#print axioms RPH.Digits.variable_prime
+
+#check RPH.Digits.family
+#print RPH.Digits.family
+#print axioms RPH.Digits.family
+
+#check RPH.Digits.digit_irreducible
+#print RPH.Digits.digit_irreducible
+#print axioms RPH.Digits.digit_irreducible
+
+#check RPH.Digits.digit_degree
+#print RPH.Digits.digit_degree
+#print axioms RPH.Digits.digit_degree
+
+#check RPH.Digits.digit_totalDegree
+#print RPH.Digits.digit_totalDegree
+#print axioms RPH.Digits.digit_totalDegree
+
+#check RPH.Digits.digit_height
+#print RPH.Digits.digit_height
+#print axioms RPH.Digits.digit_height
+
+#check RPH.Digits.w
+#print RPH.Digits.w
+#print axioms RPH.Digits.w
+
+#check RPH.Digits.number
+#print RPH.Digits.number
+#print axioms RPH.Digits.number
+
+#check RPH.Digits.variable_eval
+#print RPH.Digits.variable_eval
+#print axioms RPH.Digits.variable_eval
+
+#check RPH.Digits.digit_root
+#print RPH.Digits.digit_root
+#print axioms RPH.Digits.digit_root
+
+#check RPH.Digits.moving_square
+#print RPH.Digits.moving_square
+#print axioms RPH.Digits.moving_square
+
+#check RPH.Digits.fixed_power
+#print RPH.Digits.fixed_power
+#print axioms RPH.Digits.fixed_power
+
+#check RPH.Digits.squarepart_growth
+#print RPH.Digits.squarepart_growth
+#print axioms RPH.Digits.squarepart_growth
+
+#check RPH.Digits.no_perfect_powers
+#print RPH.Digits.no_perfect_powers
+#print axioms RPH.Digits.no_perfect_powers
+
+#check RPH.Digits.sample
+#print RPH.Digits.sample
+#print axioms RPH.Digits.sample
+
+#check RPH.Digits.sample_group
+#print RPH.Digits.sample_group
+#print axioms RPH.Digits.sample_group
+
+#check RPH.Digits.trinomial
+#print RPH.Digits.trinomial
+#print axioms RPH.Digits.trinomial
+
+#check RPH.Digits.trinomial_degree
+#print RPH.Digits.trinomial_degree
+#print axioms RPH.Digits.trinomial_degree
+
+#check RPH.Digits.trinomial_group
+#print RPH.Digits.trinomial_group
+#print axioms RPH.Digits.trinomial_group
+
+#check RPH.Digits.eventual_trinomial
+#print RPH.Digits.eventual_trinomial
+#print axioms RPH.Digits.eventual_trinomial
+
+#check RPH.Digits.decimals
+#print RPH.Digits.decimals
+#print axioms RPH.Digits.decimals
+
+#check RPH.Digits.decimals_alg
+#print RPH.Digits.decimals_alg
+#print axioms RPH.Digits.decimals_alg
+
+#check RPH.Digits.radical_independence
+#print RPH.Digits.radical_independence
+#print axioms RPH.Digits.radical_independence
+
+#check RPH.Digits.decimals_independent
+#print RPH.Digits.decimals_independent
+#print axioms RPH.Digits.decimals_independent
+
+#check RPH.Digits.decimal_quintic
+#print RPH.Digits.decimal_quintic
+#print axioms RPH.Digits.decimal_quintic
+
+#check RPH.Disc.from_fixed
+#print RPH.Disc.from_fixed
+#print axioms RPH.Disc.from_fixed
+
+#check RPH.Disc.quintic_case
+#print RPH.Disc.quintic_case
+#print axioms RPH.Disc.quintic_case
+
+#check RPH.Disc.simple_dvd
+#print RPH.Disc.simple_dvd
+#print axioms RPH.Disc.simple_dvd
+
+#check RPH.Disc.squeeze
+#print RPH.Disc.squeeze
+#print axioms RPH.Disc.squeeze
+
+#check RPH.Disc.transfer
+#print RPH.Disc.transfer
+#print axioms RPH.Disc.transfer
+
+#check RPH.Disc.RootData
+#print RPH.Disc.RootData
+#print axioms RPH.Disc.RootData
+
+#check RPH.Disc.RootData.mk
+#print RPH.Disc.RootData.mk
+#print axioms RPH.Disc.RootData.mk
+
+#check RPH.Disc.RootData.K
+#print RPH.Disc.RootData.K
+#print axioms RPH.Disc.RootData.K
+
+#check RPH.Disc.RootData.field
+#print RPH.Disc.RootData.field
+#print axioms RPH.Disc.RootData.field
+
+#check RPH.Disc.RootData.number
+#print RPH.Disc.RootData.number
+#print axioms RPH.Disc.RootData.number
+
+#check RPH.Disc.RootData.a
+#print RPH.Disc.RootData.a
+#print axioms RPH.Disc.RootData.a
+
+#check RPH.Disc.RootData.generated
+#print RPH.Disc.RootData.generated
+#print axioms RPH.Disc.RootData.generated
+
+#check RPH.Disc.RootData.index
+#print RPH.Disc.RootData.index
+#print axioms RPH.Disc.RootData.index
+
+#check RPH.Disc.root_exists
+#print RPH.Disc.root_exists
+#print axioms RPH.Disc.root_exists
+
+#check RPH.Disc.root_formula
+#print RPH.Disc.root_formula
+#print axioms RPH.Disc.root_formula
+
+#check RPH.Disc.InfiniteThreshold
+#print RPH.Disc.InfiniteThreshold
+#print axioms RPH.Disc.InfiniteThreshold
+
+#check RPH.Disc.three_halves_infinite
+#print RPH.Disc.three_halves_infinite
+#print axioms RPH.Disc.three_halves_infinite
+
+#check RPH.Disc.full
+#print RPH.Disc.full
+#print axioms RPH.Disc.full
+
+#check RPH.Disc.Formula
+#print RPH.Disc.Formula
+#print axioms RPH.Disc.Formula
+
+#check RPH.Disc.root_sequence
+#print RPH.Disc.root_sequence
+#print axioms RPH.Disc.root_sequence
+
+#check RPH.Disc.family_transfer
+#print RPH.Disc.family_transfer
+#print axioms RPH.Disc.family_transfer
+
+#check RPH.Disc.fixed_infinite
+#print RPH.Disc.fixed_infinite
+#print axioms RPH.Disc.fixed_infinite
+
+#check RPH.Disc.fields
+#print RPH.Disc.fields
+#print axioms RPH.Disc.fields
+
+#check RPH.Disc.quintics
+#print RPH.Disc.quintics
+#print axioms RPH.Disc.quintics
+
+#check RPH.Disc.orderIndex
+#print RPH.Disc.orderIndex
+#print axioms RPH.Disc.orderIndex
+
+#check RPH.Disc.order_discr
+#print RPH.Disc.order_discr
+#print axioms RPH.Disc.order_discr
+
+#check RPH.Disc.cast_discr
+#print RPH.Disc.cast_discr
+#print axioms RPH.Disc.cast_discr
+
+#check RPH.Disc.basis_factor
+#print RPH.Disc.basis_factor
+#print axioms RPH.Disc.basis_factor
+
+#check RPH.Disc.basis_discr
+#print RPH.Disc.basis_discr
+#print axioms RPH.Disc.basis_discr
+
+#check RPH.Disc.index_formula
+#print RPH.Disc.index_formula
+#print axioms RPH.Disc.index_formula
+
+#check RPH.Disc.atOne
+#print RPH.Disc.atOne
+#print axioms RPH.Disc.atOne
+
+#check RPH.Disc.atOne_affine
+#print RPH.Disc.atOne_affine
+#print axioms RPH.Disc.atOne_affine
+
+#check RPH.Disc.affine_bound
+#print RPH.Disc.affine_bound
+#print axioms RPH.Disc.affine_bound
+
+#check RPH.Disc.single_torus
+#print RPH.Disc.single_torus
+#print axioms RPH.Disc.single_torus
+
+#check RPH.Disc.affine_factor
+#print RPH.Disc.affine_factor
+#print axioms RPH.Disc.affine_factor
+
+#check RPH.Disc.affine_squarefree
+#print RPH.Disc.affine_squarefree
+#print axioms RPH.Disc.affine_squarefree
+
+#check RPH.Disc.vand
+#print RPH.Disc.vand
+#print axioms RPH.Disc.vand
+
+#check RPH.Disc.vand_prod
+#print RPH.Disc.vand_prod
+#print axioms RPH.Disc.vand_prod
+
+#check RPH.Disc.vand_sq_symm
+#print RPH.Disc.vand_sq_symm
+#print axioms RPH.Disc.vand_sq_symm
+
+#check RPH.Disc.poly
+#print RPH.Disc.poly
+#print axioms RPH.Disc.poly
+
+#check RPH.Disc.disc
+#print RPH.Disc.disc
+#print axioms RPH.Disc.disc
+
+#check RPH.Disc.poly_vieta
+#print RPH.Disc.poly_vieta
+#print axioms RPH.Disc.poly_vieta
+
+#check RPH.Disc.poly_map
+#print RPH.Disc.poly_map
+#print axioms RPH.Disc.poly_map
+
+#check RPH.Disc.poly_eval
+#print RPH.Disc.poly_eval
+#print axioms RPH.Disc.poly_eval
+
+#check RPH.Disc.poly_roots
+#print RPH.Disc.poly_roots
+#print axioms RPH.Disc.poly_roots
+
+#check RPH.Disc.linear_irreducible
+#print RPH.Disc.linear_irreducible
+#print axioms RPH.Disc.linear_irreducible
+
+#check RPH.Disc.diagonal_dvd
+#print RPH.Disc.diagonal_dvd
+#print axioms RPH.Disc.diagonal_dvd
+
+#check RPH.Disc.vand_simple
+#print RPH.Disc.vand_simple
+#print axioms RPH.Disc.vand_simple
+
+#check RPH.Disc.quotient_vanishes
+#print RPH.Disc.quotient_vanishes
+#print axioms RPH.Disc.quotient_vanishes
+
+#check RPH.Disc.unit_of_elem_unit
+#print RPH.Disc.unit_of_elem_unit
+#print axioms RPH.Disc.unit_of_elem_unit
+
+#check RPH.Disc.geometric
+#print RPH.Disc.geometric
+#print axioms RPH.Disc.geometric
+
+#check RPH.Disc.shifted
+#print RPH.Disc.shifted
+#print axioms RPH.Disc.shifted
+
+#check RPH.Disc.eval_shifted
+#print RPH.Disc.eval_shifted
+#print axioms RPH.Disc.eval_shifted
+
+#check RPH.Disc.geometric_shift
+#print RPH.Disc.geometric_shift
+#print axioms RPH.Disc.geometric_shift
+
+#check RPH.Disc.floor_rounded
+#print RPH.Disc.floor_rounded
+#print axioms RPH.Disc.floor_rounded
+
+#check RPH.Disc.shifts
+#print RPH.Disc.shifts
+#print axioms RPH.Disc.shifts
+
+#check RPH.Disc.rounded_action
+#print RPH.Disc.rounded_action
+#print axioms RPH.Disc.rounded_action
+
+#check RPH.Disc.finite_choice
+#print RPH.Disc.finite_choice
+#print axioms RPH.Disc.finite_choice
+
+#check RPH.Disc.separable_iff
+#print RPH.Disc.separable_iff
+#print axioms RPH.Disc.separable_iff
+
+#check RPH.Disc.geometric_five
+#print RPH.Disc.geometric_five
+#print axioms RPH.Disc.geometric_five
+
+#check RPH.Disc.split_five
+#print RPH.Disc.split_five
+#print axioms RPH.Disc.split_five
+
+#check RPH.Disc.vand_scaling
+#print RPH.Disc.vand_scaling
+#print axioms RPH.Disc.vand_scaling
+
+#check RPH.Disc.elem_scaling
+#print RPH.Disc.elem_scaling
+#print axioms RPH.Disc.elem_scaling
+
+#check RPH.Disc.poly_scaling
+#print RPH.Disc.poly_scaling
+#print axioms RPH.Disc.poly_scaling
+
+#check RPH.Disc.real_scaling
+#print RPH.Disc.real_scaling
+#print axioms RPH.Disc.real_scaling
+
+#check RPH.Disc.Rounded
+#print RPH.Disc.Rounded
+#print axioms RPH.Disc.Rounded
+
+#check RPH.Disc.normalized
+#print RPH.Disc.normalized
+#print axioms RPH.Disc.normalized
+
+#check RPH.Disc.normalized_disc
+#print RPH.Disc.normalized_disc
+#print axioms RPH.Disc.normalized_disc
+
+#check RPH.Disc.disc_growth
+#print RPH.Disc.disc_growth
+#print axioms RPH.Disc.disc_growth
 
 #check RPH.DivisorOrder.ord
 #print RPH.DivisorOrder.ord
@@ -6868,6 +8240,30 @@ import RPH
 #print RPH.FreeClosure.topE_perm
 #print axioms RPH.FreeClosure.topE_perm
 
+#check RPH.SimplePrime.Gap.archSlope
+#print RPH.SimplePrime.Gap.archSlope
+#print axioms RPH.SimplePrime.Gap.archSlope
+
+#check RPH.SimplePrime.Gap.theta_arch
+#print RPH.SimplePrime.Gap.theta_arch
+#print axioms RPH.SimplePrime.Gap.theta_arch
+
+#check RPH.SimplePrime.Gap.arch_pair
+#print RPH.SimplePrime.Gap.arch_pair
+#print axioms RPH.SimplePrime.Gap.arch_pair
+
+#check RPH.SimplePrime.Gap.salem_finite
+#print RPH.SimplePrime.Gap.salem_finite
+#print axioms RPH.SimplePrime.Gap.salem_finite
+
+#check RPH.SimplePrime.Gap.pair_arch_le
+#print RPH.SimplePrime.Gap.pair_arch_le
+#print axioms RPH.SimplePrime.Gap.pair_arch_le
+
+#check RPH.SimplePrime.Gap.single_arch_le
+#print RPH.SimplePrime.Gap.single_arch_le
+#print axioms RPH.SimplePrime.Gap.single_arch_le
+
 #check RPH.GapBinet.fibonacci_covers
 #print RPH.GapBinet.fibonacci_covers
 #print axioms RPH.GapBinet.fibonacci_covers
@@ -6944,6 +8340,22 @@ import RPH
 #print RPH.GapBinet.trace_nonsquare
 #print axioms RPH.GapBinet.trace_nonsquare
 
+#check RPH.SimplePrime.Gap.root_ne_zero
+#print RPH.SimplePrime.Gap.root_ne_zero
+#print axioms RPH.SimplePrime.Gap.root_ne_zero
+
+#check RPH.SimplePrime.Gap.pisot_pair
+#print RPH.SimplePrime.Gap.pisot_pair
+#print axioms RPH.SimplePrime.Gap.pisot_pair
+
+#check RPH.SimplePrime.Gap.expanding_pair
+#print RPH.SimplePrime.Gap.expanding_pair
+#print axioms RPH.SimplePrime.Gap.expanding_pair
+
+#check RPH.SimplePrime.Gap.pair_ne_one
+#print RPH.SimplePrime.Gap.pair_ne_one
+#print axioms RPH.SimplePrime.Gap.pair_ne_one
+
 #check RPH.Applications.squarefree_bound
 #print RPH.Applications.squarefree_bound
 #print axioms RPH.Applications.squarefree_bound
@@ -6956,6 +8368,198 @@ import RPH
 #print RPH.Applications.gap_threshold
 #print axioms RPH.Applications.gap_threshold
 
+#check RPH.SimplePrime.Gap.Roots
+#print RPH.SimplePrime.Gap.Roots
+#print axioms RPH.SimplePrime.Gap.Roots
+
+#check RPH.SimplePrime.Gap.tr
+#print RPH.SimplePrime.Gap.tr
+#print axioms RPH.SimplePrime.Gap.tr
+
+#check RPH.SimplePrime.Gap.b
+#print RPH.SimplePrime.Gap.b
+#print axioms RPH.SimplePrime.Gap.b
+
+#check RPH.SimplePrime.Gap.monomial
+#print RPH.SimplePrime.Gap.monomial
+#print axioms RPH.SimplePrime.Gap.monomial
+
+#check RPH.SimplePrime.Gap.H
+#print RPH.SimplePrime.Gap.H
+#print axioms RPH.SimplePrime.Gap.H
+
+#check RPH.SimplePrime.Gap.twoMin
+#print RPH.SimplePrime.Gap.twoMin
+#print axioms RPH.SimplePrime.Gap.twoMin
+
+#check RPH.SimplePrime.Gap.twoMin_le
+#print RPH.SimplePrime.Gap.twoMin_le
+#print axioms RPH.SimplePrime.Gap.twoMin_le
+
+#check RPH.SimplePrime.Gap.twoMin_eq
+#print RPH.SimplePrime.Gap.twoMin_eq
+#print axioms RPH.SimplePrime.Gap.twoMin_eq
+
+#check RPH.SimplePrime.Gap.twoMin_bound
+#print RPH.SimplePrime.Gap.twoMin_bound
+#print axioms RPH.SimplePrime.Gap.twoMin_bound
+
+#check RPH.SimplePrime.Gap.atDelta
+#print RPH.SimplePrime.Gap.atDelta
+#print axioms RPH.SimplePrime.Gap.atDelta
+
+#check RPH.SimplePrime.Gap.delta
+#print RPH.SimplePrime.Gap.delta
+#print axioms RPH.SimplePrime.Gap.delta
+
+#check RPH.SimplePrime.Gap.atDelta_unit
+#print RPH.SimplePrime.Gap.atDelta_unit
+#print axioms RPH.SimplePrime.Gap.atDelta_unit
+
+#check RPH.SimplePrime.Gap.atDelta_finite
+#print RPH.SimplePrime.Gap.atDelta_finite
+#print axioms RPH.SimplePrime.Gap.atDelta_finite
+
+#check RPH.SimplePrime.Gap.delta_sum
+#print RPH.SimplePrime.Gap.delta_sum
+#print axioms RPH.SimplePrime.Gap.delta_sum
+
+#check RPH.SimplePrime.Gap.finite_integral_le
+#print RPH.SimplePrime.Gap.finite_integral_le
+#print axioms RPH.SimplePrime.Gap.finite_integral_le
+
+#check RPH.SimplePrime.Gap.atDelta_le
+#print RPH.SimplePrime.Gap.atDelta_le
+#print axioms RPH.SimplePrime.Gap.atDelta_le
+
+#check RPH.SimplePrime.Gap.root_ne
+#print RPH.SimplePrime.Gap.root_ne
+#print axioms RPH.SimplePrime.Gap.root_ne
+
+#check RPH.SimplePrime.Gap.root_int
+#print RPH.SimplePrime.Gap.root_int
+#print axioms RPH.SimplePrime.Gap.root_int
+
+#check RPH.SimplePrime.Gap.delta_finite
+#print RPH.SimplePrime.Gap.delta_finite
+#print axioms RPH.SimplePrime.Gap.delta_finite
+
+#check RPH.SimplePrime.Gap.delta_nonneg
+#print RPH.SimplePrime.Gap.delta_nonneg
+#print axioms RPH.SimplePrime.Gap.delta_nonneg
+
+#check RPH.SimplePrime.Gap.delta_bound
+#print RPH.SimplePrime.Gap.delta_bound
+#print axioms RPH.SimplePrime.Gap.delta_bound
+
+#check RPH.SimplePrime.Gap.off_diagonal
+#print RPH.SimplePrime.Gap.off_diagonal
+#print axioms RPH.SimplePrime.Gap.off_diagonal
+
+#check RPH.SimplePrime.Gap.expand
+#print RPH.SimplePrime.Gap.expand
+#print axioms RPH.SimplePrime.Gap.expand
+
+#check RPH.SimplePrime.Gap.coeff_H
+#print RPH.SimplePrime.Gap.coeff_H
+#print axioms RPH.SimplePrime.Gap.coeff_H
+
+#check RPH.SimplePrime.Gap.mem_cases
+#print RPH.SimplePrime.Gap.mem_cases
+#print axioms RPH.SimplePrime.Gap.mem_cases
+
+#check RPH.SimplePrime.Gap.tr_trace
+#print RPH.SimplePrime.Gap.tr_trace
+#print axioms RPH.SimplePrime.Gap.tr_trace
+
+#check RPH.SimplePrime.Gap.theta_finite
+#print RPH.SimplePrime.Gap.theta_finite
+#print axioms RPH.SimplePrime.Gap.theta_finite
+
+#check RPH.SimplePrime.Gap.place_over
+#print RPH.SimplePrime.Gap.place_over
+#print axioms RPH.SimplePrime.Gap.place_over
+
+#check RPH.SimplePrime.Gap.transport_place
+#print RPH.SimplePrime.Gap.transport_place
+#print axioms RPH.SimplePrime.Gap.transport_place
+
+#check RPH.SimplePrime.Gap.orderP
+#print RPH.SimplePrime.Gap.orderP
+#print axioms RPH.SimplePrime.Gap.orderP
+
+#check RPH.SimplePrime.Gap.minP
+#print RPH.SimplePrime.Gap.minP
+#print axioms RPH.SimplePrime.Gap.minP
+
+#check RPH.SimplePrime.Gap.place_log_pos
+#print RPH.SimplePrime.Gap.place_log_pos
+#print axioms RPH.SimplePrime.Gap.place_log_pos
+
+#check RPH.SimplePrime.Gap.orderP_self
+#print RPH.SimplePrime.Gap.orderP_self
+#print axioms RPH.SimplePrime.Gap.orderP_self
+
+#check RPH.SimplePrime.Gap.minP_le
+#print RPH.SimplePrime.Gap.minP_le
+#print axioms RPH.SimplePrime.Gap.minP_le
+
+#check RPH.SimplePrime.Gap.minP_independent
+#print RPH.SimplePrime.Gap.minP_independent
+#print axioms RPH.SimplePrime.Gap.minP_independent
+
+#check RPH.SimplePrime.Gap.atDelta_eq
+#print RPH.SimplePrime.Gap.atDelta_eq
+#print axioms RPH.SimplePrime.Gap.atDelta_eq
+
+#check RPH.SimplePrime.Gap.half_recover
+#print RPH.SimplePrime.Gap.half_recover
+#print axioms RPH.SimplePrime.Gap.half_recover
+
+#check RPH.SimplePrime.Gap.squareIndex
+#print RPH.SimplePrime.Gap.squareIndex
+#print axioms RPH.SimplePrime.Gap.squareIndex
+
+#check RPH.SimplePrime.Gap.squareIndex_ne
+#print RPH.SimplePrime.Gap.squareIndex_ne
+#print axioms RPH.SimplePrime.Gap.squareIndex_ne
+
+#check RPH.SimplePrime.Gap.half
+#print RPH.SimplePrime.Gap.half
+#print axioms RPH.SimplePrime.Gap.half
+
+#check RPH.SimplePrime.Gap.half_eq
+#print RPH.SimplePrime.Gap.half_eq
+#print axioms RPH.SimplePrime.Gap.half_eq
+
+#check RPH.SimplePrime.Gap.half_coeff
+#print RPH.SimplePrime.Gap.half_coeff
+#print axioms RPH.SimplePrime.Gap.half_coeff
+
+#check RPH.SimplePrime.Gap.half_square
+#print RPH.SimplePrime.Gap.half_square
+#print axioms RPH.SimplePrime.Gap.half_square
+
+#check RPH.SimplePrime.Gap.half_mem
+#print RPH.SimplePrime.Gap.half_mem
+#print axioms RPH.SimplePrime.Gap.half_mem
+
+#check RPH.SimplePrime.Gap.theta_half
+#print RPH.SimplePrime.Gap.theta_half
+#print axioms RPH.SimplePrime.Gap.theta_half
+
+#check RPH.SimplePrime.Gap.select_shift
+#print RPH.SimplePrime.Gap.select_shift
+#print axioms RPH.SimplePrime.Gap.select_shift
+
+#check RPH.SimplePrime.Gap.observe_half
+#print RPH.SimplePrime.Gap.observe_half
+#print axioms RPH.SimplePrime.Gap.observe_half
+
+#check RPH.SimplePrime.Gap.half_eval
+#print RPH.SimplePrime.Gap.half_eval
+#print axioms RPH.SimplePrime.Gap.half_eval
+
 #check RPH.Applications.floor_identity
 #print RPH.Applications.floor_identity
 #print axioms RPH.Applications.floor_identity
@@ -6963,6 +8567,46 @@ import RPH
 #check RPH.Applications.gap_exact
 #print RPH.Applications.gap_exact
 #print axioms RPH.Applications.gap_exact
+
+#check RPH.SimplePrime.Gap.observe_monomial
+#print RPH.SimplePrime.Gap.observe_monomial
+#print axioms RPH.SimplePrime.Gap.observe_monomial
+
+#check RPH.SimplePrime.Gap.observe_H
+#print RPH.SimplePrime.Gap.observe_H
+#print axioms RPH.SimplePrime.Gap.observe_H
+
+#check RPH.SimplePrime.Gap.gap_error
+#print RPH.SimplePrime.Gap.gap_error
+#print axioms RPH.SimplePrime.Gap.gap_error
+
+#check RPH.SimplePrime.Gap.observe_gap
+#print RPH.SimplePrime.Gap.observe_gap
+#print axioms RPH.SimplePrime.Gap.observe_gap
+
+#check RPH.SimplePrime.Gap.off_classes
+#print RPH.SimplePrime.Gap.off_classes
+#print axioms RPH.SimplePrime.Gap.off_classes
+
+#check RPH.SimplePrime.Gap.off_frame
+#print RPH.SimplePrime.Gap.off_frame
+#print axioms RPH.SimplePrime.Gap.off_frame
+
+#check RPH.SimplePrime.Gap.eventually_off
+#print RPH.SimplePrime.Gap.eventually_off
+#print axioms RPH.SimplePrime.Gap.eventually_off
+
+#check RPH.SimplePrime.Gap.sublinear_off
+#print RPH.SimplePrime.Gap.sublinear_off
+#print axioms RPH.SimplePrime.Gap.sublinear_off
+
+#check RPH.SimplePrime.Gap.off_estimates
+#print RPH.SimplePrime.Gap.off_estimates
+#print axioms RPH.SimplePrime.Gap.off_estimates
+
+#check RPH.SimplePrime.Gap.off_multiples
+#print RPH.SimplePrime.Gap.off_multiples
+#print axioms RPH.SimplePrime.Gap.off_multiples
 
 #check RPH.Applications.polygon
 #print RPH.Applications.polygon
@@ -6972,6 +8616,246 @@ import RPH
 #print RPH.Applications.polygonal
 #print axioms RPH.Applications.polygonal
 
+#check RPH.SimplePrime.Gap.above_one
+#print RPH.SimplePrime.Gap.above_one
+#print axioms RPH.SimplePrime.Gap.above_one
+
+#check RPH.SimplePrime.Gap.above_disjoint
+#print RPH.SimplePrime.Gap.above_disjoint
+#print axioms RPH.SimplePrime.Gap.above_disjoint
+
+#check RPH.SimplePrime.Gap.above_log
+#print RPH.SimplePrime.Gap.above_log
+#print axioms RPH.SimplePrime.Gap.above_log
+
+#check RPH.SimplePrime.Gap.place_above
+#print RPH.SimplePrime.Gap.place_above
+#print axioms RPH.SimplePrime.Gap.place_above
+
+#check RPH.SimplePrime.Gap.primeTerm
+#print RPH.SimplePrime.Gap.primeTerm
+#print axioms RPH.SimplePrime.Gap.primeTerm
+
+#check RPH.SimplePrime.Gap.primeTerm_eq
+#print RPH.SimplePrime.Gap.primeTerm_eq
+#print axioms RPH.SimplePrime.Gap.primeTerm_eq
+
+#check RPH.SimplePrime.Gap.prime_sum
+#print RPH.SimplePrime.Gap.prime_sum
+#print axioms RPH.SimplePrime.Gap.prime_sum
+
+#check RPH.SimplePrime.Gap.prime_support
+#print RPH.SimplePrime.Gap.prime_support
+#print axioms RPH.SimplePrime.Gap.prime_support
+
+#check RPH.SimplePrime.Gap.delta_primes
+#print RPH.SimplePrime.Gap.delta_primes
+#print axioms RPH.SimplePrime.Gap.delta_primes
+
+#check RPH.SimplePrime.Gap.small
+#print RPH.SimplePrime.Gap.small
+#print axioms RPH.SimplePrime.Gap.small
+
+#check RPH.SimplePrime.Gap.simple_power
+#print RPH.SimplePrime.Gap.simple_power
+#print axioms RPH.SimplePrime.Gap.simple_power
+
+#check RPH.SimplePrime.Gap.characters
+#print RPH.SimplePrime.Gap.characters
+#print axioms RPH.SimplePrime.Gap.characters
+
+#check RPH.SimplePrime.Gap.collapse_eq_one
+#print RPH.SimplePrime.Gap.collapse_eq_one
+#print axioms RPH.SimplePrime.Gap.collapse_eq_one
+
+#check RPH.SimplePrime.Gap.W_bot
+#print RPH.SimplePrime.Gap.W_bot
+#print axioms RPH.SimplePrime.Gap.W_bot
+
+#check RPH.SimplePrime.Gap.monomial_eq
+#print RPH.SimplePrime.Gap.monomial_eq
+#print axioms RPH.SimplePrime.Gap.monomial_eq
+
+#check RPH.SimplePrime.Gap.projected
+#print RPH.SimplePrime.Gap.projected
+#print axioms RPH.SimplePrime.Gap.projected
+
+#check RPH.SimplePrime.Gap.rho
+#print RPH.SimplePrime.Gap.rho
+#print axioms RPH.SimplePrime.Gap.rho
+
+#check RPH.SimplePrime.Gap.slope
+#print RPH.SimplePrime.Gap.slope
+#print axioms RPH.SimplePrime.Gap.slope
+
+#check RPH.SimplePrime.Gap.le_rho
+#print RPH.SimplePrime.Gap.le_rho
+#print axioms RPH.SimplePrime.Gap.le_rho
+
+#check RPH.SimplePrime.Gap.rho_eq
+#print RPH.SimplePrime.Gap.rho_eq
+#print axioms RPH.SimplePrime.Gap.rho_eq
+
+#check RPH.SimplePrime.Gap.base_gt
+#print RPH.SimplePrime.Gap.base_gt
+#print axioms RPH.SimplePrime.Gap.base_gt
+
+#check RPH.SimplePrime.Gap.lifted_int
+#print RPH.SimplePrime.Gap.lifted_int
+#print axioms RPH.SimplePrime.Gap.lifted_int
+
+#check RPH.SimplePrime.Gap.lifted_ne
+#print RPH.SimplePrime.Gap.lifted_ne
+#print axioms RPH.SimplePrime.Gap.lifted_ne
+
+#check RPH.SimplePrime.Gap.degree_gt
+#print RPH.SimplePrime.Gap.degree_gt
+#print axioms RPH.SimplePrime.Gap.degree_gt
+
+#check RPH.SimplePrime.Gap.rho_pos
+#print RPH.SimplePrime.Gap.rho_pos
+#print axioms RPH.SimplePrime.Gap.rho_pos
+
+#check RPH.SimplePrime.Gap.rho_le
+#print RPH.SimplePrime.Gap.rho_le
+#print axioms RPH.SimplePrime.Gap.rho_le
+
+#check RPH.SimplePrime.Gap.rho_lt
+#print RPH.SimplePrime.Gap.rho_lt
+#print axioms RPH.SimplePrime.Gap.rho_lt
+
+#check RPH.SimplePrime.Gap.rho_salem
+#print RPH.SimplePrime.Gap.rho_salem
+#print axioms RPH.SimplePrime.Gap.rho_salem
+
+#check RPH.SimplePrime.Gap.norm_upper
+#print RPH.SimplePrime.Gap.norm_upper
+#print axioms RPH.SimplePrime.Gap.norm_upper
+
+#check RPH.SimplePrime.Gap.corrected_bound
+#print RPH.SimplePrime.Gap.corrected_bound
+#print axioms RPH.SimplePrime.Gap.corrected_bound
+
+#check RPH.SimplePrime.Gap.corrected_pos
+#print RPH.SimplePrime.Gap.corrected_pos
+#print axioms RPH.SimplePrime.Gap.corrected_pos
+
+#check RPH.SimplePrime.Gap.pair_log_pos
+#print RPH.SimplePrime.Gap.pair_log_pos
+#print axioms RPH.SimplePrime.Gap.pair_log_pos
+
+#check RPH.SimplePrime.Gap.slope_pos
+#print RPH.SimplePrime.Gap.slope_pos
+#print axioms RPH.SimplePrime.Gap.slope_pos
+
+#check RPH.SimplePrime.Gap.residue_arch
+#print RPH.SimplePrime.Gap.residue_arch
+#print axioms RPH.SimplePrime.Gap.residue_arch
+
+#check RPH.SimplePrime.Gap.floor_error
+#print RPH.SimplePrime.Gap.floor_error
+#print axioms RPH.SimplePrime.Gap.floor_error
+
+#check RPH.SimplePrime.Gap.residue_full
+#print RPH.SimplePrime.Gap.residue_full
+#print axioms RPH.SimplePrime.Gap.residue_full
+
+#check RPH.SimplePrime.Gap.residue_half
+#print RPH.SimplePrime.Gap.residue_half
+#print axioms RPH.SimplePrime.Gap.residue_half
+
+#check RPH.SimplePrime.Gap.scale
+#print RPH.SimplePrime.Gap.scale
+#print axioms RPH.SimplePrime.Gap.scale
+
+#check RPH.SimplePrime.Gap.scale_mono
+#print RPH.SimplePrime.Gap.scale_mono
+#print axioms RPH.SimplePrime.Gap.scale_mono
+
+#check RPH.SimplePrime.Gap.scale_zero
+#print RPH.SimplePrime.Gap.scale_zero
+#print axioms RPH.SimplePrime.Gap.scale_zero
+
+#check RPH.SimplePrime.Gap.weight_one
+#print RPH.SimplePrime.Gap.weight_one
+#print axioms RPH.SimplePrime.Gap.weight_one
+
+#check RPH.SimplePrime.Gap.weight_two
+#print RPH.SimplePrime.Gap.weight_two
+#print axioms RPH.SimplePrime.Gap.weight_two
+
+#check RPH.SimplePrime.Gap.transform_zero_dim
+#print RPH.SimplePrime.Gap.transform_zero_dim
+#print axioms RPH.SimplePrime.Gap.transform_zero_dim
+
+#check RPH.SimplePrime.Gap.theta_of_max
+#print RPH.SimplePrime.Gap.theta_of_max
+#print axioms RPH.SimplePrime.Gap.theta_of_max
+
+#check RPH.SimplePrime.Gap.delta_admissible
+#print RPH.SimplePrime.Gap.delta_admissible
+#print axioms RPH.SimplePrime.Gap.delta_admissible
+
+#check RPH.SimplePrime.Gap.modulusAt
+#print RPH.SimplePrime.Gap.modulusAt
+#print axioms RPH.SimplePrime.Gap.modulusAt
+
+#check RPH.SimplePrime.Gap.modulusAt_add
+#print RPH.SimplePrime.Gap.modulusAt_add
+#print axioms RPH.SimplePrime.Gap.modulusAt_add
+
+#check RPH.SimplePrime.Gap.modulusAt_zero
+#print RPH.SimplePrime.Gap.modulusAt_zero
+#print axioms RPH.SimplePrime.Gap.modulusAt_zero
+
+#check RPH.SimplePrime.Gap.single_ne_zero
+#print RPH.SimplePrime.Gap.single_ne_zero
+#print axioms RPH.SimplePrime.Gap.single_ne_zero
+
+#check RPH.SimplePrime.Gap.single_inj
+#print RPH.SimplePrime.Gap.single_inj
+#print axioms RPH.SimplePrime.Gap.single_inj
+
+#check RPH.SimplePrime.Gap.expanding_place
+#print RPH.SimplePrime.Gap.expanding_place
+#print axioms RPH.SimplePrime.Gap.expanding_place
+
+#check RPH.SimplePrime.Gap.pair_ne_zero
+#print RPH.SimplePrime.Gap.pair_ne_zero
+#print axioms RPH.SimplePrime.Gap.pair_ne_zero
+
+#check RPH.SimplePrime.Gap.pair_ne_single
+#print RPH.SimplePrime.Gap.pair_ne_single
+#print axioms RPH.SimplePrime.Gap.pair_ne_single
+
+#check RPH.SimplePrime.Gap.pair_left
+#print RPH.SimplePrime.Gap.pair_left
+#print axioms RPH.SimplePrime.Gap.pair_left
+
+#check RPH.SimplePrime.Gap.pair_eq
+#print RPH.SimplePrime.Gap.pair_eq
+#print axioms RPH.SimplePrime.Gap.pair_eq
+
+#check RPH.SimplePrime.Gap.step_two
+#print RPH.SimplePrime.Gap.step_two
+#print axioms RPH.SimplePrime.Gap.step_two
+
+#check RPH.SimplePrime.Gap.halfSplit
+#print RPH.SimplePrime.Gap.halfSplit
+#print axioms RPH.SimplePrime.Gap.halfSplit
+
+#check RPH.SimplePrime.Gap.first_integral
+#print RPH.SimplePrime.Gap.first_integral
+#print axioms RPH.SimplePrime.Gap.first_integral
+
+#check RPH.SimplePrime.Gap.full_off
+#print RPH.SimplePrime.Gap.full_off
+#print axioms RPH.SimplePrime.Gap.full_off
+
+#check RPH.SimplePrime.Gap.half_off
+#print RPH.SimplePrime.Gap.half_off
+#print axioms RPH.SimplePrime.Gap.half_off
+
 #check RPH.Applications.squarefree_part
 #print RPH.Applications.squarefree_part
 #print axioms RPH.Applications.squarefree_part
@@ -6979,6 +8863,62 @@ import RPH
 #check RPH.Applications.squarefree_exponent
 #print RPH.Applications.squarefree_exponent
 #print axioms RPH.Applications.squarefree_exponent
+
+#check RPH.SimplePrime.Gap.exponent_inj
+#print RPH.SimplePrime.Gap.exponent_inj
+#print axioms RPH.SimplePrime.Gap.exponent_inj
+
+#check RPH.SimplePrime.Gap.exponent_nonzero
+#print RPH.SimplePrime.Gap.exponent_nonzero
+#print axioms RPH.SimplePrime.Gap.exponent_nonzero
+
+#check RPH.SimplePrime.Gap.two_terms
+#print RPH.SimplePrime.Gap.two_terms
+#print axioms RPH.SimplePrime.Gap.two_terms
+
+#check RPH.SimplePrime.Gap.pair_coeff
+#print RPH.SimplePrime.Gap.pair_coeff
+#print axioms RPH.SimplePrime.Gap.pair_coeff
+
+#check RPH.SimplePrime.Gap.pair_mem
+#print RPH.SimplePrime.Gap.pair_mem
+#print axioms RPH.SimplePrime.Gap.pair_mem
+
+#check RPH.SimplePrime.Gap.single_mem
+#print RPH.SimplePrime.Gap.single_mem
+#print axioms RPH.SimplePrime.Gap.single_mem
+
+#check RPH.SimplePrime.Gap.zero_mem
+#print RPH.SimplePrime.Gap.zero_mem
+#print axioms RPH.SimplePrime.Gap.zero_mem
+
+#check RPH.SimplePrime.Gap.scale_sum
+#print RPH.SimplePrime.Gap.scale_sum
+#print axioms RPH.SimplePrime.Gap.scale_sum
+
+#check RPH.SimplePrime.Gap.total_eq
+#print RPH.SimplePrime.Gap.total_eq
+#print axioms RPH.SimplePrime.Gap.total_eq
+
+#check RPH.SimplePrime.Gap.tr_cast
+#print RPH.SimplePrime.Gap.tr_cast
+#print axioms RPH.SimplePrime.Gap.tr_cast
+
+#check RPH.SimplePrime.Gap.tr_error
+#print RPH.SimplePrime.Gap.tr_error
+#print axioms RPH.SimplePrime.Gap.tr_error
+
+#check RPH.SimplePrime.Gap.b_finite
+#print RPH.SimplePrime.Gap.b_finite
+#print axioms RPH.SimplePrime.Gap.b_finite
+
+#check RPH.SimplePrime.Gap.pisot_small
+#print RPH.SimplePrime.Gap.pisot_small
+#print axioms RPH.SimplePrime.Gap.pisot_small
+
+#check RPH.SimplePrime.Gap.b_pisot
+#print RPH.SimplePrime.Gap.b_pisot
+#print axioms RPH.SimplePrime.Gap.b_pisot
 
 #check RPH.GenericAlgebraic.algebraic
 #print RPH.GenericAlgebraic.algebraic
@@ -7383,10 +9323,6 @@ import RPH
 #check RPH.GenericImage.in_image
 #print RPH.GenericImage.in_image
 #print axioms RPH.GenericImage.in_image
-
-#check RPH.GenericImage.real_embedding
-#print RPH.GenericImage.real_embedding
-#print axioms RPH.GenericImage.real_embedding
 
 #check RPH.GenericImage.chart_eq
 #print RPH.GenericImage.chart_eq
@@ -10592,6 +12528,18 @@ import RPH
 #print RPH.Series.Purity
 #print axioms RPH.Series.Purity
 
+#check RPH.Series.PoleBoundAt
+#print RPH.Series.PoleBoundAt
+#print axioms RPH.Series.PoleBoundAt
+
+#check RPH.Series.liftAt
+#print RPH.Series.liftAt
+#print axioms RPH.Series.liftAt
+
+#check RPH.Series.uniformAt
+#print RPH.Series.uniformAt
+#print axioms RPH.Series.uniformAt
+
 #check RPH.Series.PoleBound
 #print RPH.Series.PoleBound
 #print axioms RPH.Series.PoleBound
@@ -10759,6 +12707,346 @@ import RPH
 #check RPH.Specialization.rational
 #print RPH.Specialization.rational
 #print axioms RPH.Specialization.rational
+
+#check RPH.LocalFrame.necessity
+#print RPH.LocalFrame.necessity
+#print axioms RPH.LocalFrame.necessity
+
+#check RPH.LocalFrame.criterion
+#print RPH.LocalFrame.criterion
+#print axioms RPH.LocalFrame.criterion
+
+#check RPH.LocalFrame.residue_iff
+#print RPH.LocalFrame.residue_iff
+#print axioms RPH.LocalFrame.residue_iff
+
+#check RPH.LocalFrame.good_union
+#print RPH.LocalFrame.good_union
+#print axioms RPH.LocalFrame.good_union
+
+#check RPH.LocalFrame.frequency
+#print RPH.LocalFrame.frequency
+#print axioms RPH.LocalFrame.frequency
+
+#check RPH.LocalInput.progression_iff
+#print RPH.LocalInput.progression_iff
+#print axioms RPH.LocalInput.progression_iff
+
+#check RPH.LocalInput.bad_window
+#print RPH.LocalInput.bad_window
+#print axioms RPH.LocalInput.bad_window
+
+#check RPH.GeometricField.pullbacksAt
+#print RPH.GeometricField.pullbacksAt
+#print axioms RPH.GeometricField.pullbacksAt
+
+#check RPH.GeometricField.frame_testAt
+#print RPH.GeometricField.frame_testAt
+#print axioms RPH.GeometricField.frame_testAt
+
+#check RPH.GeometricField.class_testAt
+#print RPH.GeometricField.class_testAt
+#print axioms RPH.GeometricField.class_testAt
+
+#check RPH.GeometricField.finite_criterionAt
+#print RPH.GeometricField.finite_criterionAt
+#print axioms RPH.GeometricField.finite_criterionAt
+
+#check RPH.LocalFrame
+#print RPH.LocalFrame
+#print axioms RPH.LocalFrame
+
+#check RPH.LocalFrame.mk
+#print RPH.LocalFrame.mk
+#print axioms RPH.LocalFrame.mk
+
+#check RPH.LocalFrame.galois
+#print RPH.LocalFrame.galois
+#print axioms RPH.LocalFrame.galois
+
+#check RPH.LocalFrame.incl
+#print RPH.LocalFrame.incl
+#print axioms RPH.LocalFrame.incl
+
+#check RPH.LocalFrame.M
+#print RPH.LocalFrame.M
+#print axioms RPH.LocalFrame.M
+
+#check RPH.LocalFrame.pos
+#print RPH.LocalFrame.pos
+#print axioms RPH.LocalFrame.pos
+
+#check RPH.LocalFrame.s
+#print RPH.LocalFrame.s
+#print axioms RPH.LocalFrame.s
+
+#check RPH.LocalFrame.g
+#print RPH.LocalFrame.g
+#print axioms RPH.LocalFrame.g
+
+#check RPH.LocalFrame.free
+#print RPH.LocalFrame.free
+#print axioms RPH.LocalFrame.free
+
+#check RPH.LocalFrame.support
+#print RPH.LocalFrame.support
+#print axioms RPH.LocalFrame.support
+
+#check RPH.LocalFrame.seed
+#print RPH.LocalFrame.seed
+#print axioms RPH.LocalFrame.seed
+
+#check RPH.LocalFrame.covers
+#print RPH.LocalFrame.covers
+#print axioms RPH.LocalFrame.covers
+
+#check RPH.LocalFrame.lift
+#print RPH.LocalFrame.lift
+#print axioms RPH.LocalFrame.lift
+
+#check RPH.LocalFrame.value
+#print RPH.LocalFrame.value
+#print axioms RPH.LocalFrame.value
+
+#check RPH.LocalFrame.value_injective
+#print RPH.LocalFrame.value_injective
+#print axioms RPH.LocalFrame.value_injective
+
+#check RPH.LocalFrame.coeff
+#print RPH.LocalFrame.coeff
+#print axioms RPH.LocalFrame.coeff
+
+#check RPH.LocalFrame.center
+#print RPH.LocalFrame.center
+#print axioms RPH.LocalFrame.center
+
+#check RPH.LocalFrame.lift_center
+#print RPH.LocalFrame.lift_center
+#print axioms RPH.LocalFrame.lift_center
+
+#check RPH.LocalFrame.support_of_chart
+#print RPH.LocalFrame.support_of_chart
+#print axioms RPH.LocalFrame.support_of_chart
+
+#check RPH.LocalFrame.conjugate_chart
+#print RPH.LocalFrame.conjugate_chart
+#print axioms RPH.LocalFrame.conjugate_chart
+
+#check RPH.LocalFrame.W
+#print RPH.LocalFrame.W
+#print axioms RPH.LocalFrame.W
+
+#check RPH.LocalFrame.stable
+#print RPH.LocalFrame.stable
+#print axioms RPH.LocalFrame.stable
+
+#check RPH.LocalFrame.projected_unique
+#print RPH.LocalFrame.projected_unique
+#print axioms RPH.LocalFrame.projected_unique
+
+#check RPH.LocalFrame.projected_integral
+#print RPH.LocalFrame.projected_integral
+#print axioms RPH.LocalFrame.projected_integral
+
+#check RPH.LocalFrame.projected
+#print RPH.LocalFrame.projected
+#print axioms RPH.LocalFrame.projected
+
+#check RPH.LocalFrame.projected_eq
+#print RPH.LocalFrame.projected_eq
+#print axioms RPH.LocalFrame.projected_eq
+
+#check RPH.LocalFrame.pullback
+#print RPH.LocalFrame.pullback
+#print axioms RPH.LocalFrame.pullback
+
+#check RPH.LocalFrame.RationalProjection
+#print RPH.LocalFrame.RationalProjection
+#print axioms RPH.LocalFrame.RationalProjection
+
+#check RPH.LocalFrame.GoodAt
+#print RPH.LocalFrame.GoodAt
+#print axioms RPH.LocalFrame.GoodAt
+
+#check RPH.LocalFrame.Good
+#print RPH.LocalFrame.Good
+#print axioms RPH.LocalFrame.Good
+
+#check RPH.LocalFrame.chart_sum
+#print RPH.LocalFrame.chart_sum
+#print axioms RPH.LocalFrame.chart_sum
+
+#check RPH.LocalFrame.power_unique
+#print RPH.LocalFrame.power_unique
+#print axioms RPH.LocalFrame.power_unique
+
+#check RPH.LocalFrame.same
+#print RPH.LocalFrame.same
+#print axioms RPH.LocalFrame.same
+
+#check RPH.LocalFrame.center_growth
+#print RPH.LocalFrame.center_growth
+#print axioms RPH.LocalFrame.center_growth
+
+#check RPH.LocalFrame.integer_bound
+#print RPH.LocalFrame.integer_bound
+#print axioms RPH.LocalFrame.integer_bound
+
+#check RPH.LocalInput
+#print RPH.LocalInput
+#print axioms RPH.LocalInput
+
+#check RPH.LocalInput.mk
+#print RPH.LocalInput.mk
+#print axioms RPH.LocalInput.mk
+
+#check RPH.LocalInput.galois
+#print RPH.LocalInput.galois
+#print axioms RPH.LocalInput.galois
+
+#check RPH.LocalInput.incl
+#print RPH.LocalInput.incl
+#print axioms RPH.LocalInput.incl
+
+#check RPH.LocalInput.s
+#print RPH.LocalInput.s
+#print axioms RPH.LocalInput.s
+
+#check RPH.LocalInput.g
+#print RPH.LocalInput.g
+#print axioms RPH.LocalInput.g
+
+#check RPH.LocalInput.free
+#print RPH.LocalInput.free
+#print axioms RPH.LocalInput.free
+
+#check RPH.LocalInput.stable
+#print RPH.LocalInput.stable
+#print axioms RPH.LocalInput.stable
+
+#check RPH.LocalInput.support
+#print RPH.LocalInput.support
+#print axioms RPH.LocalInput.support
+
+#check RPH.LocalInput.p
+#print RPH.LocalInput.p
+#print axioms RPH.LocalInput.p
+
+#check RPH.LocalInput.covers
+#print RPH.LocalInput.covers
+#print axioms RPH.LocalInput.covers
+
+#check RPH.LocalInput.finite_zero
+#print RPH.LocalInput.finite_zero
+#print axioms RPH.LocalInput.finite_zero
+
+#check RPH.LocalInput.same
+#print RPH.LocalInput.same
+#print axioms RPH.LocalInput.same
+
+#check RPH.LocalInput.transport
+#print RPH.LocalInput.transport
+#print axioms RPH.LocalInput.transport
+
+#check RPH.LocalInput.value
+#print RPH.LocalInput.value
+#print axioms RPH.LocalInput.value
+
+#check RPH.LocalInput.value_injective
+#print RPH.LocalInput.value_injective
+#print axioms RPH.LocalInput.value_injective
+
+#check RPH.LocalInput.act
+#print RPH.LocalInput.act
+#print axioms RPH.LocalInput.act
+
+#check RPH.LocalInput.value_act
+#print RPH.LocalInput.value_act
+#print axioms RPH.LocalInput.value_act
+
+#check RPH.LocalInput.act_symm
+#print RPH.LocalInput.act_symm
+#print axioms RPH.LocalInput.act_symm
+
+#check RPH.LocalInput.active
+#print RPH.LocalInput.active
+#print axioms RPH.LocalInput.active
+
+#check RPH.LocalInput.active_iff
+#print RPH.LocalInput.active_iff
+#print axioms RPH.LocalInput.active_iff
+
+#check RPH.LocalInput.act_active
+#print RPH.LocalInput.act_active
+#print axioms RPH.LocalInput.act_active
+
+#check RPH.LocalInput.atPlace
+#print RPH.LocalInput.atPlace
+#print axioms RPH.LocalInput.atPlace
+
+#check RPH.LocalInput.atPlace_active
+#print RPH.LocalInput.atPlace_active
+#print axioms RPH.LocalInput.atPlace_active
+
+#check RPH.LocalInput.atPlace_transport
+#print RPH.LocalInput.atPlace_transport
+#print axioms RPH.LocalInput.atPlace_transport
+
+#check RPH.LocalInput.center
+#print RPH.LocalInput.center
+#print axioms RPH.LocalInput.center
+
+#check RPH.LocalInput.center_real
+#print RPH.LocalInput.center_real
+#print axioms RPH.LocalInput.center_real
+
+#check RPH.LocalInput.seed
+#print RPH.LocalInput.seed
+#print axioms RPH.LocalInput.seed
+
+#check RPH.LocalInput.seed_value
+#print RPH.LocalInput.seed_value
+#print axioms RPH.LocalInput.seed_value
+
+#check RPH.LocalInput.seed_covers
+#print RPH.LocalInput.seed_covers
+#print axioms RPH.LocalInput.seed_covers
+
+#check RPH.LocalInput.frame
+#print RPH.LocalInput.frame
+#print axioms RPH.LocalInput.frame
+
+#check RPH.LocalInput.frame_coeff
+#print RPH.LocalInput.frame_coeff
+#print axioms RPH.LocalInput.frame_coeff
+
+#check RPH.LocalInput.W
+#print RPH.LocalInput.W
+#print axioms RPH.LocalInput.W
+
+#check RPH.LocalInput.frame_W
+#print RPH.LocalInput.frame_W
+#print axioms RPH.LocalInput.frame_W
+
+#check RPH.LocalInput.frame_projected
+#print RPH.LocalInput.frame_projected
+#print axioms RPH.LocalInput.frame_projected
+
+#check RPH.LocalInput.frame_good
+#print RPH.LocalInput.frame_good
+#print axioms RPH.LocalInput.frame_good
+
+#check RPH.LocalInput.boundedDiff
+#print RPH.LocalInput.boundedDiff
+#print axioms RPH.LocalInput.boundedDiff
+
+#check RPH.LocalInput.uniformOn_iff
+#print RPH.LocalInput.uniformOn_iff
+#print axioms RPH.LocalInput.uniformOn_iff
+
+#check RPH.LocalInput.window
+#print RPH.LocalInput.window
+#print axioms RPH.LocalInput.window
 
 #check RPH.LocalPermutation.card_label
 #print RPH.LocalPermutation.card_label
@@ -11252,6 +13540,246 @@ import RPH
 #print RPH.LocalPermutation.shifted_other
 #print axioms RPH.LocalPermutation.shifted_other
 
+#check RPH.Frame.localFrame
+#print RPH.Frame.localFrame
+#print axioms RPH.Frame.localFrame
+
+#check RPH.Frame.localFrame_coeff
+#print RPH.Frame.localFrame_coeff
+#print axioms RPH.Frame.localFrame_coeff
+
+#check RPH.Frame.localFrame_W
+#print RPH.Frame.localFrame_W
+#print axioms RPH.Frame.localFrame_W
+
+#check RPH.Frame.localFrame_projected
+#print RPH.Frame.localFrame_projected
+#print axioms RPH.Frame.localFrame_projected
+
+#check RPH.Frame.localFrame_pullback
+#print RPH.Frame.localFrame_pullback
+#print axioms RPH.Frame.localFrame_pullback
+
+#check RPH.Frame.localFrame_goodAt
+#print RPH.Frame.localFrame_goodAt
+#print axioms RPH.Frame.localFrame_goodAt
+
+#check RPH.Frame.localFrame_good
+#print RPH.Frame.localFrame_good
+#print axioms RPH.Frame.localFrame_good
+
+#check RPH.Frame.localFrame_shift
+#print RPH.Frame.localFrame_shift
+#print axioms RPH.Frame.localFrame_shift
+
+#check RPH.LocalProjection.frame_coordinates
+#print RPH.LocalProjection.frame_coordinates
+#print axioms RPH.LocalProjection.frame_coordinates
+
+#check RPH.LocalProjection.active
+#print RPH.LocalProjection.active
+#print axioms RPH.LocalProjection.active
+
+#check RPH.LocalProjection.active_conjugate
+#print RPH.LocalProjection.active_conjugate
+#print axioms RPH.LocalProjection.active_conjugate
+
+#check RPH.LocalProjection.projected_active
+#print RPH.LocalProjection.projected_active
+#print axioms RPH.LocalProjection.projected_active
+
+#check RPH.LocalProjection.projected_fixed
+#print RPH.LocalProjection.projected_fixed
+#print axioms RPH.LocalProjection.projected_fixed
+
+#check RPH.LocalProjection.projected_rational
+#print RPH.LocalProjection.projected_rational
+#print axioms RPH.LocalProjection.projected_rational
+
+#check RPH.LocalProjection.shift_rational
+#print RPH.LocalProjection.shift_rational
+#print axioms RPH.LocalProjection.shift_rational
+
+#check RPH.LocalProjection.rationalShift
+#print RPH.LocalProjection.rationalShift
+#print axioms RPH.LocalProjection.rationalShift
+
+#check RPH.LocalProjection.rationalShift_eq
+#print RPH.LocalProjection.rationalShift_eq
+#print axioms RPH.LocalProjection.rationalShift_eq
+
+#check RPH.Image.coordinatesAt
+#print RPH.Image.coordinatesAt
+#print axioms RPH.Image.coordinatesAt
+
+#check RPH.Image.overFieldAt
+#print RPH.Image.overFieldAt
+#print axioms RPH.Image.overFieldAt
+
+#check RPH.Constants.map_pullbackAt
+#print RPH.Constants.map_pullbackAt
+#print axioms RPH.Constants.map_pullbackAt
+
+#check RPH.ProjectionChange.changesAt
+#print RPH.ProjectionChange.changesAt
+#print axioms RPH.ProjectionChange.changesAt
+
+#check RPH.ProjectionChange.regularAt
+#print RPH.ProjectionChange.regularAt
+#print axioms RPH.ProjectionChange.regularAt
+
+#check RPH.GeometricField.one_projectionAt
+#print RPH.GeometricField.one_projectionAt
+#print axioms RPH.GeometricField.one_projectionAt
+
+#check RPH.LocalFrame.imageSet
+#print RPH.LocalFrame.imageSet
+#print axioms RPH.LocalFrame.imageSet
+
+#check RPH.LocalFrame.progression_mem
+#print RPH.LocalFrame.progression_mem
+#print axioms RPH.LocalFrame.progression_mem
+
+#check RPH.LocalFrame.residue
+#print RPH.LocalFrame.residue
+#print axioms RPH.LocalFrame.residue
+
+#check RPH.LocalFrame.residue_coeff
+#print RPH.LocalFrame.residue_coeff
+#print axioms RPH.LocalFrame.residue_coeff
+
+#check RPH.LocalFrame.residue_W
+#print RPH.LocalFrame.residue_W
+#print axioms RPH.LocalFrame.residue_W
+
+#check RPH.LocalFrame.residue_projected
+#print RPH.LocalFrame.residue_projected
+#print axioms RPH.LocalFrame.residue_projected
+
+#check RPH.LocalFrame.residue_pullback
+#print RPH.LocalFrame.residue_pullback
+#print axioms RPH.LocalFrame.residue_pullback
+
+#check RPH.LocalFrame.residue_good_iff
+#print RPH.LocalFrame.residue_good_iff
+#print axioms RPH.LocalFrame.residue_good_iff
+
+#check RPH.LocalFrame.coeff_add
+#print RPH.LocalFrame.coeff_add
+#print axioms RPH.LocalFrame.coeff_add
+
+#check RPH.LocalFrame.W_add
+#print RPH.LocalFrame.W_add
+#print axioms RPH.LocalFrame.W_add
+
+#check RPH.LocalFrame.projected_add
+#print RPH.LocalFrame.projected_add
+#print axioms RPH.LocalFrame.projected_add
+
+#check RPH.Main.bounded_windows
+#print RPH.Main.bounded_windows
+#print axioms RPH.Main.bounded_windows
+
+#check RPH.Main.bounded_result
+#print RPH.Main.bounded_result
+#print axioms RPH.Main.bounded_result
+
+#check RPH.LocalFrame.projectedValue
+#print RPH.LocalFrame.projectedValue
+#print axioms RPH.LocalFrame.projectedValue
+
+#check RPH.LocalFrame.shift
+#print RPH.LocalFrame.shift
+#print axioms RPH.LocalFrame.shift
+
+#check RPH.LocalFrame.shift_clearable
+#print RPH.LocalFrame.shift_clearable
+#print axioms RPH.LocalFrame.shift_clearable
+
+#check RPH.LocalFrame.shiftsplit
+#print RPH.LocalFrame.shiftsplit
+#print axioms RPH.LocalFrame.shiftsplit
+
+#check RPH.LocalFrame.shift_bounded
+#print RPH.LocalFrame.shift_bounded
+#print axioms RPH.LocalFrame.shift_bounded
+
+#check RPH.LocalFrame.finite_shifts
+#print RPH.LocalFrame.finite_shifts
+#print axioms RPH.LocalFrame.finite_shifts
+
+#check RPH.LocalSmall.rational_finite
+#print RPH.LocalSmall.rational_finite
+#print axioms RPH.LocalSmall.rational_finite
+
+#check RPH.LocalSmall.shift_norm
+#print RPH.LocalSmall.shift_norm
+#print axioms RPH.LocalSmall.shift_norm
+
+#check RPH.LocalSmall.shift_height_bound
+#print RPH.LocalSmall.shift_height_bound
+#print axioms RPH.LocalSmall.shift_height_bound
+
+#check RPH.LocalSmall.shift_height
+#print RPH.LocalSmall.shift_height
+#print axioms RPH.LocalSmall.shift_height
+
+#check RPH.LocalSmall.small
+#print RPH.LocalSmall.small
+#print axioms RPH.LocalSmall.small
+
+#check RPH.LocalSmall.shift_field
+#print RPH.LocalSmall.shift_field
+#print axioms RPH.LocalSmall.shift_field
+
+#check RPH.LocalSmall.good_coordinates
+#print RPH.LocalSmall.good_coordinates
+#print axioms RPH.LocalSmall.good_coordinates
+
+#check RPH.Main.local_uniform
+#print RPH.Main.local_uniform
+#print axioms RPH.Main.local_uniform
+
+#check RPH.Main.local_tuple
+#print RPH.Main.local_tuple
+#print axioms RPH.Main.local_tuple
+
+#check RPH.Main.local_residue
+#print RPH.Main.local_residue
+#print axioms RPH.Main.local_residue
+
+#check RPH.Main.local_union
+#print RPH.Main.local_union
+#print axioms RPH.Main.local_union
+
+#check RPH.Main.local_frequency
+#print RPH.Main.local_frequency
+#print axioms RPH.Main.local_frequency
+
+#check RPH.Main.power_frequency
+#print RPH.Main.power_frequency
+#print axioms RPH.Main.power_frequency
+
+#check RPH.Main.laurent_progression
+#print RPH.Main.laurent_progression
+#print axioms RPH.Main.laurent_progression
+
+#check RPH.Main.local_finite
+#print RPH.Main.local_finite
+#print axioms RPH.Main.local_finite
+
+#check RPH.window_cover
+#print RPH.window_cover
+#print axioms RPH.window_cover
+
+#check RPH.LocalSmall.finite_window
+#print RPH.LocalSmall.finite_window
+#print axioms RPH.LocalSmall.finite_window
+
+#check RPH.LocalInput.finite_window
+#print RPH.LocalInput.finite_window
+#print axioms RPH.LocalInput.finite_window
+
 #check RPH.LogForm.adapted_parameters
 #print RPH.LogForm.adapted_parameters
 #print axioms RPH.LogForm.adapted_parameters
@@ -11663,6 +14191,42 @@ import RPH
 #check RPH.LogForm.logarithmic_det
 #print RPH.LogForm.logarithmic_det
 #print axioms RPH.LogForm.logarithmic_det
+
+#check RPH.ModelHeight.Cover.EnlargedPair
+#print RPH.ModelHeight.Cover.EnlargedPair
+#print axioms RPH.ModelHeight.Cover.EnlargedPair
+
+#check RPH.ModelHeight.Cover.EnlargedPair.realizes
+#print RPH.ModelHeight.Cover.EnlargedPair.realizes
+#print axioms RPH.ModelHeight.Cover.EnlargedPair.realizes
+
+#check RPH.ModelHeight.Cover.ExactPair.enlarge
+#print RPH.ModelHeight.Cover.ExactPair.enlarge
+#print axioms RPH.ModelHeight.Cover.ExactPair.enlarge
+
+#check RPH.ModelHeight.Cover.transfer_ratio
+#print RPH.ModelHeight.Cover.transfer_ratio
+#print axioms RPH.ModelHeight.Cover.transfer_ratio
+
+#check RPH.ModelHeight.Cover.transfer_log_frame
+#print RPH.ModelHeight.Cover.transfer_log_frame
+#print axioms RPH.ModelHeight.Cover.transfer_log_frame
+
+#check RPH.ModelHeight.Cover.boundary_divides
+#print RPH.ModelHeight.Cover.boundary_divides
+#print axioms RPH.ModelHeight.Cover.boundary_divides
+
+#check RPH.ModelHeight.Cover.RationalFrame.generic_ne
+#print RPH.ModelHeight.Cover.RationalFrame.generic_ne
+#print axioms RPH.ModelHeight.Cover.RationalFrame.generic_ne
+
+#check RPH.ModelHeight.Cover.local_frame_at
+#print RPH.ModelHeight.Cover.local_frame_at
+#print axioms RPH.ModelHeight.Cover.local_frame_at
+
+#check RPH.ModelHeight.Cover.tensor_frame_scalar
+#print RPH.ModelHeight.Cover.tensor_frame_scalar
+#print axioms RPH.ModelHeight.Cover.tensor_frame_scalar
 
 #check RPH.LogForm.local_effective
 #print RPH.LogForm.local_effective
@@ -17456,6 +20020,10 @@ import RPH
 #print RPH.Power.laurent
 #print axioms RPH.Power.laurent
 
+#check RPH.GenericImage.real_embedding
+#print RPH.GenericImage.real_embedding
+#print axioms RPH.GenericImage.real_embedding
+
 #check RPH.powerTuple
 #print RPH.powerTuple
 #print axioms RPH.powerTuple
@@ -19524,6 +22092,66 @@ import RPH
 #print RPH.Bounds.regular
 #print axioms RPH.Bounds.regular
 
+#check RPH.Sparse.phase_add
+#print RPH.Sparse.phase_add
+#print axioms RPH.Sparse.phase_add
+
+#check RPH.Sparse.phase_enough
+#print RPH.Sparse.phase_enough
+#print axioms RPH.Sparse.phase_enough
+
+#check RPH.Sparse.basis_cast
+#print RPH.Sparse.basis_cast
+#print axioms RPH.Sparse.basis_cast
+
+#check RPH.Coeff.robust_standard
+#print RPH.Coeff.robust_standard
+#print axioms RPH.Coeff.robust_standard
+
+#check RPH.Sparse.robust_mixed_span
+#print RPH.Sparse.robust_mixed_span
+#print axioms RPH.Sparse.robust_mixed_span
+
+#check RPH.Sparse.robust_fixed_span
+#print RPH.Sparse.robust_fixed_span
+#print axioms RPH.Sparse.robust_fixed_span
+
+#check RPH.Sparse.split_reindex
+#print RPH.Sparse.split_reindex
+#print axioms RPH.Sparse.split_reindex
+
+#check RPH.Sparse.robust_free
+#print RPH.Sparse.robust_free
+#print axioms RPH.Sparse.robust_free
+
+#check RPH.Sparse.robust_pair
+#print RPH.Sparse.robust_pair
+#print axioms RPH.Sparse.robust_pair
+
+#check RPH.Sparse.robust_product
+#print RPH.Sparse.robust_product
+#print axioms RPH.Sparse.robust_product
+
+#check RPH.Sparse.split_relation
+#print RPH.Sparse.split_relation
+#print axioms RPH.Sparse.split_relation
+
+#check RPH.Sparse.common_relation
+#print RPH.Sparse.common_relation
+#print axioms RPH.Sparse.common_relation
+
+#check RPH.SimplePrime.row_image
+#print RPH.SimplePrime.row_image
+#print axioms RPH.SimplePrime.row_image
+
+#check RPH.SimplePrime.image_split
+#print RPH.SimplePrime.image_split
+#print axioms RPH.SimplePrime.image_split
+
+#check RPH.SimplePrime.row_identity
+#print RPH.SimplePrime.row_identity
+#print axioms RPH.SimplePrime.row_identity
+
 #check RPH.Series.contradiction
 #print RPH.Series.contradiction
 #print axioms RPH.Series.contradiction
@@ -19535,6 +22163,18 @@ import RPH
 #check RPH.Series.irreducible_roots
 #print RPH.Series.irreducible_roots
 #print axioms RPH.Series.irreducible_roots
+
+#check RPH.Series.LiftEtale
+#print RPH.Series.LiftEtale
+#print axioms RPH.Series.LiftEtale
+
+#check RPH.Series.power_roots
+#print RPH.Series.power_roots
+#print axioms RPH.Series.power_roots
+
+#check RPH.LocalFrame.uniform_of_covers
+#print RPH.LocalFrame.uniform_of_covers
+#print axioms RPH.LocalFrame.uniform_of_covers
 
 #check RPH.Frame.uniform_of_covers
 #print RPH.Frame.uniform_of_covers
@@ -19640,9 +22280,9 @@ import RPH
 #print RPH.Series.EtaleSplits
 #print axioms RPH.Series.EtaleSplits
 
-#check RPH.Series.LiftEtale
-#print RPH.Series.LiftEtale
-#print axioms RPH.Series.LiftEtale
+#check RPH.Series.LiftEtaleAt
+#print RPH.Series.LiftEtaleAt
+#print axioms RPH.Series.LiftEtaleAt
 
 #check RPH.Series.captures
 #print RPH.Series.captures
@@ -20024,6 +22664,1294 @@ import RPH
 #print RPH.Frame.finite_shifts
 #print axioms RPH.Frame.finite_shifts
 
+#check RPH.SimplePrime.twin_count
+#print RPH.SimplePrime.twin_count
+#print axioms RPH.SimplePrime.twin_count
+
+#check RPH.SimplePrime.twin_specialize
+#print RPH.SimplePrime.twin_specialize
+#print axioms RPH.SimplePrime.twin_specialize
+
+#check RPH.SimplePrime.prime_bound
+#print RPH.SimplePrime.prime_bound
+#print axioms RPH.SimplePrime.prime_bound
+
+#check RPH.SimplePrime.locus_of_chart
+#print RPH.SimplePrime.locus_of_chart
+#print axioms RPH.SimplePrime.locus_of_chart
+
+#check RPH.SimplePrime.local_equation
+#print RPH.SimplePrime.local_equation
+#print axioms RPH.SimplePrime.local_equation
+
+#check RPH.SimplePrime.infinitySet
+#print RPH.SimplePrime.infinitySet
+#print axioms RPH.SimplePrime.infinitySet
+
+#check RPH.SimplePrime.subboundary
+#print RPH.SimplePrime.subboundary
+#print axioms RPH.SimplePrime.subboundary
+
+#check RPH.SimplePrime.subboundary_support
+#print RPH.SimplePrime.subboundary_support
+#print axioms RPH.SimplePrime.subboundary_support
+
+#check RPH.SimplePrime.subboundary_reduced
+#print RPH.SimplePrime.subboundary_reduced
+#print axioms RPH.SimplePrime.subboundary_reduced
+
+#check RPH.SimplePrime.subboundary_principal
+#print RPH.SimplePrime.subboundary_principal
+#print axioms RPH.SimplePrime.subboundary_principal
+
+#check RPH.SimplePrime.subboundary_snc
+#print RPH.SimplePrime.subboundary_snc
+#print axioms RPH.SimplePrime.subboundary_snc
+
+#check RPH.SimplePrime.height_excess
+#print RPH.SimplePrime.height_excess
+#print axioms RPH.SimplePrime.height_excess
+
+#check RPH.SimplePrime.TwinAtPoints
+#print RPH.SimplePrime.TwinAtPoints
+#print axioms RPH.SimplePrime.TwinAtPoints
+
+#check RPH.SimplePrime.twin_conclusion
+#print RPH.SimplePrime.twin_conclusion
+#print axioms RPH.SimplePrime.twin_conclusion
+
+#check RPH.SimplePrime.CorrectedTwin.cost
+#print RPH.SimplePrime.CorrectedTwin.cost
+#print axioms RPH.SimplePrime.CorrectedTwin.cost
+
+#check RPH.SimplePrime.integral_inverse
+#print RPH.SimplePrime.integral_inverse
+#print axioms RPH.SimplePrime.integral_inverse
+
+#check RPH.SimplePrime.hit_implies_mem
+#print RPH.SimplePrime.hit_implies_mem
+#print axioms RPH.SimplePrime.hit_implies_mem
+
+#check RPH.SimplePrime.count_inequality
+#print RPH.SimplePrime.count_inequality
+#print axioms RPH.SimplePrime.count_inequality
+
+#check RPH.SimplePrime.radical_bound
+#print RPH.SimplePrime.radical_bound
+#print axioms RPH.SimplePrime.radical_bound
+
+#check RPH.SimplePrime.Quadratic.two_valuation
+#print RPH.SimplePrime.Quadratic.two_valuation
+#print axioms RPH.SimplePrime.Quadratic.two_valuation
+
+#check RPH.SimplePrime.Quadratic.log_loss
+#print RPH.SimplePrime.Quadratic.log_loss
+#print axioms RPH.SimplePrime.Quadratic.log_loss
+
+#check RPH.SimplePrime.Quadratic.linear_loss
+#print RPH.SimplePrime.Quadratic.linear_loss
+#print axioms RPH.SimplePrime.Quadratic.linear_loss
+
+#check RPH.SimplePrime.Quadratic.not_sublinear
+#print RPH.SimplePrime.Quadratic.not_sublinear
+#print axioms RPH.SimplePrime.Quadratic.not_sublinear
+
+#check RPH.SimplePrime.Quadratic.correction_needed
+#print RPH.SimplePrime.Quadratic.correction_needed
+#print axioms RPH.SimplePrime.Quadratic.correction_needed
+
+#check RPH.SimplePrime.Extra
+#print RPH.SimplePrime.Extra
+#print axioms RPH.SimplePrime.Extra
+
+#check RPH.SimplePrime.Extra.mk
+#print RPH.SimplePrime.Extra.mk
+#print axioms RPH.SimplePrime.Extra.mk
+
+#check RPH.SimplePrime.Extra.q
+#print RPH.SimplePrime.Extra.q
+#print axioms RPH.SimplePrime.Extra.q
+
+#check RPH.SimplePrime.Extra.hq
+#print RPH.SimplePrime.Extra.hq
+#print axioms RPH.SimplePrime.Extra.hq
+
+#check RPH.SimplePrime.Extra.D
+#print RPH.SimplePrime.Extra.D
+#print axioms RPH.SimplePrime.Extra.D
+
+#check RPH.SimplePrime.Extra.snc
+#print RPH.SimplePrime.Extra.snc
+#print axioms RPH.SimplePrime.Extra.snc
+
+#check RPH.SimplePrime.Extra.reduced
+#print RPH.SimplePrime.Extra.reduced
+#print axioms RPH.SimplePrime.Extra.reduced
+
+#check RPH.SimplePrime.Extra.boundary
+#print RPH.SimplePrime.Extra.boundary
+#print axioms RPH.SimplePrime.Extra.boundary
+
+#check RPH.SimplePrime.Extra.contains
+#print RPH.SimplePrime.Extra.contains
+#print axioms RPH.SimplePrime.Extra.contains
+
+#check RPH.SimplePrime.extra_over_base
+#print RPH.SimplePrime.extra_over_base
+#print axioms RPH.SimplePrime.extra_over_base
+
+#check RPH.SimplePrime.Test
+#print RPH.SimplePrime.Test
+#print axioms RPH.SimplePrime.Test
+
+#check RPH.SimplePrime.Test.mk
+#print RPH.SimplePrime.Test.mk
+#print axioms RPH.SimplePrime.Test.mk
+
+#check RPH.SimplePrime.Test.const
+#print RPH.SimplePrime.Test.const
+#print axioms RPH.SimplePrime.Test.const
+
+#check RPH.SimplePrime.Test.product
+#print RPH.SimplePrime.Test.product
+#print axioms RPH.SimplePrime.Test.product
+
+#check RPH.SimplePrime.Test.detect
+#print RPH.SimplePrime.Test.detect
+#print axioms RPH.SimplePrime.Test.detect
+
+#check RPH.SimplePrime.Test.chain
+#print RPH.SimplePrime.Test.chain
+#print axioms RPH.SimplePrime.Test.chain
+
+#check RPH.SimplePrime.Test.nonzero
+#print RPH.SimplePrime.Test.nonzero
+#print axioms RPH.SimplePrime.Test.nonzero
+
+#check RPH.SimplePrime.Test.critical
+#print RPH.SimplePrime.Test.critical
+#print axioms RPH.SimplePrime.Test.critical
+
+#check RPH.SimplePrime.Test.wedge
+#print RPH.SimplePrime.Test.wedge
+#print axioms RPH.SimplePrime.Test.wedge
+
+#check RPH.SimplePrime.Test.no_square
+#print RPH.SimplePrime.Test.no_square
+#print axioms RPH.SimplePrime.Test.no_square
+
+#check RPH.SimplePrime.Test.squarefree
+#print RPH.SimplePrime.Test.squarefree
+#print axioms RPH.SimplePrime.Test.squarefree
+
+#check RPH.SimplePrime.TwinEq
+#print RPH.SimplePrime.TwinEq
+#print axioms RPH.SimplePrime.TwinEq
+
+#check RPH.SimplePrime.TwinEq.mk
+#print RPH.SimplePrime.TwinEq.mk
+#print axioms RPH.SimplePrime.TwinEq.mk
+
+#check RPH.SimplePrime.TwinEq.T
+#print RPH.SimplePrime.TwinEq.T
+#print axioms RPH.SimplePrime.TwinEq.T
+
+#check RPH.SimplePrime.TwinEq.cover
+#print RPH.SimplePrime.TwinEq.cover
+#print axioms RPH.SimplePrime.TwinEq.cover
+
+#check RPH.SimplePrime.TwinEq.s
+#print RPH.SimplePrime.TwinEq.s
+#print axioms RPH.SimplePrime.TwinEq.s
+
+#check RPH.SimplePrime.TwinEq.m
+#print RPH.SimplePrime.TwinEq.m
+#print axioms RPH.SimplePrime.TwinEq.m
+
+#check RPH.SimplePrime.TwinEq.w
+#print RPH.SimplePrime.TwinEq.w
+#print axioms RPH.SimplePrime.TwinEq.w
+
+#check RPH.SimplePrime.TwinEq.q
+#print RPH.SimplePrime.TwinEq.q
+#print axioms RPH.SimplePrime.TwinEq.q
+
+#check RPH.SimplePrime.TwinEq.eq
+#print RPH.SimplePrime.TwinEq.eq
+#print axioms RPH.SimplePrime.TwinEq.eq
+
+#check RPH.SimplePrime.twin_equations
+#print RPH.SimplePrime.twin_equations
+#print axioms RPH.SimplePrime.twin_equations
+
+#check RPH.SimplePrime.PrimeBound.eval_all
+#print RPH.SimplePrime.PrimeBound.eval_all
+#print axioms RPH.SimplePrime.PrimeBound.eval_all
+
+#check RPH.SimplePrime.PrimeBound.eval_away
+#print RPH.SimplePrime.PrimeBound.eval_away
+#print axioms RPH.SimplePrime.PrimeBound.eval_away
+
+#check RPH.SimplePrime.theta_off
+#print RPH.SimplePrime.theta_off
+#print axioms RPH.SimplePrime.theta_off
+
+#check RPH.SimplePrime.finite_transform
+#print RPH.SimplePrime.finite_transform
+#print axioms RPH.SimplePrime.finite_transform
+
+#check RPH.SimplePrime.theta_affine
+#print RPH.SimplePrime.theta_affine
+#print axioms RPH.SimplePrime.theta_affine
+
+#check RPH.SimplePrime.eventually_refined
+#print RPH.SimplePrime.eventually_refined
+#print axioms RPH.SimplePrime.eventually_refined
+
+#check RPH.SimplePrime.sublinear_refined
+#print RPH.SimplePrime.sublinear_refined
+#print axioms RPH.SimplePrime.sublinear_refined
+
+#check RPH.SimplePrime.refine_values
+#print RPH.SimplePrime.refine_values
+#print axioms RPH.SimplePrime.refine_values
+
+#check RPH.SimplePrime.PrimeBound.eval_class
+#print RPH.SimplePrime.PrimeBound.eval_class
+#print axioms RPH.SimplePrime.PrimeBound.eval_class
+
+#check RPH.SimplePrime.squarefree_descend
+#print RPH.SimplePrime.squarefree_descend
+#print axioms RPH.SimplePrime.squarefree_descend
+
+#check RPH.SimplePrime.squarefree_over
+#print RPH.SimplePrime.squarefree_over
+#print axioms RPH.SimplePrime.squarefree_over
+
+#check RPH.SimplePrime.integer_box
+#print RPH.SimplePrime.integer_box
+#print axioms RPH.SimplePrime.integer_box
+
+#check RPH.SimplePrime.coeff_height
+#print RPH.SimplePrime.coeff_height
+#print axioms RPH.SimplePrime.coeff_height
+
+#check RPH.SimplePrime.substitution_full
+#print RPH.SimplePrime.substitution_full
+#print axioms RPH.SimplePrime.substitution_full
+
+#check RPH.SimplePrime.PrimeBound.eval_class_full
+#print RPH.SimplePrime.PrimeBound.eval_class_full
+#print axioms RPH.SimplePrime.PrimeBound.eval_class_full
+
+#check RPH.SimplePrime.mv_unit
+#print RPH.SimplePrime.mv_unit
+#print axioms RPH.SimplePrime.mv_unit
+
+#check RPH.SimplePrime.mv_squarefree
+#print RPH.SimplePrime.mv_squarefree
+#print axioms RPH.SimplePrime.mv_squarefree
+
+#check RPH.SimplePrime.mv_from_box
+#print RPH.SimplePrime.mv_from_box
+#print axioms RPH.SimplePrime.mv_from_box
+
+#check RPH.SimplePrime.moving_away
+#print RPH.SimplePrime.moving_away
+#print axioms RPH.SimplePrime.moving_away
+
+#check RPH.SimplePrime.moving_full
+#print RPH.SimplePrime.moving_full
+#print axioms RPH.SimplePrime.moving_full
+
+#check RPH.SimplePrime.coefficientLog
+#print RPH.SimplePrime.coefficientLog
+#print axioms RPH.SimplePrime.coefficientLog
+
+#check RPH.SimplePrime.coeff_small_iff
+#print RPH.SimplePrime.coeff_small_iff
+#print axioms RPH.SimplePrime.coeff_small_iff
+
+#check RPH.SimplePrime.above_mono
+#print RPH.SimplePrime.above_mono
+#print axioms RPH.SimplePrime.above_mono
+
+#check RPH.SimplePrime.exists_below
+#print RPH.SimplePrime.exists_below
+#print axioms RPH.SimplePrime.exists_below
+
+#check RPH.SimplePrime.admissible_iff
+#print RPH.SimplePrime.admissible_iff
+#print axioms RPH.SimplePrime.admissible_iff
+
+#check RPH.SimplePrime.exists_admissible
+#print RPH.SimplePrime.exists_admissible
+#print axioms RPH.SimplePrime.exists_admissible
+
+#check RPH.SimplePrime.common_admissible
+#print RPH.SimplePrime.common_admissible
+#print axioms RPH.SimplePrime.common_admissible
+
+#check RPH.SimplePrime.observe_integer
+#print RPH.SimplePrime.observe_integer
+#print axioms RPH.SimplePrime.observe_integer
+
+#check RPH.SimplePrime.prepare_family
+#print RPH.SimplePrime.prepare_family
+#print axioms RPH.SimplePrime.prepare_family
+
+#check RPH.SimplePrime.coeffMap
+#print RPH.SimplePrime.coeffMap
+#print axioms RPH.SimplePrime.coeffMap
+
+#check RPH.SimplePrime.extend
+#print RPH.SimplePrime.extend
+#print axioms RPH.SimplePrime.extend
+
+#check RPH.SimplePrime.extend_torus
+#print RPH.SimplePrime.extend_torus
+#print axioms RPH.SimplePrime.extend_torus
+
+#check RPH.SimplePrime.extend_affine
+#print RPH.SimplePrime.extend_affine
+#print axioms RPH.SimplePrime.extend_affine
+
+#check RPH.SimplePrime.extend_constant
+#print RPH.SimplePrime.extend_constant
+#print axioms RPH.SimplePrime.extend_constant
+
+#check RPH.SimplePrime.flattenT
+#print RPH.SimplePrime.flattenT
+#print axioms RPH.SimplePrime.flattenT
+
+#check RPH.SimplePrime.flatten
+#print RPH.SimplePrime.flatten
+#print axioms RPH.SimplePrime.flatten
+
+#check RPH.SimplePrime.flatten_extend
+#print RPH.SimplePrime.flatten_extend
+#print axioms RPH.SimplePrime.flatten_extend
+
+#check RPH.SimplePrime.coefficient_retraction
+#print RPH.SimplePrime.coefficient_retraction
+#print axioms RPH.SimplePrime.coefficient_retraction
+
+#check RPH.SimplePrime.reflect_unit
+#print RPH.SimplePrime.reflect_unit
+#print axioms RPH.SimplePrime.reflect_unit
+
+#check RPH.SimplePrime.descend
+#print RPH.SimplePrime.descend
+#print axioms RPH.SimplePrime.descend
+
+#check RPH.SimplePrime.fullSplit
+#print RPH.SimplePrime.fullSplit
+#print axioms RPH.SimplePrime.fullSplit
+
+#check RPH.SimplePrime.constantGerm
+#print RPH.SimplePrime.constantGerm
+#print axioms RPH.SimplePrime.constantGerm
+
+#check RPH.SimplePrime.small_constant
+#print RPH.SimplePrime.small_constant
+#print axioms RPH.SimplePrime.small_constant
+
+#check RPH.SimplePrime.finite_constant
+#print RPH.SimplePrime.finite_constant
+#print axioms RPH.SimplePrime.finite_constant
+
+#check RPH.SimplePrime.observe_fixed
+#print RPH.SimplePrime.observe_fixed
+#print axioms RPH.SimplePrime.observe_fixed
+
+#check RPH.SimplePrime.eventually_residues
+#print RPH.SimplePrime.eventually_residues
+#print axioms RPH.SimplePrime.eventually_residues
+
+#check RPH.SimplePrime.sublinear_residues
+#print RPH.SimplePrime.sublinear_residues
+#print axioms RPH.SimplePrime.sublinear_residues
+
+#check RPH.SimplePrime.PrimeBound.fixed_residue
+#print RPH.SimplePrime.PrimeBound.fixed_residue
+#print axioms RPH.SimplePrime.PrimeBound.fixed_residue
+
+#check RPH.SimplePrime.fixed_full
+#print RPH.SimplePrime.fixed_full
+#print axioms RPH.SimplePrime.fixed_full
+
+#check RPH.SimplePrime.gapPoly
+#print RPH.SimplePrime.gapPoly
+#print axioms RPH.SimplePrime.gapPoly
+
+#check RPH.SimplePrime.gapPoly_squarefree
+#print RPH.SimplePrime.gapPoly_squarefree
+#print axioms RPH.SimplePrime.gapPoly_squarefree
+
+#check RPH.SimplePrime.gapPoly_eval
+#print RPH.SimplePrime.gapPoly_eval
+#print axioms RPH.SimplePrime.gapPoly_eval
+
+#check RPH.SimplePrime.Gap.finite_threshold
+#print RPH.SimplePrime.Gap.finite_threshold
+#print axioms RPH.SimplePrime.Gap.finite_threshold
+
+#check RPH.SimplePrime.Gap.finite_exists
+#print RPH.SimplePrime.Gap.finite_exists
+#print axioms RPH.SimplePrime.Gap.finite_exists
+
+#check RPH.SimplePrime.Gap.below
+#print RPH.SimplePrime.Gap.below
+#print axioms RPH.SimplePrime.Gap.below
+
+#check RPH.SimplePrime.observe_offset
+#print RPH.SimplePrime.observe_offset
+#print axioms RPH.SimplePrime.observe_offset
+
+#check RPH.SimplePrime.theta_offset
+#print RPH.SimplePrime.theta_offset
+#print axioms RPH.SimplePrime.theta_offset
+
+#check RPH.SimplePrime.arch_offset
+#print RPH.SimplePrime.arch_offset
+#print axioms RPH.SimplePrime.arch_offset
+
+#check RPH.SimplePrime.log_gap_bounds
+#print RPH.SimplePrime.log_gap_bounds
+#print axioms RPH.SimplePrime.log_gap_bounds
+
+#check RPH.SimplePrime.gap_arch
+#print RPH.SimplePrime.gap_arch
+#print axioms RPH.SimplePrime.gap_arch
+
+#check RPH.SimplePrime.combine
+#print RPH.SimplePrime.combine
+#print axioms RPH.SimplePrime.combine
+
+#check RPH.SimplePrime.simple_of_positive
+#print RPH.SimplePrime.simple_of_positive
+#print axioms RPH.SimplePrime.simple_of_positive
+
+#check RPH.SimplePrime.simple_eventually
+#print RPH.SimplePrime.simple_eventually
+#print axioms RPH.SimplePrime.simple_eventually
+
+#check RPH.SimplePrime.GapFormula
+#print RPH.SimplePrime.GapFormula
+#print axioms RPH.SimplePrime.GapFormula
+
+#check RPH.SimplePrime.gap_infinite
+#print RPH.SimplePrime.gap_infinite
+#print axioms RPH.SimplePrime.gap_infinite
+
+#check RPH.SimplePrime.gap_three_halves
+#print RPH.SimplePrime.gap_three_halves
+#print axioms RPH.SimplePrime.gap_three_halves
+
+#check RPH.SimplePrime.Gap.testValue
+#print RPH.SimplePrime.Gap.testValue
+#print axioms RPH.SimplePrime.Gap.testValue
+
+#check RPH.SimplePrime.Gap.test_limit
+#print RPH.SimplePrime.Gap.test_limit
+#print axioms RPH.SimplePrime.Gap.test_limit
+
+#check RPH.SimplePrime.Gap.test_equal
+#print RPH.SimplePrime.Gap.test_equal
+#print axioms RPH.SimplePrime.Gap.test_equal
+
+#check RPH.SimplePrime.Gap.correction_frame
+#print RPH.SimplePrime.Gap.correction_frame
+#print axioms RPH.SimplePrime.Gap.correction_frame
+
+#check RPH.SimplePrime.Gap.correction_intrinsic
+#print RPH.SimplePrime.Gap.correction_intrinsic
+#print axioms RPH.SimplePrime.Gap.correction_intrinsic
+
+#check RPH.SimplePrime.Gap.mainTerm
+#print RPH.SimplePrime.Gap.mainTerm
+#print axioms RPH.SimplePrime.Gap.mainTerm
+
+#check RPH.SimplePrime.Gap.gap_multiples
+#print RPH.SimplePrime.Gap.gap_multiples
+#print axioms RPH.SimplePrime.Gap.gap_multiples
+
+#check RPH.SimplePrime.Gap.main_multiples
+#print RPH.SimplePrime.Gap.main_multiples
+#print axioms RPH.SimplePrime.Gap.main_multiples
+
+#check RPH.SimplePrime.Gap.main_salem
+#print RPH.SimplePrime.Gap.main_salem
+#print axioms RPH.SimplePrime.Gap.main_salem
+
+#check RPH.SimplePrime.Gap.merge
+#print RPH.SimplePrime.Gap.merge
+#print axioms RPH.SimplePrime.Gap.merge
+
+#check RPH.SimplePrime.Gap.FiniteFormula
+#print RPH.SimplePrime.Gap.FiniteFormula
+#print axioms RPH.SimplePrime.Gap.FiniteFormula
+
+#check RPH.SimplePrime.Gap.lower
+#print RPH.SimplePrime.Gap.lower
+#print axioms RPH.SimplePrime.Gap.lower
+
+#check RPH.SimplePrime.Gap.from_two_ranges
+#print RPH.SimplePrime.Gap.from_two_ranges
+#print axioms RPH.SimplePrime.Gap.from_two_ranges
+
+#check RPH.SimplePrime.Gap.power_frame
+#print RPH.SimplePrime.Gap.power_frame
+#print axioms RPH.SimplePrime.Gap.power_frame
+
+#check RPH.SimplePrime.Gap.powers
+#print RPH.SimplePrime.Gap.powers
+#print axioms RPH.SimplePrime.Gap.powers
+
+#check RPH.SimplePrime.not_power_of_simple
+#print RPH.SimplePrime.not_power_of_simple
+#print axioms RPH.SimplePrime.not_power_of_simple
+
+#check RPH.SimplePrime.Gap.prediction
+#print RPH.SimplePrime.Gap.prediction
+#print axioms RPH.SimplePrime.Gap.prediction
+
+#check RPH.SimplePrime.Gap.Formula
+#print RPH.SimplePrime.Gap.Formula
+#print axioms RPH.SimplePrime.Gap.Formula
+
+#check RPH.SimplePrime.Gap.from_rates
+#print RPH.SimplePrime.Gap.from_rates
+#print axioms RPH.SimplePrime.Gap.from_rates
+
+#check RPH.SimplePrime.Gap.prediction_salem
+#print RPH.SimplePrime.Gap.prediction_salem
+#print axioms RPH.SimplePrime.Gap.prediction_salem
+
+#check RPH.SimplePrime.Gap.prediction_pisot
+#print RPH.SimplePrime.Gap.prediction_pisot
+#print axioms RPH.SimplePrime.Gap.prediction_pisot
+
+#check RPH.SimplePrime.Gap.zeroSplit
+#print RPH.SimplePrime.Gap.zeroSplit
+#print axioms RPH.SimplePrime.Gap.zeroSplit
+
+#check RPH.SimplePrime.Gap.zero_recover
+#print RPH.SimplePrime.Gap.zero_recover
+#print axioms RPH.SimplePrime.Gap.zero_recover
+
+#check RPH.SimplePrime.Gap.H_squarefree_local
+#print RPH.SimplePrime.Gap.H_squarefree_local
+#print axioms RPH.SimplePrime.Gap.H_squarefree_local
+
+#check RPH.SimplePrime.Gap.H_squarefree
+#print RPH.SimplePrime.Gap.H_squarefree
+#print axioms RPH.SimplePrime.Gap.H_squarefree
+
+#check RPH.SimplePrime.Gap.column
+#print RPH.SimplePrime.Gap.column
+#print axioms RPH.SimplePrime.Gap.column
+
+#check RPH.SimplePrime.Gap.column_fixed
+#print RPH.SimplePrime.Gap.column_fixed
+#print axioms RPH.SimplePrime.Gap.column_fixed
+
+#check RPH.SimplePrime.Gap.column_span
+#print RPH.SimplePrime.Gap.column_span
+#print axioms RPH.SimplePrime.Gap.column_span
+
+#check RPH.SimplePrime.Gap.trace_family
+#print RPH.SimplePrime.Gap.trace_family
+#print axioms RPH.SimplePrime.Gap.trace_family
+
+#check RPH.SimplePrime.Gap.rows_power
+#print RPH.SimplePrime.Gap.rows_power
+#print axioms RPH.SimplePrime.Gap.rows_power
+
+#check RPH.SimplePrime.Gap.consecutive_robust
+#print RPH.SimplePrime.Gap.consecutive_robust
+#print axioms RPH.SimplePrime.Gap.consecutive_robust
+
+#check RPH.SimplePrime.Gap.rows_robust
+#print RPH.SimplePrime.Gap.rows_robust
+#print axioms RPH.SimplePrime.Gap.rows_robust
+
+#check RPH.SimplePrime.Gap.H_reduced
+#print RPH.SimplePrime.Gap.H_reduced
+#print axioms RPH.SimplePrime.Gap.H_reduced
+
+#check RPH.SimplePrime.Gap.offsets
+#print RPH.SimplePrime.Gap.offsets
+#print axioms RPH.SimplePrime.Gap.offsets
+
+#check RPH.SimplePrime.Gap.rate
+#print RPH.SimplePrime.Gap.rate
+#print axioms RPH.SimplePrime.Gap.rate
+
+#check RPH.SimplePrime.Gap.offsets_finite
+#print RPH.SimplePrime.Gap.offsets_finite
+#print axioms RPH.SimplePrime.Gap.offsets_finite
+
+#check RPH.SimplePrime.Gap.offsets_pisot
+#print RPH.SimplePrime.Gap.offsets_pisot
+#print axioms RPH.SimplePrime.Gap.offsets_pisot
+
+#check RPH.SimplePrime.Gap.slice_total
+#print RPH.SimplePrime.Gap.slice_total
+#print axioms RPH.SimplePrime.Gap.slice_total
+
+#check RPH.SimplePrime.full_geometric
+#print RPH.SimplePrime.full_geometric
+#print axioms RPH.SimplePrime.full_geometric
+
+#check RPH.SimplePrime.varying_pole_bound
+#print RPH.SimplePrime.varying_pole_bound
+#print axioms RPH.SimplePrime.varying_pole_bound
+
+#check RPH.SimplePrime.local_mul
+#print RPH.SimplePrime.local_mul
+#print axioms RPH.SimplePrime.local_mul
+
+#check RPH.SimplePrime.PrimeBound
+#print RPH.SimplePrime.PrimeBound
+#print axioms RPH.SimplePrime.PrimeBound
+
+#check RPH.SimplePrime.exchange_lower
+#print RPH.SimplePrime.exchange_lower
+#print axioms RPH.SimplePrime.exchange_lower
+
+#check RPH.SimplePrime.shift_box
+#print RPH.SimplePrime.shift_box
+#print axioms RPH.SimplePrime.shift_box
+
+#check RPH.SimplePrime.sum_upper
+#print RPH.SimplePrime.sum_upper
+#print axioms RPH.SimplePrime.sum_upper
+
+#check RPH.SimplePrime.moving_box
+#print RPH.SimplePrime.moving_box
+#print axioms RPH.SimplePrime.moving_box
+
+#check RPH.SimplePrime.upper_box
+#print RPH.SimplePrime.upper_box
+#print axioms RPH.SimplePrime.upper_box
+
+#check RPH.SimplePrime.local_growth_aux
+#print RPH.SimplePrime.local_growth_aux
+#print axioms RPH.SimplePrime.local_growth_aux
+
+#check RPH.SimplePrime.local_growth
+#print RPH.SimplePrime.local_growth
+#print axioms RPH.SimplePrime.local_growth
+
+#check RPH.SimplePrime.parameter_growth
+#print RPH.SimplePrime.parameter_growth
+#print axioms RPH.SimplePrime.parameter_growth
+
+#check RPH.SimplePrime.TwinMatched
+#print RPH.SimplePrime.TwinMatched
+#print axioms RPH.SimplePrime.TwinMatched
+
+#check RPH.SimplePrime.CorrectedTwin.match_near
+#print RPH.SimplePrime.CorrectedTwin.match_near
+#print axioms RPH.SimplePrime.CorrectedTwin.match_near
+
+#check RPH.SimplePrime.matches_twin
+#print RPH.SimplePrime.matches_twin
+#print axioms RPH.SimplePrime.matches_twin
+
+#check RPH.SimplePrime.twin_model
+#print RPH.SimplePrime.twin_model
+#print axioms RPH.SimplePrime.twin_model
+
+#check RPH.SimplePrime.observe_units
+#print RPH.SimplePrime.observe_units
+#print axioms RPH.SimplePrime.observe_units
+
+#check RPH.SimplePrime.observe_reciprocal
+#print RPH.SimplePrime.observe_reciprocal
+#print axioms RPH.SimplePrime.observe_reciprocal
+
+#check RPH.SimplePrime.TwinOutside
+#print RPH.SimplePrime.TwinOutside
+#print axioms RPH.SimplePrime.TwinOutside
+
+#check RPH.SimplePrime.outside_twin
+#print RPH.SimplePrime.outside_twin
+#print axioms RPH.SimplePrime.outside_twin
+
+#check RPH.SimplePrime.CorrectedTwin.factor
+#print RPH.SimplePrime.CorrectedTwin.factor
+#print axioms RPH.SimplePrime.CorrectedTwin.factor
+
+#check RPH.SimplePrime.CorrectedTwin.pair_value
+#print RPH.SimplePrime.CorrectedTwin.pair_value
+#print axioms RPH.SimplePrime.CorrectedTwin.pair_value
+
+#check RPH.SimplePrime.CorrectedTwin.factor_new
+#print RPH.SimplePrime.CorrectedTwin.factor_new
+#print axioms RPH.SimplePrime.CorrectedTwin.factor_new
+
+#check RPH.SimplePrime.radical_subproduct
+#print RPH.SimplePrime.radical_subproduct
+#print axioms RPH.SimplePrime.radical_subproduct
+
+#check RPH.SimplePrime.crossing_sub
+#print RPH.SimplePrime.crossing_sub
+#print axioms RPH.SimplePrime.crossing_sub
+
+#check RPH.LogForm.vanishing_in_stalk
+#print RPH.LogForm.vanishing_in_stalk
+#print axioms RPH.LogForm.vanishing_in_stalk
+
+#check RPH.ModelHeight.OverBase.JacobianDecomposition.horizontal_simple
+#print RPH.ModelHeight.OverBase.JacobianDecomposition.horizontal_simple
+#print axioms RPH.ModelHeight.OverBase.JacobianDecomposition.horizontal_simple
+
+#check RPH.LogForm.squarefree_parameters
+#print RPH.LogForm.squarefree_parameters
+#print axioms RPH.LogForm.squarefree_parameters
+
+#check RPH.LogForm.vanishing_ratio
+#print RPH.LogForm.vanishing_ratio
+#print axioms RPH.LogForm.vanishing_ratio
+
+#check RPH.LogForm.squarefree_center
+#print RPH.LogForm.squarefree_center
+#print axioms RPH.LogForm.squarefree_center
+
+#check RPH.SimplePrime.degree_drop
+#print RPH.SimplePrime.degree_drop
+#print axioms RPH.SimplePrime.degree_drop
+
+#check RPH.SimplePrime.nonconstant_partial
+#print RPH.SimplePrime.nonconstant_partial
+#print axioms RPH.SimplePrime.nonconstant_partial
+
+#check RPH.SimplePrime.minimal_partial
+#print RPH.SimplePrime.minimal_partial
+#print axioms RPH.SimplePrime.minimal_partial
+
+#check RPH.SimplePrime.height_bound
+#print RPH.SimplePrime.height_bound
+#print axioms RPH.SimplePrime.height_bound
+
+#check RPH.SimplePrime.principal
+#print RPH.SimplePrime.principal
+#print axioms RPH.SimplePrime.principal
+
+#check RPH.SimplePrime.Quadratic.alpha
+#print RPH.SimplePrime.Quadratic.alpha
+#print axioms RPH.SimplePrime.Quadratic.alpha
+
+#check RPH.SimplePrime.Quadratic.beta
+#print RPH.SimplePrime.Quadratic.beta
+#print axioms RPH.SimplePrime.Quadratic.beta
+
+#check RPH.SimplePrime.Quadratic.value
+#print RPH.SimplePrime.Quadratic.value
+#print axioms RPH.SimplePrime.Quadratic.value
+
+#check RPH.SimplePrime.Quadratic.bounds
+#print RPH.SimplePrime.Quadratic.bounds
+#print axioms RPH.SimplePrime.Quadratic.bounds
+
+#check RPH.SimplePrime.Quadratic.equations
+#print RPH.SimplePrime.Quadratic.equations
+#print axioms RPH.SimplePrime.Quadratic.equations
+
+#check RPH.SimplePrime.Quadratic.data
+#print RPH.SimplePrime.Quadratic.data
+#print axioms RPH.SimplePrime.Quadratic.data
+
+#check RPH.SimplePrime.Quadratic.nonunit
+#print RPH.SimplePrime.Quadratic.nonunit
+#print axioms RPH.SimplePrime.Quadratic.nonunit
+
+#check RPH.SimplePrime.Quadratic.pisot
+#print RPH.SimplePrime.Quadratic.pisot
+#print axioms RPH.SimplePrime.Quadratic.pisot
+
+#check RPH.SimplePrime.Quadratic.rank
+#print RPH.SimplePrime.Quadratic.rank
+#print axioms RPH.SimplePrime.Quadratic.rank
+
+#check RPH.SimplePrime.Quadratic.below
+#print RPH.SimplePrime.Quadratic.below
+#print axioms RPH.SimplePrime.Quadratic.below
+
+#check RPH.SimplePrime.Quadratic.recurrence
+#print RPH.SimplePrime.Quadratic.recurrence
+#print axioms RPH.SimplePrime.Quadratic.recurrence
+
+#check RPH.SimplePrime.Quadratic.trace_eq
+#print RPH.SimplePrime.Quadratic.trace_eq
+#print axioms RPH.SimplePrime.Quadratic.trace_eq
+
+#check RPH.SimplePrime.Quadratic.value_eq
+#print RPH.SimplePrime.Quadratic.value_eq
+#print axioms RPH.SimplePrime.Quadratic.value_eq
+
+#check RPH.SimplePrime.Quadratic.value_positive
+#print RPH.SimplePrime.Quadratic.value_positive
+#print axioms RPH.SimplePrime.Quadratic.value_positive
+
+#check RPH.SimplePrime.Quadratic.divisible
+#print RPH.SimplePrime.Quadratic.divisible
+#print axioms RPH.SimplePrime.Quadratic.divisible
+
+#check RPH.SimplePrime.rad
+#print RPH.SimplePrime.rad
+#print axioms RPH.SimplePrime.rad
+
+#check RPH.SimplePrime.R1
+#print RPH.SimplePrime.R1
+#print axioms RPH.SimplePrime.R1
+
+#check RPH.SimplePrime.sf
+#print RPH.SimplePrime.sf
+#print axioms RPH.SimplePrime.sf
+
+#check RPH.SimplePrime.lograd
+#print RPH.SimplePrime.lograd
+#print axioms RPH.SimplePrime.lograd
+
+#check RPH.SimplePrime.logR1
+#print RPH.SimplePrime.logR1
+#print axioms RPH.SimplePrime.logR1
+
+#check RPH.SimplePrime.logsf
+#print RPH.SimplePrime.logsf
+#print axioms RPH.SimplePrime.logsf
+
+#check RPH.SimplePrime.untruncated
+#print RPH.SimplePrime.untruncated
+#print axioms RPH.SimplePrime.untruncated
+
+#check RPH.SimplePrime.rad_pos
+#print RPH.SimplePrime.rad_pos
+#print axioms RPH.SimplePrime.rad_pos
+
+#check RPH.SimplePrime.R1_pos
+#print RPH.SimplePrime.R1_pos
+#print axioms RPH.SimplePrime.R1_pos
+
+#check RPH.SimplePrime.sf_pos
+#print RPH.SimplePrime.sf_pos
+#print axioms RPH.SimplePrime.sf_pos
+
+#check RPH.SimplePrime.rad_mem
+#print RPH.SimplePrime.rad_mem
+#print axioms RPH.SimplePrime.rad_mem
+
+#check RPH.SimplePrime.norm_sum_bound
+#print RPH.SimplePrime.norm_sum_bound
+#print axioms RPH.SimplePrime.norm_sum_bound
+
+#check RPH.SimplePrime.truncated_le_lograd
+#print RPH.SimplePrime.truncated_le_lograd
+#print axioms RPH.SimplePrime.truncated_le_lograd
+
+#check RPH.SimplePrime.count_le_lograd
+#print RPH.SimplePrime.count_le_lograd
+#print axioms RPH.SimplePrime.count_le_lograd
+
+#check RPH.SimplePrime.recover_sum
+#print RPH.SimplePrime.recover_sum
+#print axioms RPH.SimplePrime.recover_sum
+
+#check RPH.SimplePrime.convert_away
+#print RPH.SimplePrime.convert_away
+#print axioms RPH.SimplePrime.convert_away
+
+#check RPH.SimplePrime.convert_all
+#print RPH.SimplePrime.convert_all
+#print axioms RPH.SimplePrime.convert_all
+
+#check RPH.SimplePrime.repeated
+#print RPH.SimplePrime.repeated
+#print axioms RPH.SimplePrime.repeated
+
+#check RPH.SimplePrime.lograd_eq
+#print RPH.SimplePrime.lograd_eq
+#print axioms RPH.SimplePrime.lograd_eq
+
+#check RPH.SimplePrime.logR1_eq
+#print RPH.SimplePrime.logR1_eq
+#print axioms RPH.SimplePrime.logR1_eq
+
+#check RPH.SimplePrime.logsf_eq
+#print RPH.SimplePrime.logsf_eq
+#print axioms RPH.SimplePrime.logsf_eq
+
+#check RPH.SimplePrime.logR1_le_logsf
+#print RPH.SimplePrime.logR1_le_logsf
+#print axioms RPH.SimplePrime.logR1_le_logsf
+
+#check RPH.SimplePrime.logsf_le_lograd
+#print RPH.SimplePrime.logsf_le_lograd
+#print axioms RPH.SimplePrime.logsf_le_lograd
+
+#check RPH.SimplePrime.repeated_nonneg
+#print RPH.SimplePrime.repeated_nonneg
+#print axioms RPH.SimplePrime.repeated_nonneg
+
+#check RPH.SimplePrime.simple_remainder
+#print RPH.SimplePrime.simple_remainder
+#print axioms RPH.SimplePrime.simple_remainder
+
+#check RPH.SimplePrime.repeated_bound
+#print RPH.SimplePrime.repeated_bound
+#print axioms RPH.SimplePrime.repeated_bound
+
+#check RPH.SimplePrime.lograd_bound
+#print RPH.SimplePrime.lograd_bound
+#print axioms RPH.SimplePrime.lograd_bound
+
+#check RPH.SimplePrime.untruncated_empty
+#print RPH.SimplePrime.untruncated_empty
+#print axioms RPH.SimplePrime.untruncated_empty
+
+#check RPH.SimplePrime.above
+#print RPH.SimplePrime.above
+#print axioms RPH.SimplePrime.above
+
+#check RPH.SimplePrime.mem_above
+#print RPH.SimplePrime.mem_above
+#print axioms RPH.SimplePrime.mem_above
+
+#check RPH.SimplePrime.place_nat_one
+#print RPH.SimplePrime.place_nat_one
+#print axioms RPH.SimplePrime.place_nat_one
+
+#check RPH.SimplePrime.unit_at_other
+#print RPH.SimplePrime.unit_at_other
+#print axioms RPH.SimplePrime.unit_at_other
+
+#check RPH.SimplePrime.sum_neg_log_nat
+#print RPH.SimplePrime.sum_neg_log_nat
+#print axioms RPH.SimplePrime.sum_neg_log_nat
+
+#check RPH.SimplePrime.remaining
+#print RPH.SimplePrime.remaining
+#print axioms RPH.SimplePrime.remaining
+
+#check RPH.SimplePrime.remaining_pos
+#print RPH.SimplePrime.remaining_pos
+#print axioms RPH.SimplePrime.remaining_pos
+
+#check RPH.SimplePrime.log_remaining
+#print RPH.SimplePrime.log_remaining
+#print axioms RPH.SimplePrime.log_remaining
+
+#check RPH.SimplePrime.place_remaining_in
+#print RPH.SimplePrime.place_remaining_in
+#print axioms RPH.SimplePrime.place_remaining_in
+
+#check RPH.SimplePrime.place_remaining_out
+#print RPH.SimplePrime.place_remaining_out
+#print axioms RPH.SimplePrime.place_remaining_out
+
+#check RPH.SimplePrime.finite_log_support
+#print RPH.SimplePrime.finite_log_support
+#print axioms RPH.SimplePrime.finite_log_support
+
+#check RPH.SimplePrime.away_log_eq
+#print RPH.SimplePrime.away_log_eq
+#print axioms RPH.SimplePrime.away_log_eq
+
+#check RPH.SimplePrime.away_untruncated
+#print RPH.SimplePrime.away_untruncated
+#print axioms RPH.SimplePrime.away_untruncated
+
+#check RPH.SimplePrime.repeated_small
+#print RPH.SimplePrime.repeated_small
+#print axioms RPH.SimplePrime.repeated_small
+
+#check RPH.SimplePrime.log_divisor_asymptotic
+#print RPH.SimplePrime.log_divisor_asymptotic
+#print axioms RPH.SimplePrime.log_divisor_asymptotic
+
+#check RPH.SimplePrime.three_logs
+#print RPH.SimplePrime.three_logs
+#print axioms RPH.SimplePrime.three_logs
+
+#check RPH.SimplePrime.Mixed
+#print RPH.SimplePrime.Mixed
+#print axioms RPH.SimplePrime.Mixed
+
+#check RPH.SimplePrime.prime_const
+#print RPH.SimplePrime.prime_const
+#print axioms RPH.SimplePrime.prime_const
+
+#check RPH.SimplePrime.detect_mixed
+#print RPH.SimplePrime.detect_mixed
+#print axioms RPH.SimplePrime.detect_mixed
+
+#check RPH.SimplePrime.onCoeffs
+#print RPH.SimplePrime.onCoeffs
+#print axioms RPH.SimplePrime.onCoeffs
+
+#check RPH.SimplePrime.onCoeffs_single
+#print RPH.SimplePrime.onCoeffs_single
+#print axioms RPH.SimplePrime.onCoeffs_single
+
+#check RPH.SimplePrime.torusD
+#print RPH.SimplePrime.torusD
+#print axioms RPH.SimplePrime.torusD
+
+#check RPH.SimplePrime.torusD_monomial
+#print RPH.SimplePrime.torusD_monomial
+#print axioms RPH.SimplePrime.torusD_monomial
+
+#check RPH.SimplePrime.torusD_mul
+#print RPH.SimplePrime.torusD_mul
+#print axioms RPH.SimplePrime.torusD_mul
+
+#check RPH.SimplePrime.torusD_C
+#print RPH.SimplePrime.torusD_C
+#print axioms RPH.SimplePrime.torusD_C
+
+#check RPH.SimplePrime.torusD_X
+#print RPH.SimplePrime.torusD_X
+#print axioms RPH.SimplePrime.torusD_X
+
+#check RPH.SimplePrime.partialD
+#print RPH.SimplePrime.partialD
+#print axioms RPH.SimplePrime.partialD
+
+#check RPH.SimplePrime.partialD_mul
+#print RPH.SimplePrime.partialD_mul
+#print axioms RPH.SimplePrime.partialD_mul
+
+#check RPH.SimplePrime.leftRow
+#print RPH.SimplePrime.leftRow
+#print axioms RPH.SimplePrime.leftRow
+
+#check RPH.SimplePrime.rightRow
+#print RPH.SimplePrime.rightRow
+#print axioms RPH.SimplePrime.rightRow
+
+#check RPH.SimplePrime.recover_dot
+#print RPH.SimplePrime.recover_dot
+#print axioms RPH.SimplePrime.recover_dot
+
+#check RPH.SimplePrime.recover_divides
+#print RPH.SimplePrime.recover_divides
+#print axioms RPH.SimplePrime.recover_divides
+
+#check RPH.SimplePrime.diff_recover
+#print RPH.SimplePrime.diff_recover
+#print axioms RPH.SimplePrime.diff_recover
+
+#check RPH.SimplePrime.recover_detect
+#print RPH.SimplePrime.recover_detect
+#print axioms RPH.SimplePrime.recover_detect
+
+#check RPH.SimplePrime.twin_corrected_open
+#print RPH.SimplePrime.twin_corrected_open
+#print axioms RPH.SimplePrime.twin_corrected_open
+
+#check RPH.SimplePrime.CorrectedTwin
+#print RPH.SimplePrime.CorrectedTwin
+#print axioms RPH.SimplePrime.CorrectedTwin
+
+#check RPH.SimplePrime.CorrectedTwin.mk
+#print RPH.SimplePrime.CorrectedTwin.mk
+#print axioms RPH.SimplePrime.CorrectedTwin.mk
+
+#check RPH.SimplePrime.CorrectedTwin.P
+#print RPH.SimplePrime.CorrectedTwin.P
+#print axioms RPH.SimplePrime.CorrectedTwin.P
+
+#check RPH.SimplePrime.CorrectedTwin.A
+#print RPH.SimplePrime.CorrectedTwin.A
+#print axioms RPH.SimplePrime.CorrectedTwin.A
+
+#check RPH.SimplePrime.CorrectedTwin.w
+#print RPH.SimplePrime.CorrectedTwin.w
+#print axioms RPH.SimplePrime.CorrectedTwin.w
+
+#check RPH.SimplePrime.CorrectedTwin.q
+#print RPH.SimplePrime.CorrectedTwin.q
+#print axioms RPH.SimplePrime.CorrectedTwin.q
+
+#check RPH.SimplePrime.CorrectedTwin.hw
+#print RPH.SimplePrime.CorrectedTwin.hw
+#print axioms RPH.SimplePrime.CorrectedTwin.hw
+
+#check RPH.SimplePrime.CorrectedTwin.δ
+#print RPH.SimplePrime.CorrectedTwin.δ
+#print axioms RPH.SimplePrime.CorrectedTwin.δ
+
+#check RPH.SimplePrime.CorrectedTwin.hd
+#print RPH.SimplePrime.CorrectedTwin.hd
+#print axioms RPH.SimplePrime.CorrectedTwin.hd
+
+#check RPH.SimplePrime.CorrectedTwin.hq
+#print RPH.SimplePrime.CorrectedTwin.hq
+#print axioms RPH.SimplePrime.CorrectedTwin.hq
+
+#check RPH.SimplePrime.TwinEq.form
+#print RPH.SimplePrime.TwinEq.form
+#print axioms RPH.SimplePrime.TwinEq.form
+
+#check RPH.SimplePrime.corrected_twin_at
+#print RPH.SimplePrime.corrected_twin_at
+#print axioms RPH.SimplePrime.corrected_twin_at
+
+#check RPH.SimplePrime.TwinRegularAt
+#print RPH.SimplePrime.TwinRegularAt
+#print axioms RPH.SimplePrime.TwinRegularAt
+
+#check RPH.SimplePrime.finite_patch
+#print RPH.SimplePrime.finite_patch
+#print axioms RPH.SimplePrime.finite_patch
+
+#check RPH.SimplePrime.slope_error
+#print RPH.SimplePrime.slope_error
+#print axioms RPH.SimplePrime.slope_error
+
+#check RPH.SimplePrime.residue_slope
+#print RPH.SimplePrime.residue_slope
+#print axioms RPH.SimplePrime.residue_slope
+
+#check RPH.SimplePrime.positive_min
+#print RPH.SimplePrime.positive_min
+#print axioms RPH.SimplePrime.positive_min
+
+#check RPH.SimplePrime.rows
+#print RPH.SimplePrime.rows
+#print axioms RPH.SimplePrime.rows
+
+#check RPH.SimplePrime.RowsRobust
+#print RPH.SimplePrime.RowsRobust
+#print axioms RPH.SimplePrime.RowsRobust
+
+#check RPH.SimplePrime.Extra.localize
+#print RPH.SimplePrime.Extra.localize
+#print axioms RPH.SimplePrime.Extra.localize
+
+#check RPH.SimplePrime.TwinSections
+#print RPH.SimplePrime.TwinSections
+#print axioms RPH.SimplePrime.TwinSections
+
+#check RPH.SimplePrime.TwinSections.mk
+#print RPH.SimplePrime.TwinSections.mk
+#print axioms RPH.SimplePrime.TwinSections.mk
+
+#check RPH.SimplePrime.twin_sections
+#print RPH.SimplePrime.twin_sections
+#print axioms RPH.SimplePrime.twin_sections
+
+#check RPH.SimplePrime.rank_of_full
+#print RPH.SimplePrime.rank_of_full
+#print axioms RPH.SimplePrime.rank_of_full
+
+#check RPH.SimplePrime.full_space
+#print RPH.SimplePrime.full_space
+#print axioms RPH.SimplePrime.full_space
+
+#check RPH.SimplePrime.translated
+#print RPH.SimplePrime.translated
+#print axioms RPH.SimplePrime.translated
+
+#check RPH.SimplePrime.translated_robust
+#print RPH.SimplePrime.translated_robust
+#print axioms RPH.SimplePrime.translated_robust
+
+#check RPH.SimplePrime.extend_projected
+#print RPH.SimplePrime.extend_projected
+#print axioms RPH.SimplePrime.extend_projected
+
+#check RPH.SimplePrime.extend_coordinates
+#print RPH.SimplePrime.extend_coordinates
+#print axioms RPH.SimplePrime.extend_coordinates
+
+#check RPH.SimplePrime.partialD_coeffMap
+#print RPH.SimplePrime.partialD_coeffMap
+#print axioms RPH.SimplePrime.partialD_coeffMap
+
+#check RPH.SimplePrime.substitution_test
+#print RPH.SimplePrime.substitution_test
+#print axioms RPH.SimplePrime.substitution_test
+
+#check RPH.SimplePrime.substitution_squarefree
+#print RPH.SimplePrime.substitution_squarefree
+#print axioms RPH.SimplePrime.substitution_squarefree
+
+#check RPH.ModelHeight.extend_arithmetic
+#print RPH.ModelHeight.extend_arithmetic
+#print axioms RPH.ModelHeight.extend_arithmetic
+
+#check RPH.ModelHeight.common_three
+#print RPH.ModelHeight.common_three
+#print axioms RPH.ModelHeight.common_three
+
+#check RPH.SimplePrime.above_superset
+#print RPH.SimplePrime.above_superset
+#print axioms RPH.SimplePrime.above_superset
+
+#check RPH.SimplePrime.local_sum_away
+#print RPH.SimplePrime.local_sum_away
+#print axioms RPH.SimplePrime.local_sum_away
+
+#check RPH.SimplePrime.sum_of_logs
+#print RPH.SimplePrime.sum_of_logs
+#print axioms RPH.SimplePrime.sum_of_logs
+
+#check RPH.SimplePrime.shifted_limit
+#print RPH.SimplePrime.shifted_limit
+#print axioms RPH.SimplePrime.shifted_limit
+
+#check RPH.SimplePrime.small_fixed
+#print RPH.SimplePrime.small_fixed
+#print axioms RPH.SimplePrime.small_fixed
+
+#check RPH.SimplePrime.PrimeBound.eval_total
+#print RPH.SimplePrime.PrimeBound.eval_total
+#print axioms RPH.SimplePrime.PrimeBound.eval_total
+
+#check RPH.SimplePrime.Twin
+#print RPH.SimplePrime.Twin
+#print axioms RPH.SimplePrime.Twin
+
+#check RPH.SimplePrime.Twin.mk
+#print RPH.SimplePrime.Twin.mk
+#print axioms RPH.SimplePrime.Twin.mk
+
+#check RPH.SimplePrime.Twin.W
+#print RPH.SimplePrime.Twin.W
+#print axioms RPH.SimplePrime.Twin.W
+
+#check RPH.SimplePrime.Twin.δ
+#print RPH.SimplePrime.Twin.δ
+#print axioms RPH.SimplePrime.Twin.δ
+
+#check RPH.SimplePrime.Twin.hd
+#print RPH.SimplePrime.Twin.hd
+#print axioms RPH.SimplePrime.Twin.hd
+
+#check RPH.SimplePrime.twin_at
+#print RPH.SimplePrime.twin_at
+#print axioms RPH.SimplePrime.twin_at
+
+#check RPH.SimplePrime.twin_charts
+#print RPH.SimplePrime.twin_charts
+#print axioms RPH.SimplePrime.twin_charts
+
+#check RPH.SimplePrime.pole_in_boundary
+#print RPH.SimplePrime.pole_in_boundary
+#print axioms RPH.SimplePrime.pole_in_boundary
+
+#check RPH.SimplePrime.twin_log
+#print RPH.SimplePrime.twin_log
+#print axioms RPH.SimplePrime.twin_log
+
+#check RPH.SimplePrime.twin_local_cost
+#print RPH.SimplePrime.twin_local_cost
+#print axioms RPH.SimplePrime.twin_local_cost
+
 #check RPH.Small.denominator
 #print RPH.Small.denominator
 #print axioms RPH.Small.denominator
@@ -20111,6 +24039,1438 @@ import RPH
 #check RPH.SmallPower.threshold
 #print RPH.SmallPower.threshold
 #print axioms RPH.SmallPower.threshold
+
+#check RPH.Sparse.product_map
+#print RPH.Sparse.product_map
+#print axioms RPH.Sparse.product_map
+
+#check RPH.Sparse.product
+#print RPH.Sparse.product
+#print axioms RPH.Sparse.product
+
+#check RPH.Sparse.Bounds
+#print RPH.Sparse.Bounds
+#print axioms RPH.Sparse.Bounds
+
+#check RPH.Sparse.bounds_standard
+#print RPH.Sparse.bounds_standard
+#print axioms RPH.Sparse.bounds_standard
+
+#check RPH.Sparse.logD
+#print RPH.Sparse.logD
+#print axioms RPH.Sparse.logD
+
+#check RPH.Sparse.Bdd.logD
+#print RPH.Sparse.Bdd.logD
+#print axioms RPH.Sparse.Bdd.logD
+
+#check RPH.Sparse.logD_fixed
+#print RPH.Sparse.logD_fixed
+#print axioms RPH.Sparse.logD_fixed
+
+#check RPH.Sparse.logD_diff
+#print RPH.Sparse.logD_diff
+#print axioms RPH.Sparse.logD_diff
+
+#check RPH.Sparse.bounds_fixed
+#print RPH.Sparse.bounds_fixed
+#print axioms RPH.Sparse.bounds_fixed
+
+#check RPH.Sparse.V
+#print RPH.Sparse.V
+#print axioms RPH.Sparse.V
+
+#check RPH.Sparse.drop_side
+#print RPH.Sparse.drop_side
+#print axioms RPH.Sparse.drop_side
+
+#check RPH.Sparse.contract_pos
+#print RPH.Sparse.contract_pos
+#print axioms RPH.Sparse.contract_pos
+
+#check RPH.Sparse.contract_neg
+#print RPH.Sparse.contract_neg
+#print axioms RPH.Sparse.contract_neg
+
+#check RPH.Sparse.PairRegular
+#print RPH.Sparse.PairRegular
+#print axioms RPH.Sparse.PairRegular
+
+#check RPH.Sparse.ProductRegular
+#print RPH.Sparse.ProductRegular
+#print axioms RPH.Sparse.ProductRegular
+
+#check RPH.Sparse.character_transform
+#print RPH.Sparse.character_transform
+#print axioms RPH.Sparse.character_transform
+
+#check RPH.Sparse.powerSum_reindex
+#print RPH.Sparse.powerSum_reindex
+#print axioms RPH.Sparse.powerSum_reindex
+
+#check RPH.Sparse.free_regular
+#print RPH.Sparse.free_regular
+#print axioms RPH.Sparse.free_regular
+
+#check RPH.Sparse.pair_regular
+#print RPH.Sparse.pair_regular
+#print axioms RPH.Sparse.pair_regular
+
+#check RPH.Sparse.product_regular
+#print RPH.Sparse.product_regular
+#print axioms RPH.Sparse.product_regular
+
+#check RPH.Sparse.standard_regular
+#print RPH.Sparse.standard_regular
+#print axioms RPH.Sparse.standard_regular
+
+#check RPH.Sparse.consecutive_count
+#print RPH.Sparse.consecutive_count
+#print axioms RPH.Sparse.consecutive_count
+
+#check RPH.Sparse.ClosedRows
+#print RPH.Sparse.ClosedRows
+#print axioms RPH.Sparse.ClosedRows
+
+#check RPH.Sparse.System.curl
+#print RPH.Sparse.System.curl
+#print axioms RPH.Sparse.System.curl
+
+#check RPH.Sparse.System.partial
+#print RPH.Sparse.System.partial
+#print axioms RPH.Sparse.System.partial
+
+#check RPH.Sparse.Stable
+#print RPH.Sparse.Stable
+#print axioms RPH.Sparse.Stable
+
+#check RPH.Sparse.powers_box
+#print RPH.Sparse.powers_box
+#print axioms RPH.Sparse.powers_box
+
+#check RPH.Sparse.potential_top
+#print RPH.Sparse.potential_top
+#print axioms RPH.Sparse.potential_top
+
+#check RPH.Sparse.descend
+#print RPH.Sparse.descend
+#print axioms RPH.Sparse.descend
+
+#check RPH.Sparse.diag_zero
+#print RPH.Sparse.diag_zero
+#print axioms RPH.Sparse.diag_zero
+
+#check RPH.Sparse.diag_add
+#print RPH.Sparse.diag_add
+#print axioms RPH.Sparse.diag_add
+
+#check RPH.Sparse.diag_mem
+#print RPH.Sparse.diag_mem
+#print axioms RPH.Sparse.diag_mem
+
+#check RPH.Sparse.equal_coords
+#print RPH.Sparse.equal_coords
+#print axioms RPH.Sparse.equal_coords
+
+#check RPH.Sparse.diagonal_mem
+#print RPH.Sparse.diagonal_mem
+#print axioms RPH.Sparse.diagonal_mem
+
+#check RPH.Sparse.constant_mem
+#print RPH.Sparse.constant_mem
+#print axioms RPH.Sparse.constant_mem
+
+#check RPH.Sparse.base_cut
+#print RPH.Sparse.base_cut
+#print axioms RPH.Sparse.base_cut
+
+#check RPH.Sparse.good_of_robust
+#print RPH.Sparse.good_of_robust
+#print axioms RPH.Sparse.good_of_robust
+
+#check RPH.Sparse.vecMon_scale
+#print RPH.Sparse.vecMon_scale
+#print axioms RPH.Sparse.vecMon_scale
+
+#check RPH.Sparse.euler_vecMon
+#print RPH.Sparse.euler_vecMon
+#print axioms RPH.Sparse.euler_vecMon
+
+#check RPH.Sparse.grad_split
+#print RPH.Sparse.grad_split
+#print axioms RPH.Sparse.grad_split
+
+#check RPH.Sparse.grad_standard
+#print RPH.Sparse.grad_standard
+#print axioms RPH.Sparse.grad_standard
+
+#check RPH.Sparse.grad_fixed
+#print RPH.Sparse.grad_fixed
+#print axioms RPH.Sparse.grad_fixed
+
+#check RPH.Sparse.Vec
+#print RPH.Sparse.Vec
+#print axioms RPH.Sparse.Vec
+
+#check RPH.Sparse.Plane
+#print RPH.Sparse.Plane
+#print axioms RPH.Sparse.Plane
+
+#check RPH.Sparse.annihilates
+#print RPH.Sparse.annihilates
+#print axioms RPH.Sparse.annihilates
+
+#check RPH.Sparse.potential
+#print RPH.Sparse.potential
+#print axioms RPH.Sparse.potential
+
+#check RPH.Sparse.Contracts
+#print RPH.Sparse.Contracts
+#print axioms RPH.Sparse.Contracts
+
+#check RPH.Sparse.ReducibleRows
+#print RPH.Sparse.ReducibleRows
+#print axioms RPH.Sparse.ReducibleRows
+
+#check RPH.Sparse.join
+#print RPH.Sparse.join
+#print axioms RPH.Sparse.join
+
+#check RPH.Sparse.dotQ_add
+#print RPH.Sparse.dotQ_add
+#print axioms RPH.Sparse.dotQ_add
+
+#check RPH.Sparse.dotQ_sub
+#print RPH.Sparse.dotQ_sub
+#print axioms RPH.Sparse.dotQ_sub
+
+#check RPH.Sparse.annihilates.add
+#print RPH.Sparse.annihilates.add
+#print axioms RPH.Sparse.annihilates.add
+
+#check RPH.Sparse.annihilates.sub
+#print RPH.Sparse.annihilates.sub
+#print axioms RPH.Sparse.annihilates.sub
+
+#check RPH.Sparse.annihilates.join
+#print RPH.Sparse.annihilates.join
+#print axioms RPH.Sparse.annihilates.join
+
+#check RPH.Sparse.sep
+#print RPH.Sparse.sep
+#print axioms RPH.Sparse.sep
+
+#check RPH.Sparse.linear_system
+#print RPH.Sparse.linear_system
+#print axioms RPH.Sparse.linear_system
+
+#check RPH.Sparse.dot_scalar
+#print RPH.Sparse.dot_scalar
+#print axioms RPH.Sparse.dot_scalar
+
+#check RPH.Sparse.enough_of_independent
+#print RPH.Sparse.enough_of_independent
+#print axioms RPH.Sparse.enough_of_independent
+
+#check RPH.Sparse.independent_varT
+#print RPH.Sparse.independent_varT
+#print axioms RPH.Sparse.independent_varT
+
+#check RPH.Sparse.enough_fraction
+#print RPH.Sparse.enough_fraction
+#print axioms RPH.Sparse.enough_fraction
+
+#check RPH.Sparse.omit_support
+#print RPH.Sparse.omit_support
+#print axioms RPH.Sparse.omit_support
+
+#check RPH.Sparse.independent_mod_prime
+#print RPH.Sparse.independent_mod_prime
+#print axioms RPH.Sparse.independent_mod_prime
+
+#check RPH.Sparse.enough_fraction_subfamily
+#print RPH.Sparse.enough_fraction_subfamily
+#print axioms RPH.Sparse.enough_fraction_subfamily
+
+#check RPH.Sparse.enough_prime
+#print RPH.Sparse.enough_prime
+#print axioms RPH.Sparse.enough_prime
+
+#check RPH.Sparse.weight
+#print RPH.Sparse.weight
+#print axioms RPH.Sparse.weight
+
+#check RPH.Sparse.exp_ext
+#print RPH.Sparse.exp_ext
+#print axioms RPH.Sparse.exp_ext
+
+#check RPH.Sparse.euler
+#print RPH.Sparse.euler
+#print axioms RPH.Sparse.euler
+
+#check RPH.Sparse.euler_coeff
+#print RPH.Sparse.euler_coeff
+#print axioms RPH.Sparse.euler_coeff
+
+#check RPH.Sparse.euler_single
+#print RPH.Sparse.euler_single
+#print axioms RPH.Sparse.euler_single
+
+#check RPH.Sparse.euler_const
+#print RPH.Sparse.euler_const
+#print axioms RPH.Sparse.euler_const
+
+#check RPH.Sparse.euler_mul
+#print RPH.Sparse.euler_mul
+#print axioms RPH.Sparse.euler_mul
+
+#check RPH.Sparse.euler_comm
+#print RPH.Sparse.euler_comm
+#print axioms RPH.Sparse.euler_comm
+
+#check RPH.Sparse.grad
+#print RPH.Sparse.grad
+#print axioms RPH.Sparse.grad
+
+#check RPH.Sparse.grad_mul
+#print RPH.Sparse.grad_mul
+#print axioms RPH.Sparse.grad_mul
+
+#check RPH.Sparse.grad_add
+#print RPH.Sparse.grad_add
+#print axioms RPH.Sparse.grad_add
+
+#check RPH.Sparse.grad_const
+#print RPH.Sparse.grad_const
+#print axioms RPH.Sparse.grad_const
+
+#check RPH.Sparse.grad_adjoin
+#print RPH.Sparse.grad_adjoin
+#print axioms RPH.Sparse.grad_adjoin
+
+#check RPH.Sparse.grad_poly
+#print RPH.Sparse.grad_poly
+#print axioms RPH.Sparse.grad_poly
+
+#check RPH.Sparse.grad_alg
+#print RPH.Sparse.grad_alg
+#print axioms RPH.Sparse.grad_alg
+
+#check RPH.Sparse.mixed_robust
+#print RPH.Sparse.mixed_robust
+#print axioms RPH.Sparse.mixed_robust
+
+#check RPH.Sparse.fixed_robust
+#print RPH.Sparse.fixed_robust
+#print axioms RPH.Sparse.fixed_robust
+
+#check RPH.Sparse.phase_eq
+#print RPH.Sparse.phase_eq
+#print axioms RPH.Sparse.phase_eq
+
+#check RPH.Sparse.phase_ne
+#print RPH.Sparse.phase_ne
+#print axioms RPH.Sparse.phase_ne
+
+#check RPH.Sparse.evaluate_vec
+#print RPH.Sparse.evaluate_vec
+#print axioms RPH.Sparse.evaluate_vec
+
+#check RPH.Sparse.evaluateV
+#print RPH.Sparse.evaluateV
+#print axioms RPH.Sparse.evaluateV
+
+#check RPH.Sparse.prod_fixed
+#print RPH.Sparse.prod_fixed
+#print axioms RPH.Sparse.prod_fixed
+
+#check RPH.Sparse.phase_standard
+#print RPH.Sparse.phase_standard
+#print axioms RPH.Sparse.phase_standard
+
+#check RPH.Sparse.Along
+#print RPH.Sparse.Along
+#print axioms RPH.Sparse.Along
+
+#check RPH.Sparse.Along.neg
+#print RPH.Sparse.Along.neg
+#print axioms RPH.Sparse.Along.neg
+
+#check RPH.Sparse.Along.bdd
+#print RPH.Sparse.Along.bdd
+#print axioms RPH.Sparse.Along.bdd
+
+#check RPH.Sparse.Along.cap
+#print RPH.Sparse.Along.cap
+#print axioms RPH.Sparse.Along.cap
+
+#check RPH.Sparse.along_standard
+#print RPH.Sparse.along_standard
+#print axioms RPH.Sparse.along_standard
+
+#check RPH.Sparse.coordWeight
+#print RPH.Sparse.coordWeight
+#print axioms RPH.Sparse.coordWeight
+
+#check RPH.Sparse.along_coord
+#print RPH.Sparse.along_coord
+#print axioms RPH.Sparse.along_coord
+
+#check RPH.Sparse.along_difference
+#print RPH.Sparse.along_difference
+#print axioms RPH.Sparse.along_difference
+
+#check RPH.Sparse.neutral
+#print RPH.Sparse.neutral
+#print axioms RPH.Sparse.neutral
+
+#check RPH.Sparse.neutral_support
+#print RPH.Sparse.neutral_support
+#print axioms RPH.Sparse.neutral_support
+
+#check RPH.Sparse.negative
+#print RPH.Sparse.negative
+#print axioms RPH.Sparse.negative
+
+#check RPH.Sparse.scaled_algebraic
+#print RPH.Sparse.scaled_algebraic
+#print axioms RPH.Sparse.scaled_algebraic
+
+#check RPH.Sparse.scaled_independent
+#print RPH.Sparse.scaled_independent
+#print axioms RPH.Sparse.scaled_independent
+
+#check RPH.Sparse.slice_descent
+#print RPH.Sparse.slice_descent
+#print axioms RPH.Sparse.slice_descent
+
+#check RPH.Sparse.Powers
+#print RPH.Sparse.Powers
+#print axioms RPH.Sparse.Powers
+
+#check RPH.Sparse.Powers.add
+#print RPH.Sparse.Powers.add
+#print axioms RPH.Sparse.Powers.add
+
+#check RPH.Sparse.Powers.mon
+#print RPH.Sparse.Powers.mon
+#print axioms RPH.Sparse.Powers.mon
+
+#check RPH.Sparse.potential.powers
+#print RPH.Sparse.potential.powers
+#print axioms RPH.Sparse.potential.powers
+
+#check RPH.Sparse.Powers.mem
+#print RPH.Sparse.Powers.mem
+#print axioms RPH.Sparse.Powers.mem
+
+#check RPH.Sparse.dot_combine
+#print RPH.Sparse.dot_combine
+#print axioms RPH.Sparse.dot_combine
+
+#check RPH.Sparse.Powers.primitive
+#print RPH.Sparse.Powers.primitive
+#print axioms RPH.Sparse.Powers.primitive
+
+#check RPH.Sparse.axis
+#print RPH.Sparse.axis
+#print axioms RPH.Sparse.axis
+
+#check RPH.Sparse.axisWeight
+#print RPH.Sparse.axisWeight
+#print axioms RPH.Sparse.axisWeight
+
+#check RPH.Sparse.axis_sum
+#print RPH.Sparse.axis_sum
+#print axioms RPH.Sparse.axis_sum
+
+#check RPH.Sparse.diagExp
+#print RPH.Sparse.diagExp
+#print axioms RPH.Sparse.diagExp
+
+#check RPH.Sparse.negative_term
+#print RPH.Sparse.negative_term
+#print axioms RPH.Sparse.negative_term
+
+#check RPH.Sparse.perm_coeff
+#print RPH.Sparse.perm_coeff
+#print axioms RPH.Sparse.perm_coeff
+
+#check RPH.Sparse.jacMinor
+#print RPH.Sparse.jacMinor
+#print axioms RPH.Sparse.jacMinor
+
+#check RPH.Sparse.minor_coeff
+#print RPH.Sparse.minor_coeff
+#print axioms RPH.Sparse.minor_coeff
+
+#check RPH.Sparse.minor_ne_zero
+#print RPH.Sparse.minor_ne_zero
+#print axioms RPH.Sparse.minor_ne_zero
+
+#check RPH.Sparse.awayRing
+#print RPH.Sparse.awayRing
+#print axioms RPH.Sparse.awayRing
+
+#check RPH.Sparse.mono_away
+#print RPH.Sparse.mono_away
+#print axioms RPH.Sparse.mono_away
+
+#check RPH.Sparse.jac_away
+#print RPH.Sparse.jac_away
+#print axioms RPH.Sparse.jac_away
+
+#check RPH.Sparse.adjugate_away
+#print RPH.Sparse.adjugate_away
+#print axioms RPH.Sparse.adjugate_away
+
+#check RPH.Sparse.choose_columns
+#print RPH.Sparse.choose_columns
+#print axioms RPH.Sparse.choose_columns
+
+#check RPH.Sparse.spread
+#print RPH.Sparse.spread
+#print axioms RPH.Sparse.spread
+
+#check RPH.Sparse.spread_sum
+#print RPH.Sparse.spread_sum
+#print axioms RPH.Sparse.spread_sum
+
+#check RPH.Sparse.spread_away
+#print RPH.Sparse.spread_away
+#print axioms RPH.Sparse.spread_away
+
+#check RPH.Sparse.omit_column_zero
+#print RPH.Sparse.omit_column_zero
+#print axioms RPH.Sparse.omit_column_zero
+
+#check RPH.Sparse.omit_column
+#print RPH.Sparse.omit_column
+#print axioms RPH.Sparse.omit_column
+
+#check RPH.Sparse.gcd_character
+#print RPH.Sparse.gcd_character
+#print axioms RPH.Sparse.gcd_character
+
+#check RPH.Sparse.char_value
+#print RPH.Sparse.char_value
+#print axioms RPH.Sparse.char_value
+
+#check RPH.Sparse.lattice
+#print RPH.Sparse.lattice
+#print axioms RPH.Sparse.lattice
+
+#check RPH.Sparse.rank_salem
+#print RPH.Sparse.rank_salem
+#print axioms RPH.Sparse.rank_salem
+
+#check RPH.Sparse.rank
+#print RPH.Sparse.rank
+#print axioms RPH.Sparse.rank
+
+#check RPH.Sparse.bdd_dotQ
+#print RPH.Sparse.bdd_dotQ
+#print axioms RPH.Sparse.bdd_dotQ
+
+#check RPH.Sparse.side
+#print RPH.Sparse.side
+#print axioms RPH.Sparse.side
+
+#check RPH.Sparse.degreeSeq
+#print RPH.Sparse.degreeSeq
+#print axioms RPH.Sparse.degreeSeq
+
+#check RPH.Sparse.dot_column
+#print RPH.Sparse.dot_column
+#print axioms RPH.Sparse.dot_column
+
+#check RPH.Sparse.leading
+#print RPH.Sparse.leading
+#print axioms RPH.Sparse.leading
+
+#check RPH.Sparse.outside
+#print RPH.Sparse.outside
+#print axioms RPH.Sparse.outside
+
+#check RPH.Sparse.degreeSeq_pos
+#print RPH.Sparse.degreeSeq_pos
+#print axioms RPH.Sparse.degreeSeq_pos
+
+#check RPH.Sparse.degreeSeq_strict
+#print RPH.Sparse.degreeSeq_strict
+#print axioms RPH.Sparse.degreeSeq_strict
+
+#check RPH.Sparse.mixed
+#print RPH.Sparse.mixed
+#print axioms RPH.Sparse.mixed
+
+#check RPH.Sparse.fixed
+#print RPH.Sparse.fixed
+#print axioms RPH.Sparse.fixed
+
+#check RPH.Sparse.mixedV
+#print RPH.Sparse.mixedV
+#print axioms RPH.Sparse.mixedV
+
+#check RPH.Sparse.fixedV
+#print RPH.Sparse.fixedV
+#print axioms RPH.Sparse.fixedV
+
+#check RPH.Sparse.Enough
+#print RPH.Sparse.Enough
+#print axioms RPH.Sparse.Enough
+
+#check RPH.Sparse.varT
+#print RPH.Sparse.varT
+#print axioms RPH.Sparse.varT
+
+#check RPH.Sparse.fieldMap
+#print RPH.Sparse.fieldMap
+#print axioms RPH.Sparse.fieldMap
+
+#check RPH.Sparse.field_regular
+#print RPH.Sparse.field_regular
+#print axioms RPH.Sparse.field_regular
+
+#check RPH.Sparse.field_vec
+#print RPH.Sparse.field_vec
+#print axioms RPH.Sparse.field_vec
+
+#check RPH.Sparse.field_standard
+#print RPH.Sparse.field_standard
+#print axioms RPH.Sparse.field_standard
+
+#check RPH.Sparse.field_fixed
+#print RPH.Sparse.field_fixed
+#print axioms RPH.Sparse.field_fixed
+
+#check RPH.Sparse.field_mixed_rows
+#print RPH.Sparse.field_mixed_rows
+#print axioms RPH.Sparse.field_mixed_rows
+
+#check RPH.Sparse.field_fixed_rows
+#print RPH.Sparse.field_fixed_rows
+#print axioms RPH.Sparse.field_fixed_rows
+
+#check RPH.Sparse.mixed_rows
+#print RPH.Sparse.mixed_rows
+#print axioms RPH.Sparse.mixed_rows
+
+#check RPH.Sparse.fixed_rows
+#print RPH.Sparse.fixed_rows
+#print axioms RPH.Sparse.fixed_rows
+
+#check RPH.Sparse.dotQ
+#print RPH.Sparse.dotQ
+#print axioms RPH.Sparse.dotQ
+
+#check RPH.Sparse.Fr
+#print RPH.Sparse.Fr
+#print axioms RPH.Sparse.Fr
+
+#check RPH.Sparse.vv
+#print RPH.Sparse.vv
+#print axioms RPH.Sparse.vv
+
+#check RPH.Sparse.Robust
+#print RPH.Sparse.Robust
+#print axioms RPH.Sparse.Robust
+
+#check RPH.Sparse.evalJac
+#print RPH.Sparse.evalJac
+#print axioms RPH.Sparse.evalJac
+
+#check RPH.Sparse.R
+#print RPH.Sparse.R
+#print axioms RPH.Sparse.R
+
+#check RPH.Sparse.atIdx
+#print RPH.Sparse.atIdx
+#print axioms RPH.Sparse.atIdx
+
+#check RPH.Sparse.mono
+#print RPH.Sparse.mono
+#print axioms RPH.Sparse.mono
+
+#check RPH.Sparse.jac
+#print RPH.Sparse.jac
+#print axioms RPH.Sparse.jac
+
+#check RPH.Sparse.pole_over
+#print RPH.Sparse.pole_over
+#print axioms RPH.Sparse.pole_over
+
+#check RPH.Sparse.product_mu_constant
+#print RPH.Sparse.product_mu_constant
+#print axioms RPH.Sparse.product_mu_constant
+
+#check RPH.Sparse.product_mu_algebraic
+#print RPH.Sparse.product_mu_algebraic
+#print axioms RPH.Sparse.product_mu_algebraic
+
+#check RPH.Sparse.Omitting
+#print RPH.Sparse.Omitting
+#print axioms RPH.Sparse.Omitting
+
+#check RPH.Sparse.OmittingTwo
+#print RPH.Sparse.OmittingTwo
+#print axioms RPH.Sparse.OmittingTwo
+
+#check RPH.Sparse.OmittingTwo.symm
+#print RPH.Sparse.OmittingTwo.symm
+#print axioms RPH.Sparse.OmittingTwo.symm
+
+#check RPH.Sparse.omit_V
+#print RPH.Sparse.omit_V
+#print axioms RPH.Sparse.omit_V
+
+#check RPH.Sparse.omit_standard
+#print RPH.Sparse.omit_standard
+#print axioms RPH.Sparse.omit_standard
+
+#check RPH.Sparse.omit_fixed
+#print RPH.Sparse.omit_fixed
+#print axioms RPH.Sparse.omit_fixed
+
+#check RPH.Sparse.pair_map
+#print RPH.Sparse.pair_map
+#print axioms RPH.Sparse.pair_map
+
+#check RPH.Sparse.pair
+#print RPH.Sparse.pair
+#print axioms RPH.Sparse.pair
+
+#check RPH.Sparse.power_injective
+#print RPH.Sparse.power_injective
+#print axioms RPH.Sparse.power_injective
+
+#check RPH.Sparse.Cut
+#print RPH.Sparse.Cut
+#print axioms RPH.Sparse.Cut
+
+#check RPH.Sparse.System.add
+#print RPH.Sparse.System.add
+#print axioms RPH.Sparse.System.add
+
+#check RPH.Sparse.System.sub
+#print RPH.Sparse.System.sub
+#print axioms RPH.Sparse.System.sub
+
+#check RPH.Sparse.Terms
+#print RPH.Sparse.Terms
+#print axioms RPH.Sparse.Terms
+
+#check RPH.Sparse.Terms.add
+#print RPH.Sparse.Terms.add
+#print axioms RPH.Sparse.Terms.add
+
+#check RPH.Sparse.Terms.mon
+#print RPH.Sparse.Terms.mon
+#print axioms RPH.Sparse.Terms.mon
+
+#check RPH.Sparse.Cut.terms
+#print RPH.Sparse.Cut.terms
+#print axioms RPH.Sparse.Cut.terms
+
+#check RPH.Sparse.Terms.mem
+#print RPH.Sparse.Terms.mem
+#print axioms RPH.Sparse.Terms.mem
+
+#check RPH.Sparse.euler_pow_succ
+#print RPH.Sparse.euler_pow_succ
+#print axioms RPH.Sparse.euler_pow_succ
+
+#check RPH.Sparse.Terms.primitive
+#print RPH.Sparse.Terms.primitive
+#print axioms RPH.Sparse.Terms.primitive
+
+#check RPH.Sparse.terms_of_box
+#print RPH.Sparse.terms_of_box
+#print axioms RPH.Sparse.terms_of_box
+
+#check RPH.Sparse.terms_of
+#print RPH.Sparse.terms_of
+#print axioms RPH.Sparse.terms_of
+
+#check RPH.Sparse.rI
+#print RPH.Sparse.rI
+#print axioms RPH.Sparse.rI
+
+#check RPH.Sparse.rI_le
+#print RPH.Sparse.rI_le
+#print axioms RPH.Sparse.rI_le
+
+#check RPH.Sparse.rI_empty
+#print RPH.Sparse.rI_empty
+#print axioms RPH.Sparse.rI_empty
+
+#check RPH.Sparse.rI_full
+#print RPH.Sparse.rI_full
+#print axioms RPH.Sparse.rI_full
+
+#check RPH.Sparse.rank_spaces_mono
+#print RPH.Sparse.rank_spaces_mono
+#print axioms RPH.Sparse.rank_spaces_mono
+
+#check RPH.Sparse.rI_mono
+#print RPH.Sparse.rI_mono
+#print axioms RPH.Sparse.rI_mono
+
+#check RPH.Sparse.rI_increment
+#print RPH.Sparse.rI_increment
+#print axioms RPH.Sparse.rI_increment
+
+#check RPH.Sparse.rank_weights
+#print RPH.Sparse.rank_weights
+#print axioms RPH.Sparse.rank_weights
+
+#check RPH.Sparse.orbit_sum_constant
+#print RPH.Sparse.orbit_sum_constant
+#print axioms RPH.Sparse.orbit_sum_constant
+
+#check RPH.Sparse.rank_average
+#print RPH.Sparse.rank_average
+#print axioms RPH.Sparse.rank_average
+
+#check RPH.Sparse.D1
+#print RPH.Sparse.D1
+#print axioms RPH.Sparse.D1
+
+#check RPH.Sparse.generated
+#print RPH.Sparse.generated
+#print axioms RPH.Sparse.generated
+
+#check RPH.Sparse.enlarge
+#print RPH.Sparse.enlarge
+#print axioms RPH.Sparse.enlarge
+
+#check RPH.Sparse.enlarge_mem
+#print RPH.Sparse.enlarge_mem
+#print axioms RPH.Sparse.enlarge_mem
+
+#check RPH.Sparse.extra
+#print RPH.Sparse.extra
+#print axioms RPH.Sparse.extra
+
+#check RPH.Sparse.determined
+#print RPH.Sparse.determined
+#print axioms RPH.Sparse.determined
+
+#check RPH.Sparse.rank_bound
+#print RPH.Sparse.rank_bound
+#print axioms RPH.Sparse.rank_bound
+
+#check RPH.Sparse.normalized_eq
+#print RPH.Sparse.normalized_eq
+#print axioms RPH.Sparse.normalized_eq
+
+#check RPH.Sparse.free_rank
+#print RPH.Sparse.free_rank
+#print axioms RPH.Sparse.free_rank
+
+#check RPH.Sparse.common_value
+#print RPH.Sparse.common_value
+#print axioms RPH.Sparse.common_value
+
+#check RPH.Sparse.constrained_rank
+#print RPH.Sparse.constrained_rank
+#print axioms RPH.Sparse.constrained_rank
+
+#check RPH.Sparse.span_rank_le
+#print RPH.Sparse.span_rank_le
+#print axioms RPH.Sparse.span_rank_le
+
+#check RPH.Sparse.span_rank_map
+#print RPH.Sparse.span_rank_map
+#print axioms RPH.Sparse.span_rank_map
+
+#check RPH.Sparse.rank_emb
+#print RPH.Sparse.rank_emb
+#print axioms RPH.Sparse.rank_emb
+
+#check RPH.Sparse.rank_conj
+#print RPH.Sparse.rank_conj
+#print axioms RPH.Sparse.rank_conj
+
+#check RPH.Sparse.fixed_rank_image
+#print RPH.Sparse.fixed_rank_image
+#print axioms RPH.Sparse.fixed_rank_image
+
+#check RPH.Sparse.orbitV
+#print RPH.Sparse.orbitV
+#print axioms RPH.Sparse.orbitV
+
+#check RPH.Sparse.orbit_rank_smul
+#print RPH.Sparse.orbit_rank_smul
+#print axioms RPH.Sparse.orbit_rank_smul
+
+#check RPH.Sparse.orbit_rank_full
+#print RPH.Sparse.orbit_rank_full
+#print axioms RPH.Sparse.orbit_rank_full
+
+#check RPH.Sparse.orbit_rank_bound
+#print RPH.Sparse.orbit_rank_bound
+#print axioms RPH.Sparse.orbit_rank_bound
+
+#check RPH.Sparse.rank_from_density
+#print RPH.Sparse.rank_from_density
+#print axioms RPH.Sparse.rank_from_density
+
+#check RPH.Sparse.orbit_density
+#print RPH.Sparse.orbit_density
+#print axioms RPH.Sparse.orbit_density
+
+#check RPH.Sparse.rank_root_free
+#print RPH.Sparse.rank_root_free
+#print axioms RPH.Sparse.rank_root_free
+
+#check RPH.Sparse.rank_root_fixed
+#print RPH.Sparse.rank_root_fixed
+#print axioms RPH.Sparse.rank_root_fixed
+
+#check RPH.Sparse.rank_root_pair
+#print RPH.Sparse.rank_root_pair
+#print axioms RPH.Sparse.rank_root_pair
+
+#check RPH.Sparse.positive
+#print RPH.Sparse.positive
+#print axioms RPH.Sparse.positive
+
+#check RPH.Sparse.algebraic
+#print RPH.Sparse.algebraic
+#print axioms RPH.Sparse.algebraic
+
+#check RPH.Sparse.frame
+#print RPH.Sparse.frame
+#print axioms RPH.Sparse.frame
+
+#check RPH.Sparse.rows_zero
+#print RPH.Sparse.rows_zero
+#print axioms RPH.Sparse.rows_zero
+
+#check RPH.Sparse.rows_mod
+#print RPH.Sparse.rows_mod
+#print axioms RPH.Sparse.rows_mod
+
+#check RPH.Sparse.goodAt_iff
+#print RPH.Sparse.goodAt_iff
+#print axioms RPH.Sparse.goodAt_iff
+
+#check RPH.Sparse.good_iff
+#print RPH.Sparse.good_iff
+#print axioms RPH.Sparse.good_iff
+
+#check RPH.Sparse.reduction
+#print RPH.Sparse.reduction
+#print axioms RPH.Sparse.reduction
+
+#check RPH.Sparse.selectRows
+#print RPH.Sparse.selectRows
+#print axioms RPH.Sparse.selectRows
+
+#check RPH.Sparse.selectRational
+#print RPH.Sparse.selectRational
+#print axioms RPH.Sparse.selectRational
+
+#check RPH.Sparse.selectDifferences
+#print RPH.Sparse.selectDifferences
+#print axioms RPH.Sparse.selectDifferences
+
+#check RPH.Sparse.sparseDifferences
+#print RPH.Sparse.sparseDifferences
+#print axioms RPH.Sparse.sparseDifferences
+
+#check RPH.Sparse.survivingRows
+#print RPH.Sparse.survivingRows
+#print axioms RPH.Sparse.survivingRows
+
+#check RPH.Sparse.indices
+#print RPH.Sparse.indices
+#print axioms RPH.Sparse.indices
+
+#check RPH.Sparse.indices_injective
+#print RPH.Sparse.indices_injective
+#print axioms RPH.Sparse.indices_injective
+
+#check RPH.Sparse.indices_dvd
+#print RPH.Sparse.indices_dvd
+#print axioms RPH.Sparse.indices_dvd
+
+#check RPH.Sparse.indices_ker
+#print RPH.Sparse.indices_ker
+#print axioms RPH.Sparse.indices_ker
+
+#check RPH.Sparse.Robust.combine
+#print RPH.Sparse.Robust.combine
+#print axioms RPH.Sparse.Robust.combine
+
+#check RPH.Sparse.Robust.independent
+#print RPH.Sparse.Robust.independent
+#print axioms RPH.Sparse.Robust.independent
+
+#check RPH.Sparse.euler_dotQ
+#print RPH.Sparse.euler_dotQ
+#print axioms RPH.Sparse.euler_dotQ
+
+#check RPH.Sparse.System.direction
+#print RPH.Sparse.System.direction
+#print axioms RPH.Sparse.System.direction
+
+#check RPH.Sparse.Robust.prime_dvd
+#print RPH.Sparse.Robust.prime_dvd
+#print axioms RPH.Sparse.Robust.prime_dvd
+
+#check RPH.Sparse.Robust.clear
+#print RPH.Sparse.Robust.clear
+#print axioms RPH.Sparse.Robust.clear
+
+#check RPH.Sparse.Robust.system
+#print RPH.Sparse.Robust.system
+#print axioms RPH.Sparse.Robust.system
+
+#check RPH.Sparse.pos
+#print RPH.Sparse.pos
+#print axioms RPH.Sparse.pos
+
+#check RPH.Sparse.neg
+#print RPH.Sparse.neg
+#print axioms RPH.Sparse.neg
+
+#check RPH.Sparse.mat
+#print RPH.Sparse.mat
+#print axioms RPH.Sparse.mat
+
+#check RPH.Sparse.factor
+#print RPH.Sparse.factor
+#print axioms RPH.Sparse.factor
+
+#check RPH.Sparse.mat_zero
+#print RPH.Sparse.mat_zero
+#print axioms RPH.Sparse.mat_zero
+
+#check RPH.Sparse.euler_axis
+#print RPH.Sparse.euler_axis
+#print axioms RPH.Sparse.euler_axis
+
+#check RPH.Sparse.euler_away
+#print RPH.Sparse.euler_away
+#print axioms RPH.Sparse.euler_away
+
+#check RPH.Sparse.euler_row
+#print RPH.Sparse.euler_row
+#print axioms RPH.Sparse.euler_row
+
+#check RPH.Sparse.closed
+#print RPH.Sparse.closed
+#print axioms RPH.Sparse.closed
+
+#check RPH.Sparse.scaled
+#print RPH.Sparse.scaled
+#print axioms RPH.Sparse.scaled
+
+#check RPH.Sparse.factor_ne
+#print RPH.Sparse.factor_ne
+#print axioms RPH.Sparse.factor_ne
+
+#check RPH.Sparse.pos_ne
+#print RPH.Sparse.pos_ne
+#print axioms RPH.Sparse.pos_ne
+
+#check RPH.Sparse.rows_result
+#print RPH.Sparse.rows_result
+#print axioms RPH.Sparse.rows_result
+
+#check RPH.Sparse.scalar_laurent
+#print RPH.Sparse.scalar_laurent
+#print axioms RPH.Sparse.scalar_laurent
+
+#check RPH.Sparse.lin
+#print RPH.Sparse.lin
+#print axioms RPH.Sparse.lin
+
+#check RPH.Sparse.lin_mem
+#print RPH.Sparse.lin_mem
+#print axioms RPH.Sparse.lin_mem
+
+#check RPH.Sparse.plus
+#print RPH.Sparse.plus
+#print axioms RPH.Sparse.plus
+
+#check RPH.Sparse.plus_mem
+#print RPH.Sparse.plus_mem
+#print axioms RPH.Sparse.plus_mem
+
+#check RPH.Sparse.lin_jac
+#print RPH.Sparse.lin_jac
+#print axioms RPH.Sparse.lin_jac
+
+#check RPH.Sparse.scalar_coordinates
+#print RPH.Sparse.scalar_coordinates
+#print axioms RPH.Sparse.scalar_coordinates
+
+#check RPH.Sparse.plus_polynomial
+#print RPH.Sparse.plus_polynomial
+#print axioms RPH.Sparse.plus_polynomial
+
+#check RPH.Sparse.mixed_annihilates
+#print RPH.Sparse.mixed_annihilates
+#print axioms RPH.Sparse.mixed_annihilates
+
+#check RPH.Sparse.mixed_fixed
+#print RPH.Sparse.mixed_fixed
+#print axioms RPH.Sparse.mixed_fixed
+
+#check RPH.Sparse.standard
+#print RPH.Sparse.standard
+#print axioms RPH.Sparse.standard
+
+#check RPH.Sparse.fixedShape
+#print RPH.Sparse.fixedShape
+#print axioms RPH.Sparse.fixedShape
+
+#check RPH.Sparse.vecMon
+#print RPH.Sparse.vecMon
+#print axioms RPH.Sparse.vecMon
+
+#check RPH.Sparse.splitRows
+#print RPH.Sparse.splitRows
+#print axioms RPH.Sparse.splitRows
+
+#check RPH.Sparse.Slice.z
+#print RPH.Sparse.Slice.z
+#print axioms RPH.Sparse.Slice.z
+
+#check RPH.Sparse.Slice.normalized
+#print RPH.Sparse.Slice.normalized
+#print axioms RPH.Sparse.Slice.normalized
+
+#check RPH.Sparse.Slice.point
+#print RPH.Sparse.Slice.point
+#print axioms RPH.Sparse.Slice.point
+
+#check RPH.Sparse.Slice.up
+#print RPH.Sparse.Slice.up
+#print axioms RPH.Sparse.Slice.up
+
+#check RPH.Sparse.Slice.down
+#print RPH.Sparse.Slice.down
+#print axioms RPH.Sparse.Slice.down
+
+#check RPH.Sparse.Slice.normalized_prod
+#print RPH.Sparse.Slice.normalized_prod
+#print axioms RPH.Sparse.Slice.normalized_prod
+
+#check RPH.Sparse.Slice.point_prod
+#print RPH.Sparse.Slice.point_prod
+#print axioms RPH.Sparse.Slice.point_prod
+
+#check RPH.Sparse.Slice.up_point
+#print RPH.Sparse.Slice.up_point
+#print axioms RPH.Sparse.Slice.up_point
+
+#check RPH.Sparse.Slice.down_z
+#print RPH.Sparse.Slice.down_z
+#print axioms RPH.Sparse.Slice.down_z
+
+#check RPH.Sparse.Slice.down_up
+#print RPH.Sparse.Slice.down_up
+#print axioms RPH.Sparse.Slice.down_up
+
+#check RPH.Sparse.Slice.extE
+#print RPH.Sparse.Slice.extE
+#print axioms RPH.Sparse.Slice.extE
+
+#check RPH.Sparse.Slice.extA
+#print RPH.Sparse.Slice.extA
+#print axioms RPH.Sparse.Slice.extA
+
+#check RPH.Sparse.Slice.extE_inj
+#print RPH.Sparse.Slice.extE_inj
+#print axioms RPH.Sparse.Slice.extE_inj
+
+#check RPH.Sparse.Slice.extA_ne
+#print RPH.Sparse.Slice.extA_ne
+#print axioms RPH.Sparse.Slice.extA_ne
+
+#check RPH.Sparse.Slice.sums
+#print RPH.Sparse.Slice.sums
+#print axioms RPH.Sparse.Slice.sums
+
+#check RPH.Sparse.Slice.full
+#print RPH.Sparse.Slice.full
+#print axioms RPH.Sparse.Slice.full
+
+#check RPH.Sparse.Slice.none_eq
+#print RPH.Sparse.Slice.none_eq
+#print axioms RPH.Sparse.Slice.none_eq
+
+#check RPH.Sparse.Slice.point_power
+#print RPH.Sparse.Slice.point_power
+#print axioms RPH.Sparse.Slice.point_power
+
+#check RPH.Sparse.Slice.some_eq
+#print RPH.Sparse.Slice.some_eq
+#print axioms RPH.Sparse.Slice.some_eq
+
+#check RPH.Sparse.Slice.slice
+#print RPH.Sparse.Slice.slice
+#print axioms RPH.Sparse.Slice.slice
+
+#check RPH.Sparse.CanOmit
+#print RPH.Sparse.CanOmit
+#print axioms RPH.Sparse.CanOmit
+
+#check RPH.Sparse.extract
+#print RPH.Sparse.extract
+#print axioms RPH.Sparse.extract
+
+#check RPH.Sparse.unit_of_divides
+#print RPH.Sparse.unit_of_divides
+#print axioms RPH.Sparse.unit_of_divides
+
+#check RPH.Sparse.clear
+#print RPH.Sparse.clear
+#print axioms RPH.Sparse.clear
+
+#check RPH.Sparse.System
+#print RPH.Sparse.System
+#print axioms RPH.Sparse.System
+
+#check RPH.Sparse.gradient_system
+#print RPH.Sparse.gradient_system
+#print axioms RPH.Sparse.gradient_system
+
+#check RPH.Sparse.independent
+#print RPH.Sparse.independent
+#print axioms RPH.Sparse.independent
+
+#check RPH.Sparse.span_generators
+#print RPH.Sparse.span_generators
+#print axioms RPH.Sparse.span_generators
+
+#check RPH.Sparse.covector
+#print RPH.Sparse.covector
+#print axioms RPH.Sparse.covector
+
+#check RPH.Sparse.covector_mem
+#print RPH.Sparse.covector_mem
+#print axioms RPH.Sparse.covector_mem
+
+#check RPH.Sparse.projective_span
+#print RPH.Sparse.projective_span
+#print axioms RPH.Sparse.projective_span
+
+#check RPH.Sparse.spare
+#print RPH.Sparse.spare
+#print axioms RPH.Sparse.spare
+
+#check RPH.Sparse.rows_combo
+#print RPH.Sparse.rows_combo
+#print axioms RPH.Sparse.rows_combo
+
+#check RPH.Sparse.powerSum
+#print RPH.Sparse.powerSum
+#print axioms RPH.Sparse.powerSum
+
+#check RPH.Sparse.row_formula
+#print RPH.Sparse.row_formula
+#print axioms RPH.Sparse.row_formula
+
+#check RPH.Sparse.survivors
+#print RPH.Sparse.survivors
+#print axioms RPH.Sparse.survivors
+
+#check RPH.Sparse.exponents
+#print RPH.Sparse.exponents
+#print axioms RPH.Sparse.exponents
+
+#check RPH.Sparse.pairRegular
+#print RPH.Sparse.pairRegular
+#print axioms RPH.Sparse.pairRegular
+
+#check RPH.Sparse.productRegular
+#print RPH.Sparse.productRegular
+#print axioms RPH.Sparse.productRegular
+
+#check RPH.Sparse.goodAt
+#print RPH.Sparse.goodAt
+#print axioms RPH.Sparse.goodAt
+
+#check RPH.Main.sparse_threshold
+#print RPH.Main.sparse_threshold
+#print axioms RPH.Main.sparse_threshold
+
+#check RPH.Sparse.trunc
+#print RPH.Sparse.trunc
+#print axioms RPH.Sparse.trunc
+
+#check RPH.Sparse.trunc_coeff
+#print RPH.Sparse.trunc_coeff
+#print axioms RPH.Sparse.trunc_coeff
+
+#check RPH.Sparse.trunc_mem
+#print RPH.Sparse.trunc_mem
+#print axioms RPH.Sparse.trunc_mem
+
+#check RPH.Sparse.trunc_fixed
+#print RPH.Sparse.trunc_fixed
+#print axioms RPH.Sparse.trunc_fixed
+
+#check RPH.Sparse.trunc_zero_of_lt
+#print RPH.Sparse.trunc_zero_of_lt
+#print axioms RPH.Sparse.trunc_zero_of_lt
+
+#check RPH.Sparse.trunc_sum
+#print RPH.Sparse.trunc_sum
+#print axioms RPH.Sparse.trunc_sum
+
+#check RPH.Sparse.trunc_bdd
+#print RPH.Sparse.trunc_bdd
+#print axioms RPH.Sparse.trunc_bdd
+
+#check RPH.Sparse.bdd_sub_trunc
+#print RPH.Sparse.bdd_sub_trunc
+#print axioms RPH.Sparse.bdd_sub_trunc
+
+#check RPH.Sparse.trunc_mul
+#print RPH.Sparse.trunc_mul
+#print axioms RPH.Sparse.trunc_mul
+
+#check RPH.Sparse.bdd_columns
+#print RPH.Sparse.bdd_columns
+#print axioms RPH.Sparse.bdd_columns
+
+#check RPH.Sparse.diag
+#print RPH.Sparse.diag
+#print axioms RPH.Sparse.diag
+
+#check RPH.Sparse.rows
+#print RPH.Sparse.rows
+#print axioms RPH.Sparse.rows
+
+#check RPH.Sparse.dprod
+#print RPH.Sparse.dprod
+#print axioms RPH.Sparse.dprod
+
+#check RPH.Sparse.drows
+#print RPH.Sparse.drows
+#print axioms RPH.Sparse.drows
+
+#check RPH.Sparse.monomialHom
+#print RPH.Sparse.monomialHom
+#print axioms RPH.Sparse.monomialHom
+
+#check RPH.Sparse.varUnit
+#print RPH.Sparse.varUnit
+#print axioms RPH.Sparse.varUnit
+
+#check RPH.Sparse.monomial_recover
+#print RPH.Sparse.monomial_recover
+#print axioms RPH.Sparse.monomial_recover
+
+#check RPH.Sparse.chartChar
+#print RPH.Sparse.chartChar
+#print axioms RPH.Sparse.chartChar
+
+#check RPH.Sparse.chartMap
+#print RPH.Sparse.chartMap
+#print axioms RPH.Sparse.chartMap
+
+#check RPH.Sparse.chart_single
+#print RPH.Sparse.chart_single
+#print axioms RPH.Sparse.chart_single
+
+#check RPH.Sparse.chart_mono
+#print RPH.Sparse.chart_mono
+#print axioms RPH.Sparse.chart_mono
+
+#check RPH.Sparse.chart_var
+#print RPH.Sparse.chart_var
+#print axioms RPH.Sparse.chart_var
+
+#check RPH.Sparse.chart_retract
+#print RPH.Sparse.chart_retract
+#print axioms RPH.Sparse.chart_retract
+
+#check RPH.Sparse.chart_section
+#print RPH.Sparse.chart_section
+#print axioms RPH.Sparse.chart_section
+
+#check RPH.Sparse.torusEquiv
+#print RPH.Sparse.torusEquiv
+#print axioms RPH.Sparse.torusEquiv
+
+#check RPH.Sparse.chart_diag
+#print RPH.Sparse.chart_diag
+#print axioms RPH.Sparse.chart_diag
+
+#check RPH.Sparse.chart_rows
+#print RPH.Sparse.chart_rows
+#print axioms RPH.Sparse.chart_rows
+
+#check RPH.Sparse.drows_result
+#print RPH.Sparse.drows_result
+#print axioms RPH.Sparse.drows_result
+
+#check RPH.Sparse.threshold_eq
+#print RPH.Sparse.threshold_eq
+#print axioms RPH.Sparse.threshold_eq
+
+#check RPH.Sparse.density
+#print RPH.Sparse.density
+#print axioms RPH.Sparse.density
+
+#check RPH.Sparse.density_eq
+#print RPH.Sparse.density_eq
+#print axioms RPH.Sparse.density_eq
+
+#check RPH.Sparse.frequency
+#print RPH.Sparse.frequency
+#print axioms RPH.Sparse.frequency
+
+#check RPH.Sparse.Bdd
+#print RPH.Sparse.Bdd
+#print axioms RPH.Sparse.Bdd
+
+#check RPH.Sparse.Bdd.zero
+#print RPH.Sparse.Bdd.zero
+#print axioms RPH.Sparse.Bdd.zero
+
+#check RPH.Sparse.Bdd.mono_bound
+#print RPH.Sparse.Bdd.mono_bound
+#print axioms RPH.Sparse.Bdd.mono_bound
+
+#check RPH.Sparse.Bdd.add
+#print RPH.Sparse.Bdd.add
+#print axioms RPH.Sparse.Bdd.add
+
+#check RPH.Sparse.Bdd.sub
+#print RPH.Sparse.Bdd.sub
+#print axioms RPH.Sparse.Bdd.sub
+
+#check RPH.Sparse.Bdd.sum
+#print RPH.Sparse.Bdd.sum
+#print axioms RPH.Sparse.Bdd.sum
+
+#check RPH.Sparse.Bdd.mul
+#print RPH.Sparse.Bdd.mul
+#print axioms RPH.Sparse.Bdd.mul
+
+#check RPH.Sparse.Bdd.deriv
+#print RPH.Sparse.Bdd.deriv
+#print axioms RPH.Sparse.Bdd.deriv
+
+#check RPH.Sparse.Bdd.monomial
+#print RPH.Sparse.Bdd.monomial
+#print axioms RPH.Sparse.Bdd.monomial
+
+#check RPH.Sparse.System.bdd
+#print RPH.Sparse.System.bdd
+#print axioms RPH.Sparse.System.bdd
+
+#check RPH.Sparse.strict_drop
+#print RPH.Sparse.strict_drop
+#print axioms RPH.Sparse.strict_drop
 
 #check RPH.Splitting.closure_trivial
 #print RPH.Splitting.closure_trivial
@@ -21431,6 +26791,66 @@ import RPH
 #check RPH.VietaJacobian.labelled_isUnit
 #print RPH.VietaJacobian.labelled_isUnit
 #print axioms RPH.VietaJacobian.labelled_isUnit
+
+#check RPH.Visits.times
+#print RPH.Visits.times
+#print axioms RPH.Visits.times
+
+#check RPH.Visits.density
+#print RPH.Visits.density
+#print axioms RPH.Visits.density
+
+#check RPH.Visits.bad
+#print RPH.Visits.bad
+#print axioms RPH.Visits.bad
+
+#check RPH.Visits.rate
+#print RPH.Visits.rate
+#print axioms RPH.Visits.rate
+
+#check RPH.Visits.periodic
+#print RPH.Visits.periodic
+#print axioms RPH.Visits.periodic
+
+#check RPH.Visits.count_blocks
+#print RPH.Visits.count_blocks
+#print axioms RPH.Visits.count_blocks
+
+#check RPH.Visits.periodic_bound
+#print RPH.Visits.periodic_bound
+#print axioms RPH.Visits.periodic_bound
+
+#check RPH.Visits.Maximum
+#print RPH.Visits.Maximum
+#print axioms RPH.Visits.Maximum
+
+#check RPH.Visits.limit_upper
+#print RPH.Visits.limit_upper
+#print axioms RPH.Visits.limit_upper
+
+#check RPH.Visits.limit_of_bound
+#print RPH.Visits.limit_of_bound
+#print axioms RPH.Visits.limit_of_bound
+
+#check RPH.Visits.thin_periodic
+#print RPH.Visits.thin_periodic
+#print axioms RPH.Visits.thin_periodic
+
+#check RPH.Visits.maximum
+#print RPH.Visits.maximum
+#print axioms RPH.Visits.maximum
+
+#check RPH.Visits.rate_of_dvd
+#print RPH.Visits.rate_of_dvd
+#print axioms RPH.Visits.rate_of_dvd
+
+#check RPH.Visits.zero
+#print RPH.Visits.zero
+#print axioms RPH.Visits.zero
+
+#check RPH.Visits.one
+#print RPH.Visits.one
+#print axioms RPH.Visits.one
 
 #check RPH.VojtaUse.interior
 #print RPH.VojtaUse.interior

@@ -18,7 +18,7 @@ theorem by_monodromy (hp : BranchPurity) (hcomp : Splitting.Comparison)
   rw [threshold_iff he hX,uh_iff,all_iff]
   have st := Specialization.fixed L
   obtain ⟨h₁,h₂,h₃⟩ := H st (Series.lift f st (purity_of_branch hp _)
-    (pole_bound_of_divisors f hs hv hp hr)) (Splitting.etale_splits hcomp) u hu
+    (pole_bound_of_divisors f.localFrame hs hv hp hr)) (Splitting.etale_splits hcomp) u hu
   exact ⟨h₁,⟨fun h => h₃ (h₂.mp h),fun h => h ℚ⟩,⟨fun h => h₂.mp (h ℚ),h₃⟩⟩
 
 theorem joint_by_monodromy (hp : BranchPurity) (hcomp : Splitting.Comparison)

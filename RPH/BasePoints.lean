@@ -35,7 +35,7 @@ theorem parameter_points (setup : Setup) (hρ : FiniteParameters ρ)
   exact ⟨I,hI,x,d,u,j,B,b,hx,hu,hj,hB,he,hb,ha,hg⟩
 
 namespace OverBase
-variable {k p l c : ℕ} {a : Fin k → ℝ} {f : Frame a K} {P : Split (f.W c) p l}
+variable {k p l c : ℕ} {a : ℕ → Fin k → ℝ} {f : LocalFrame a K} {P : Split (f.W c) p l}
     [Algebra (RingOf E f.s l) Ω] {η : Ω} {V : Cover f P ρ η} {B : Base ρ x} (τ : OverBase V B)
     {ψ : Ω →+* Sequences K} {b : ℕ → B.R →ₐ[K] K} {y : ℕ → V.R →ₐ[K] K}
 local notation "κ₀" => RingHom.comp (algebraMap (RingOf E f.s l) Ω)

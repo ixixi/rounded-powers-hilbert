@@ -17,7 +17,7 @@ local notation "P₁" => RPH.ProjectiveLine.line
 local notation "j₀" => RPH.ProjectiveLine.chart
 
 variable {K E Ω I : Type} [Field K] [NumberField K] [Field E] [Field Ω]
-    {k p l c : ℕ} {a : Fin k → ℝ} {f : Frame a K} {P : Split (f.W c) p l}
+    {k p l c : ℕ} {a : ℕ → Fin k → ℝ} {f : LocalFrame a K} {P : Split (f.W c) p l}
     [Algebra (RingOf E f.s l) Ω] {ρ : K →+* E} {η : Ω} {x : I → E}
     {V : Cover f P ρ η} {B : Base ρ x} (τ : OverBase V B)
 local notation "κ₀" => RingHom.comp (algebraMap (RingOf E f.s l) Ω)

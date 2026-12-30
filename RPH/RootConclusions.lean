@@ -1,3 +1,4 @@
+import RPH.LocalPower
 import RPH.PowerRegularity
 import RPH.RootArithmetic
 import RPH.ClosedFibres
@@ -7,20 +8,42 @@ import RPH.Groups
 and Diophantine inputs, without a rational-root hypothesis. -/
 noncomputable section
 open RPH.Moving RPH.Series
+namespace RPH.Series
+variable {k : ℕ} {a : Fin k → ℝ} {K : Type} [Field K] [NumberField K]
+
+abbrev LiftEtale (f : Frame a K) := LiftEtaleAt f.localFrame
+
+theorem power_roots (f : Frame a K) (st : FixedST K) (hg : f.Good)
+    (et : LiftEtale f) (sp : EtaleSplits f.s) : IrreducibleRoots a :=
+  irreducible_roots f.localFrame st (f.localFrame_good.mpr hg)
+    (RegularConstants.regular_after_power f.localFrame) et sp
+
+end RPH.Series
+
+namespace RPH.LocalFrame
+variable {k : ℕ} {a : ℕ → Fin k → ℝ} {K : Type} [Field K] [NumberField K]
+
+theorem uniform_of_covers (f : LocalFrame a K) (st : FixedST K) (hg : f.Good)
+    (et : LiftEtaleAt f) (sp : EtaleSplits f.s) : UniformAt a :=
+  uniform_iff_irreducibleAt.mpr
+    (irreducible_roots f st hg (RegularConstants.regular_after_power f) et sp)
+
+end RPH.LocalFrame
+
 namespace RPH.Frame
 variable {k : ℕ} {a : Fin k → ℝ} {K : Type} [Field K] [NumberField K]
 
 theorem uniform_of_covers (f : Frame a K) (st : FixedST K) (hg : f.Good)
     (et : LiftEtale f) (sp : EtaleSplits f.s) : Uniform a :=
   uniform_iff_irreducible.mpr
-    (irreducible_roots f st hg (RegularConstants.regular_after_power f) et sp)
+    (power_roots f st hg et sp)
 
 theorem tuple_of_covers (f : Frame a K) (st : FixedST K)
     (et : LiftEtale f) (sp : EtaleSplits f.s)
     {z : ℕ → Fin k → ℤ} (hz : BoundedRounding a z) :
     (f.Good ↔ PolyUH ℚ z) ∧ (PolyUH ℚ z ↔ Uniform a) ∧ (Uniform a → AllPolyUH z) :=
   f.tuple_by_irreducible
-    (fun hg => irreducible_roots f st hg (RegularConstants.regular_after_power f) et sp) hz
+    (fun hg => power_roots f st hg et sp) hz
 
 theorem threshold_of_covers (tests : ClosedFibres.Remaining) {X : ℝ} (hX : 1 < X) (ha : IsAlgebraic ℚ X) (hk : 0 < k) :
     ∃ (L : Type) (_ : Field L) (_ : NumberField L) (f : Frame (consecutive X k) L)
@@ -33,7 +56,7 @@ theorem threshold_of_covers (tests : ClosedFibres.Remaining) {X : ℝ} (hX : 1 <
           (Uniform (consecutive X k) → AllPolyUH z)) := by
   obtain ⟨L,_,_,f,x,he,hd,h⟩ := ClosedFibres.threshold tests hX ha hk
   exact ⟨L,inferInstance,inferInstance,f,x,he,hd,fun st et sp => h
-    (fun hg => irreducible_roots f st hg (RegularConstants.regular_after_power f) et sp)⟩
+    (fun hg => power_roots f st hg et sp)⟩
 
 theorem full_of_covers (f : Frame a K) (st : FixedST K)
     (et : LiftEtale f) (sp : EtaleSplits f.s) (ha : ∀ i, 1 < a i) (hinj : Function.Injective a)

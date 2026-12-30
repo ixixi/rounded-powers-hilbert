@@ -1,3 +1,4 @@
+import RPH.LocalGrowth
 import RPH.GenericImage
 
 /-! Arithmetic bounds for the actual rows and their local translates. -/
@@ -6,8 +7,8 @@ open NumberField Height Filter Module RPH.Projection RPH.Moving RPH.GenericWeigh
 open RPH.GenericLinear RPH.GenericLocal RPH.GenericBox RPH.GenericTranslation
 open scoped Classical Topology
 namespace RPH.GenericBounds
-variable {k l p c : ℕ} {K A : Type} [Field K] [NumberField K] {a : Fin k → ℝ}
-    (f : Frame a K) {m : ℕ → ℕ} {S : Finset (FinitePlace K)}
+variable {k l p c : ℕ} {K A : Type} [Field K] [NumberField K] {a : ℕ → Fin k → ℝ}
+    (f : LocalFrame a K) {m : ℕ → ℕ} {S : Finset (FinitePlace K)}
 
 def atZ (P : Split (f.W c) p l) (z : ℕ → Fin k → ℤ) (n : ℕ) (j : Fin l) : K :=
   z (f.M*n+c) (P.pick j)
@@ -17,7 +18,7 @@ def atT (n : ℕ) (u : Fin f.s → ℤ) := f.value u ^ n
 def atU (P : Split (f.W c) p l) (z : ℕ → Fin k → ℤ) (n : ℕ) (v : RPH.Place K)
     (j : Fin l) : K :=
   atZ f P z n j -
-    (∑ u ∈ f.support, f.value u ^ n • chart f.b f.M c v (f.value u)) (P.pick j)
+    (∑ u ∈ f.support, f.value u ^ n • f.coeff c v (f.value u)) (P.pick j)
 
 def linearGrowth (m : ℕ → ℕ) (h : ℕ → ℝ) : Prop :=
   ∃ C : ℝ, 0 < C ∧ ∀ᶠ n in atTop, h n / (m n : ℝ) ≤ C
@@ -68,26 +69,25 @@ theorem raw_bound (a : Fin k → ℝ) (n : ℕ) (z : Fin k → ℤ) (j : Fin k) 
 theorem integer_growth (P : Split (f.W c) p l) (z : ℕ → Fin k → ℤ)
     (hm : StrictMono m)
     (he : Sublinear (fun n => f.M*m n+c)
-      (fun n => logError a (f.M*m n+c) (z (f.M*m n+c)))) (j : Fin l) :
+      (fun n => logErrorAt a (f.M*m n+c) (z (f.M*m n+c)))) (j : Fin l) :
     linearGrowth m (fun n => logHeight₁ (atZ f P z (m n) j)) := by
-  have ht : linearGrowth m (fun n => ((f.M*m n+c : ℕ):ℝ)) := by
-    simpa only [Nat.cast_add,Nat.cast_mul] using linear_add
-      (linear_scale (linear_time hm) (Nat.cast_nonneg (α := ℝ) f.M))
-      (linear_of_small (sublinear_const hm (c:ℝ)))
+  obtain ⟨A,B,_,hB,hgrow⟩ := f.center_growth c (P.pick j)
+  have ht : linearGrowth m (fun n => Real.posLog (a (f.M*m n+c) (P.pick j))) :=
+    linear_mono (linear_add (linear_of_small (sublinear_const hm A))
+      (linear_scale (linear_time hm) hB)) (fun n => hgrow (m n))
   have h := linear_add (linear_add (linear_of_small (sublinear_const hm (Real.log 2)))
-    (linear_of_small (Small.rescale f.pos hm.tendsto_atTop (fun _ => logError_nonneg _ _ _) he)))
-    (linear_scale ht (Real.posLog_nonneg (x := a (P.pick j))))
+    (linear_of_small (Small.rescale f.pos hm.tendsto_atTop (fun _ => logErrorAt_nonneg _ _ _) he))) ht
   simp only [atZ,Small.int_cast_height K]
   apply linear_scale _ (Nat.cast_nonneg _)
   apply linear_mono h
   intro n
-  rw [mul_comm (Real.posLog _)]
-  exact raw_bound a _ _ _
+  rw [Small.int_height,max_comm,← Real.posLog_eq_log_max_one (abs_nonneg _),Real.posLog_abs]
+  exact f.integer_bound c (m n) _ _
 
 theorem original_growth (P : Split (f.W c) p l) (z : ℕ → Fin k → ℤ)
     (hm : StrictMono m)
     (he : Sublinear (fun n => f.M*m n+c)
-      (fun n => logError a (f.M*m n+c) (z (f.M*m n+c)))) (i : Index f.s l) :
+      (fun n => logErrorAt a (f.M*m n+c) (z (f.M*m n+c)))) (i : Index f.s l) :
     linearGrowth m (fun n => logHeight₁ (mon (atT f (m n)) (atZ f P z (m n)) i)) := by
   have ht : linearGrowth m (fun n => logHeight₁ (atT f (m n) i.1)) := by
     simp only [atT,logHeight₁_pow,mul_comm (m _ : ℝ)]
@@ -126,10 +126,10 @@ theorem outside_zero (P : Split (f.W c) p l) (z : ℕ → Fin k → ℤ) (n : �
 theorem translated_nonzero (st : FixedST K) (P : Split (f.W c) p l)
     (hm : StrictMono m) (z : ℕ → Fin k → ℤ)
     (he : Sublinear (fun n => f.M*m n+c)
-      (fun n => logError a (f.M*m n+c) (z (f.M*m n+c)))) (v : RPH.Place K) (j : Fin l) :
+      (fun n => logErrorAt a (f.M*m n+c) (z (f.M*m n+c)))) (v : RPH.Place K) (j : Fin l) :
     ∀ᶠ n in atTop, atU f P z (m n) v j ≠ 0 := by
   have h := linear_nonzero f st P hm z he f.support
-    (fun u _ => -chart f.b f.M c v (f.value u) (P.pick j))
+    (fun u _ => -f.coeff c v (f.value u) (P.pick j))
     (fun _ _ => sublinear_const hm _) (fun _ => Pi.single j 1)
     (fun _ => sublinear_const hm _)
     (Eventually.of_forall fun _ h => (one_ne_zero (α := K)) (by simpa using congrFun h j))
@@ -143,12 +143,12 @@ theorem translated_nonzero (st : FixedST K) (P : Split (f.W c) p l)
   rw [e] at hn
   simp only [neg_mul,Finset.sum_neg_distrib,neg_add_eq_sub] at hn
   simp only [atU,atZ,Finset.sum_apply,Pi.smul_apply,smul_eq_mul]
-  simpa only [mul_comm (chart _ _ _ _ _ _)] using hn
+  simpa only [mul_comm (f.coeff _ _ _ _)] using hn
 
 theorem translated_small (P : Split (f.W c) p l)
     (hm : StrictMono m) (z : ℕ → Fin k → ℤ)
     (he : Sublinear (fun n => f.M*m n+c)
-      (fun n => logError a (f.M*m n+c) (z (f.M*m n+c)))) (v : RPH.Place K)
+      (fun n => logErrorAt a (f.M*m n+c) (z (f.M*m n+c)))) (v : RPH.Place K)
     (I : Fin l → ℕ) :
     LocallySmall (placeOf f v) m (fun n => powProduct (atU f P z (m n) v) I) := by
   have hu (j : Fin l) :
@@ -168,7 +168,7 @@ theorem translated_small (P : Split (f.W c) p l)
 theorem local_upper (st : FixedST K) (P : Split (f.W c) p l)
     (hm : StrictMono m) (z : ℕ → Fin k → ℤ)
     (he : Sublinear (fun n => f.M*m n+c)
-      (fun n => logError a (f.M*m n+c) (z (f.M*m n+c)))) (v : RPH.Place K)
+      (fun n => logErrorAt a (f.M*m n+c) (z (f.M*m n+c)))) (v : RPH.Place K)
     (w : Moving.Place S) (hw : absolute w = placeOf f v) (i : Index f.s l) {ε : ℝ} (hε : 0 < ε) :
     ∀ᶠ n in atTop, localLog w (mon (atT f (m n)) (atU f P z (m n) v) i) / (m n : ℝ)
       ≤ localLog w (f.value i.1) + ε := by

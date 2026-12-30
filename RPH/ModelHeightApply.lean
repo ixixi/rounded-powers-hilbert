@@ -37,12 +37,12 @@ theorem chart_generators (j : E →+* Ω) (φ : E →+* Sequences K) (τ : Ω �
   obtain ⟨u,h⟩ := hu b
   exact ⟨u,by rw [hx,← hφ,h]⟩
 
-variable {k p l c : ℕ} {a : Fin k → ℝ} (f : Frame a K) (P : Split (f.W c) p l)
+variable {k p l c : ℕ} {a : ℕ → Fin k → ℝ} (f : LocalFrame a K) (P : Split (f.W c) p l)
     (u : Index f.s l → R) (tor : (Fin f.s → ℤ) → R)
 
 def translated (v : RPH.Place K) (j : Fin l) : R :=
   u (.inr j) - ∑ b ∈ f.support, tor b * algebraMap K R
-    (chart f.b f.M c v (f.value b) (P.pick j))
+    (f.coeff c v (f.value b) (P.pick j))
 
 theorem translated_value (y : R →ₐ[K] K) (n : ℕ) (z : ℕ → Fin k → ℤ)
     (hu : ∀ j, y (u (.inr j)) = atZ f P z n j)

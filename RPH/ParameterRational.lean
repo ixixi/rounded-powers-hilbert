@@ -9,7 +9,7 @@ open Filter RPH.Moving RPH.Parameters RPH.Series RPH.Projection RPH.Bounds
 open scoped Classical
 namespace RPH.ParameterRational
 
-variable {k D : ℕ} {a : Fin k → ℝ} {K : Type} [Field K] [NumberField K]
+variable {k D : ℕ} {a : ℕ → Fin k → ℝ} {K : Type} [Field K] [NumberField K]
 
 theorem irreducible {ι : Type} (x : ℕ → ι → ℚ) [(equations x).IsPrime]
     {ψ : Func x →+* Sequences ℚ} {F : Family k (Func x)} {Q : ℕ → Family k ℚ}
@@ -17,8 +17,8 @@ theorem irreducible {ι : Type} (x : ℕ → ι → ℚ) [(equations x).IsPrime]
     Irreducible (RPH.generic F) :=
   generic_irreducible ψ h hi
 
-theorem no_samples (f : Frame a K) (st : FixedST K) (hg : f.Good)
-    (reg : RegularAfterPower f) (et : LiftEtale f) (sp : EtaleSplits f.s)
+theorem no_samples (f : LocalFrame a K) (st : FixedST K) (hg : f.Good)
+    (reg : RegularAfterPower f) (et : LiftEtaleAt f) (sp : EtaleSplits f.s)
     {m : ℕ → ℕ} {z : ℕ → Fin k → ℤ} {Q : ℕ → Family k ℚ} {y : ℕ → ℚ}
     (hs : samples a D m z Q y) : False := by
   obtain ⟨c,hc,u,r,hu,hr,he⟩ := select_residue hs.1 f.pos
@@ -29,16 +29,16 @@ theorem no_samples (f : Frame a K) (st : FixedST K) (hg : f.Good)
     exact congrArg z (Function.leftInverse_invFun hs.1.injective _).symm
   have hs₁ := restrict_samples hs hr
   rw [he,hw] at hs₁
-  obtain ⟨p,l,_,_,⟨P⟩⟩ := frame_coordinates f c
+  obtain ⟨p,l,_,_,⟨P⟩⟩ := LocalProjection.frame_coordinates f c
   obtain ⟨s,hs₂,E,_,φ,ha,_,hφ,ρ,b,hfg,hρ,hb,hobs,F,hF⟩ :=
     ParameterRational.sample_field f st P w hu hs₁.2.1 (Q ∘ r) hs₁.2.2.1
       (fun i => sample_parameters hs K hr hu f.pos he i)
   exact Series.contradiction f reg et sp hc (hg c hc) P w (u ∘ s) (hu.comp hs₂)
     (restrict_samples hs₁ hs₂) ρ φ hfg hρ hφ ha b hb hobs F hF
 
-theorem irreducible_roots (f : Frame a K) (st : FixedST K) (hg : f.Good)
-    (reg : RegularAfterPower f) (et : LiftEtale f) (sp : EtaleSplits f.s) :
-    IrreducibleRoots a := by
+theorem irreducible_roots (f : LocalFrame a K) (st : FixedST K) (hg : f.Good)
+    (reg : RegularAfterPower f) (et : LiftEtaleAt f) (sp : EtaleSplits f.s) :
+    IrreducibleRootsAt a := by
   by_contra h
   obtain ⟨_,_,_,_,_,hs⟩ := counterexample h
   exact ParameterRational.no_samples f st hg reg et sp hs

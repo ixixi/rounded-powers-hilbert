@@ -11,7 +11,7 @@ namespace RPH.ModelHeight
 attribute [local instance high] CategoryTheory.CategoryStruct.toQuiver
 attribute [local instance] Cover.ring Cover.alg Cover.ft Cover.dom Cover.integral
 attribute [local instance] Cover.op Cover.sm Cover.proper
-variable {K : Type} [Field K] [NumberField K] {k : ℕ} {a : Fin k → ℝ} (f : Frame a K)
+variable {K : Type} [Field K] [NumberField K] {k : ℕ} {a : ℕ → Fin k → ℝ} (f : LocalFrame a K)
 
 def LogComparison : Prop :=
   ∀ (c : ℕ), c < f.M → ∀ (p l : ℕ) (P : Split (f.W c) p l)
@@ -57,7 +57,7 @@ theorem log_of_comparison (setup : Setup) (h : BranchPurity) (hreg : RegularFact
   exact Cover.reach setup h hreg q hq hn hr x hx h₁ σ hσ L he hcoh hpair
 
 theorem pole_bound_of_comparison (setup : Setup) (theoremA : Truncated)
-    (h : BranchPurity) (hreg : RegularFactorial) (comp : LogComparison f) : PoleBound f := by
+    (h : BranchPurity) (hreg : RegularFactorial) (comp : LogComparison f) : PoleBoundAt f := by
   obtain ⟨A⟩ := ProjectiveLine.pencil
   exact pole_bound_of_log f setup theoremA A (log_of_comparison f setup h hreg comp)
 

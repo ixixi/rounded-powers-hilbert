@@ -19,11 +19,11 @@ variable {k : ℕ} {K : Type} [Field K] [NumberField K] {a : Fin k → ℝ}
   (f : Frame a K) {z : ℕ → Fin k → ℤ}
 
 theorem uniform (hg : f.Good) : Uniform a :=
-  Criteria.uniform hp hc f hg (pole_bound_of_divisors f hs hv hp hr)
+  Criteria.uniform hp hc f hg (pole_bound_of_divisors f.localFrame hs hv hp hr)
 
 theorem tuple (hz : BoundedRounding a z) :
     (f.Good ↔ UH ℚ z) ∧ (UH ℚ z ↔ AllUH z) ∧ (AllUH z ↔ Uniform a) :=
-  Criteria.tuple hp hc f (pole_bound_of_divisors f hs hv hp hr) hz
+  Criteria.tuple hp hc f (pole_bound_of_divisors f.localFrame hs hv hp hr) hz
 
 theorem independent {E : Type} [Field E] [NumberField E] (g : Frame a E) : f.Good ↔ g.Good :=
   (tuple hp hc hs hv hr f (boundedRounding_floor a)).1.trans
@@ -134,7 +134,7 @@ theorem power_tuple {X : ℝ} (D : Fin k → ℕ)
        Uniform (powerTuple X D) ∧ ∀ u, BoundedRounding (powerTuple X D) u → AllUH u) := by
   obtain ⟨L,_,_,g,x,hx,hm,h⟩ := LogCriteria.power_tuple D hp hc hs hv hX ha hD hi hn
   exact ⟨L,inferInstance,inferInstance,g,x,hx,hm,
-    fun he => h he (branch_log_sections g hs hp hr)⟩
+    fun he => h he (branch_log_sections g.localFrame hs hp hr)⟩
 
 theorem tuple_exists (ha : ∀ i, IsAlgebraic ℚ (a i)) (h : ∀ i, 1 < a i)
     {n : ℕ} (hn : 0 < n) :
@@ -151,7 +151,7 @@ def Positive (x : ℝ) (k : ℕ) : Prop :=
 
 theorem positive {a : ℝ} {k : ℕ} (ha : Success a k) : Positive a k := by
   obtain ⟨L,_,_,g,_,H⟩ := ha
-  exact H (Specialization.fixed L) (purity_of_branch hp _) (pole_bound_of_divisors g hs hv hp hr)
+  exact H (Specialization.fixed L) (purity_of_branch hp _) (pole_bound_of_divisors g.localFrame hs hv hp hr)
     (Splitting.etale_splits hc)
 
 theorem one_criterion {a : ℝ} (ha : 1 < a) (halg : IsAlgebraic ℚ a) :
@@ -162,7 +162,7 @@ theorem one_criterion {a : ℝ} (ha : 1 < a) (halg : IsAlgebraic ℚ a) :
           (UH ℚ u ↔ AllUH u)) := by
   obtain ⟨L,_,_,f,hg,H⟩ := Edge.one_criterion ha halg
   exact ⟨L,inferInstance,inferInstance,f,hg,H (Specialization.fixed L)
-    (purity_of_branch hp _) (pole_bound_of_divisors f hs hv hp hr) (Splitting.etale_splits hc)⟩
+    (purity_of_branch hp _) (pole_bound_of_divisors f.localFrame hs hv hp hr) (Splitting.etale_splits hc)⟩
 
 theorem examples :
     Failure (Real.sqrt 2) 1 ∧ Failure Real.goldenRatio 1 ∧

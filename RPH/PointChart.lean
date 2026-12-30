@@ -8,7 +8,7 @@ open RPH.Series RPH.Laurent RPH.GenericLaurent RPH.Constants
   RPH.Projection RPH.RegularConstants RPH.GenericBack Multiplicative
 namespace RPH.Pointwise
 variable {k p l c n : ℕ} {K : Type} [Field K] [NumberField K]
-  {a : Fin k → ℝ} (f : Frame a K) (P : Split (f.W c) p l)
+  {a : ℕ → Fin k → ℝ} (f : LocalFrame a K) (P : Split (f.W c) p l)
 
 def coordinatesAt (b : Fin p → K) (n : ℕ) (i : Fin k) : RingOf K f.s l :=
   Splitting.power f.s l (RingHom.id K) n (GenericBack.coordinates f P (RingHom.id K) b i)
@@ -20,16 +20,16 @@ theorem bad (b : Fin p → K) (h : ¬ RegularMap (f.pullback P.π c n)) :
   let B := Functions l K
   let ι := algebraMap K B
   let σ := f.incl.toRingHom
-  let Y := Image.overField f P.π c n (RingHom.id K)
+  let Y := Image.overFieldAt f P.π c n (RingHom.id K)
   have he : (fun j => changeField f.s ι (Y j)) =
-      Image.overField f P.π c n ι := by
+      Image.overFieldAt f P.π c n ι := by
     funext j
-    simp only [Y,Image.overField,Image.coordinates,Image.laurent_generic,
+    simp only [Y,Image.overFieldAt,Image.coordinatesAt,Image.laurent_generic,
       map_sum,map_mul,map_prod,change_scalar,map_zpow₀,map_pow,RingHom.id_apply]
     simp only [show ∀ j : Fin f.s, changeField f.s ι (pol (MvPolynomial.X j)) =
       pol (MvPolynomial.X j) from fun j => by rw [change_pol,MvPolynomial.map_X]]
-  rw [← map_pullback f P.π c n]
-  refine Pointwise.reflect P σ ι b Y (Image.overField f P.π c n ι) he
+  rw [← map_pullbackAt f P.π c n]
+  refine Pointwise.reflect P σ ι b Y (Image.overFieldAt f P.π c n ι) he
     (GenericCoordinate.free K l) ⟨H.1,?_⟩
   intro x hx
   obtain ⟨u,rfl⟩ := H.2 x hx
@@ -97,11 +97,11 @@ theorem translated_thin (b : Fin p → K) (hn : 0 < n) (h : ¬ RegularMap (f.pul
     funext fun i => by simp [Extension.includePoint,Covers.coords]]
   exact lift_coordinate f P b _ t ht
 
-theorem necessity {z : ℕ → Fin k → ℤ} (hz : BoundedRounding a z) (hu : Covers.UH ℚ z) :
+theorem necessity {z : ℕ → Fin k → ℤ} (hz : BoundedRoundingAt a z) (hu : Covers.UH ℚ z) :
     f.Good := by
   intro c hc
-  obtain ⟨p,l,_,_,⟨P⟩⟩ := frame_coordinates f c
-  rw [GeometricField.one_projection f c P]
+  obtain ⟨p,l,_,_,⟨P⟩⟩ := LocalProjection.frame_coordinates f c
+  rw [GeometricField.one_projectionAt f c P]
   intro n hn
   by_contra hb
   have hfin : (Set.range (fun m => f.shift P.π c z (m*n))).Finite := by

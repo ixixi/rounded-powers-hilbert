@@ -8,10 +8,10 @@ open Filter Polynomial RPH.Parameters RPH.GenericGerms RPH.GenericLaurent
 open RPH.Laurent RPH.Projection RPH.GenericIndependence RPH.Bounds RPH.Moving
 open scoped Classical
 namespace RPH.Series
-variable {k p l c D : ℕ} {a : Fin k → ℝ}
+variable {k p l c D : ℕ} {a : ℕ → Fin k → ℝ}
   {K E : Type} [Field K] [NumberField K] [Field E] [Countable E]
 
-theorem contradiction (f : Frame a K) (reg : RegularAfterPower f) (et : LiftEtale f)
+theorem contradiction (f : LocalFrame a K) (reg : RegularAfterPower f) (et : LiftEtaleAt f)
     (sp : EtaleSplits f.s) (hc : c < f.M) (hg : f.GoodAt c)
     (P : Split (f.W c) p l) (z : ℕ → Fin k → ℤ) (m : ℕ → ℕ) (hm : StrictMono m)
     {Q : ℕ → Family k ℚ} {y : ℕ → ℚ}
@@ -49,8 +49,8 @@ theorem contradiction (f : Frame a K) (reg : RegularAfterPower f) (et : LiftEtal
   obtain ⟨_,heq⟩ := hG
   rw [heq,eval₂_mul,hw,zero_mul]
 
-theorem no_samples (f : Frame a K) (st : FixedST K) (hg : f.Good)
-    (reg : RegularAfterPower f) (et : LiftEtale f) (sp : EtaleSplits f.s)
+theorem no_samples (f : LocalFrame a K) (st : FixedST K) (hg : f.Good)
+    (reg : RegularAfterPower f) (et : LiftEtaleAt f) (sp : EtaleSplits f.s)
     {m : ℕ → ℕ} {z : ℕ → Fin k → ℤ} {Q : ℕ → Family k ℚ} {y : ℕ → ℚ}
     (hs : samples a D m z Q y) : False := by
   obtain ⟨c,hc,u,r,hu,hr,he⟩ := select_residue hs.1 f.pos
@@ -60,16 +60,16 @@ theorem no_samples (f : Frame a K) (st : FixedST K) (hg : f.Good)
     exact congrArg z (Function.leftInverse_invFun hs.1.injective _)
   have hr' := restrict_samples hs hr
   rw [he,show z ∘ r = (fun n => w (f.M*u n+c)) from funext fun n => (hw n).symm] at hr'
-  obtain ⟨p,l,_,_,⟨P⟩⟩ := Projection.frame_coordinates f c
+  obtain ⟨p,l,_,_,⟨P⟩⟩ := LocalProjection.frame_coordinates f c
   obtain ⟨s,hs',E,_,φ,ha,_,hφ,ρ,b,hfg,hρ,hb,hu',F,hF⟩ :=
     sample_field f st P w hu hr'.2.1 (Q ∘ r) hr'.2.2.1
       (fun i => sample_parameters hs K hr hu f.pos he i)
   exact contradiction f reg et sp hc (hg c hc) P w (u ∘ s) (hu.comp hs')
     (restrict_samples hr' hs') ρ φ hfg hρ hφ ha b hb hu' F hF
 
-theorem irreducible_roots (f : Frame a K) (st : FixedST K) (hg : f.Good)
-    (reg : RegularAfterPower f) (et : LiftEtale f) (sp : EtaleSplits f.s) :
-    IrreducibleRoots a := by
+theorem irreducible_roots (f : LocalFrame a K) (st : FixedST K) (hg : f.Good)
+    (reg : RegularAfterPower f) (et : LiftEtaleAt f) (sp : EtaleSplits f.s) :
+    IrreducibleRootsAt a := by
   by_contra h
   obtain ⟨D,m,z,Q,y,hs⟩ := counterexample h
   exact no_samples f st hg reg et sp hs

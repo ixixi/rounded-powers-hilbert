@@ -50,8 +50,8 @@ theorem eval_change_field (κ : E →+* Ω) (p : sp E ⟶ X) (U : X.Opens)
   rw [← eval_proj,eval_affine_field κ _ h hi,hg]
   exact congrArg κ (eval_same_point (Category.id_comp p) hi h' r)
 
-variable {K I : Type} [Field K] [NumberField K] {k p l c : ℕ} {a : Fin k → ℝ}
-    {f : Frame a K} {P : Split (f.W c) p l} [Algebra (RingOf E f.s l) Ω]
+variable {K I : Type} [Field K] [NumberField K] {k p l c : ℕ} {a : ℕ → Fin k → ℝ}
+    {f : LocalFrame a K} {P : Split (f.W c) p l} [Algebra (RingOf E f.s l) Ω]
     {ρ : K →+* E} {η : Ω} {x : I → E} {V : Cover f P ρ η} {B : Base ρ x}
     (τ : OverBase V B)
 local notation "κ₀" => RingHom.comp (algebraMap (RingOf E f.s l) Ω)

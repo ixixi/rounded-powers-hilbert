@@ -31,7 +31,7 @@ theorem finite_chart_image {R : Type} [CommRing R] [Algebra K R] [Algebra.Finite
     exact Algebra.adjoin_le (fun _ hz => hA _ (Finset.mem_image_of_mem φ hz))
   exact ⟨φ.codRestrict A (fun z => h (show z ∈ (⊤ : Subalgebra K R) from trivial)),fun _ => rfl⟩
 
-variable {k p l c : ℕ} {a : Fin k → ℝ} (f : Frame a K) (P : Split (f.W c) p l)
+variable {k p l c : ℕ} {a : ℕ → Fin k → ℝ} (f : LocalFrame a K) (P : Split (f.W c) p l)
     [Algebra (RingOf E f.s l) Ω]
 local notation "R₀" => RingOf E f.s l
 local notation "κ₀" => RingHom.comp (algebraMap R₀ Ω) (algebraMap E R₀)
@@ -98,7 +98,7 @@ theorem cover_over_base_reduced (setup : Setup) (ρ : K →+* E) (hρ : FinitePa
       exact hv (.inl (σ,j))
     | inr p =>
       refine ⟨q (.inr j),?_⟩
-      simp [translated,chart]
+      simp [translated,LocalFrame.coeff]
       exact hq (.inr j)
 
 theorem cover_over_base (setup : Setup) (ρ : K →+* E) (hρ : FiniteParameters ρ)

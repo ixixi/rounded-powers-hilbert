@@ -12,7 +12,7 @@ namespace RPH.ModelHeight
 attribute [local instance high] CategoryTheory.CategoryStruct.toQuiver
 variable {K E Ω R : Type} [Field K] [NumberField K] [Field E] [Field Ω]
     [CommRing R] [Algebra K R] {X T : Scheme.{0}} {π : X ⟶ sp K}
-    {k p l c : ℕ} {a : Fin k → ℝ} (f : Frame a K) (P : Split (f.W c) p l)
+    {k p l c : ℕ} {a : ℕ → Fin k → ℝ} (f : LocalFrame a K) (P : Split (f.W c) p l)
     [Algebra (RingOf E f.s l) Ω]
     [Algebra (FractionRing (RingOf E f.s l)) Ω]
     [IsScalarTower (RingOf E f.s l) (FractionRing (RingOf E f.s l)) Ω]
@@ -26,7 +26,7 @@ set_option maxHeartbeats 800000 in
 theorem specialize (setup : Setup) (theoremA : Truncated)
     (z : ℕ → Fin k → ℤ) (m : ℕ → ℕ) (hm : StrictMono m)
     (he : Sublinear (fun n => f.M*m n+c)
-      (fun n => logError a (f.M*m n+c) (z (f.M*m n+c))))
+      (fun n => logErrorAt a (f.M*m n+c) (z (f.M*m n+c))))
     (ρ : K →+* E) (φ : E →+* Sequences K)
     (hφ : ∀ a, φ (ρ a) = emit K (fun _ => a)) (hs : SmallMap m φ)
     (τ : Ω →+* Sequences K)

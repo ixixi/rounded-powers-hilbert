@@ -11,7 +11,7 @@ attribute [local instance high] CategoryTheory.CategoryStruct.toQuiver
 attribute [local instance] Cover.ring Cover.alg Cover.ft Cover.dom Cover.integral
 attribute [local instance] Cover.op Cover.sm Cover.proper
 
-variable {K : Type} [Field K] [NumberField K] {k : ℕ} {a : Fin k → ℝ} (f : Frame a K)
+variable {K : Type} [Field K] [NumberField K] {k : ℕ} {a : ℕ → Fin k → ℝ} (f : LocalFrame a K)
 
 def SmoothNormal : Prop :=
   ∀ (k C : Type) [Field k] [CommRing C] [IsDomain C] (g : k →+* C),
@@ -66,7 +66,7 @@ theorem log_of_models (setup : Setup) (h : BranchPurity) (hnorm : SmoothNormal)
   exact localized_log F B σ hσ he hu (affine_normal hnorm V.X V.π) hx rfl setup h q hq hn hr hs
 
 theorem pole_of_models (setup : Setup) (theoremA : Truncated) (h : BranchPurity)
-    (hnorm : SmoothNormal) (hm : DifferentialModels f) : PoleBound f := by
+    (hnorm : SmoothNormal) (hm : DifferentialModels f) : PoleBoundAt f := by
   obtain ⟨A⟩ := RPH.ProjectiveLine.pencil
   exact pole_bound_of_log f setup theoremA A (log_of_models f setup h hnorm hm)
 

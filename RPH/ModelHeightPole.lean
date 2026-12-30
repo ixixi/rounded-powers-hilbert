@@ -72,7 +72,7 @@ theorem auxiliary_lower (M : Moving.Place S → ℝ)
   exact Finset.sum_le_sum fun w _ => neg_le_neg (mul_le_mul_of_nonneg_left
     (Real.log_le_log (e.normAt_pos x t S ht w) (h w)) (weight_nonneg S w))
 
-variable {k p l c : ℕ} {a : Fin k → ℝ} (f : Frame a K) (P : Split (f.W c) p l)
+variable {k p l c : ℕ} {a : ℕ → Fin k → ℝ} (f : LocalFrame a K) (P : Split (f.W c) p l)
     (z : ℕ → Fin k → ℤ) (m : ℕ → ℕ) (n : ℕ)
 
 def infinityFactor (w : Moving.Place S) : ℝ :=

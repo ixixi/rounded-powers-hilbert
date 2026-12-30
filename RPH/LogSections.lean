@@ -18,7 +18,7 @@ variable {K R : Type} [Field K] [NumberField K] [CommRing R] [Algebra K R]
     {X : Scheme.{0}} {π : X ⟶ sp K} {L B A : X.Modules}
     (i : sp R ⟶ X) (hi : i ≫ π = spMap (algebraMap K R))
     (S : Finset (FinitePlace K)) (d : Metric π L)
-    {k p l c : ℕ} {a : Fin k → ℝ} (f : Frame a K) (P : Split (f.W c) p l)
+    {k p l c : ℕ} {a : ℕ → Fin k → ℝ} (f : LocalFrame a K) (P : Split (f.W c) p l)
     (u : ModelHeight.Index f.s l → R) (tor : (Fin f.s → ℤ) → R)
     (b : Metric π B) (e : Metric π A)
     (r s t : (R →ₐ[K] K) → K) (ξ : R) (C C' : ℕ)

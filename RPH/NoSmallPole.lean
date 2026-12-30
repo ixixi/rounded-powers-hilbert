@@ -8,9 +8,9 @@ open NumberField Filter Module RPH.Moving RPH.Parameters RPH.GenericGerms
 open RPH.GenericIndependence RPH.Laurent RPH.Projection RPH.GenericLaurent
 open scoped Classical Topology
 namespace RPH.Box
-variable {k p l c : ℕ} {a : Fin k → ℝ} {K E Ω : Type} [Field K] [NumberField K]
+variable {k p l c : ℕ} {a : ℕ → Fin k → ℝ} {K E Ω : Type} [Field K] [NumberField K]
   [Field E] [Algebra K E] [Field Ω] {m : ℕ → ℕ} {S : Finset (FinitePlace K)}
-  (f : Frame a K) (P : Split (f.W c) p l)
+  (f : LocalFrame a K) (P : Split (f.W c) p l)
   [Algebra (FractionRing (RingOf E f.s l)) Ω]
   [Algebra E Ω] [IsScalarTower E (FractionRing (RingOf E f.s l)) Ω]
   [Algebra (RingOf E f.s l) Ω] [IsScalarTower (RingOf E f.s l) (FractionRing (RingOf E f.s l)) Ω]
@@ -24,7 +24,7 @@ theorem no_small_pole (hpos : 0 < f.s) (hs : Weighted.Admissible f S)
     (hm : StrictMono m) (hsmall : SmallMap m φ)
     (z : ℕ → Fin k → ℤ)
     (he : Sublinear (fun n => f.M*m n+c)
-      (fun n => logError a (f.M*m n+c) (z (f.M*m n+c))))
+      (fun n => logErrorAt a (f.M*m n+c) (z (f.M*m n+c))))
     (hu : ∀ F, F ≠ 0 → IsUnit (observe f φ P z m F))
     (θ : Ω →+* Sequences K) (hθ : ∀ x : R₀, θ (algebraMap R₀ Ω x) = observe f φ P z m x)
     (hg : ∀ u, Growth m (θ u))

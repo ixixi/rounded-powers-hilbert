@@ -8,7 +8,7 @@ open Filter Height IntermediateField RPH.Moving RPH.Projection RPH.Parameters
 open RPH.GenericGerms RPH.GenericApplications RPH.GenericLaurent RPH.Bounds
 open scoped Classical
 namespace RPH.Series
-variable {k p l c D : ℕ} {a : Fin k → ℝ} {m : ℕ → ℕ}
+variable {k p l c D : ℕ} {a : ℕ → Fin k → ℝ} {m : ℕ → ℕ}
   {K E ι : Type} [Field K] [NumberField K] [Field E]
 
 def FiniteParameters (ρ : K →+* E) : Prop :=
@@ -40,10 +40,10 @@ theorem quotient_parameters [Finite ι] (I : Ideal (MvPolynomial ι K)) [I.IsPri
   rw [← he]
   exact div_mem (ha p) (ha r)
 
-theorem sample_field (f : Frame a K) (st : FixedST K) (P : Split (f.W c) p l)
+theorem sample_field (f : LocalFrame a K) (st : FixedST K) (P : Split (f.W c) p l)
     (z : ℕ → Fin k → ℤ) (hm : StrictMono m)
     (he : Sublinear (fun n => f.M*m n+c)
-      (fun n => logError a (f.M*m n+c) (z (f.M*m n+c))))
+      (fun n => logErrorAt a (f.M*m n+c) (z (f.M*m n+c))))
     (Q : ℕ → Family k ℚ) (hd : ∀ n, totalDegree (Q n) ≤ D)
     (hx : ∀ i, Sublinear m (fun n => logHeight₁ (algebraMap ℚ K (coordinates (Q n) i)))) :
     ∃ r : ℕ → ℕ, StrictMono r ∧ ∃ L : Type, ∃ _ : Field L, ∃ φ : L →+* Sequences K,
@@ -60,7 +60,7 @@ theorem sample_field (f : Frame a K) (st : FixedST K) (P : Split (f.W c) p l)
   let X := fun n => Sum.elim (f.shift P.π c z (m n)) (σ ∘ x n)
   have hX : ∀ i, Sublinear m (fun n => logHeight₁ (X n i)) := by
     rintro (i|i)
-    · exact Small.shift_field f P.kernel P.rational z hm.tendsto_atTop he i
+    · exact LocalSmall.shift_field f P.kernel P.rational z hm.tendsto_atTop he i
     · exact hx i.val
   obtain ⟨r,hr,hg⟩ := generic_subsequence f st P z hm he X hX
   obtain ⟨hx',φ,hφ,hu⟩ := observed_units f P z (m ∘ r) (X ∘ r) hg
@@ -85,7 +85,7 @@ theorem sample_field (f : Frame a K) (st : FixedST K) (P : Split (f.W c) p l)
     ρ,(fun j => q (MvPolynomial.X (.inl j))),quotient_parameters _,hc,
     (fun j => hq (.inl j)),hu,?_⟩
   · rintro (i|i)
-    · exact ⟨_,fun n => rationalShift_eq f P.kernel P.rational z (m (r n)) i⟩
+    · exact ⟨_,fun n => LocalProjection.rationalShift_eq f P.kernel P.rational z (m (r n)) i⟩
     · exact ⟨fun n => x (r n) i,fun _ => rfl⟩
   have hv (i : J) : ∃ u, smaller σ φ u = ↑(fun n => x (r n) i) :=
     smaller_lift σ φ (x := q (MvPolynomial.X (.inr i))) (hq (.inr i))

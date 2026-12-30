@@ -16,7 +16,7 @@ attribute [local instance] Cover.op Cover.sm Cover.proper
 attribute [local instance] Base.ring Base.alg Base.ft Base.dom Base.integral Base.op
 
 variable {K E Ω I J : Type} [Field K] [NumberField K] [Field E] [Field Ω]
-    {k p l c : ℕ} {a : Fin k → ℝ} {f : Frame a K} {P : Split (f.W c) p l}
+    {k p l c : ℕ} {a : ℕ → Fin k → ℝ} {f : LocalFrame a K} {P : Split (f.W c) p l}
     [Algebra (RingOf E f.s l) Ω] {ρ : K →+* E} {η : Ω}
     {x : I → E} {V : Cover f P ρ η} {B : Base ρ x}
     {m : ℕ → ℕ} {φ : E →+* Sequences K} {ψ : Ω →+* Sequences K}
@@ -31,13 +31,13 @@ def base [Finite J] (B : Base ρ x) (b : ℕ → B.R →ₐ[K] K) (e : B.X ⟶ p
     (n : ℕ) : ℝ := ProjectiveCoordinates.height ((chartPoint B.i B.hi (b n)).val ≫ e)
 
 def three [Finite J] (B : Base ρ x) (b : ℕ → B.R →ₐ[K] K) (e : B.X ⟶ projectiveSpace J)
-    (f : Frame a K) (P : Split (f.W c) p l) (z : ℕ → Fin k → ℤ) (m : ℕ → ℕ) (n : ℕ) : ℝ :=
+    (f : LocalFrame a K) (P : Split (f.W c) p l) (z : ℕ → Fin k → ℤ) (m : ℕ → ℕ) (n : ℕ) : ℝ :=
   cost (base B b e n) (torus f (m n)) (atZ f P z (m n))
 
 theorem three_le [Finite J] (hb : B.Realizes φ b) (hs : SmallMap m φ)
     (e : B.X ⟶ projectiveSpace J) (hm : StrictMono m) (z : ℕ → Fin k → ℤ)
     (he : Sublinear (fun n => f.M*m n+c)
-      (fun n => logError a (f.M*m n+c) (z (f.M*m n+c)))) :
+      (fun n => logErrorAt a (f.M*m n+c) (z (f.M*m n+c)))) :
     ∃ R : ℝ, 0 < R ∧ ∀ᶠ n in atTop, three B b e f P z m n ≤ R * m n := by
   obtain ⟨R,hR,h⟩ := cost_growth f P hm (B.projective_height hb hs e) z he
   refine ⟨R,hR,?_⟩
@@ -106,7 +106,7 @@ theorem height_upper [Finite J]
     (hb : B.Realizes φ b) (hs : SmallMap m φ)
     (e : B.X ⟶ projectiveSpace J) (hpos : 0 < f.s) (hm : StrictMono m) (z : ℕ → Fin k → ℤ)
     (he : Sublinear (fun n => f.M*m n+c)
-      (fun n => logError a (f.M*m n+c) (z (f.M*m n+c))))
+      (fun n => logErrorAt a (f.M*m n+c) (z (f.M*m n+c))))
     (hψ : ∀ v : R₀, ψ (algebraMap R₀ Ω v) = observe f φ P z m v)
     (hy : ∀ r, emit K (fun n => y n r) = ψ (V.ι r)) :
     (∀ᶠ n in atTop, 0 ≤ d.height (chartPoint V.i V.hi (y n)) ∧

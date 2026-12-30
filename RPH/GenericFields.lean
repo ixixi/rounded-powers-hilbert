@@ -49,7 +49,7 @@ theorem formal_mul (u v : Fin s → ℤ) : formalT (u+v) = formalT u * formalT v
     (IsFractionRing.injective (Params s ℂ) (Functions s ℂ))).mpr (MvPolynomial.X_ne_zero _)
   simp only [formalT,Pi.add_apply,zpow_add₀ (h _),Finset.prod_mul_distrib]
 
-variable [NumberField K] {a : Fin k → ℝ} (f : Frame a K)
+variable [NumberField K] {a : ℕ → Fin k → ℝ} (f : LocalFrame a K)
 
 def complexEval (τ : E →+* ℂ) (w : Fin l → ℂ) : RingOf E f.s l →+* Functions f.s ℂ :=
   evalRing ((algebraMap ℂ _).comp τ) formalT ((algebraMap ℂ _) ∘ w) (formal_one _) formal_mul
@@ -58,7 +58,7 @@ theorem complex_projected (P : Split (f.W c) p l) (ρ : K →+* E)
     (τ : E →+* ℂ) (hτ : ∀ x, τ (ρ x) = f.incl x) (w : Fin l → ℂ) (i : Fin p) :
     complexEval f τ w (projected f P ρ i) = f.pullback P.π c 1 i := by
   simp only [complexEval,projected,map_sum,map_mul,eval_constant,eval_torus,
-    RingHom.comp_apply,hτ,Frame.pullback,pow_one,formalT,variableMon]
+    RingHom.comp_apply,hτ,LocalFrame.pullback,pow_one,formalT,variableMon]
 
 def symbolic (P : Split (f.W c) p l) (τ : E →+* ℂ) (b : Fin p → E) (w : Fin k → K) :
     Fin k → Params p ℂ :=

@@ -11,8 +11,8 @@ open RPH.GenericLaurent RPH.GenericTranslation RPH.GenericObservations
 open RPH.GenericIndependence RPH.Laurent RPH.Box
 open scoped Classical
 namespace RPH.Series
-variable {k p l c : ℕ} {a : Fin k → ℝ} {K E : Type} [Field K] [NumberField K] [Field E]
-  (f : Frame a K)
+variable {k p l c : ℕ} {a : ℕ → Fin k → ℝ} {K E : Type} [Field K] [NumberField K] [Field E]
+  (f : LocalFrame a K)
 
 theorem observe_restrict (φ : E →+* Sequences K) (P : Split (f.W c) p l)
     (z : ℕ → Fin k → ℤ) (m : ℕ → ℕ) {r : ℕ → ℕ} (hr : StrictMono r)
@@ -30,11 +30,11 @@ def Purity (s : ℕ) : Prop :=
     [IsScalarTower (RingOf E s l) (TorusField E s l) Ω]
     [FiniteDimensional (TorusField E s l) Ω], Pure s l E Ω
 
-def PoleBound : Prop :=
+def PoleBoundAt : Prop :=
   ∀ (c : ℕ), c < f.M → ∀ (p l : ℕ) (P : Split (f.W c) p l)
     (z : ℕ → Fin k → ℤ) (m : ℕ → ℕ), StrictMono m →
     Sublinear (fun n => f.M*m n+c)
-      (fun n => logError a (f.M*m n+c) (z (f.M*m n+c))) →
+      (fun n => logErrorAt a (f.M*m n+c) (z (f.M*m n+c))) →
   ∀ (E : Type) [Field E] (ρ : K →+* E) (φ : E →+* Sequences K),
     FiniteParameters ρ → (∀ x, φ (ρ x) = emit K (fun _ => x)) → SmallMap m φ →
   ∀ (Ω : Type) [Field Ω] [Algebra (RingOf E f.s l) Ω] [Algebra (TorusField E f.s l) Ω]
@@ -44,7 +44,7 @@ def PoleBound : Prop :=
     BranchEstimate (l := l) f E m τ
 
 set_option maxHeartbeats 900000 in
-theorem lift (st : FixedST K) (purity : Purity f.s) (pole : PoleBound f) : LiftEtale f := by
+theorem liftAt (st : FixedST K) (purity : Purity f.s) (pole : PoleBoundAt f) : LiftEtaleAt f := by
   intro c hc p l P z m hm he E _ _ ρ φ hfg hφ hs _ hu Q hi r hr τ hτ
   let _ := ρ.toAlgebra
   have : CharZero E := charZero_of_injective_ringHom ρ.injective
@@ -74,6 +74,20 @@ theorem lift (st : FixedST K) (purity : Purity f.s) (pole : PoleBound f) : LiftE
     exact (hu x hx).map _
   · exact purity l E Ω
   · exact pole c hc p l P z _ (hm.comp hr) (he.restrict hr) E ρ ψ hfg hψ hsmall Ω τ hθ
+
+theorem uniformAt (st : FixedST K) (hg : f.Good) (purity : Purity f.s)
+    (pole : PoleBoundAt f) (splitting : EtaleSplits f.s) : UniformAt a :=
+  f.uniform_of_covers st hg (liftAt f st purity pole) splitting
+
+end RPH.Series
+
+namespace RPH.Series
+variable {k : ℕ} {a : Fin k → ℝ} {K : Type} [Field K] [NumberField K] (f : Frame a K)
+
+abbrev PoleBound := PoleBoundAt f.localFrame
+
+theorem lift (st : FixedST K) (purity : Purity f.s) (pole : PoleBound f) : LiftEtale f :=
+  liftAt f.localFrame st purity pole
 
 theorem uniform (st : FixedST K) (hg : f.Good) (purity : Purity f.s)
     (pole : PoleBound f) (splitting : EtaleSplits f.s) : Uniform a :=

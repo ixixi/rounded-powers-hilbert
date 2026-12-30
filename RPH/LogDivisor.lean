@@ -47,7 +47,7 @@ theorem local_effective {X : Scheme.{0}} [AlgebraicGeometry.IsIntegral X]
     rw [map_mul,H z hz,hv]
 
 variable {K E : Type} [Field K] [NumberField K] [Field E]
-    {k p l c : ℕ} {a : Fin k → ℝ} {f : Frame a K} {P : Split (f.W c) p l}
+    {k p l c : ℕ} {a : ℕ → Fin k → ℝ} {f : LocalFrame a K} {P : Split (f.W c) p l}
     [Algebra (RingOf E f.s l) Ω] {ρ : K →+* E} {η : Ω} {V : Cover f P ρ η}
     [Algebra K E] [Algebra E Ω] [Algebra K Ω]
     [IsScalarTower E (RingOf E f.s l) Ω] [IsScalarTower K E Ω]

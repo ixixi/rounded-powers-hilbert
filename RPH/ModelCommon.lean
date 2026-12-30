@@ -11,7 +11,7 @@ namespace RPH.ModelHeight
 attribute [local instance high] CategoryTheory.CategoryStruct.toQuiver
 attribute [local instance] Cover.ring Cover.alg Cover.ft Cover.dom Cover.integral
 attribute [local instance] Cover.op Cover.sm Cover.proper
-variable {K : Type} [Field K] [NumberField K] {k : ℕ} {a : Fin k → ℝ} (f : Frame a K)
+variable {K : Type} [Field K] [NumberField K] {k : ℕ} {a : ℕ → Fin k → ℝ} (f : LocalFrame a K)
 
 
 set_option maxHeartbeats 1800000 in
@@ -44,7 +44,7 @@ theorem charts_for (setup : Setup) (h : BranchPurity) (hreg : RegularFactorial)
   exact τ.chart_of_over setup A u hu hmem (G none) hb ht hz r hnr hs
 
 theorem pole_bound_over_base (setup : Setup) (theoremA : Truncated) (h : BranchPurity)
-    (hreg : RegularFactorial) : PoleBound f :=
+    (hreg : RegularFactorial) : PoleBoundAt f :=
   pole_bound f setup theoremA
     (charts_for f setup h hreg (fun σ : K ≃ₐ[ℚ] K => Sum.inl σ))
 

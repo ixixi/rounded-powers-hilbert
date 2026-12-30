@@ -36,7 +36,7 @@ theorem exists_parameter_model (setup : Setup) (ρ : K →+* E) (hρ : FinitePar
   exact ⟨_,inferInstance,x,n,u,j,B,hx,hu,fun i => (hj i).symm,hB,B.field_identification⟩
 
 namespace OverBase
-variable {k p l c : ℕ} {a : Fin k → ℝ} {f : Frame a K} {P : Split (f.W c) p l}
+variable {k p l c : ℕ} {a : ℕ → Fin k → ℝ} {f : LocalFrame a K} {P : Split (f.W c) p l}
     [Algebra (RingOf E f.s l) Ω] {ρ : K →+* E} {η : Ω} {x : I → E}
     {V : Cover f P ρ η} {B : Base ρ x} (τ : OverBase V B)
 local notation "κ₀" => RingHom.comp (algebraMap (RingOf E f.s l) Ω)

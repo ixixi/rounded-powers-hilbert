@@ -18,7 +18,7 @@ theorem by_connectedness (hp : BranchPurity) (hcomp : Splitting.Comparison)
   rw [threshold_iff he hX,uh_iff,all_iff]
   have st := Specialization.fixed L
   obtain ⟨h₁,h₂,h₃⟩ := H st (Series.lift f st (purity_of_branch hp _)
-    (pole_bound_over_base f hs hv hp hr)) (Splitting.etale_splits hcomp) u hu
+    (pole_bound_over_base f.localFrame hs hv hp hr)) (Splitting.etale_splits hcomp) u hu
   exact ⟨h₁,⟨fun h => h₃ (h₂.mp h),fun h => h ℚ⟩,⟨fun h => h₂.mp (h ℚ),h₃⟩⟩
 
 theorem joint_by_connectedness (hp : BranchPurity) (hcomp : Splitting.Comparison)
@@ -40,10 +40,10 @@ variable {k : ℕ} {K : Type} [Field K] [NumberField K] {a : Fin k → ℝ}
   (f : Frame a K) {z : ℕ → Fin k → ℤ}
 
 theorem uniform_over_base (hg : f.Good) : Uniform a :=
-  Criteria.uniform hp hc f hg (pole_bound_over_base f hs hv hp hr)
+  Criteria.uniform hp hc f hg (pole_bound_over_base f.localFrame hs hv hp hr)
 
 theorem tuple_over_base (hz : BoundedRounding a z) :
     (f.Good ↔ UH ℚ z) ∧ (UH ℚ z ↔ AllUH z) ∧ (AllUH z ↔ Uniform a) :=
-  Criteria.tuple hp hc f (pole_bound_over_base f hs hv hp hr) hz
+  Criteria.tuple hp hc f (pole_bound_over_base f.localFrame hs hv hp hr) hz
 
 end RPH.Main

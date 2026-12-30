@@ -87,8 +87,8 @@ theorem growth_quot {x y z : Sequences K} (hx : Growth m x) (hy : Growth m y)
   refine growth_mul hx (growth_of _ ?_)
   simpa only [Pi.inv_apply,logHeight₁_inv] using hy _ (hG _)
 
-variable {k p l c : ℕ} {a : Fin k → ℝ} {E : Type} [Field E]
-  (f : Frame a K) (P : Split (f.W c) p l)
+variable {k p l c : ℕ} {a : ℕ → Fin k → ℝ} {E : Type} [Field E]
+  (f : LocalFrame a K) (P : Split (f.W c) p l)
   [Algebra (FractionRing (RingOf E f.s l)) Ω]
   [Algebra (RingOf E f.s l) Ω] [IsScalarTower (RingOf E f.s l) (FractionRing (RingOf E f.s l)) Ω]
   [FiniteDimensional (FractionRing (RingOf E f.s l)) Ω]
@@ -100,7 +100,7 @@ theorem costs (φ : E →+* Sequences K)
     (hm : StrictMono m) (hsmall : SmallMap m φ)
     (z : ℕ → Fin k → ℤ)
     (he : Sublinear (fun n => f.M*m n+c)
-      (fun n => logError a (f.M*m n+c) (z (f.M*m n+c))))
+      (fun n => logErrorAt a (f.M*m n+c) (z (f.M*m n+c))))
     (θ : Ω →+* Sequences K) (hθ : ∀ x : R₀, θ (algebraMap R₀ Ω x) = observe f φ P z m x) :
     (∀ u, Growth m (θ u)) ∧
     (∀ S, Weighted.Admissible f S → ∀ u : Ω, IsIntegral R₀ u → Low S m (θ u)) := by

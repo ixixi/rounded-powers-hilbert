@@ -1,3 +1,4 @@
+import RPH.LocalSmall
 import RPH.GenericLocal
 import RPH.Small
 
@@ -7,8 +8,8 @@ noncomputable section
 open NumberField Height Filter Module RPH.Moving RPH.GenericWeights RPH.GenericLocal RPH.Projection
 open scoped Classical Topology
 namespace RPH.GenericLinear
-variable {k d l : ℕ} {K : Type} [Field K] [NumberField K] {a : Fin k → ℝ}
-    (f : Frame a K) {m : ℕ → ℕ} {c : ℕ}
+variable {k d l : ℕ} {K : Type} [Field K] [NumberField K] {a : ℕ → Fin k → ℝ}
+    (f : LocalFrame a K) {m : ℕ → ℕ} {c : ℕ}
 
 def placeOf (v : RPH.Place K) : AbsoluteValue K ℝ :=
   match v with
@@ -78,25 +79,25 @@ theorem local_sum {v : AbsoluteValue K ℝ} (hm : StrictMono m) {ι : Type}
 
 theorem local_round (v : RPH.Place K) (z : ℕ → Fin k → ℤ) (hm : StrictMono m)
     (he : Sublinear (fun n => f.M*m n+c)
-      (fun n => logError a (f.M*m n+c) (z (f.M*m n+c)))) (j : Fin k) :
+      (fun n => logErrorAt a (f.M*m n+c) (z (f.M*m n+c)))) (j : Fin k) :
     LocallySmall (placeOf f v) m (fun n =>
-      ((∑ u ∈ f.support, f.value u ^ m n • chart f.b f.M c v (f.value u)) j -
+      ((∑ u ∈ f.support, f.value u ^ m n • f.coeff c v (f.value u)) j -
         (z (f.M*m n+c) j : K))) := by
   cases v with
   | inl σ =>
-    apply (Small.rescale f.pos hm.tendsto_atTop (fun _ => logError_nonneg _ _ _) he).mono
+    apply (Small.rescale f.pos hm.tendsto_atTop (fun _ => logErrorAt_nonneg _ _ _) he).mono
       (fun _ => Real.posLog_nonneg)
     intro n
     let t := f.M*m n+c
     simp only [f.chart_sum]
-    change Real.posLog ‖f.incl (σ (σ.symm (f.b j ^ t) - (z t j : K)))‖ ≤ logError a t (z t)
-    rw [map_sub,map_intCast,σ.apply_symm_apply,map_sub,map_intCast,map_pow,f.lift,norm_sub_rev]
-    have h : |(z t j : ℝ) - a j ^ t| ≤ errorSize a t (z t) := Finset.le_sup'
-      (fun u : Option (Fin k) => u.elim 1 (fun i => |(z t i : ℝ) - a i ^ t|))
+    change Real.posLog ‖f.incl (σ (σ.symm (f.center t j) - (z t j : K)))‖ ≤ logErrorAt a t (z t)
+    rw [map_sub,map_intCast,σ.apply_symm_apply,map_sub,map_intCast,f.lift_center,norm_sub_rev]
+    have h : |(z t j : ℝ) - a t j| ≤ errorSizeAt a t (z t) := Finset.le_sup'
+      (fun u : Option (Fin k) => u.elim 1 (fun i => |(z t i : ℝ) - a t i|))
       (Finset.mem_univ (some j))
     have h' := Real.posLog_le_posLog (neg_one_lt_zero.le.trans (abs_nonneg _)) h
-    rw [Real.posLog_eq_log ((one_le_errorSize a t (z t)).trans (le_abs_self _))] at h'
-    rw [← Complex.ofReal_pow,← Complex.ofReal_intCast,← Complex.ofReal_sub,Complex.norm_real,Real.norm_eq_abs]
+    rw [Real.posLog_eq_log ((one_le_errorSizeAt a t (z t)).trans (le_abs_self _))] at h'
+    rw [← Complex.ofReal_intCast,← Complex.ofReal_sub,Complex.norm_real,Real.norm_eq_abs]
     exact h'
   | inr p =>
     have h (n) : Real.posLog (placeOf f (.inr p) ((z (f.M*m n+c) j : K))) = 0 := by
@@ -104,16 +105,16 @@ theorem local_round (v : RPH.Place K) (z : ℕ → Fin k → ℤ) (hm : StrictMo
       have hv : IsNonarchimedean v.val := fun x y => v.add_le x y
       rw [Real.posLog_eq_zero_iff,abs_of_nonneg ((placeOf f (.inr p)).nonneg _)]
       exact hv.apply_intCast_le_one (map_zero_le v.val 1) (map_one v.val) (map_neg_eq_map v.val)
-    simpa [LocallySmall,chart,h] using (sublinear_const hm 0)
+    simpa [LocallySmall,LocalFrame.coeff,h] using (sublinear_const hm 0)
 
 theorem chart_extend (v : RPH.Place K) (T : Finset (Fin f.s → ℤ)) (ht : f.support ⊆ T)
     (c n : ℕ) :
-    ∑ u ∈ T, f.value u ^ n • chart f.b f.M c v (f.value u) =
-    ∑ u ∈ f.support, f.value u ^ n • chart f.b f.M c v (f.value u) := by
+    ∑ u ∈ T, f.value u ^ n • f.coeff c v (f.value u) =
+    ∑ u ∈ f.support, f.value u ^ n • f.coeff c v (f.value u) := by
   symm
   apply Finset.sum_subset ht
   intro i _ hi
-  have h : chart f.b f.M c v (f.value i) = 0 := by
+  have h : f.coeff c v (f.value i) = 0 := by
     by_contra hn
     obtain ⟨j,hj,he⟩ := support_of_chart f hn
     exact hi (f.value_injective he ▸ hj)
@@ -152,14 +153,14 @@ theorem coefficient_height (hm : StrictMono m) (y : ℕ → Fin l → K)
     (fun n => logHeight₁_add_le _ _)
 
 def pickedChart (P : Split (f.W c) d l) (v : RPH.Place K) (i : Fin f.s → ℤ) :=
-  fun j => chart f.b f.M c v (f.value i) (P.pick j)
+  fun j => f.coeff c v (f.value i) (P.pick j)
 
 theorem translate (P : Split (f.W c) d l) (v : RPH.Place K)
     (T : Finset (Fin f.s → ℤ)) (ht : f.support ⊆ T) (n : ℕ)
     (z : Fin k → ℤ) (y : Fin l → K) (b : (Fin f.s → ℤ) → K)
     (h : ∑ u ∈ T, b u * f.value u ^ n + ∑ j, y j * (z (P.pick j) : K) = 0) :
     ∑ u ∈ T, (b u + pairing y (pickedChart f P v u)) * f.value u ^ n =
-      ∑ j, y j * ((∑ u ∈ f.support, f.value u ^ n • chart f.b f.M c v (f.value u)) (P.pick j)
+      ∑ j, y j * ((∑ u ∈ f.support, f.value u ^ n • f.coeff c v (f.value u)) (P.pick j)
         - (z (P.pick j) : K)) := by
   rw [← chart_extend f v T ht]
   simp only [pairing_apply,add_mul,Finset.sum_add_distrib,Finset.sum_mul,mul_sub,
@@ -171,7 +172,7 @@ theorem translate (P : Split (f.W c) d l) (v : RPH.Place K)
 
 theorem vanishing_rows (st : FixedST K) (P : Split (f.W c) d l) (hm : StrictMono m)
     (z : ℕ → Fin k → ℤ) (he : Sublinear (fun n => f.M*m n+c)
-      (fun n => logError a (f.M*m n+c) (z (f.M*m n+c))))
+      (fun n => logErrorAt a (f.M*m n+c) (z (f.M*m n+c))))
     (T : Finset (Fin f.s → ℤ)) (ht : f.support ⊆ T)
     (b : (Fin f.s → ℤ) → ℕ → K) (hb : ∀ i ∈ T, Sublinear m (fun n => logHeight₁ (b i n)))
     (y : ℕ → Fin l → K) (hy : ∀ j, Sublinear m (fun n => logHeight₁ (y n j)))
@@ -191,7 +192,7 @@ theorem vanishing_rows (st : FixedST K) (P : Split (f.W c) d l) (hm : StrictMono
       (hw ▸ positive_growth f hi)
     rw [hw]
     let R (j : Fin l) (n : ℕ) :=
-      ((∑ u ∈ f.support, f.value u ^ m n • chart f.b f.M c v (f.value u)) (P.pick j)
+      ((∑ u ∈ f.support, f.value u ^ m n • f.coeff c v (f.value u)) (P.pick j)
         - (z (f.M*m n+c) (P.pick j) : K))
     have hlocal : LocallySmall (placeOf f v) m (fun n => ∑ j, y n j * R j n) :=
       local_sum hm Finset.univ (fun j n => y n j * R j n)
@@ -222,7 +223,7 @@ theorem vanishing_rows (st : FixedST K) (P : Split (f.W c) d l) (hm : StrictMono
 
 theorem linear_nonzero (st : FixedST K) (P : Split (f.W c) d l) (hm : StrictMono m)
     (z : ℕ → Fin k → ℤ) (he : Sublinear (fun n => f.M*m n+c)
-      (fun n => logError a (f.M*m n+c) (z (f.M*m n+c))))
+      (fun n => logErrorAt a (f.M*m n+c) (z (f.M*m n+c))))
     (T : Finset (Fin f.s → ℤ))
     (b : (Fin f.s → ℤ) → ℕ → K) (hb : ∀ i ∈ T, Sublinear m (fun n => logHeight₁ (b i n)))
     (y : ℕ → Fin l → K) (hy : ∀ j, Sublinear m (fun n => logHeight₁ (y n j)))
