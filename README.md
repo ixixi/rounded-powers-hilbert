@@ -33,6 +33,9 @@ The root import is `import RPH`. The verification file inspects declarations, pr
 | `RPH.GeometricField.pullback_degree`, `RPH.GeometricField.square_obstruction` | The degree bound after a common power and the obstruction at equal positive dimensions. |
 | `RPH.Coeff.quartic_frequency_by_conjugate` | The negative conjugate of the quartic base excludes exponent one. |
 | `RPH.SimplePrime.divisibility_int`, `RPH.Coeff.Data.simple_primes_on_good` | The divisibility chain, moving equations supplied only at good times, each admissible prime set and the contribution of repeated prime factors. |
+| `RPH.Coeff.Data.simple_primes_on_good_of_boundedDiff` | The same prime estimates when the center differs from the exact coefficient sum by a bounded sequence. The points and equations need only be supplied on good classes. |
+| `RPH.Ordering.models_eventually`, `RPH.Ordering.labels_preserved` | The normalized discriminant, total degree at most `dD` for the monic model, and a single labeling respecting every monic factor. |
+| `RPH.Main.by_exact_bounds`, `RPH.Sharp.of_test` | Uniform specialization via the packing bound, the trace construction and orbit divisibility. The converse uses the exact height of the power test. |
 | `RPH.Uniform` | Definition of the quantitative specialization property in Section 2. |
 | `RPH.uniform_iff_root_exclusion` | The full uniform statement is equivalent to excluding specialized roots of monic families with no generic root, under the same quantifiers and bounds. |
 | `RPH.uniform_iff_rational`, `RPH.Trace.reduction` | The same equivalence with the test restricted to the rationals, including the quantitative trace estimates. |

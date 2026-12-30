@@ -6468,6 +6468,42 @@ import RPH
 #print RPH.Edge.trace_irreducible
 #print axioms RPH.Edge.trace_irreducible
 
+#check RPH.Bounds.polyHeight_le_of_signed_coeff
+#print RPH.Bounds.polyHeight_le_of_signed_coeff
+#print axioms RPH.Bounds.polyHeight_le_of_signed_coeff
+
+#check RPH.Bounds.polyHeight_power_of_coeff_one
+#print RPH.Bounds.polyHeight_power_of_coeff_one
+#print axioms RPH.Bounds.polyHeight_power_of_coeff_one
+
+#check RPH.Bounds.polyHeight_power_normalized
+#print RPH.Bounds.polyHeight_power_normalized
+#print axioms RPH.Bounds.polyHeight_power_normalized
+
+#check RPH.Bounds.totalDegree_power_test
+#print RPH.Bounds.totalDegree_power_test
+#print axioms RPH.Bounds.totalDegree_power_test
+
+#check RPH.Bounds.power_test_of_zero
+#print RPH.Bounds.power_test_of_zero
+#print axioms RPH.Bounds.power_test_of_zero
+
+#check RPH.Bounds.nonvanishingAt_exact
+#print RPH.Bounds.nonvanishingAt_exact
+#print axioms RPH.Bounds.nonvanishingAt_exact
+
+#check RPH.Bounds.uniform_of_root_exclusionAt_exact
+#print RPH.Bounds.uniform_of_root_exclusionAt_exact
+#print axioms RPH.Bounds.uniform_of_root_exclusionAt_exact
+
+#check RPH.Bounds.uniform_of_rationalAt_exact
+#print RPH.Bounds.uniform_of_rationalAt_exact
+#print axioms RPH.Bounds.uniform_of_rationalAt_exact
+
+#check RPH.Bounds.uniform_of_irreducibleAt_exact
+#print RPH.Bounds.uniform_of_irreducibleAt_exact
+#print axioms RPH.Bounds.uniform_of_irreducibleAt_exact
+
 #check RPH.Coeff.quarticBase_minpoly
 #print RPH.Coeff.quarticBase_minpoly
 #print axioms RPH.Coeff.quarticBase_minpoly
@@ -6703,6 +6739,34 @@ import RPH
 #check RPH.Factor.nonzero_subsequence
 #print RPH.Factor.nonzero_subsequence
 #print axioms RPH.Factor.nonzero_subsequence
+
+#check RPH.Labels.positive_order
+#print RPH.Labels.positive_order
+#print axioms RPH.Labels.positive_order
+
+#check RPH.Ordering.root_at_image
+#print RPH.Ordering.root_at_image
+#print axioms RPH.Ordering.root_at_image
+
+#check RPH.Ordering.factor_membership
+#print RPH.Ordering.factor_membership
+#print axioms RPH.Ordering.factor_membership
+
+#check RPH.Ordering.image_of_direct
+#print RPH.Ordering.image_of_direct
+#print axioms RPH.Ordering.image_of_direct
+
+#check RPH.Ordering.monic_comparison
+#print RPH.Ordering.monic_comparison
+#print axioms RPH.Ordering.monic_comparison
+
+#check RPH.Ordering.monic_labels
+#print RPH.Ordering.monic_labels
+#print axioms RPH.Ordering.monic_labels
+
+#check RPH.Ordering.image_eq_of_same
+#print RPH.Ordering.image_eq_of_same
+#print axioms RPH.Ordering.image_eq_of_same
 
 #check RPH.Factor.maximum
 #print RPH.Factor.maximum
@@ -15480,6 +15544,14 @@ import RPH
 #print RPH.Main.etale_of_points
 #print axioms RPH.Main.etale_of_points
 
+#check RPH.BoundedDiff.masked_logErrorAt_iff
+#print RPH.BoundedDiff.masked_logErrorAt_iff
+#print axioms RPH.BoundedDiff.masked_logErrorAt_iff
+
+#check RPH.Coeff.Data.simple_primes_on_good_of_boundedDiff
+#print RPH.Coeff.Data.simple_primes_on_good_of_boundedDiff
+#print axioms RPH.Coeff.Data.simple_primes_on_good_of_boundedDiff
+
 #check RPH.Meridian.Small
 #print RPH.Meridian.Small
 #print axioms RPH.Meridian.Small
@@ -17376,6 +17448,46 @@ import RPH
 #print RPH.Model.generic
 #print axioms RPH.Model.generic
 
+#check RPH.Bounds.integral_degree
+#print RPH.Bounds.integral_degree
+#print axioms RPH.Bounds.integral_degree
+
+#check RPH.Bounds.monic_degree
+#print RPH.Bounds.monic_degree
+#print axioms RPH.Bounds.monic_degree
+
+#check RPH.Bounds.monicTemplate
+#print RPH.Bounds.monicTemplate
+#print axioms RPH.Bounds.monicTemplate
+
+#check RPH.Bounds.monic_at
+#print RPH.Bounds.monic_at
+#print axioms RPH.Bounds.monic_at
+
+#check RPH.Bounds.monic_height
+#print RPH.Bounds.monic_height
+#print axioms RPH.Bounds.monic_height
+
+#check RPH.Bounds.monic_scalar_height
+#print RPH.Bounds.monic_scalar_height
+#print axioms RPH.Bounds.monic_scalar_height
+
+#check RPH.Bounds.monic_sublinear
+#print RPH.Bounds.monic_sublinear
+#print axioms RPH.Bounds.monic_sublinear
+
+#check RPH.Ordering.monic_roots
+#print RPH.Ordering.monic_roots
+#print axioms RPH.Ordering.monic_roots
+
+#check RPH.Ordering.return_action
+#print RPH.Ordering.return_action
+#print axioms RPH.Ordering.return_action
+
+#check RPH.Ordering.monic_model
+#print RPH.Ordering.monic_model
+#print axioms RPH.Ordering.monic_model
+
 #check RPH.Factor.encoded_tuple
 #print RPH.Factor.encoded_tuple
 #print axioms RPH.Factor.encoded_tuple
@@ -17959,6 +18071,54 @@ import RPH
 #check RPH.ObservedCost.laurent
 #print RPH.ObservedCost.laurent
 #print axioms RPH.ObservedCost.laurent
+
+#check RPH.rootActionHom
+#print RPH.rootActionHom
+#print axioms RPH.rootActionHom
+
+#check RPH.specialActionHom
+#print RPH.specialActionHom
+#print axioms RPH.specialActionHom
+
+#check RPH.genericImage_eq_range
+#print RPH.genericImage_eq_range
+#print axioms RPH.genericImage_eq_range
+
+#check RPH.specialImage_eq_range
+#print RPH.specialImage_eq_range
+#print axioms RPH.specialImage_eq_range
+
+#check RPH.ordering_orbit
+#print RPH.ordering_orbit
+#print axioms RPH.ordering_orbit
+
+#check RPH.Stable.ncard_dvd
+#print RPH.Stable.ncard_dvd
+#print axioms RPH.Stable.ncard_dvd
+
+#check RPH.genericImage_dvd
+#print RPH.genericImage_dvd
+#print axioms RPH.genericImage_dvd
+
+#check RPH.specialImage_dvd
+#print RPH.specialImage_dvd
+#print axioms RPH.specialImage_dvd
+
+#check RPH.genericImage_no_small_stable
+#print RPH.genericImage_no_small_stable
+#print axioms RPH.genericImage_no_small_stable
+
+#check RPH.Detects.dvd_of_generic_root
+#print RPH.Detects.dvd_of_generic_root
+#print axioms RPH.Detects.dvd_of_generic_root
+
+#check RPH.Detects.special_root_of_orbit
+#print RPH.Detects.special_root_of_orbit
+#print axioms RPH.Detects.special_root_of_orbit
+
+#check RPH.resolvent_of_drop_by_dvd
+#print RPH.resolvent_of_drop_by_dvd
+#print axioms RPH.resolvent_of_drop_by_dvd
 
 #check RPH.Ordered.Represents
 #print RPH.Ordered.Represents
@@ -22895,6 +23055,114 @@ import RPH
 #check RPH.Series.root_model
 #print RPH.Series.root_model
 #print axioms RPH.Series.root_model
+
+#check RPH.Bounds.leading_divides
+#print RPH.Bounds.leading_divides
+#print axioms RPH.Bounds.leading_divides
+
+#check RPH.Bounds.truncated
+#print RPH.Bounds.truncated
+#print axioms RPH.Bounds.truncated
+
+#check RPH.Bounds.trunc_degree
+#print RPH.Bounds.trunc_degree
+#print axioms RPH.Bounds.trunc_degree
+
+#check RPH.Bounds.universal_disc
+#print RPH.Bounds.universal_disc
+#print axioms RPH.Bounds.universal_disc
+
+#check RPH.Bounds.disc
+#print RPH.Bounds.disc
+#print axioms RPH.Bounds.disc
+
+#check RPH.Bounds.trunc_at
+#print RPH.Bounds.trunc_at
+#print axioms RPH.Bounds.trunc_at
+
+#check RPH.Bounds.disc_formula
+#print RPH.Bounds.disc_formula
+#print axioms RPH.Bounds.disc_formula
+
+#check RPH.Bounds.disc_bounds
+#print RPH.Bounds.disc_bounds
+#print axioms RPH.Bounds.disc_bounds
+
+#check RPH.Bounds.disc_nonzero
+#print RPH.Bounds.disc_nonzero
+#print axioms RPH.Bounds.disc_nonzero
+
+#check RPH.Ordering.models_eventually
+#print RPH.Ordering.models_eventually
+#print axioms RPH.Ordering.models_eventually
+
+#check RPH.Ordering.labels_preserved
+#print RPH.Ordering.labels_preserved
+#print axioms RPH.Ordering.labels_preserved
+
+#check RPH.Ordering.regular_linear
+#print RPH.Ordering.regular_linear
+#print axioms RPH.Ordering.regular_linear
+
+#check RPH.Conjugate.curve_degree
+#print RPH.Conjugate.curve_degree
+#print axioms RPH.Conjugate.curve_degree
+
+#check RPH.Conjugate.pair_exclusions
+#print RPH.Conjugate.pair_exclusions
+#print axioms RPH.Conjugate.pair_exclusions
+
+#check RPH.Conjugate.separate_exact
+#print RPH.Conjugate.separate_exact
+#print axioms RPH.Conjugate.separate_exact
+
+#check RPH.Conjugate.trace_model_exact
+#print RPH.Conjugate.trace_model_exact
+#print axioms RPH.Conjugate.trace_model_exact
+
+#check RPH.Conjugate.root_exclusionAt_sharp
+#print RPH.Conjugate.root_exclusionAt_sharp
+#print axioms RPH.Conjugate.root_exclusionAt_sharp
+
+#check RPH.Conjugate.by_volume
+#print RPH.Conjugate.by_volume
+#print axioms RPH.Conjugate.by_volume
+
+#check RPH.Sharp.monic_resolvents
+#print RPH.Sharp.monic_resolvents
+#print axioms RPH.Sharp.monic_resolvents
+
+#check RPH.Sharp.dropped
+#print RPH.Sharp.dropped
+#print axioms RPH.Sharp.dropped
+
+#check RPH.Sharp.uniform
+#print RPH.Sharp.uniform
+#print axioms RPH.Sharp.uniform
+
+#check RPH.Sharp.of_test
+#print RPH.Sharp.of_test
+#print axioms RPH.Sharp.of_test
+
+#check RPH.Main.by_exact_bounds
+#print RPH.Main.by_exact_bounds
+#print axioms RPH.Main.by_exact_bounds
+
+#check RPH.BasisVolume.packing_exact
+#print RPH.BasisVolume.packing_exact
+#print axioms RPH.BasisVolume.packing_exact
+
+#check RPH.BasisVolume.spans_exact
+#print RPH.BasisVolume.spans_exact
+#print axioms RPH.BasisVolume.spans_exact
+
+#check RPH.BasisVolume.bounded_span_exact
+#print RPH.BasisVolume.bounded_span_exact
+#print axioms RPH.BasisVolume.bounded_span_exact
+
+#check RPH.BasisVolume.small_basis_exact
+#print RPH.BasisVolume.small_basis_exact
+#print axioms RPH.BasisVolume.small_basis_exact
 
 #check RPH.clearable
 #print RPH.clearable

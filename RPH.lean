@@ -222,6 +222,7 @@ import RPH.EdgeResult
 import RPH.EdgeSalem
 import RPH.EdgeTrace
 import RPH.EdgeTraceRoot
+import RPH.ExactHeight
 import RPH.ExampleSupplement
 import RPH.Examples
 import RPH.Exchange
@@ -233,6 +234,7 @@ import RPH.FactorCenterSamples
 import RPH.FactorCompact
 import RPH.FactorConjugates
 import RPH.FactorGeneric
+import RPH.FactorLabels
 import RPH.FactorLocal
 import RPH.FactorMain
 import RPH.FactorNonzero
@@ -620,6 +622,7 @@ import RPH.LogVolume
 import RPH.LogWedge
 import RPH.Main
 import RPH.MainEtale
+import RPH.MaskedError
 import RPH.Meridian
 import RPH.MeridianCircle
 import RPH.MeridianRegions
@@ -726,6 +729,8 @@ import RPH.ModelHeightUniform
 import RPH.ModelHeightUnit
 import RPH.ModelHeightVertical
 import RPH.ModelPoints
+import RPH.MonicDegree
+import RPH.MonicDegreeRoots
 import RPH.MonicFactor
 import RPH.Moving
 import RPH.MovingTotal
@@ -738,6 +743,7 @@ import RPH.NoSmallPole
 import RPH.Nonvanishing
 import RPH.Normalize
 import RPH.ObservedCost
+import RPH.OrbitDivisibility
 import RPH.OrderedChart
 import RPH.OrderedClosure
 import RPH.OrderedComplex
@@ -942,6 +948,11 @@ import RPH.Separation
 import RPH.Series
 import RPH.SeriesField
 import RPH.SeriesSpec
+import RPH.SharpDiscriminant
+import RPH.SharpModels
+import RPH.SharpTrace
+import RPH.SharpUniform
+import RPH.SharpVolume
 import RPH.Shift
 import RPH.SimplePrimeApply
 import RPH.SimplePrimeBound

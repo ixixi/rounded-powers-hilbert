@@ -560,8 +560,8 @@ Figure~\ref{fig:split} shows how the two parts of $z$ enter this map.
 \end{tikzpicture}
 \caption{For $m=Mn+c$ and $L_m(z)=o(m)$, compare $p_{v,u}$ and
 $p_{w,u}$ for each fixed $u$ such that $g^u$ grows at both places.
-Their differences vanish under $\pi$ and their images under $J$
-span all $l$ directions. The right-hand arrows recombine the two
+All differences lie in $\ker\pi$. As $(u,v,w)$ varies, their images
+under $J$ span all $l$ directions. The right-hand arrows recombine the two
 coordinates by $(\pi,J)^{-1}$.}\label{fig:split}
 \end{figure}
 
@@ -1761,7 +1761,9 @@ above the evaluation ideal exists by lying over, and its residue
 field is algebraic over $K_m$. The roots of our monic model lie in
 $B$. Applying $\rho$ to their factorization labels the special roots
 bijectively by the generic ones since the special roots are distinct.
-The labels respect any specified monic factors by the same argument.
+These labels respect every monic factor simultaneously. A root
+outside such a factor belongs to its complementary factor, and the
+two factors still have disjoint root sets after specialization.
 
 \smallskip\noindent\emph{Subgroup inclusion.}
 To see that the special group lies in $G$ in these labels, write
@@ -1787,7 +1789,7 @@ polynomial of bounded complexity. Use
  R_j(Y,H)=\prod_{\substack{A\subset S_d\\ |A|=j}}(H-u_A).
 \]
 \end{samepage}
-Choose an integer $t$ separating the orderings both generically and
+Choose $t$ afresh, separating the orderings both generically and
 after specialization. Then choose an integer $s$ separating the subsets
 of size $j$ in both situations.
 Each pair excludes the roots of a nonzero polynomial of bounded
@@ -3588,7 +3590,7 @@ displayed coefficients.
 
 \subsection{A reduced hypersurface in a moving family}\label{rph:REDUCED}
 For $a\in\Z\setminus\{0\}$ write $e_p=\operatorname{ord}_p(a)$.
-We distinguish three products, including the empty product $1$.
+We distinguish three products. Each empty product equals~$1$.
 \[
 \begin{array}{@{}rcll@{}}
  R_1(a)&=&\prod_{e_p=1}p&\text{primes occurring exactly once},\\
@@ -3611,7 +3613,8 @@ absolute values at most $e^{o(m)}$.
 
 Use the lattice of Section~\ref{rph:COEFFICIENTS}. Include in $T$
 every rational prime below a place at which some $g_j$ is a nonunit.
-Along the good times $a_m=G_m(z_m)$ is eventually nonzero and
+In this theorem and its proof put $a_m=G_m(z_m)$. Along the good
+times these values are eventually nonzero and satisfy
 \begin{equation}\label{eq:simple}
  \log B(a_m)=L_T(a_m)+o(m)
  \qquad(B=R_1,\operatorname{sf},\operatorname{rad}).
@@ -3857,7 +3860,10 @@ now gives~\eqref{eq:twin}.
 \subsection{Recovering the untruncated sum}\label{rph:PRIMECLASS}
 
 \begin{proof}[Proof of Theorem~\ref{rph:S1}]
-Outside the good classes extend $z_m$ by the floor vector and
+Write $\alpha_m^0=\sum_j A_j X^{jm}$. The bounded difference
+between $\alpha_m$ and $\alpha_m^0$ changes $L_m(z_m)$ by at most
+a constant on the good classes. Thus we can work with $\alpha_m^0$.
+On the other classes extend $z_m$ by $\lfloor\alpha_m^0\rfloor$ and
 $G_m$ by the constant $1$. This preserves the bounds and squarefreeness.
 Fix a good class $m=Mn+c$ of the lattice period. Start on any
 infinite subsequence of that class. Apply Section~\ref{rph:PARAM}
@@ -4172,11 +4178,11 @@ The discriminant of the power basis is $D_m'$. The absolute
 change-of-basis determinant from an integral basis to this lattice
 is its index $I_m$, so
 \[
- D_m'=I_m^2\Disc K_m,\qquad
- R_1(D_m')\ \mid\ |\Disc K_m|\ \mid\ |D_m'|.
+ D_m'=I_m^2\Disc K_m.
 \]
-The two outer logarithms differ by $o(m)$. This proves both
-assertions. For the quintics the initial polynomials have distinct
+Thus $R_1(D_m')$ divides $|\Disc K_m|$, which in turn divides
+$|D_m'|$. The logarithms of the two outer terms differ by $o(m)$.
+This proves both assertions. For the quintics the initial polynomials have distinct
 roots and nonzero coefficients, and $r(3/2)=\infty$.
 \end{proof}
 
@@ -4444,7 +4450,9 @@ Root-field discriminants & \texttt{Disc.fields}, \texttt{Disc.quintics}\\
 
 The prime estimates use the setup, the truncated inequality and
 factoriality. For each prescribed admissible $T$ see
-\texttt{Coeff.Data.simple\_primes}. The absolute-value formula
+\texttt{Coeff.Data.simple\_primes}. For bounded changes of center
+see \texttt{Coeff.Data.simple\_primes\_on\_good\_of\_boundedDiff}.
+The absolute-value formula
 on one full-space class is \texttt{Coeff.Data.simple\_full}.
 The assertions on the degree and Galois group of
 the rounded families also use the two other inputs through
@@ -4484,8 +4492,10 @@ infinite subsequence at even times. For the same translate,
 \texttt{RPH.BoundaryPoints.threshold} proves thinness of the full
 image on splitting-field points, its cylinder and the restriction
 to rational points.
-\par For an arbitrary class and a projection to dimension $s>0$,
-the degree calculation is \texttt{GeometricField.pullback\_degree}.
+\par Suppose the projection has the same dimension $s>0$ as the
+torus and the map before the power substitution is dominant.
+For any such class the degree calculation is
+\texttt{GeometricField.pullback\_degree}.
 Its application to squaring gives the obstruction to \eqref{eq:G}
 in \texttt{GeometricField.square\_obstruction}. The classification
 also detects failure directly by a sign change.
@@ -4496,6 +4506,8 @@ projection, allows each prescribed multiple of the torsion exponent
 (\texttt{RPH.Frame.exists\_at}) and bounds the projected shifts.
 For a finite list of Laurent models, \texttt{RPH.Main.laurent\_result}
 combines the tests, the windows and the visit counts.
+From one real Laurent expansion per class, use
+\texttt{RPH.Main.laurent\_seed\_result}.
 \par The finite criterion \texttt{RPH.GeometricField.finite\_criterion}
 uses the geometric generic fiber, the finite \'etale algebra of roots
 and the norm argument in Proposition~\ref{rph:KUM}.
@@ -4557,7 +4569,11 @@ before the rounding.
 For general centers \texttt{RPH.Main.by\_conjugatesAt} combines
 the product over embeddings, the short basis from volume estimates
 and the additive height bound for monic factors obtained by local
-compactness.
+compactness. The version \texttt{RPH.Main.by\_exact\_bounds} uses
+the bounds of Section~\ref{rph:ROOTK}, the factor labels and
+orbit divisibility. See \texttt{RPH.Ordering.models\_eventually}
+for the discriminant and monic model, and
+\texttt{RPH.Sharp.of\_test} for the converse from the irreducible test.
 
 \smallskip\noindent\emph{The three power-sum families.}
 The threshold proof includes \eqref{eq:rank}, \eqref{eq:powers}
