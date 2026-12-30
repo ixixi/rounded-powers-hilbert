@@ -1,4 +1,9 @@
-import RPH.RationalCover
+module
+
+public import RPH.RationalCover
+
+@[expose] public section
+
 
 /-! Power substitution and the moving constant and linear coefficients. -/
 noncomputable section

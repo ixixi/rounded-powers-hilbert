@@ -1,5 +1,10 @@
-import RPH.LabelTransportGraph
-import Mathlib.Data.ZMod.Basic
+module
+
+public import RPH.LabelTransportGraph
+public import Mathlib.Data.ZMod.Basic
+
+@[expose] public section
+
 /-! Commuting with the deck translations forces a crossing to act by
 opposite shifts. A change of origins preserves the total shift. -/
 noncomputable section

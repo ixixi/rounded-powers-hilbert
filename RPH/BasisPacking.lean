@@ -1,4 +1,9 @@
-import RPH.SmallBasis
+module
+
+public import RPH.SmallBasis
+
+@[expose] public section
+
 
 /-! Packing disjoint half-unit balls in the span of lattice differences. -/
 noncomputable section

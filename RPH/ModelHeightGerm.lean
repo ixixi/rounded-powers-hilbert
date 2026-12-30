@@ -1,8 +1,13 @@
-import Mathlib.Order.Filter.FilterProduct
-import Mathlib.Order.Filter.Ultrafilter.Basic
-import Mathlib.RingTheory.Valuation.ValuationSubring
-import Mathlib.Basic.Real.Basic
-import Mathlib.Algebra.Order.AbsoluteValue.Basic
+module
+
+public import Mathlib.Order.Filter.FilterProduct
+public import Mathlib.Order.Filter.Ultrafilter.Basic
+public import Mathlib.RingTheory.Valuation.ValuationSubring
+public import Mathlib.Basic.Real.Basic
+public import Mathlib.Algebra.Order.AbsoluteValue.Basic
+
+@[expose] public section
+
 
 /-! Bounded sequences in the ultrapower define a valuation ring.
 The absolute value may be archimedean. -/

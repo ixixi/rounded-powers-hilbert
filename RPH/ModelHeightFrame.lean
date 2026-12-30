@@ -1,4 +1,9 @@
-import RPH.ModelHeightLattice
+module
+
+public import RPH.ModelHeightLattice
+
+@[expose] public section
+
 
 /-! Passage from sections on the integral model to the chart generators.
 The vector of their values on complex points uses the original Hermitian

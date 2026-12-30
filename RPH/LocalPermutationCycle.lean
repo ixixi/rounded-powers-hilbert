@@ -1,4 +1,9 @@
-import RPH.LocalPermutationRootArc
+module
+
+public import RPH.LocalPermutationRootArc
+
+@[expose] public section
+
 
 /-! Rotation of the distinguished block at the base point of the generating system. -/
 noncomputable section

@@ -1,4 +1,9 @@
-import RPH.Shift
+module
+
+public import RPH.Shift
+
+@[expose] public section
+
 
 /-! Coordinate projections for the local difference space. -/
 noncomputable section

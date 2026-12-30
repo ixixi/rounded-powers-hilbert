@@ -1,4 +1,9 @@
-import RPH.ModelHeightEstimate
+module
+
+public import RPH.ModelHeightEstimate
+
+@[expose] public section
+
 
 /-! Combining the local estimates with the fixed-field inequality. The
 auxiliary sections may vanish at finitely many points of the sequence. -/

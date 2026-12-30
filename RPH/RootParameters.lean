@@ -1,5 +1,10 @@
-import RPH.GenericAlgebraic
-import RPH.RootSpecialization
+module
+
+public import RPH.GenericAlgebraic
+public import RPH.RootSpecialization
+
+@[expose] public section
+
 
 /-! A finite list generating the actual field of parameters over the
 given number field. This is needed to use a projective model. -/

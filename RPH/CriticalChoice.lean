@@ -1,6 +1,11 @@
-import RPH.CriticalPrefix
-import RPH.CriticalFreeProd
-import RPH.CriticalPair
+module
+
+public import RPH.CriticalPrefix
+public import RPH.CriticalFreeProd
+public import RPH.CriticalPair
+
+@[expose] public section
+
 
 /-! Choosing the remaining fixed coefficients over a geometric generic prefix. -/
 noncomputable section

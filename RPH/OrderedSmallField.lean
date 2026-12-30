@@ -1,5 +1,10 @@
-import RPH.OrderedSmallFieldCases
-import RPH.OrderedSmallFieldCompare
+module
+
+public import RPH.OrderedSmallFieldCases
+public import RPH.OrderedSmallFieldCompare
+
+@[expose] public section
+
 
 /-! The three systems of §8.3, with the fixed product prescribed before
 choosing its lift. All remaining coefficients are independent over the

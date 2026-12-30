@@ -1,5 +1,10 @@
-import RPH.ModelHeightFrame
-import RPH.ModelHeightRefine
+module
+
+public import RPH.ModelHeightFrame
+public import RPH.ModelHeightRefine
+
+@[expose] public section
+
 
 /-! The remaining sections on the smooth projective model. The affine
 open may be shrunk after choosing the sections and their trivializations. -/

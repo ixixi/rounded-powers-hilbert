@@ -1,6 +1,11 @@
-import RPH.GapProjection
-import RPH.SimplePrimeFixed
-import RPH.Applications
+module
+
+public import RPH.GapProjection
+public import RPH.SimplePrimeFixed
+public import RPH.Applications
+
+@[expose] public section
+
 
 /-! Observation of the gap polynomial along any subsequence with fixed trace errors. -/
 noncomputable section

@@ -1,5 +1,10 @@
-import RPH.SimplePrimeSpace
-import RPH.SimplePrimeEvalFamily
+module
+
+public import RPH.SimplePrimeSpace
+public import RPH.SimplePrimeEvalFamily
+
+@[expose] public section
+
 
 /-! Fixed integral polynomials reduced over the algebraic closure. -/
 

@@ -1,5 +1,10 @@
-import Mathlib.Data.Nat.Factorization.Basic
-import Mathlib.Analysis.SpecialFunctions.Log.Basic
+module
+
+public import Mathlib.Data.Nat.Factorization.Basic
+public import Mathlib.Analysis.SpecialFunctions.Log.Basic
+
+@[expose] public section
+
 
 /-! Three distinct squarefree divisors of a nonzero integer. The empty
 products are one. The auxiliary definitions at zero will not be used. -/

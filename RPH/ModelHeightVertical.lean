@@ -1,4 +1,9 @@
-import RPH.ModelHeightAuxiliary
+module
+
+public import RPH.ModelHeightAuxiliary
+
+@[expose] public section
+
 
 /-! The extra generators ensure that the local equation of the
 arithmetic section is divisible by the original auxiliary equation.

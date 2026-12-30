@@ -1,6 +1,11 @@
-import RPH.HeightBoundSegre
-import RPH.ModelCommonBig
-import RPH.ModelHeightExact
+module
+
+public import RPH.HeightBoundSegre
+public import RPH.ModelCommonBig
+public import RPH.ModelHeightExact
+
+@[expose] public section
+
 
 /-! Construct the big line with its height formula, using the very
 same integral generators for the metric and the section ratios. -/

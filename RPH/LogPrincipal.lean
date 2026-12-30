@@ -1,4 +1,9 @@
-import RPH.LogUniform
+module
+
+public import RPH.LogUniform
+
+@[expose] public section
+
 
 /-! Glue local effective Cartier equations using the kernels of the
 closed subschemes that they define on the affine opens. -/

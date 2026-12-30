@@ -1,6 +1,11 @@
-import RPH.SimplePrimeGapMerge
-import RPH.SimplePrimeGapIntrinsic
-import RPH.GapOffMultiples
+module
+
+public import RPH.SimplePrimeGapMerge
+public import RPH.SimplePrimeGapIntrinsic
+public import RPH.GapOffMultiples
+
+@[expose] public section
+
 
 /-! The gap at every time below the rank threshold. -/
 noncomputable section

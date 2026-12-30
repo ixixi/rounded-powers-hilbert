@@ -1,5 +1,10 @@
-import RPH.EdgeInfinite
-import Mathlib.Algebra.QuadraticDiscriminant
+module
+
+public import RPH.EdgeInfinite
+public import Mathlib.Algebra.QuadraticDiscriminant
+
+@[expose] public section
+
 
 /-! The discriminants at the repeated limiting root. -/
 noncomputable section

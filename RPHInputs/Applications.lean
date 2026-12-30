@@ -1,4 +1,9 @@
-import RPH
+module
+
+public import RPH
+
+@[expose] public section
+
 
 /-! Specializations of the existing arguments for the hypotheses in the text. -/
 noncomputable section

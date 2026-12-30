@@ -1,5 +1,10 @@
-import RPH.SparseColumns
-import RPH.SparseTorusEquiv
+module
+
+public import RPH.SparseColumns
+public import RPH.SparseTorusEquiv
+
+@[expose] public section
+
 
 /-! Evaluation of vector monomials and logarithmic derivatives on a torus. -/
 noncomputable section

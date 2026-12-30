@@ -1,4 +1,9 @@
-import RPH.GroupLine
+module
+
+public import RPH.GroupLine
+
+@[expose] public section
+
 
 /-! Distinct shifts cannot have a common root. A root of a lower
 degree comes from the constant field, whereas a root on the new line

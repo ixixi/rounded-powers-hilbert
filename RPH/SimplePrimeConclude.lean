@@ -1,4 +1,9 @@
-import RPH.SimplePrimeTwinCost
+module
+
+public import RPH.SimplePrimeTwinCost
+
+@[expose] public section
+
 
 /-! The two global height inequalities control the multiplicity excess
 outside a finite set. All errors are sublinear in the observation times. -/

@@ -1,5 +1,10 @@
-import RPH.RationalCoverLines
-import RPH.CriticalAffine
+module
+
+public import RPH.RationalCoverLines
+public import RPH.CriticalAffine
+
+@[expose] public section
+
 
 /-! Several shifted polynomials of the same degree over one punctured parameter line. -/
 noncomputable section

@@ -1,4 +1,9 @@
-import RPH.Groups
+module
+
+public import RPH.Groups
+
+@[expose] public section
+
 /-! The image of a simultaneous root action and separability across the blocks. -/
 noncomputable section
 open Polynomial Equiv RPH.Groups

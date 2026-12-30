@@ -1,6 +1,11 @@
-import RPH.SparseScalar
-import RPH.SparseSpan
-import RPH.SparseMu
+module
+
+public import RPH.SparseScalar
+public import RPH.SparseSpan
+public import RPH.SparseMu
+
+@[expose] public section
+
 
 /-! Counting independent parameters at a point of rank drop. -/
 noncomputable section

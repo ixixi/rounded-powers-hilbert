@@ -1,4 +1,9 @@
-import RPH.SparseTransfer
+module
+
+public import RPH.SparseTransfer
+
+@[expose] public section
+
 
 /-! Relative algebraic closedness in the fraction field of the free torus,
 with or without inverse powers in the sums. -/

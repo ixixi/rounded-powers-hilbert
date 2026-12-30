@@ -1,5 +1,10 @@
-import RPH.SimplePrimeRegular
-import RPH.SimplePrimeRadPlaces
+module
+
+public import RPH.SimplePrimeRegular
+public import RPH.SimplePrimeRadPlaces
+
+@[expose] public section
+
 
 /-! Simultaneous local equations bound the untruncated cost of the
 integer value. The logarithmic form for the larger boundary occurs once. -/

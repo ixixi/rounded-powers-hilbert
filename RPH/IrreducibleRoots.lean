@@ -1,5 +1,10 @@
-import RPH.MonicFactor
-import RPH.SmallPower
+module
+
+public import RPH.MonicFactor
+public import RPH.SmallPower
+
+@[expose] public section
+
 
 /-! Reduction to the irreducible rational problem, including families whose
 leading term depends on the parameters. The implication from the fibre

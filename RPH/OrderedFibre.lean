@@ -1,5 +1,10 @@
-import RPH.OrderedGuard
-import RPH.OrderedTrace
+module
+
+public import RPH.OrderedGuard
+public import RPH.OrderedTrace
+
+@[expose] public section
+
 
 /-! On the starting fibre the labelled generic roots give a bijection.
 Conversely any labelling of a regular fibre gives the exact factorization. -/

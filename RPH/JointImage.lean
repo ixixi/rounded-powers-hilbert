@@ -1,4 +1,9 @@
-import RPH.JointAction
+module
+
+public import RPH.JointAction
+
+@[expose] public section
+
 /-! Faithful block representations on splitting fields. -/
 noncomputable section
 open Polynomial Equiv RPH.Groups

@@ -1,4 +1,9 @@
-import RPH.RationalCoverSheets
+module
+
+public import RPH.RationalCoverSheets
+
+@[expose] public section
+
 
 /-! The intermediate punctured line and the reciprocal pair map. -/
 noncomputable section

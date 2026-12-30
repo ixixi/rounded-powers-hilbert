@@ -1,5 +1,10 @@
-import RPH.LogFrames
-import RPH.LogCommon
+module
+
+public import RPH.LogFrames
+public import RPH.LogCommon
+
+@[expose] public section
+
 
 /-! The finite family of regular equations on the smooth projective
 cover. Neither the pole exponent nor the auxiliary forms are inputs. -/

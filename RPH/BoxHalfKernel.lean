@@ -1,5 +1,10 @@
-import RPH.BoxHalf
-import RPH.BoxKernel
+module
+
+public import RPH.BoxHalf
+public import RPH.BoxKernel
+
+@[expose] public section
+
 
 /-! §6.2. The monomial dimensions and equation (19) for the actual kernel. -/
 noncomputable section

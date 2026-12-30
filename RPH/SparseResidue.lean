@@ -1,5 +1,10 @@
-import RPH.Survivors
-import RPH.FrameChoice
+module
+
+public import RPH.Survivors
+public import RPH.FrameChoice
+
+@[expose] public section
+
 
 /-! Arithmetic of the surviving coordinates for arbitrary exponents. -/
 noncomputable section

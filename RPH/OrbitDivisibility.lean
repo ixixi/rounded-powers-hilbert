@@ -1,4 +1,9 @@
-import RPH.Resolvent
+module
+
+public import RPH.Resolvent
+
+@[expose] public section
+
 
 /-! Free orbits of root orderings and the divisibility test for the subset resolvent. -/
 noncomputable section

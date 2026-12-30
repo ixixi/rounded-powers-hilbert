@@ -1,4 +1,9 @@
-import RPH.TraceDescent
+module
+
+public import RPH.TraceDescent
+
+@[expose] public section
+
 
 /-! A rational polynomial with the conjugate sums as roots. The selected
 weight and polynomial are common to all specialization points. -/

@@ -1,4 +1,9 @@
-import RPH.OrderedFamilyAction
+module
+
+public import RPH.OrderedFamilyAction
+
+@[expose] public section
+
 
 /-! Multiplication by roots of unity on the coordinates. The fixed-product
 case uses precisely the twists of product one. -/

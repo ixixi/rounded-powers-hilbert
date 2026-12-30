@@ -1,5 +1,10 @@
-import RPH.ResultantEstimate
-import Mathlib.RingTheory.Polynomial.ScaleRoots
+module
+
+public import RPH.ResultantEstimate
+public import Mathlib.RingTheory.Polynomial.ScaleRoots
+
+@[expose] public section
+
 
 /-! The additive resultant is functorial at fixed degrees. Iteration gives
 a universal polynomial for the sums of roots of the conjugate factors. -/

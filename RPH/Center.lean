@@ -1,4 +1,9 @@
-import RPH.Basic
+module
+
+public import RPH.Basic
+
+@[expose] public section
+
 
 /-! Error budgets for arbitrary sequences of real centres. -/
 noncomputable section

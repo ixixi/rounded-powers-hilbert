@@ -1,5 +1,10 @@
-import RPH.Series
-import RPH.ConstantFields
+module
+
+public import RPH.Series
+public import RPH.ConstantFields
+
+@[expose] public section
+
 
 /-! A substitution on coefficients that preserves all formal variables. -/
 noncomputable section

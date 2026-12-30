@@ -1,4 +1,9 @@
-import RPH.RegularExtract
+module
+
+public import RPH.RegularExtract
+
+@[expose] public section
+
 
 /-! A single translated chart detects the original condition, even after
 a further extension of the complex constants. -/

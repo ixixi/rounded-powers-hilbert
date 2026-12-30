@@ -1,4 +1,9 @@
-import RPH.CenterNonzero
+module
+
+public import RPH.CenterNonzero
+
+@[expose] public section
+
 
 /-! Preservation of all permutation images for general centres follows
 from the irreducible monic factor test. -/

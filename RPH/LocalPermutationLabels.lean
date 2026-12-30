@@ -1,5 +1,10 @@
-import RPH.LocalPermutationBranch
-import RPH.LabelTransportPaired
+module
+
+public import RPH.LocalPermutationBranch
+public import RPH.LabelTransportPaired
+
+@[expose] public section
+
 
 /-! Labelling the actual sheets and their action, keeping the lower fibre fixed. -/
 noncomputable section

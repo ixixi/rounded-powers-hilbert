@@ -1,5 +1,10 @@
-import RPH.JointDirect
-import RPH.Small
+module
+
+public import RPH.JointDirect
+public import RPH.Small
+
+@[expose] public section
+
 /-! Height control for a product with moving integer corrections. -/
 noncomputable section
 open Polynomial RPH.Groups RPH.Bounds Filter Height

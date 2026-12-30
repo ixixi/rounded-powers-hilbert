@@ -1,4 +1,9 @@
-import RPH.LogDivisor
+module
+
+public import RPH.LogDivisor
+
+@[expose] public section
+
 
 /-! One fixed top form and one smooth projective variety for all
 translates, including the original unshifted affine coordinates. -/

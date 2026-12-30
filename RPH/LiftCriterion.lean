@@ -1,5 +1,10 @@
-import RPH.BranchCriterion
-import RPH.RootConclusions
+module
+
+public import RPH.BranchCriterion
+public import RPH.RootConclusions
+
+@[expose] public section
+
 
 /-! Passage to the root cover. The geometric statements concern the
 height-one primes of a normalization in any finite extension. The

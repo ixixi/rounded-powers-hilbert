@@ -1,5 +1,10 @@
-import RPH.KummerDomain
-import Mathlib.AlgebraicGeometry.Properties
+module
+
+public import RPH.KummerDomain
+public import Mathlib.AlgebraicGeometry.Properties
+
+@[expose] public section
+
 
 /-! The finite test for all power pullbacks of an integral affine fibre. -/
 noncomputable section

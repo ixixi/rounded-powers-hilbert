@@ -1,7 +1,12 @@
-import RPH.LaurentNormal
-import RPH.RegularCoordinates
-import RPH.GenericCoordinate
-import RPH.Powers
+module
+
+public import RPH.LaurentNormal
+public import RPH.RegularCoordinates
+public import RPH.GenericCoordinate
+public import RPH.Powers
+
+@[expose] public section
+
 
 /-! The character substitution on the Laurent ring and its embedding
 in the iterated rational function field used by the root argument. -/

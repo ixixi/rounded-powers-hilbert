@@ -1,7 +1,12 @@
-import RPH.SimplePrimeCover
-import RPH.SimplePrimeGlobal
-import RPH.ModelHeightPoleRefine
-import RPH.LogFinite
+module
+
+public import RPH.SimplePrimeCover
+public import RPH.SimplePrimeGlobal
+public import RPH.ModelHeightPoleRefine
+public import RPH.LogFinite
+
+@[expose] public section
+
 /-! Local equations for the two reduced boundaries in the same affine charts. -/
 noncomputable section
 open NumberField AlgebraicGeometry CategoryTheory OAI.NumberTheory.Vojta

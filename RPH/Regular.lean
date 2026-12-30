@@ -1,5 +1,10 @@
-import RPH.Construction
-import Mathlib.RingTheory.Polynomial.Resultant.Basic
+module
+
+public import RPH.Construction
+public import Mathlib.RingTheory.Polynomial.Resultant.Basic
+
+@[expose] public section
+
 
 /-! A single homogeneous certificate guards degree and separability. -/
 noncomputable section

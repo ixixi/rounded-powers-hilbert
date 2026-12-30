@@ -1,5 +1,10 @@
-import RPH.RealThreshold
-import RPH.GenericLaurent
+module
+
+public import RPH.RealThreshold
+public import RPH.GenericLaurent
+
+@[expose] public section
+
 
 /-! The trace polynomial for the gap and its characters. -/
 noncomputable section

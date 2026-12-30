@@ -1,4 +1,9 @@
-import RPH.CoeffDegree
+module
+
+public import RPH.CoeffDegree
+
+@[expose] public section
+
 
 /-! Adjacent time indices. -/
 noncomputable section

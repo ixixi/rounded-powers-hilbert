@@ -1,4 +1,9 @@
-import RPH.ModelHeightStalk
+module
+
+public import RPH.ModelHeightStalk
+
+@[expose] public section
+
 
 /-! A generator on an arithmetic model stays a generator on its
 generic fibre, directly from the adjunction for sheaves of modules. -/

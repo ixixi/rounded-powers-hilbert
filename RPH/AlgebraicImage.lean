@@ -1,7 +1,12 @@
-import RPH.TorusImage
-import RPH.Descent
-import Mathlib.RingTheory.AlgebraicIndependent.Adjoin
-import Mathlib.RingTheory.Polynomial.IntegralNormalization
+module
+
+public import RPH.TorusImage
+public import RPH.Descent
+public import Mathlib.RingTheory.AlgebraicIndependent.Adjoin
+public import Mathlib.RingTheory.Polynomial.IntegralNormalization
+
+@[expose] public section
+
 
 /-! Thinness of the image of a torus map with a nontrivial algebraic
 function over its field of values. The base field need not be closed. -/

@@ -1,6 +1,11 @@
-import RPH.OrderedJoint
-import RPH.OrderedClosure
-import RPH.RealThreshold
+module
+
+public import RPH.OrderedJoint
+public import RPH.OrderedClosure
+public import RPH.RealThreshold
+
+@[expose] public section
+
 
 /-! The same threshold and simultaneous specialization via the complex lines. -/
 noncomputable section

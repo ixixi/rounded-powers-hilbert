@@ -1,4 +1,9 @@
-import RPH.HeightBound
+module
+
+public import RPH.HeightBound
+
+@[expose] public section
+
 
 /-! Apply the three-height estimate to the truncated inequality,
 retaining the same specialization in the pole estimate. -/

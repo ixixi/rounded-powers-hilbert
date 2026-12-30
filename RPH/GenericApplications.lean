@@ -1,4 +1,9 @@
-import RPH.Genericity
+module
+
+public import RPH.Genericity
+
+@[expose] public section
+
 
 /-! The parameter and Laurent-ring interface of genericity. -/
 noncomputable section

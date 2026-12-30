@@ -1,5 +1,10 @@
-import RPH.SharpVolume
-import RPH.CenterRoots
+module
+
+public import RPH.SharpVolume
+public import RPH.CenterRoots
+
+@[expose] public section
+
 
 /-! In a field of degree r, each pair of tuples forbids at most r−1
 integral parameters on the curve of trace multipliers. -/

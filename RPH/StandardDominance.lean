@@ -1,4 +1,9 @@
-import RPH.StandardFibres
+module
+
+public import RPH.StandardFibres
+
+@[expose] public section
+
 
 /-! Dominance up to the endpoint, and the fixed-product parameter
 before taking powers. -/

@@ -1,5 +1,10 @@
-import RPH.EdgeRank
-import RPH.Survivors
+module
+
+public import RPH.EdgeRank
+public import RPH.Survivors
+
+@[expose] public section
+
 
 /-! Integral conjugate sums at even times, with a uniform estimate
 for all of the rounded coordinates. -/

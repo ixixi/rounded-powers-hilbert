@@ -1,5 +1,10 @@
-import RPH.BoxSpace
-import Mathlib.FieldTheory.Finite.Basic
+module
+
+public import RPH.BoxSpace
+public import Mathlib.FieldTheory.Finite.Basic
+
+@[expose] public section
+
 
 /-! The three polynomial charts in the finite Laurent-basis calculation.
 Coordinates are Laurent and affine exponents, in that order. -/

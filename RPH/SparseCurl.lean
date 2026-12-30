@@ -1,4 +1,9 @@
-import RPH.SparseSolve
+module
+
+public import RPH.SparseSolve
+
+@[expose] public section
+
 
 /-! Differentiating a potential gives new potentials in the same row module. -/
 noncomputable section

@@ -1,6 +1,11 @@
-import RPH.SimplePrimeEvalPrepare
-import RPH.SimplePrimeSubstitution
-import RPH.SimplePrimeFixed
+module
+
+public import RPH.SimplePrimeEvalPrepare
+public import RPH.SimplePrimeSubstitution
+public import RPH.SimplePrimeFixed
+
+@[expose] public section
+
 
 /-! The three prime asymptotics for moving polynomials. The same residue
 class and the actual observation times are retained throughout selection. -/

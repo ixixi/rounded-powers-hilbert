@@ -1,4 +1,9 @@
-import RPH.Linear
+module
+
+public import RPH.Linear
+
+@[expose] public section
+
 
 /-! Choose coordinates complementary to the projection. The resulting
 affine change is invertible over the ground field, also in dimension zero. -/

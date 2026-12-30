@@ -1,4 +1,9 @@
-import RPH.OrderedGeometricProduct
+module
+
+public import RPH.OrderedGeometricProduct
+
+@[expose] public section
+
 
 /-! The open is a connected finite étale cover representing the indicated
 functor. Its inclusion in the full generic fibre is principal and dense. -/

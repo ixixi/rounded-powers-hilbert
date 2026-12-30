@@ -1,7 +1,12 @@
-import RPH.CoeffAdjacent
-import RPH.CoeffFractions
-import RPH.DigitPowers
-import Mathlib.NumberTheory.Real.Irrational
+module
+
+public import RPH.CoeffAdjacent
+public import RPH.CoeffFractions
+public import RPH.DigitPowers
+public import Mathlib.NumberTheory.Real.Irrational
+
+@[expose] public section
+
 
 /-! Applications of the criterion to rational functions, adjacent times and digits. -/
 noncomputable section

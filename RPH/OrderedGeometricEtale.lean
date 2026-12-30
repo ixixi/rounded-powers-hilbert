@@ -1,5 +1,10 @@
-import RPH.OrderedGeometricCharts
-import RPH.OrderedGeometricAvoid
+module
+
+public import RPH.OrderedGeometricCharts
+public import RPH.OrderedGeometricAvoid
+
+@[expose] public section
+
 
 /-! Finite étaleness on the actual geometric open and the full functor
 of points of that same open. -/

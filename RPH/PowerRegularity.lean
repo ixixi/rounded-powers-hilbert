@@ -1,5 +1,10 @@
-import RPH.RegularCoordinates
-import RPH.GenericCoordinate
+module
+
+public import RPH.RegularCoordinates
+public import RPH.GenericCoordinate
+
+@[expose] public section
+
 
 /-! The affine reconstruction preserves the full relative closedness
 statement needed after applying the power map. -/

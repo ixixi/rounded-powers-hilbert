@@ -1,5 +1,10 @@
-import RPH.ModelHeightExactPair
-import RPH.ModelHeightFinish
+module
+
+public import RPH.ModelHeightExactPair
+public import RPH.ModelHeightFinish
+
+@[expose] public section
+
 
 /-! The same pair of rational sections gives the Cartier ideal at every
 place and the bounds for the local norms used in the height estimate. -/

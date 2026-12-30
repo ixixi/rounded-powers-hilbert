@@ -1,5 +1,10 @@
-import RPH.KummerReduction
-import Mathlib.FieldTheory.LinearDisjoint
+module
+
+public import RPH.KummerReduction
+public import Mathlib.FieldTheory.LinearDisjoint
+
+@[expose] public section
+
 
 /-! Relative algebraic closedness and the geometric generic field. -/
 noncomputable section

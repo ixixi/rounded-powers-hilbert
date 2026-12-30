@@ -1,4 +1,9 @@
-import RPH.Avoid
+module
+
+public import RPH.Avoid
+
+@[expose] public section
+
 
 /-! A sequential test for U. In all asymptotic statements the denominator is
 the actual observation time, even after passage to a subsequence. -/

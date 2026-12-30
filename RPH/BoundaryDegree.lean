@@ -1,5 +1,10 @@
-import RPH.RegularIndex
-import RPH.GeometricConclusions
+module
+
+public import RPH.RegularIndex
+public import RPH.GeometricConclusions
+
+@[expose] public section
+
 
 /-! The common-power degree obstruction, including the case of a
 translate. Positive rank gives a nontrivial image even when n = 2. -/

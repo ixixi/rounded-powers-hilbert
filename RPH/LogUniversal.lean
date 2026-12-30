@@ -1,4 +1,9 @@
-import RPH.LogRaw
+module
+
+public import RPH.LogRaw
+
+@[expose] public section
+
 
 /-! The relative universal derivation represents all scalar derivations
 on each stalk. The product of stalks is used only as a test sheaf. -/

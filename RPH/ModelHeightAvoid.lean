@@ -1,6 +1,11 @@
-import RPH.ModelHeightArithmetic
-import Mathlib.AlgebraicGeometry.Noetherian
-import Mathlib.AlgebraicGeometry.PullbackCarrier
+module
+
+public import RPH.ModelHeightArithmetic
+public import Mathlib.AlgebraicGeometry.Noetherian
+public import Mathlib.AlgebraicGeometry.PullbackCarrier
+
+@[expose] public section
+
 
 /-! An open cover of the interior on the generic fibre works over
 a principal open of the arithmetic base. -/

@@ -1,55 +1,60 @@
-import RPH.FinitePrimeBlock00
-import RPH.FinitePrimeBlock01
-import RPH.FinitePrimeBlock02
-import RPH.FinitePrimeBlock03
-import RPH.FinitePrimeBlock04
-import RPH.FinitePrimeBlock05
-import RPH.FinitePrimeBlock06
-import RPH.FinitePrimeBlock07
-import RPH.FinitePrimeBlock08
-import RPH.FinitePrimeBlock09
-import RPH.FinitePrimeBlock10
-import RPH.FinitePrimeBlock11
-import RPH.FinitePrimeBlock12
-import RPH.FinitePrimeBlock13
-import RPH.FinitePrimeBlock14
-import RPH.FinitePrimeBlock15
-import RPH.FinitePrimeBlock16
-import RPH.FinitePrimeBlock17
-import RPH.FinitePrimeBlock18
-import RPH.FinitePrimeBlock19
-import RPH.FinitePrimeBlock20
-import RPH.FinitePrimeBlock21
-import RPH.FinitePrimeBlock22
-import RPH.FinitePrimeBlock23
-import RPH.FinitePrimeBlock24
-import RPH.FinitePrimeBlock25
-import RPH.FinitePrimeBlock26
-import RPH.FinitePrimeBlock27
-import RPH.FinitePrimeBlock28
-import RPH.FinitePrimeBlock29
-import RPH.FinitePrimeBlock30
-import RPH.FinitePrimeBlock31
-import RPH.FinitePrimeBlock32
-import RPH.FinitePrimeBlock33
-import RPH.FinitePrimeBlock34
-import RPH.FinitePrimeBlock35
-import RPH.FinitePrimeBlock36
-import RPH.FinitePrimeBlock37
-import RPH.FinitePrimeBlock38
-import RPH.FinitePrimeBlock39
-import RPH.FinitePrimeBlock40
-import RPH.FinitePrimeBlock41
-import RPH.FinitePrimeBlock42
-import RPH.FinitePrimeBlock43
-import RPH.FinitePrimeBlock44
-import RPH.FinitePrimeBlock45
-import RPH.FinitePrimeBlock46
-import RPH.FinitePrimeBlock47
-import RPH.FinitePrimeBlock48
-import RPH.FinitePrimeBlock49
-import Mathlib.Tactic.FinCases
-import Mathlib.Data.Fintype.Basic
+module
+
+public import RPH.FinitePrimeBlock00
+public import RPH.FinitePrimeBlock01
+public import RPH.FinitePrimeBlock02
+public import RPH.FinitePrimeBlock03
+public import RPH.FinitePrimeBlock04
+public import RPH.FinitePrimeBlock05
+public import RPH.FinitePrimeBlock06
+public import RPH.FinitePrimeBlock07
+public import RPH.FinitePrimeBlock08
+public import RPH.FinitePrimeBlock09
+public import RPH.FinitePrimeBlock10
+public import RPH.FinitePrimeBlock11
+public import RPH.FinitePrimeBlock12
+public import RPH.FinitePrimeBlock13
+public import RPH.FinitePrimeBlock14
+public import RPH.FinitePrimeBlock15
+public import RPH.FinitePrimeBlock16
+public import RPH.FinitePrimeBlock17
+public import RPH.FinitePrimeBlock18
+public import RPH.FinitePrimeBlock19
+public import RPH.FinitePrimeBlock20
+public import RPH.FinitePrimeBlock21
+public import RPH.FinitePrimeBlock22
+public import RPH.FinitePrimeBlock23
+public import RPH.FinitePrimeBlock24
+public import RPH.FinitePrimeBlock25
+public import RPH.FinitePrimeBlock26
+public import RPH.FinitePrimeBlock27
+public import RPH.FinitePrimeBlock28
+public import RPH.FinitePrimeBlock29
+public import RPH.FinitePrimeBlock30
+public import RPH.FinitePrimeBlock31
+public import RPH.FinitePrimeBlock32
+public import RPH.FinitePrimeBlock33
+public import RPH.FinitePrimeBlock34
+public import RPH.FinitePrimeBlock35
+public import RPH.FinitePrimeBlock36
+public import RPH.FinitePrimeBlock37
+public import RPH.FinitePrimeBlock38
+public import RPH.FinitePrimeBlock39
+public import RPH.FinitePrimeBlock40
+public import RPH.FinitePrimeBlock41
+public import RPH.FinitePrimeBlock42
+public import RPH.FinitePrimeBlock43
+public import RPH.FinitePrimeBlock44
+public import RPH.FinitePrimeBlock45
+public import RPH.FinitePrimeBlock46
+public import RPH.FinitePrimeBlock47
+public import RPH.FinitePrimeBlock48
+public import RPH.FinitePrimeBlock49
+public import Mathlib.Tactic.FinCases
+public import Mathlib.Data.Fintype.Basic
+
+@[expose] public section
+
 
 /-! All fifty intervals, indexed by the quotient of m-1 by 200. -/
 open RPH.FinitePrimeKernel

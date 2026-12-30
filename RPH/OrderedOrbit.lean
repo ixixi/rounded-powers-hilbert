@@ -1,4 +1,9 @@
-import RPH.OrderedComplex
+module
+
+public import RPH.OrderedComplex
+
+@[expose] public section
+
 
 /-! To prove relative algebraic closedness by paths it suffices to
 compare two embeddings of the Laurent chart at a generic point. -/

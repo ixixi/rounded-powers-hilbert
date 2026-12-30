@@ -1,4 +1,9 @@
-import RPH.ModelHeightGermMap
+module
+
+public import RPH.ModelHeightGermMap
+
+@[expose] public section
+
 
 /-! The valuative criterion gives a point around which all regular
 functions have bounded values along the ultrafilter. -/

@@ -1,4 +1,9 @@
-import RPH.SimplePrimeTwin
+module
+
+public import RPH.SimplePrimeTwin
+
+@[expose] public section
+
 noncomputable section
 open NumberField AlgebraicGeometry CategoryTheory OAI.NumberTheory.Vojta
 open RPH.ModelHeight RPH.ModelHeight.Fibre RPH.Projection RPH.Laurent RPH.LogForm

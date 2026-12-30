@@ -1,5 +1,10 @@
-import RPH.LogReduction
-import Mathlib.RingTheory.LocalProperties.IntegrallyClosed
+module
+
+public import RPH.LogReduction
+public import Mathlib.RingTheory.LocalProperties.IntegrallyClosed
+
+@[expose] public section
+
 
 /-! Apply factoriality of regular local rings to the exact crossing
 condition of the logarithmic height theorem. -/

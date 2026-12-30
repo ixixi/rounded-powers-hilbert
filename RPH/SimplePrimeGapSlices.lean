@@ -1,8 +1,13 @@
-import RPH.SimplePrimeResidue
-import RPH.SimplePrimeGapInfinite
-import RPH.SimplePrimeGapRobust
-import RPH.GapObserve
-import RPH.GapRadius
+module
+
+public import RPH.SimplePrimeResidue
+public import RPH.SimplePrimeGapInfinite
+public import RPH.SimplePrimeGapRobust
+public import RPH.GapObserve
+public import RPH.GapRadius
+
+@[expose] public section
+
 
 /-! Fixed offsets on a residue of a Pisot or Salem base. -/
 noncomputable section

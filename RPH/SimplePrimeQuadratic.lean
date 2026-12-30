@@ -1,5 +1,10 @@
-import RPH.EdgeQuadratic
-import RPH.RealThreshold
+module
+
+public import RPH.EdgeQuadratic
+public import RPH.RealThreshold
+
+@[expose] public section
+
 
 /-! A quadratic nonunit with a positive contracting conjugate. -/
 noncomputable section

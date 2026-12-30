@@ -1,9 +1,14 @@
-import Mathlib.GroupTheory.Perm.Sign
-import Mathlib.GroupTheory.Perm.ClosureSwap
-import Mathlib.Algebra.BigOperators.Group.Finset.Piecewise
-import Mathlib.Algebra.BigOperators.Pi
-import Mathlib.Algebra.Group.Subgroup.ZPowers.Basic
-import Mathlib.Tactic.Abel
+module
+
+public import Mathlib.GroupTheory.Perm.Sign
+public import Mathlib.GroupTheory.Perm.ClosureSwap
+public import Mathlib.Algebra.BigOperators.Group.Finset.Piecewise
+public import Mathlib.Algebra.BigOperators.Pi
+public import Mathlib.Algebra.Group.Subgroup.ZPowers.Basic
+public import Mathlib.Tactic.Abel
+
+@[expose] public section
+
 
 /-! Permutations of labelled sheets after trivialising the tree edges.
 The geometric assertion that branch loops have these forms is separate. -/

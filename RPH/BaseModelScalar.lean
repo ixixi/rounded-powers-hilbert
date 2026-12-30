@@ -1,5 +1,10 @@
-import RPH.BaseModelField
-import RPH.LogBranch
+module
+
+public import RPH.BaseModelField
+public import RPH.LogBranch
+
+@[expose] public section
+
 
 /-! Pullback of a regular function on a nonempty base open agrees
 with the inclusion of parameter functions in the covering field. -/

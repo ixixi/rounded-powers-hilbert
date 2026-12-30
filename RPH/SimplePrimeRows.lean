@@ -1,5 +1,10 @@
-import RPH.GenericBack
-import RPH.SparseMixedSystem
+module
+
+public import RPH.GenericBack
+public import RPH.SparseMixedSystem
+
+@[expose] public section
+
 
 /-! The projected torus coordinates and the rank condition of Part II. -/
 noncomputable section

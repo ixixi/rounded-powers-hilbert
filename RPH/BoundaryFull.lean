@@ -1,5 +1,10 @@
-import RPH.BoundaryFullComplex
-import RPH.BoundaryFullDegree
+module
+
+public import RPH.BoundaryFullComplex
+public import RPH.BoundaryFullDegree
+
+@[expose] public section
+
 
 /-! The same frame, translate and thin set work for the full degree
 assertion over the splitting field and over the complex numbers. -/

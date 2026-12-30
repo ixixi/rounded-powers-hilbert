@@ -1,5 +1,10 @@
-import Mathlib.Topology.Subpath
-import Mathlib.AlgebraicTopology.FundamentalGroupoid.FundamentalGroup
+module
+
+public import Mathlib.Topology.Subpath
+public import Mathlib.AlgebraicTopology.FundamentalGroupoid.FundamentalGroup
+
+@[expose] public section
+
 
 /-! Subdivision of paths for the generation part of the two-open-set argument. -/
 noncomputable section

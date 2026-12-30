@@ -1,5 +1,10 @@
-import RPH.ParameterRationalConstants
-import RPH.ParameterRationalDescent
+module
+
+public import RPH.ParameterRationalConstants
+public import RPH.ParameterRationalDescent
+
+@[expose] public section
+
 
 /-! Identification of the rational field with the field used in
 coefficient specialization. The polynomial variables are preserved. -/

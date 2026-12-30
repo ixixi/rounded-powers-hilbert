@@ -1,5 +1,10 @@
-import RPH.SplitComparison
-import TauCetiRPH.Monodromy
+module
+
+public import RPH.SplitComparison
+public import TauCetiRPH.Monodromy
+
+@[expose] public section
+
 
 /-! Transport the existing monodromy functor and its fullness theorem to the
 based finite actions used by the comparison interface. -/

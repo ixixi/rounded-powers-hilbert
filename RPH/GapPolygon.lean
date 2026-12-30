@@ -1,4 +1,9 @@
-import RPH.GapConsequences
+module
+
+public import RPH.GapConsequences
+
+@[expose] public section
+
 
 /-! Triangular and pentagonal values, allowing rational arguments. -/
 noncomputable section

@@ -1,4 +1,9 @@
-import RPH.CoefficientElementary
+module
+
+public import RPH.CoefficientElementary
+
+@[expose] public section
+
 
 /-! The discriminant of a monic polynomial, in descending coefficient order.
 The elementary symmetric coordinates are taken in the negatives of the roots. -/

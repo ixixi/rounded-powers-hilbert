@@ -1,6 +1,11 @@
-import RPH.LogStalk
-import RPH.ModelHeightGenerated
-import RPH.ModelHeightHomogeneous
+module
+
+public import RPH.LogStalk
+public import RPH.ModelHeightGenerated
+public import RPH.ModelHeightHomogeneous
+
+@[expose] public section
+
 
 /-! Homogeneous equations for the vertical sections from a finite
 family of base generators on the very same projective model. -/

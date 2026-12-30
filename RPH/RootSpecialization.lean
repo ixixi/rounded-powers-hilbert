@@ -1,5 +1,10 @@
-import RPH.SeriesSpec
-import RPH.CoefficientBounds
+module
+
+public import RPH.SeriesSpec
+public import RPH.CoefficientBounds
+
+@[expose] public section
+
 
 /-! Every scalar coefficient with a fixed degree bound may be included
 among finitely many parameters. A single polynomial over the function

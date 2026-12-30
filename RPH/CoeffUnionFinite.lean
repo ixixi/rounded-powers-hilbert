@@ -1,4 +1,9 @@
-import RPH.CoeffUnionData
+module
+
+public import RPH.CoeffUnionData
+
+@[expose] public section
+
 
 /-! Finite tests chosen before the rounding, and a single choice of
 specialization constants for every subunion of the passing classes. -/

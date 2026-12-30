@@ -1,6 +1,11 @@
-import RPH.SimplePrimeEvalFull
-import RPH.SimplePrimeEvalPlaces
-import RPH.SimplePrimeBound
+module
+
+public import RPH.SimplePrimeEvalFull
+public import RPH.SimplePrimeEvalPlaces
+public import RPH.SimplePrimeBound
+
+@[expose] public section
+
 
 /-! Assemble the residue classes. Here the geometric and arithmetic inputs
 are those of the fixed-field prime bound, with no extra hypotheses on the

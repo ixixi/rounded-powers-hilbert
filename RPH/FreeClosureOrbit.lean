@@ -1,5 +1,10 @@
-import RPH.FreeClosureTorus
-import RPH.Above
+module
+
+public import RPH.FreeClosureTorus
+public import RPH.Above
+
+@[expose] public section
+
 
 /-! Recover descent to the coefficient field from invariance on complete
 ordered sets of roots. Remaining independent coefficients are then removed. -/

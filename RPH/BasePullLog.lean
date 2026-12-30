@@ -1,4 +1,9 @@
-import RPH.BasePullSquare
+module
+
+public import RPH.BasePullSquare
+
+@[expose] public section
+
 
 /-! One choice of the two logarithmic frames realizes both the
 effective divisors on the covering model and the pullback of A₀. -/

@@ -1,4 +1,9 @@
-import RPH.FreeClosureProductSpec
+module
+
+public import RPH.FreeClosureProductSpec
+
+@[expose] public section
+
 
 /-! Dominance when a chosen twisted interchange fixes the lifts. -/
 noncomputable section

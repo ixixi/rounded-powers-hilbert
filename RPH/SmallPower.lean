@@ -1,6 +1,11 @@
-import RPH.Survivors
-import RPH.ProjectionChange
-import RPH.ClassificationLink
+module
+
+public import RPH.Survivors
+public import RPH.ProjectionChange
+public import RPH.ClassificationLink
+
+@[expose] public section
+
 
 /-! Reduce all the quotients in SmallFibres to explicit sums of powers
 on the character lattice of a single algebraic integer. -/

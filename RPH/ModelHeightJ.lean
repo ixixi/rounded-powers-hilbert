@@ -1,4 +1,9 @@
-import RPH.ModelHeightReach
+module
+
+public import RPH.ModelHeightReach
+
+@[expose] public section
+
 
 /-! The same local product of rational sections gives the integral
 equation off the boundary and controls each translated chart. -/

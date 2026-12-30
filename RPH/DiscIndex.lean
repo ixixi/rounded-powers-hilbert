@@ -1,7 +1,12 @@
-import RPH.DiscPolynomial
-import Mathlib.LinearAlgebra.FreeModule.Finite.CardQuotient
-import Mathlib.RingTheory.IsAdjoinRoot
-import Mathlib.RingTheory.Adjoin.PowerBasis
+module
+
+public import RPH.DiscPolynomial
+public import Mathlib.LinearAlgebra.FreeModule.Finite.CardQuotient
+public import Mathlib.RingTheory.IsAdjoinRoot
+public import Mathlib.RingTheory.Adjoin.PowerBasis
+
+@[expose] public section
+
 
 /-! The power order in a root field and its index in the maximal order. -/
 

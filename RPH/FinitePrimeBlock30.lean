@@ -1,4 +1,9 @@
-import RPH.FinitePrimeKernel
+module
+
+public import RPH.FinitePrimeKernel
+
+@[expose] public section
+
 
 /-! Generated certificate rows 6001 through 6200. The checker recomputes
 both first primes from the integer coefficients. -/

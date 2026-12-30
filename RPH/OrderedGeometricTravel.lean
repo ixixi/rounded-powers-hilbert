@@ -1,6 +1,11 @@
-import RPH.OrderedGeometricEtale
-import RPH.OrderedGeometricConnect
-import RPH.OrderedPathBetween
+module
+
+public import RPH.OrderedGeometricEtale
+public import RPH.OrderedGeometricConnect
+public import RPH.OrderedPathBetween
+
+@[expose] public section
+
 
 /-! Restrict the coefficient paths to the localized residual base.
 The coefficient embedded in the complex numbers may itself move under

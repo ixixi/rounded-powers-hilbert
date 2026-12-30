@@ -1,4 +1,9 @@
-import RPH.PureParameter
+module
+
+public import RPH.PureParameter
+
+@[expose] public section
+
 
 /-! The codimension and the ramification condition transported along
 a local homomorphism from the normalization stalk. -/

@@ -1,5 +1,10 @@
-import RPH.CoeffCriterion
-import RPH.LocalResult
+module
+
+public import RPH.CoeffCriterion
+public import RPH.LocalResult
+
+@[expose] public section
+
 
 /-! Optimal bounds for visits after a bounded change of the centers. -/
 noncomputable section

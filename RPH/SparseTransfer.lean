@@ -1,5 +1,10 @@
-import RPH.SparseTorusEquiv
-import RPH.SparseRows
+module
+
+public import RPH.SparseTorusEquiv
+public import RPH.SparseRows
+
+@[expose] public section
+
 
 /-! Transfer the relative algebraic closure calculation to the polynomial
 localization, including the inverted product when the product is a row. -/

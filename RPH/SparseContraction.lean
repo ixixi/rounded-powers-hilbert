@@ -1,4 +1,9 @@
-import RPH.SparseLeading
+module
+
+public import RPH.SparseLeading
+
+@[expose] public section
+
 
 /-! Strict improvement in the selected weight for the derivative in the leading direction. -/
 noncomputable section

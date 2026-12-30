@@ -1,5 +1,10 @@
-import RPH.HeightBig
-import RPH.HeightBigPower
+module
+
+public import RPH.HeightBig
+public import RPH.HeightBigPower
+
+@[expose] public section
+
 
 /-! A finite collection of sections with sufficiently many algebraically
 independent ratios at one field-valued point witnesses bigness. -/

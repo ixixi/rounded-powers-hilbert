@@ -1,4 +1,9 @@
-import RPH.OrderedFibre
+module
+
+public import RPH.OrderedFibre
+
+@[expose] public section
+
 
 /-! Join any two points of an ordered and lifted fibre by an actual
 path that fixes every coefficient above the moving one. -/

@@ -1,4 +1,9 @@
-import RPH.OrderedRoot
+module
+
+public import RPH.OrderedRoot
+
+@[expose] public section
+
 
 /-! Universal ordering by successive adjunction of one root and removal
 of its monic factor. The universal property works over arbitrary algebras. -/

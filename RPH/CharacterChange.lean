@@ -1,4 +1,9 @@
-import RPH.Coordinate
+module
+
+public import RPH.Coordinate
+
+@[expose] public section
+
 
 /-! A scaled monomial basis can be absorbed before a common power. -/
 noncomputable section

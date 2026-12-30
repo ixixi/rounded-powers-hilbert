@@ -1,4 +1,9 @@
-import RPH.OrderedFamilyCharts
+module
+
+public import RPH.OrderedFamilyCharts
+
+@[expose] public section
+
 
 /-! Cutting out the prescribed-product components and their points over
 arbitrary rings. Adjusting the first coordinate realizes the specified

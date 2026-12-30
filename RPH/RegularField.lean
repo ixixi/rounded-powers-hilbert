@@ -1,6 +1,11 @@
-import RPH.RegularCoordinates
-import RPH.RegularAffine
-import Mathlib.RingTheory.AlgebraicIndependent.Transcendental
+module
+
+public import RPH.RegularCoordinates
+public import RPH.RegularAffine
+public import Mathlib.RingTheory.AlgebraicIndependent.Transcendental
+
+@[expose] public section
+
 
 /-! Change of constants for rational maps. Only the finitely many
 coefficients of a proposed counterexample enter the descent. -/

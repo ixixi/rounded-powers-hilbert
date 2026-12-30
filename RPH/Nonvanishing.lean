@@ -1,5 +1,10 @@
-import RPH.ResultantEstimate
-import Mathlib.Algebra.MvPolynomial.NoZeroDivisors
+module
+
+public import RPH.ResultantEstimate
+public import Mathlib.Algebra.MvPolynomial.NoZeroDivisors
+
+@[expose] public section
+
 
 /-! Over an integrally closed polynomial ring, a nonconstant polynomial of
 degree at most D cannot be a (D+1)-st power in the fraction field. This

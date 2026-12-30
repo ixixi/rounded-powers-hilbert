@@ -1,5 +1,10 @@
-import RPH.OrderedGeometricPrescribed
-import RPH.OrderedGeometricRings
+module
+
+public import RPH.OrderedGeometricPrescribed
+public import RPH.OrderedGeometricRings
+
+@[expose] public section
+
 
 /-! The three tests obtained solely from the connected geometric opens. -/
 noncomputable section

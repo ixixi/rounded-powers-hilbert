@@ -1,4 +1,9 @@
-import RPH.LogGeneric
+module
+
+public import RPH.LogGeneric
+
+@[expose] public section
+
 
 /-! The base coordinates and the relative coordinates together span the
 absolute differentials. Generic independence then gives a local basis. -/

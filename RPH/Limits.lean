@@ -1,4 +1,9 @@
-import RPH.Box
+module
+
+public import RPH.Box
+
+@[expose] public section
+
 
 /-! Limit arguments after dividing by the true observation times. The geometric
 inequalities that enter these arguments are explicit hypotheses. -/

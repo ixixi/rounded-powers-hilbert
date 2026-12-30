@@ -1,4 +1,9 @@
-import RPH.PoleStepHeight
+module
+
+public import RPH.PoleStepHeight
+
+@[expose] public section
+
 
 /-! Each local denominator has regular product with the given function.
 Evaluate that identity at lifts, using the very same arithmetic centre. -/

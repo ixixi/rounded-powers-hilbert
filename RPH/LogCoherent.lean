@@ -1,4 +1,9 @@
-import RPH.LogSwitch
+module
+
+public import RPH.LogSwitch
+
+@[expose] public section
+
 
 /-! A single nonzero rational top form, with the same correction at every
 point, gives compatible equations on the entire projective cover. -/

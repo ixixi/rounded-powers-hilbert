@@ -1,6 +1,11 @@
-import RPH.EdgeQuartic
-import RPH.EdgeField
-import RPH.EdgeResult
+module
+
+public import RPH.EdgeQuartic
+public import RPH.EdgeField
+public import RPH.EdgeResult
+
+@[expose] public section
+
 
 /-! The four conjugates of the Salem example and its threshold. -/
 noncomputable section

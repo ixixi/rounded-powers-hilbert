@@ -1,5 +1,10 @@
-import RPH.KummerDual
-import Mathlib.RingTheory.RootsOfUnity.AlgebraicallyClosed
+module
+
+public import RPH.KummerDual
+public import Mathlib.RingTheory.RootsOfUnity.AlgebraicallyClosed
+
+@[expose] public section
+
 
 /-! Kummer characters on a tuple of roots in a Galois extension. -/
 noncomputable section

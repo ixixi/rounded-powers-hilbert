@@ -1,8 +1,13 @@
-import RPH.Exchange
-import Mathlib.Algebra.MonoidAlgebra.Degree
-import Mathlib.Algebra.MonoidAlgebra.NoZeroDivisors
-import Mathlib.Algebra.Order.Group.PiLex
-import Mathlib.Algebra.Order.Monoid.Prod
+module
+
+public import RPH.Exchange
+public import Mathlib.Algebra.MonoidAlgebra.Degree
+public import Mathlib.Algebra.MonoidAlgebra.NoZeroDivisors
+public import Mathlib.Algebra.Order.Group.PiLex
+public import Mathlib.Algebra.Order.Monoid.Prod
+
+@[expose] public section
+
 
 /-! Finite supports in a Laurent polynomial ring. Both ties and negative weights
 are allowed. A tie is broken only inside a finite support. -/

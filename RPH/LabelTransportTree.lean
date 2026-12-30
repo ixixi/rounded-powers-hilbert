@@ -1,7 +1,12 @@
-import RPH.Product
-import Mathlib.Data.Finset.Powerset
-import Mathlib.Data.Finset.Max
-import Mathlib.Data.Fintype.Powerset
+module
+
+public import RPH.Product
+public import Mathlib.Data.Finset.Powerset
+public import Mathlib.Data.Finset.Max
+public import Mathlib.Data.Fintype.Powerset
+
+@[expose] public section
+
 /-! Growing a spanning tree and transporting labels at the same time.
 An edge index is retained even when both endpoints agree with another edge. -/
 noncomputable section

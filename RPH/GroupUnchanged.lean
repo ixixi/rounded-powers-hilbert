@@ -1,4 +1,9 @@
-import RPH.GroupRestriction
+module
+
+public import RPH.GroupRestriction
+
+@[expose] public section
+
 
 /-! Keeping independent parameters in the ground field throughout the
 induction does not alter the action on the earlier splitting field. -/

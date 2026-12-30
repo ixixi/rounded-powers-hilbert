@@ -1,5 +1,10 @@
-import RPH.BaseModelAlgebraic
-import RPH.BaseModelBirational
+module
+
+public import RPH.BaseModelAlgebraic
+public import RPH.BaseModelBirational
+
+@[expose] public section
+
 
 /-! The smooth model is a proper birational model of the normalization
 of the simultaneous graph in the covering field. The boundary is

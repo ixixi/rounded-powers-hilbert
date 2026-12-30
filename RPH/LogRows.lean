@@ -1,7 +1,12 @@
-import RPH.LogDet
-import Mathlib.RingTheory.Derivation.Basic
-import Mathlib.Tactic.FieldSimp
-import Mathlib.Tactic.Ring
+module
+
+public import RPH.LogDet
+public import Mathlib.RingTheory.Derivation.Basic
+public import Mathlib.Tactic.FieldSimp
+public import Mathlib.Tactic.Ring
+
+@[expose] public section
+
 
 /-! Pullback in a local trivialization of the cotangent bundle.
 The boundary parameters need not be irreducible in the function field. -/

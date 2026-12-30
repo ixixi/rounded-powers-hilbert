@@ -1,6 +1,11 @@
-import RPH.ModelCommon
-import RPH.OrderedGeometricConclusion
-import RPH.OrderedMain
+module
+
+public import RPH.ModelCommon
+public import RPH.OrderedGeometricConclusion
+public import RPH.OrderedMain
+
+@[expose] public section
+
 
 /-! The same threshold and simultaneous specialization via the complex lines. -/
 noncomputable section

@@ -1,4 +1,9 @@
-import RPH.LocalPermutationRoots
+module
+
+public import RPH.LocalPermutationRoots
+
+@[expose] public section
+
 
 /-! All local branches are written over the same coordinate t=b+z².
 The involution z↦-z describes the endpoint of one positive turn. -/

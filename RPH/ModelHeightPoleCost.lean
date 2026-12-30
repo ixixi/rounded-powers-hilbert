@@ -1,6 +1,11 @@
-import RPH.ModelHeightAll
-import RPH.ModelHeightPoleEval
-import RPH.ModelHeightPoleRefine
+module
+
+public import RPH.ModelHeightAll
+public import RPH.ModelHeightPoleEval
+public import RPH.ModelHeightPoleRefine
+
+@[expose] public section
+
 
 /-! Comparison at a finite place in an affine frame containing the lift. -/
 noncomputable section

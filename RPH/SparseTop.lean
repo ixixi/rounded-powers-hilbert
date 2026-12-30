@@ -1,4 +1,9 @@
-import RPH.SparseMixedSystem
+module
+
+public import RPH.SparseMixedSystem
+
+@[expose] public section
+
 
 /-! Top weight components control the Laurent exponents of solutions. -/
 noncomputable section

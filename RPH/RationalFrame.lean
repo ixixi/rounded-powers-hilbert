@@ -1,4 +1,9 @@
-import RPH.Torus
+module
+
+public import RPH.Torus
+
+@[expose] public section
+
 
 /-! Explicit rank-one torus for consecutive powers of a rational base. -/
 noncomputable section
@@ -56,7 +61,7 @@ def frame (q : ℚ) (hq : 1 < q) (hk : 0 < k) : Frame (consecutive (q:ℝ) k) �
   g := character q hq
   free := free q hq
   generated := generated q hq hk
-  support := Finset.univ.image exponent
+  support := Finset.univ.image (exponent (k := k))
   covers := by
     intro σ i
     exact ⟨exponent i,Finset.mem_image_of_mem _ (Finset.mem_univ _),covers q hq σ i⟩

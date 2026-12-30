@@ -1,4 +1,9 @@
-import RPH.CoefficientFinite
+module
+
+public import RPH.CoefficientFinite
+
+@[expose] public section
+
 
 /-! In any realization of the Laurent polynomial ring the coordinate
 units and their inverses generate the algebra. -/

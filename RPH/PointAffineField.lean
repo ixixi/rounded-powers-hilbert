@@ -1,4 +1,9 @@
-import RPH.PointAffineProduct
+module
+
+public import RPH.PointAffineProduct
+
+@[expose] public section
+
 
 /-! With the embedding induced by the affine projection, the source
 function field is a rational function field over the target field. -/

@@ -1,4 +1,9 @@
-import RPH.LabelTransportGraph
+module
+
+public import RPH.LabelTransportGraph
+
+@[expose] public section
+
 /-! The tree case with any collection of loops supported on individual blocks. -/
 noncomputable section
 open Equiv RPH.Product

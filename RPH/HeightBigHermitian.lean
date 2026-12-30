@@ -1,5 +1,10 @@
-import RPH.HeightBigFrame
-import RPH.ModelHeightHermitian
+module
+
+public import RPH.HeightBigFrame
+public import RPH.ModelHeightHermitian
+
+@[expose] public section
+
 
 /-! Regularity of the ratios entering the maximum metric. -/
 noncomputable section

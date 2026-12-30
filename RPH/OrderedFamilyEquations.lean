@@ -1,4 +1,9 @@
-import RPH.OrderedFamilyBasic
+module
+
+public import RPH.OrderedFamilyBasic
+
+@[expose] public section
+
 
 /-! The equations for FREE, PRODUCT and PAIR over each coefficient map. -/
 noncomputable section

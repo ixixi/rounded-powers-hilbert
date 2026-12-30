@@ -1,4 +1,9 @@
-import RPH.FreeClosureProductOps
+module
+
+public import RPH.FreeClosureProductOps
+
+@[expose] public section
+
 
 /-! On the twisted reflection hyperplane the missing linear coefficient
 is recovered algebraically from a repeated root. -/

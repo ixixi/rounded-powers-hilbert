@@ -1,4 +1,9 @@
-import RPH.SimplePrimeGoal
+module
+
+public import RPH.SimplePrimeGoal
+
+@[expose] public section
+
 
 /-! Recover the three arithmetic limits using exact local slopes. -/
 noncomputable section

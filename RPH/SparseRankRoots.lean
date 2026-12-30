@@ -1,4 +1,9 @@
-import RPH.SparseRankOrbit
+module
+
+public import RPH.SparseRankOrbit
+
+@[expose] public section
+
 
 /-! Transfer the density inequality on the Galois orbit to ordered
 coefficient blocks, including arbitrary partitions into pairs. -/

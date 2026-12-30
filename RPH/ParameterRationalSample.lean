@@ -1,4 +1,9 @@
-import RPH.ParameterRationalRows
+module
+
+public import RPH.ParameterRationalRows
+
+@[expose] public section
+
 
 /-! The sampling interface of the rational-root proof, now obtained
 from the minimal closure over the rationals and the finite extension

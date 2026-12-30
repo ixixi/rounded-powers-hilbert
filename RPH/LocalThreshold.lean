@@ -1,7 +1,12 @@
-import RPH.AppliedHeights
-import RPH.LocalCriteria
-import RPH.LocalWindow
-import RPH.LocalFinite
+module
+
+public import RPH.AppliedHeights
+public import RPH.LocalCriteria
+public import RPH.LocalWindow
+public import RPH.LocalFinite
+
+@[expose] public section
+
 
 /-! The local criterion, with the same five external inputs as the power case. -/
 noncomputable section

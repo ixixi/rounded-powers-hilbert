@@ -1,5 +1,10 @@
-import RPH.JointInertia
-import RPH.JointImage
+module
+
+public import RPH.JointInertia
+public import RPH.JointImage
+
+@[expose] public section
+
 
 /-! One specialization of the integral roots respects every monic factor and
 identifies the special permutation image with a subgroup of the generic image. -/

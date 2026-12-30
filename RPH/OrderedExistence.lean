@@ -1,4 +1,9 @@
-import RPH.OrderedChart
+module
+
+public import RPH.OrderedChart
+
+@[expose] public section
+
 
 /-! Finite free charts for all orderings, étale on the separable locus.
 The rank includes every permutation. -/

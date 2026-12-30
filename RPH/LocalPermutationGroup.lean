@@ -1,5 +1,10 @@
-import RPH.LocalPermutationGenerators
-import Mathlib.GroupTheory.Perm.ClosureSwap
+module
+
+public import RPH.LocalPermutationGenerators
+public import Mathlib.GroupTheory.Perm.ClosureSwap
+
+@[expose] public section
+
 
 /-! Local permutations and simultaneous transport for disjoint branch sets. -/
 noncomputable section

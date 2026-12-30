@@ -1,5 +1,10 @@
-import RPH.BasisMixed
-import RPH.TraceEstimate
+module
+
+public import RPH.BasisMixed
+public import RPH.TraceEstimate
+
+@[expose] public section
+
 
 /-! A small integral basis over the rationals, by averaging and packing. -/
 noncomputable section

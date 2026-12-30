@@ -1,5 +1,10 @@
-import Mathlib.Topology.Homotopy.Lifting
-import Mathlib.SetTheory.Cardinal.Finite
+module
+
+public import Mathlib.Topology.Homotopy.Lifting
+public import Mathlib.SetTheory.Cardinal.Finite
+
+@[expose] public section
+
 
 /-! A constant finite number of sheets prevents escape of local branches. -/
 noncomputable section

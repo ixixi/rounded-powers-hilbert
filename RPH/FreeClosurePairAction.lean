@@ -1,4 +1,9 @@
-import RPH.FreeClosurePairSpec
+module
+
+public import RPH.FreeClosurePairSpec
+
+@[expose] public section
+
 
 /-! Swaps and reflections preserving the reciprocal coefficients. -/
 noncomputable section

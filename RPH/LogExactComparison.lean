@@ -1,4 +1,9 @@
-import RPH.LogExactRatios
+module
+
+public import RPH.LogExactRatios
+
+@[expose] public section
+
 
 /-! Exact multiplicities for the fixed logarithmic top form.
 The chosen frame is independent of the place and the pole order. -/

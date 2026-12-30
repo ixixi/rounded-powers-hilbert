@@ -1,6 +1,11 @@
-import RPH.RationalCoverPair
-import RPH.LabelTransportPair
-import Mathlib.RingTheory.RootsOfUnity.Complex
+module
+
+public import RPH.RationalCoverPair
+public import RPH.LabelTransportPair
+public import Mathlib.RingTheory.RootsOfUnity.Complex
+
+@[expose] public section
+
 
 /-! The actual fibre of the reciprocal composite, including its covering degree. -/
 noncomputable section

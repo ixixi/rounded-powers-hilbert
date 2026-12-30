@@ -1,4 +1,9 @@
-import RPH.LogStalk
+module
+
+public import RPH.LogStalk
+
+@[expose] public section
+
 
 /-! Each local generator of the SNC boundary ideal on an affine open
 generates precisely the prescribed ideal in every stalk of that open. -/

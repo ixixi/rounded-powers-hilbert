@@ -1,5 +1,10 @@
-import RPH.TraceEstimate
-import Mathlib.Algebra.BigOperators.Finsupp.Fin
+module
+
+public import RPH.TraceEstimate
+public import Mathlib.Algebra.BigOperators.Finsupp.Fin
+
+@[expose] public section
+
 
 /-! A Kronecker substitution retaining each scalar coefficient of a bounded
 family. The main variable occupies the highest digit to preserve monicity. -/

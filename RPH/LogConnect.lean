@@ -1,5 +1,10 @@
-import RPH.LogBounds
-import RPH.ModelHeightInputs
+module
+
+public import RPH.LogBounds
+public import RPH.ModelHeightInputs
+
+@[expose] public section
+
 
 /-! Delivery of the logarithmic and polar estimates to the fixed smooth
 model. The remaining geometric data are specified before a sequence

@@ -1,5 +1,10 @@
-import RPH.BaseModelMap
-import RPH.LogField
+module
+
+public import RPH.BaseModelMap
+public import RPH.LogField
+
+@[expose] public section
+
 
 /-! Evaluation at the parameter generic point identifies the field of
 rational functions on the base with E. The projection induces the

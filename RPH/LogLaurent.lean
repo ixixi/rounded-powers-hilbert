@@ -1,7 +1,12 @@
-import RPH.LogGeneric
-import RPH.LogTranslation
-import RPH.SplitPower
-import RPH.WeightedTranslation
+module
+
+public import RPH.LogGeneric
+public import RPH.LogTranslation
+public import RPH.SplitPower
+public import RPH.WeightedTranslation
+
+@[expose] public section
+
 
 /-! Generic nonvanishing on the finite Laurent extensions in the pole bound. -/
 noncomputable section

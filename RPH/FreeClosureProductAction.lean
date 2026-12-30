@@ -1,6 +1,11 @@
-import RPH.FreeClosurePairAction
-import RPH.FreeClosureProductChart
-import RPH.FreeClosureProductChoice
+module
+
+public import RPH.FreeClosurePairAction
+public import RPH.FreeClosureProductChart
+public import RPH.FreeClosureProductChoice
+
+@[expose] public section
+
 
 /-! Twisted exchanges leave each algebraic Laurent function fixed. -/
 noncomputable section

@@ -1,6 +1,11 @@
-import Mathlib.NumberTheory.Real.GoldenRatio
-import RPH.EdgeTrace
-import RPH.PointComparison
+module
+
+public import Mathlib.NumberTheory.Real.GoldenRatio
+public import RPH.EdgeTrace
+public import RPH.PointComparison
+
+@[expose] public section
+
 
 /-! The two powers in the Lucas identity and the nontriviality of the
 double covers used for Fibonacci gaps and for the quadratic trace. -/

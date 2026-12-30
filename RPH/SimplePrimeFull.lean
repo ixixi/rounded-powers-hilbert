@@ -1,7 +1,12 @@
-import RPH.SimplePrimeFixed
-import RPH.SimplePrimeBound
-import RPH.SimplePrimeEval
-import RPH.SimplePrimeEvalAffine
+module
+
+public import RPH.SimplePrimeFixed
+public import RPH.SimplePrimeBound
+public import RPH.SimplePrimeEval
+public import RPH.SimplePrimeEvalAffine
+
+@[expose] public section
+
 
 /-! The three prime estimates for fixed polynomials in full affine charts. -/
 

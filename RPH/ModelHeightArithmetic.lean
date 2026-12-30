@@ -1,4 +1,9 @@
-import RPH.ModelHeightPencil
+module
+
+public import RPH.ModelHeightPencil
+
+@[expose] public section
+
 
 /-! One proper model over the ring of integers for all prescribed
 maps to the projective line. -/

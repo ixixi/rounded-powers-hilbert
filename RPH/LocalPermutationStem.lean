@@ -1,5 +1,10 @@
-import RPH.LocalPermutationTrack
-import RPH.RationalCoverAction
+module
+
+public import RPH.LocalPermutationTrack
+public import RPH.RationalCoverAction
+
+@[expose] public section
+
 
 /-! The same stem transports both levels of a tower of coverings. -/
 noncomputable section

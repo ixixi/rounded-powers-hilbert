@@ -1,4 +1,9 @@
-import RPH.OrderedGeometricPath
+module
+
+public import RPH.OrderedGeometricPath
+
+@[expose] public section
+
 
 /-! From a path of lifted roots to equality on idempotents in the
 localized coordinate algebra. Only one faithful fibre is needed. -/

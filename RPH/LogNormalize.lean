@@ -1,4 +1,9 @@
-import RPH.LogCenter
+module
+
+public import RPH.LogCenter
+
+@[expose] public section
+
 
 /-! Lifting the inclusion of the Laurent ring to a local homomorphism
 from a stalk of the normalization. -/

@@ -1,4 +1,9 @@
-import RPH.TraceScalar
+module
+
+public import RPH.TraceScalar
+
+@[expose] public section
+
 
 /-! Height transfer to rational coefficients for a universal polynomial
 whose inputs are complex conjugates of small algebraic numbers. -/

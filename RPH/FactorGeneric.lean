@@ -1,5 +1,10 @@
-import RPH.LocalPower
-import RPH.RootLink
+module
+
+public import RPH.LocalPower
+public import RPH.RootLink
+
+@[expose] public section
+
 
 /-! Rational nonvanishing from the genericity of the integer points
 together with the scalar coefficients. No exclusion of roots is used. -/

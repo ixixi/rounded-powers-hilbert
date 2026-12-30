@@ -1,4 +1,9 @@
-import RPH.LocalSmall
+module
+
+public import RPH.LocalSmall
+
+@[expose] public section
+
 
 /-! Ordinary power centres as a special case, with no change to the
 character lattice, the quotient, or any of its power pullbacks. -/

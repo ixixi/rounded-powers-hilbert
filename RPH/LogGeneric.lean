@@ -1,11 +1,16 @@
-import RPH.LogWedge
-import Mathlib.RingTheory.Etale.Kaehler
-import Mathlib.RingTheory.Etale.Field
-import Mathlib.RingTheory.Kaehler.Polynomial
-import Mathlib.RingTheory.AlgebraicIndependent.Adjoin
-import Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis
-import Mathlib.FieldTheory.Perfect
-import Mathlib.LinearAlgebra.Determinant
+module
+
+public import RPH.LogWedge
+public import Mathlib.RingTheory.Etale.Kaehler
+public import Mathlib.RingTheory.Etale.Field
+public import Mathlib.RingTheory.Kaehler.Polynomial
+public import Mathlib.RingTheory.AlgebraicIndependent.Adjoin
+public import Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis
+public import Mathlib.FieldTheory.Perfect
+public import Mathlib.LinearAlgebra.Determinant
+
+@[expose] public section
+
 
 /-! The logarithmic top form is nonzero after a generically separable pullback. -/
 noncomputable section

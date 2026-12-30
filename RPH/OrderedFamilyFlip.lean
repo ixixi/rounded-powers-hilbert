@@ -1,4 +1,9 @@
-import RPH.OrderedFamilyAction
+module
+
+public import RPH.OrderedFamilyAction
+
+@[expose] public section
+
 
 /-! The involutions interchanging the two quadratic lifts over the
 coefficient ring. Inversion is only applied to units. -/

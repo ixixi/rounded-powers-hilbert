@@ -1,5 +1,10 @@
-import RPH.EdgeBase
-import RPH.EdgeInfinite
+module
+
+public import RPH.EdgeBase
+public import RPH.EdgeInfinite
+
+@[expose] public section
+
 
 /-! The first exceptional powers for the three quadratic examples. -/
 noncomputable section

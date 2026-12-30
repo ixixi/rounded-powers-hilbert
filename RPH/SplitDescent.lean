@@ -1,5 +1,10 @@
-import RPH.SplitPower
-import RPH.SplitBase
+module
+
+public import RPH.SplitPower
+public import RPH.SplitBase
+
+@[expose] public section
+
 
 /-! Descent from the complex numbers. Integral sections have only finitely
 many conjugates. Each Laurent coefficient therefore lies in the smaller

@@ -1,5 +1,10 @@
-import RPH.CoverComparison
-import RPH.LiftCriterion
+module
+
+public import RPH.CoverComparison
+public import RPH.LiftCriterion
+
+@[expose] public section
+
 
 /-! Thin sets in the entire affine space and their integer points. -/
 noncomputable section

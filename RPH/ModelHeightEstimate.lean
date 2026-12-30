@@ -1,4 +1,9 @@
-import RPH.ModelHeightPole
+module
+
+public import RPH.ModelHeightPole
+
+@[expose] public section
+
 
 /-! Three bounds on model heights before dividing by the absolute degree.
 The constants in the local generation tests are uniform in the point. -/

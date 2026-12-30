@@ -1,4 +1,9 @@
-import RPH.ModelHeightGenerators
+module
+
+public import RPH.ModelHeightGenerators
+
+@[expose] public section
+
 
 /-! Local inequalities on the integral line models for the logarithmic
 canonical bundle and the two auxiliary divisors. All coefficients are

@@ -1,5 +1,10 @@
-import RPH.LogExactStalk
-import RPH.LogExactTensor
+module
+
+public import RPH.LogExactStalk
+public import RPH.LogExactTensor
+
+@[expose] public section
+
 
 /-! A canonical section attached to an exact integral frame generates
 the canonical line at the given point. -/

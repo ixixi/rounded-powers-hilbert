@@ -1,5 +1,10 @@
-import RPH.DivisorOrder
-import Mathlib.RingTheory.Ideal.KrullsHeightTheorem
+module
+
+public import RPH.DivisorOrder
+public import Mathlib.RingTheory.Ideal.KrullsHeightTheorem
+
+@[expose] public section
+
 
 /-! Clearing all poles on an affine open of a normal model. This works
 directly with the denominator ideal and only needs the set of prime

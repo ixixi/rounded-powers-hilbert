@@ -1,4 +1,9 @@
-import RPH.SparseTorus
+module
+
+public import RPH.SparseTorus
+
+@[expose] public section
+
 
 /-! The two presentations of the coordinate ring of the torus are
 isomorphic over the constants. The isomorphism sends each signed

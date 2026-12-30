@@ -1,4 +1,9 @@
-import RPH.IntegralLift
+module
+
+public import RPH.IntegralLift
+
+@[expose] public section
+
 
 /-! Descent of the trace polynomial to rational polynomial coefficients,
 and lifting through the same specialization for all embeddings. -/

@@ -1,10 +1,15 @@
-import RPH.Avoid
-import Mathlib.RingTheory.Polynomial.GaussLemma
-import Mathlib.RingTheory.MvPolynomial.Basic
-import Mathlib.LinearAlgebra.Matrix.Rank
-import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
-import Mathlib.Analysis.Polynomial.Basic
-import Mathlib.Topology.Order.LiminfLimsup
+module
+
+public import RPH.Avoid
+public import Mathlib.RingTheory.Polynomial.GaussLemma
+public import Mathlib.RingTheory.MvPolynomial.Basic
+public import Mathlib.LinearAlgebra.Matrix.Rank
+public import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
+public import Mathlib.Analysis.Polynomial.Basic
+public import Mathlib.Topology.Order.LiminfLimsup
+
+@[expose] public section
+
 
 /-! Rational affine combinations of tuples and the polynomial-thin presentation. -/
 noncomputable section

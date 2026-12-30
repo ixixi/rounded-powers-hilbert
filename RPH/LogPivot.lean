@@ -1,4 +1,9 @@
-import RPH.LogLocal
+module
+
+public import RPH.LogLocal
+
+@[expose] public section
+
 
 /-! Change of parameter chart. The correction in the top differential
 is the product of the signed squares in the reciprocal charts. -/

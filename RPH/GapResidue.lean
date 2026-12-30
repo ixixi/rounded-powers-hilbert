@@ -1,5 +1,10 @@
-import RPH.GapHalfEval
-import RPH.SimplePrimeGapArch
+module
+
+public import RPH.GapHalfEval
+public import RPH.SimplePrimeGapArch
+
+@[expose] public section
+
 
 /-! The two cases outside the first exceptional progression. -/
 noncomputable section

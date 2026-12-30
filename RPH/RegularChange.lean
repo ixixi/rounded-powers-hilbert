@@ -1,4 +1,9 @@
-import RPH.RegularAffine
+module
+
+public import RPH.RegularAffine
+
+@[expose] public section
+
 
 /-! Root algebras commute with extension to the geometric generic point. -/
 noncomputable section

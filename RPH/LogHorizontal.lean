@@ -1,8 +1,13 @@
-import RPH.LogAdapt
-import RPH.LogInterior
-import RPH.LogNormalize
-import RPH.LogRamified
-import RPH.LogTarget
+module
+
+public import RPH.LogAdapt
+public import RPH.LogInterior
+public import RPH.LogNormalize
+public import RPH.LogRamified
+public import RPH.LogTarget
+
+@[expose] public section
+
 
 /-! At a horizontal interior pole on a smooth model, the center on
 the normalization supplies one ramified parameter or two parameters

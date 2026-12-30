@@ -1,4 +1,9 @@
-import RPH.GapProjection
+module
+
+public import RPH.GapProjection
+
+@[expose] public section
+
 
 /-! Distinguishing two-character terms using a place at which one factor expands. -/
 noncomputable section

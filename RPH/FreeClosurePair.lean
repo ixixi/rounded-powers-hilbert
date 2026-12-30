@@ -1,5 +1,10 @@
-import RPH.FreeClosurePairAction
-import RPH.FreeClosureDescent
+module
+
+public import RPH.FreeClosurePairAction
+public import RPH.FreeClosureDescent
+
+@[expose] public section
+
 
 /-! Algebraic closure for reciprocal pairs. -/
 noncomputable section

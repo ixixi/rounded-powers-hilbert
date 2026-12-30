@@ -1,4 +1,9 @@
-import RPH.LabelTransportPairAction
+module
+
+public import RPH.LabelTransportPairAction
+
+@[expose] public section
+
 
 /-! Ordered choices on the three types of covers, including the prescribed product. -/
 noncomputable section

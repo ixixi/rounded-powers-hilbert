@@ -1,4 +1,9 @@
-import RPH.BasePullHeight
+module
+
+public import RPH.BasePullHeight
+
+@[expose] public section
+
 
 /-! Uniform lower bounds on the actual metric used for each correction.
 An integral section, nonzero throughout the chart, suffices. -/

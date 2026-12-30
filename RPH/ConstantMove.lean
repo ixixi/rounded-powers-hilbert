@@ -1,9 +1,15 @@
-import RPH.Basic
-import Mathlib.LinearAlgebra.Countable
-import Mathlib.FieldTheory.IsAlgClosed.Classification
-import Mathlib.FieldTheory.Minpoly.IsConjRoot
-import Mathlib.Analysis.Complex.Polynomial.Basic
-import Mathlib.Analysis.Complex.Cardinality
+module
+
+public import Mathlib.Algebra.MonoidAlgebra.Cardinal
+public import RPH.Basic
+public import Mathlib.LinearAlgebra.Countable
+public import Mathlib.FieldTheory.IsAlgClosed.Classification
+public import Mathlib.FieldTheory.Minpoly.IsConjRoot
+public import Mathlib.Analysis.Complex.Polynomial.Basic
+public import Mathlib.Analysis.Complex.Cardinality
+
+@[expose] public section
+
 
 /-! A complex scalar fixed by all automorphisms over a number field
 belongs to that field. We use countable subrings to handle both

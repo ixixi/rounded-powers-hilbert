@@ -1,5 +1,10 @@
-import RPH.SparseRobustClear
-import RPH.SparseSpare
+module
+
+public import RPH.SparseRobustClear
+public import RPH.SparseSpare
+
+@[expose] public section
+
 
 /-! Logarithmic independence and directional differentiation in a
 saturated row module. -/

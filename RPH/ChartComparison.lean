@@ -1,5 +1,10 @@
-import RPH.AppliedCriteria
-import RPH.ModelHeightFinish
+module
+
+public import RPH.AppliedCriteria
+public import RPH.ModelHeightFinish
+
+@[expose] public section
+
 
 /-! The conclusions after constructing compatible local differentials, the counting
 model and the comparisons at all places outside a finite set. -/

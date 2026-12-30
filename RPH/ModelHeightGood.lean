@@ -1,4 +1,9 @@
-import RPH.ModelHeightPoleEval
+module
+
+public import RPH.ModelHeightPoleEval
+
+@[expose] public section
+
 
 /-! Regular coefficients on a finite family of affine opens have
 integral values off a fixed finite set, once the generators do. -/

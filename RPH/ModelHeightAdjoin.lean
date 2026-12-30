@@ -1,5 +1,10 @@
-import RPH.ModelHeightPolynomial
-import RPH.ModelHeightGenerated
+module
+
+public import RPH.ModelHeightPolynomial
+public import RPH.ModelHeightGenerated
+
+@[expose] public section
+
 
 /-! Append a cleared polynomial equation to an integral generating
 family and retain every power needed for local pole cancellation. -/

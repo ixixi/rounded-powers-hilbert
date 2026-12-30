@@ -1,4 +1,9 @@
-import RPH.BasePullSquare
+module
+
+public import RPH.BasePullSquare
+
+@[expose] public section
+
 
 /-! In the common denominator frame the aggregate of the vertical
 equations is a fixed homogeneous equation on the base. -/

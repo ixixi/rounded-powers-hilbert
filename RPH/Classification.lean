@@ -1,5 +1,10 @@
-import RPH.Shift
-import RPH.Resolvent
+module
+
+public import RPH.Shift
+public import RPH.Resolvent
+
+@[expose] public section
+
 
 /-! Arithmetic parts of necessity, tuple classification and threshold.
 The geometric image and descent steps are explicit separate obligations. -/

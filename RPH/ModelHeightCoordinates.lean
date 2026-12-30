@@ -1,5 +1,10 @@
-import RPH.ModelPoints
-import RPH.IntegralObservation
+module
+
+public import RPH.ModelPoints
+public import RPH.IntegralObservation
+
+@[expose] public section
+
 
 /-! The Laurent and integer coordinates of the generic points are simultaneously
 integral at every prime above a place outside the fixed set. -/

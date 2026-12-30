@@ -1,5 +1,10 @@
-import RPH.LocalSmall
-import RPH.LocalInput
+module
+
+public import RPH.LocalSmall
+public import RPH.LocalInput
+
+@[expose] public section
+
 
 /-! A bounded window at all times and for all integer vectors gives
 only finitely many shifts. -/

@@ -1,5 +1,10 @@
-import RPH.LogWedge
-import Mathlib.Algebra.BigOperators.Group.Finset.Piecewise
+module
+
+public import RPH.LogWedge
+public import Mathlib.Algebra.BigOperators.Group.Finset.Piecewise
+
+@[expose] public section
+
 
 /-! Translation of the affine coordinates by Laurent polynomials over
 the ground field preserves the logarithmic top form. -/

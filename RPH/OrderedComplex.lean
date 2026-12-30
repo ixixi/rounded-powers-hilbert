@@ -1,5 +1,12 @@
-import RPH.FreeClosureAll
-import RPH.ConstantMove
+module
+
+public import Mathlib.Algebra.MvPolynomial.Cardinal
+public import Mathlib.RingTheory.Algebraic.Cardinality
+public import RPH.FreeClosureAll
+public import RPH.ConstantMove
+
+@[expose] public section
+
 
 /-! Realizing the generic geometric points over the complex numbers.
 This field isomorphism may move the original constants. -/

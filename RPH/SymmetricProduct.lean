@@ -1,5 +1,10 @@
-import RPH.CoefficientBounds
-import Mathlib.RingTheory.MvPolynomial.Symmetric.Eval
+module
+
+public import RPH.CoefficientBounds
+public import Mathlib.RingTheory.MvPolynomial.Symmetric.Eval
+
+@[expose] public section
+
 
 /-! An integral universal subset product, with invariance under every reordering of
 the roots. Its descent uses the fundamental theorem of symmetric polynomials. -/

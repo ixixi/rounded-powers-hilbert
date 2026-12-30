@@ -1,4 +1,9 @@
-import RPH.SimplePrimeGap
+module
+
+public import RPH.SimplePrimeGap
+
+@[expose] public section
+
 
 /-! The archimedean size of a gap on residues with one free coordinate. -/
 noncomputable section

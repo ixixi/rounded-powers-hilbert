@@ -1,6 +1,11 @@
-import RPH.ModelHeightLimit
-import RPH.ModelHeightInterior
-import RPH.ModelHeightAt
+module
+
+public import RPH.ModelHeightLimit
+public import RPH.ModelHeightInterior
+public import RPH.ModelHeightAt
+
+@[expose] public section
+
 
 /-! Affine expressions of bounded sequences on the generic fibre
 and regular functions on the model at the centre. -/

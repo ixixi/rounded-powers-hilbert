@@ -1,4 +1,9 @@
-import RPH.RobustCharacters
+module
+
+public import RPH.RobustCharacters
+
+@[expose] public section
+
 
 /-! Jacobian rank over a spanning family of characters, including the
 case of a single product relation. -/

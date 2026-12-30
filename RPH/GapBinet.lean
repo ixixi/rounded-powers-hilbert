@@ -1,5 +1,10 @@
-import RPH.GapBinetBasic
-import RPH.RealThreshold
+module
+
+public import RPH.GapBinetBasic
+public import RPH.RealThreshold
+
+@[expose] public section
+
 
 /-! Two fixed double covers for Fibonacci values and one for the
 positive even progression of the quadratic nonunit. -/

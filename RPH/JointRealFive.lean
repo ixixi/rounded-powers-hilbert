@@ -1,4 +1,9 @@
-import RPH.JointReal
+module
+
+public import RPH.JointReal
+
+@[expose] public section
+
 
 /-! Identification with the explicit split quintic. -/
 noncomputable section

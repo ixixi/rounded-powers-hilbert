@@ -1,5 +1,11 @@
-import RPH.ModelHeightOrder
-import RPH.ModelHeightBounds
+module
+
+import all Mathlib.NumberTheory.Height.Basic
+public import RPH.ModelHeightOrder
+public import RPH.ModelHeightBounds
+
+@[expose] public section
+
 
 /-! Compute global upper bounds from a tuple of generating sections.
 The coordinates of the sections are relative to the given fibre vector.

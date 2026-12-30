@@ -1,5 +1,10 @@
-import RPH.SparseDirections
-import RPH.SparseDiagonal
+module
+
+public import RPH.SparseDirections
+public import RPH.SparseDiagonal
+
+@[expose] public section
+
 
 /-! Integration in the direction of a selected coefficient vector. -/
 noncomputable section

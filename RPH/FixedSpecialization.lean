@@ -1,6 +1,11 @@
-import DiophantineApproximation.SubspaceTheorem
-import RPH.GeometricConclusions
-import RPH.RegularFinite
+module
+
+public import DiophantineApproximation.SubspaceTheorem
+public import RPH.GeometricConclusions
+public import RPH.RegularFinite
+
+@[expose] public section
+
 
 /-! Application of the fixed-form theorem and simultaneous choice of the
 finite tests before the choice of rounding, over every number field. -/

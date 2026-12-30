@@ -1,5 +1,10 @@
-import RPH.CriticalGroup
-import RPH.JointModel
+module
+
+public import RPH.CriticalGroup
+public import RPH.JointModel
+
+@[expose] public section
+
 
 /-! Independent affine coefficients and branch disjointness for the shifted family. -/
 noncomputable section

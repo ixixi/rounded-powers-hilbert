@@ -1,5 +1,10 @@
-import RPH.Torus
-import RPH.Linear
+module
+
+public import RPH.Torus
+public import RPH.Linear
+
+@[expose] public section
+
 
 /-! Changing the coordinates on the quotient leaves the generic-fibre
 criterion unchanged. The quotient maps may have coefficients in K. -/

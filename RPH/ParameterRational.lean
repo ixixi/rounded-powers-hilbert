@@ -1,6 +1,11 @@
-import RPH.ParameterRationalExpansion
-import RPH.ParameterRationalSample
-import RPH.RootArithmetic
+module
+
+public import RPH.ParameterRationalExpansion
+public import RPH.ParameterRationalSample
+public import RPH.RootArithmetic
+
+@[expose] public section
+
 
 /-! The rational-closure route in the exclusion of rational roots.
 The geometric inputs are the same ones as in the original application. -/

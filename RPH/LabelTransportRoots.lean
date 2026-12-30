@@ -1,6 +1,11 @@
-import RPH.LabelTransportActual
-import Mathlib.RingTheory.RootsOfUnity.PrimitiveRoots
-import Mathlib.FieldTheory.IsAlgClosed.Basic
+module
+
+public import RPH.LabelTransportActual
+public import Mathlib.RingTheory.RootsOfUnity.PrimitiveRoots
+public import Mathlib.FieldTheory.IsAlgClosed.Basic
+
+@[expose] public section
+
 
 /-! Choosing origins for the power cover. The prescribed product determines
 one arbitrary residue class for the sum, including when N = 1. -/

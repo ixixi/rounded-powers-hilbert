@@ -1,5 +1,10 @@
-import RPH.BaseModelCharts
-import Mathlib.Data.Fintype.Option
+module
+
+public import RPH.BaseModelCharts
+public import Mathlib.Data.Fintype.Option
+
+@[expose] public section
+
 
 /-! Separatedness for the finite products used in the simultaneous
 graph. It ensures properness of the map from the projective source. -/

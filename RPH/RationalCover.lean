@@ -1,8 +1,13 @@
-import RPH.RationalCoverBase
-import RPH.RationalCoverTopology
-import RPH.LabelTransportMap
-import Mathlib.Analysis.Calculus.Deriv.Inv
-import Mathlib.Analysis.Calculus.InverseFunctionTheorem.Deriv
+module
+
+public import RPH.RationalCoverBase
+public import RPH.RationalCoverTopology
+public import RPH.LabelTransportMap
+public import Mathlib.Analysis.Calculus.Deriv.Inv
+public import Mathlib.Analysis.Calculus.InverseFunctionTheorem.Deriv
+
+@[expose] public section
+
 
 /-! The rational function on the punctured line and its actual monodromy. -/
 noncomputable section

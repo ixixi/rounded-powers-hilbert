@@ -1,4 +1,9 @@
-import RPH.ModelHeightPoleChart
+module
+
+public import RPH.ModelHeightPoleChart
+
+@[expose] public section
+
 
 /-! A rational equation in the covering field specializes at every
 chart point on which its two regular coefficients are defined. -/

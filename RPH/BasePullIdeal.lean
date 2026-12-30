@@ -1,4 +1,9 @@
-import RPH.BasePullCartier
+module
+
+public import RPH.BasePullCartier
+
+@[expose] public section
+
 
 /-! The stalk description of pullback agrees with the canonical
 inverse image of ideal sheaves, including scheme multiplicities. -/

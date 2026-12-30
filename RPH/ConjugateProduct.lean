@@ -1,4 +1,9 @@
-import RPH.ConjugateRoots
+module
+
+public import RPH.ConjugateRoots
+
+@[expose] public section
+
 
 /-! Composition of conjugate sums as a monic polynomial.  Separation is needed
 for the root obstruction, whereas the symmetry holds for arbitrary weights. -/

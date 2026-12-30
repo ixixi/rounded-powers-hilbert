@@ -1,4 +1,9 @@
-import RPH.KummerMinor
+module
+
+public import RPH.KummerMinor
+
+@[expose] public section
+
 
 /-! The divisor test separates constant relations from finitely many
 individual principal-divisor questions. -/

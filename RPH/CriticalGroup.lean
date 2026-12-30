@@ -1,5 +1,10 @@
-import RPH.CriticalOpen
-import RPH.CriticalScale
+module
+
+public import RPH.CriticalOpen
+public import RPH.CriticalScale
+
+@[expose] public section
+
 
 /-! Noncollision of critical values with any prescribed finite set of nonzero shifts. -/
 noncomputable section

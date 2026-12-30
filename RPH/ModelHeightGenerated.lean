@@ -1,6 +1,11 @@
-import RPH.ModelHeightProduct
-import RPH.ModelHeightNormalize
-import RPH.ModelHeightRefine
+module
+
+public import RPH.ModelHeightProduct
+public import RPH.ModelHeightNormalize
+public import RPH.ModelHeightRefine
+
+@[expose] public section
+
 
 /-! The generated auxiliary lines and the big line on the resolved
 model. All integral sections belong to one family of Segre coordinates. -/

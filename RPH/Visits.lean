@@ -1,5 +1,10 @@
-import RPH.CoverLattice
-import Mathlib.Topology.Order.LiminfLimsup
+module
+
+public import RPH.CoverLattice
+public import Mathlib.Topology.Order.LiminfLimsup
+
+@[expose] public section
+
 
 /-! Optimal asymptotic frequency of visits to a fixed thin set. -/
 noncomputable section

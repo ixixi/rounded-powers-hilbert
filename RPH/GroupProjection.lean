@@ -1,4 +1,9 @@
-import RPH.GroupComparison
+module
+
+public import RPH.GroupComparison
+
+@[expose] public section
+
 
 /-! Restriction onto the earlier splitting group and the simultaneous
 action on the copies of the current degree. -/

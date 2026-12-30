@@ -1,4 +1,9 @@
-import RPH.OrderedGeometricTravel
+module
+
+public import RPH.OrderedGeometricTravel
+
+@[expose] public section
+
 
 /-! Along the fixed-product line the last coefficient is transported
 by the same map on constants as the prescribed product of the lifts. -/

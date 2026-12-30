@@ -1,5 +1,10 @@
-import RPH.BoxHalfAsymptotic
-import RPH.BoxRatio
+module
+
+public import RPH.BoxHalfAsymptotic
+public import RPH.BoxRatio
+
+@[expose] public section
+
 
 /-! The corrected counts in §6.2, without assuming containment of corrected indices. -/
 noncomputable section

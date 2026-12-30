@@ -1,6 +1,11 @@
-import RPH.SimplePrimeSections
-import RPH.SimplePrimePole
-import RPH.ModelCommon
+module
+
+public import RPH.SimplePrimeSections
+public import RPH.SimplePrimePole
+public import RPH.ModelCommon
+
+@[expose] public section
+
 
 /-! Apply the squarefree horizontal bound and the vertical correction to a
 single smooth model with both logarithmic metrics. -/

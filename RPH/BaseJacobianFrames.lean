@@ -1,4 +1,9 @@
-import RPH.BasePullStalk
+module
+
+public import RPH.BasePullStalk
+
+@[expose] public section
+
 
 /-! Differential frames on the smooth parameter model.
 Their generators and the coefficients of their dual derivations

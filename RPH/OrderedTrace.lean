@@ -1,4 +1,9 @@
-import RPH.LocalPermutationApply
+module
+
+public import RPH.LocalPermutationApply
+
+@[expose] public section
+
 
 /-! Simultaneous continuation preserves the complete ordering at every
 point of the path, by uniqueness of lifts and the fibre cardinality. -/

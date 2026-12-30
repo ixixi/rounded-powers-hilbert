@@ -1,5 +1,10 @@
-import RPH.SparseRank
-import Mathlib.LinearAlgebra.Matrix.Rank
+module
+
+public import RPH.SparseRank
+public import Mathlib.LinearAlgebra.Matrix.Rank
+
+@[expose] public section
+
 
 /-! Removing a redundant column and solving for a linear combination. -/
 noncomputable section

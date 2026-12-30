@@ -1,5 +1,10 @@
-import RPH.EdgeField
-import RPH.EdgeResult
+module
+
+public import RPH.EdgeField
+public import RPH.EdgeResult
+
+@[expose] public section
+
 
 /-! The complete one-coordinate criterion. -/
 noncomputable section

@@ -1,5 +1,10 @@
-import RPH.ModelGeneric
-import Mathlib.AlgebraicGeometry.Morphisms.Separated
+module
+
+public import RPH.ModelGeneric
+public import Mathlib.AlgebraicGeometry.Morphisms.Separated
+
+@[expose] public section
+
 
 /-! Reduction in an affine chart of a separated target, applied to each
 projective-line coordinate, including the reciprocals of the torus coordinates. -/

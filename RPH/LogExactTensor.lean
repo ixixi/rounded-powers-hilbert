@@ -1,4 +1,9 @@
-import RPH.LogTensor
+module
+
+public import RPH.LogTensor
+
+@[expose] public section
+
 
 /-! A local tensor product of generators is again a generator, including
 after transporting by a line bundle isomorphism. -/

@@ -1,6 +1,11 @@
-import RPH.BoundaryDegree
-import RPH.Linear
-import RPH.Failure
+module
+
+public import RPH.BoundaryDegree
+public import RPH.Linear
+public import RPH.Failure
+
+@[expose] public section
+
 
 /-! Cylinder and a single translate for infinitely many square times. -/
 noncomputable section

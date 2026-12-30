@@ -1,4 +1,9 @@
-import RPH.BoundaryOrderCircle
+module
+
+public import RPH.BoundaryOrderCircle
+
+@[expose] public section
+
 
 /-! A circle enclosing the punctures and its orientation in the coordinate at infinity. -/
 noncomputable section

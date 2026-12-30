@@ -1,4 +1,9 @@
-import RPH.OrderedProduct
+module
+
+public import RPH.OrderedProduct
+
+@[expose] public section
+
 
 /-! Relative algebraic closedness for all three families, by monodromy
 on the indicated lines. -/

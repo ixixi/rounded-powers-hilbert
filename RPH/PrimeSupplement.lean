@@ -1,4 +1,9 @@
-import RPH.CoeffPrimes
+module
+
+public import RPH.CoeffPrimes
+
+@[expose] public section
+
 
 /-! Divisibility, the repeated-prime estimate on the original time scale,
 and extension of data given only at the admissible times. -/

@@ -1,4 +1,9 @@
-import RPH.ModelHeightAffineLimit
+module
+
+public import RPH.ModelHeightAffineLimit
+
+@[expose] public section
+
 
 /-! The bounded coordinates on an affine open of the arithmetic model
 determine a centre on the generic fibre over the same affine open. -/

@@ -1,4 +1,9 @@
-import RPH.OrderedGeometricOrdinary
+module
+
+public import RPH.OrderedGeometricOrdinary
+
+@[expose] public section
+
 
 /-! The fixed-product case of the geometric comparison. -/
 noncomputable section

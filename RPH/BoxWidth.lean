@@ -1,5 +1,10 @@
-import RPH.BoxCount
-import RPH.Limits
+module
+
+public import RPH.BoxCount
+public import RPH.Limits
+
+@[expose] public section
+
 
 /-! Exact slices give both a volume bound and a bound on a strip of fixed width. -/
 noncomputable section

@@ -1,5 +1,10 @@
-import RPH.LogDiffFrame
-import RPH.BasePullLog
+module
+
+public import RPH.LogDiffFrame
+public import RPH.BasePullLog
+
+@[expose] public section
+
 
 /-! The exact pair for the old boundary determines the pair for the
 enlarged boundary, with unchanged auxiliary metric and rational frame. -/

@@ -1,4 +1,7 @@
+module
+
 import RPHInputs
+import all RPHInputs.Results
 import Lean
 
 /-! Fixed statements for the five witnesses and the four entry points.

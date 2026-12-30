@@ -1,6 +1,11 @@
-import RPH.RootFamilies
-import RPH.Small
-import RPH.Parameters
+module
+
+public import RPH.RootFamilies
+public import RPH.Small
+public import RPH.Parameters
+
+@[expose] public section
+
 
 /-! Selecting a residue without replacing the true time by the subsequence
 index. Rational coordinates remain small over the fixed number field. -/

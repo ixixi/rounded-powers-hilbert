@@ -1,6 +1,11 @@
-import RPH.CoeffApply
-import RPH.Visits
-import RPH.EdgeQuadratic
+module
+
+public import RPH.CoeffApply
+public import RPH.Visits
+public import RPH.EdgeQuadratic
+
+@[expose] public section
+
 
 /-! A quartic base for which two adjacent coordinates pass the test,
 and three adjacent coordinates split into even and odd times. -/

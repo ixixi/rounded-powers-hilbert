@@ -1,5 +1,10 @@
-import RPH.SparseMixedSystem
-import RPH.SparseEnough
+module
+
+public import RPH.SparseMixedSystem
+public import RPH.SparseEnough
+
+@[expose] public section
+
 
 /-! Saturation of the logarithmic row module by reduction at every
 prime divisor and induction on the common denominator. -/

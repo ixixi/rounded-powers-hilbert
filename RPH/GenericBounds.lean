@@ -1,5 +1,10 @@
-import RPH.LocalGrowth
-import RPH.GenericImage
+module
+
+public import RPH.LocalGrowth
+public import RPH.GenericImage
+
+@[expose] public section
+
 
 /-! Arithmetic bounds for the actual rows and their local translates. -/
 noncomputable section

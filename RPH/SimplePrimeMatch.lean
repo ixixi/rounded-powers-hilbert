@@ -1,4 +1,9 @@
-import RPH.SimplePrimePair
+module
+
+public import RPH.SimplePrimePair
+
+@[expose] public section
+
 
 /-! Match both sections in arithmetic frames around a single reduction. -/
 noncomputable section

@@ -1,7 +1,12 @@
-import RPH.Classification
-import Mathlib.Order.Filter.FilterProduct
-import Mathlib.RingTheory.Localization.Integral
-import Mathlib.RingTheory.Trace.Basic
+module
+
+public import RPH.Classification
+public import Mathlib.Order.Filter.FilterProduct
+public import Mathlib.RingTheory.Localization.Integral
+public import Mathlib.RingTheory.Trace.Basic
+
+@[expose] public section
+
 
 /-! Thin descent on integer inputs. A hypothetical nonthin image defines
 an ultrafilter avoiding all rational thin sets. Its rational germs algebraic

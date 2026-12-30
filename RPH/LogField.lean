@@ -1,4 +1,9 @@
-import RPH.HeightBigCover
+module
+
+public import RPH.HeightBigCover
+
+@[expose] public section
+
 
 /-! Identify the function field of the resolved graph with the field
 of the original extension. This comparison is used on every chart. -/

@@ -1,4 +1,9 @@
-import RPH.BoundaryOrderGaps
+module
+
+public import RPH.BoundaryOrderGaps
+
+@[expose] public section
+
 
 /-! Split a positive circular path at its leftmost point. -/
 noncomputable section

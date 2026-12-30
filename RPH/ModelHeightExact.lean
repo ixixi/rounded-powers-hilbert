@@ -1,5 +1,10 @@
-import RPH.ModelHeightUnit
-import RPH.HeightBigHermitian
+module
+
+public import RPH.ModelHeightUnit
+public import RPH.HeightBigHermitian
+
+@[expose] public section
+
 
 /-! For the maximum metric and sections generating over the ring of
 integers, the Weil height equals the projective height of their values

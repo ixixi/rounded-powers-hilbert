@@ -1,4 +1,9 @@
-import RPH.FreeClosureAction
+module
+
+public import RPH.FreeClosureAction
+
+@[expose] public section
+
 
 /-! Dominance on the fixed loci for reciprocal pairs. -/
 noncomputable section

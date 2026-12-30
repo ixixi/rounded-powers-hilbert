@@ -1,5 +1,10 @@
-import RPH.LogCoordinate
-import RPH.LogFibre
+module
+
+public import RPH.LogCoordinate
+public import RPH.LogFibre
+
+@[expose] public section
+
 
 /-! All the original and translated affine coordinates are regular
 outside the single boundary prescribed by the resolution. -/

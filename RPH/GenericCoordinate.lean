@@ -1,7 +1,12 @@
-import RPH.GenericBack
-import RPH.ConstantFields
-import Mathlib.Algebra.MvPolynomial.Funext
-import Mathlib.RingTheory.AlgebraicIndependent.Transcendental
+module
+
+public import RPH.GenericBack
+public import RPH.ConstantFields
+public import Mathlib.Algebra.MvPolynomial.Funext
+public import Mathlib.RingTheory.AlgebraicIndependent.Transcendental
+
+@[expose] public section
+
 
 /-! Independence and generation of the field of recovered coordinates. -/
 noncomputable section

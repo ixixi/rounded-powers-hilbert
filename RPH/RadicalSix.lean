@@ -1,6 +1,11 @@
-import RPH.RadicalCyclotomic
-import Mathlib.RingTheory.Polynomial.Cyclotomic.Expand
-import Mathlib.GroupTheory.SpecificGroups.Cyclic
+module
+
+public import RPH.RadicalCyclotomic
+public import Mathlib.RingTheory.Polynomial.Cyclotomic.Expand
+public import Mathlib.GroupTheory.SpecificGroups.Cyclic
+
+@[expose] public section
+
 
 /-! The sixth roots of unity, the quadratic splitting field, and the group C₂. -/
 noncomputable section

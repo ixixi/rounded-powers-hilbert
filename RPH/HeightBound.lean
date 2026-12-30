@@ -1,4 +1,9 @@
-import RPH.HeightBoundSequence
+module
+
+public import RPH.HeightBoundSequence
+
+@[expose] public section
+
 
 /-! Choose the pulled-back big bundle and maximum metric before specializing.
 The linear bound for the fixed-field inequality is obtained via the

@@ -1,6 +1,11 @@
-import RPH.BaseModel
-import RPH.LogSmooth
-import Mathlib.AlgebraicGeometry.Normalization
+module
+
+public import RPH.BaseModel
+public import RPH.LogSmooth
+public import Mathlib.AlgebraicGeometry.Normalization
+
+@[expose] public section
+
 
 /-! The smooth model factors through the normalization of a target
 in the given covering field. We first normalize the smooth source

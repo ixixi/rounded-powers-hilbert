@@ -1,8 +1,13 @@
-import Mathlib.Algebra.MvPolynomial.PDeriv
-import Mathlib.RingTheory.KrullDimension.Polynomial
-import Mathlib.RingTheory.Ideal.UFD
-import Mathlib.RingTheory.MvPolynomial.Basic
-import Mathlib.Algebra.Squarefree.Basic
+module
+
+public import Mathlib.Algebra.MvPolynomial.PDeriv
+public import Mathlib.RingTheory.KrullDimension.Polynomial
+public import Mathlib.RingTheory.Ideal.UFD
+public import Mathlib.RingTheory.MvPolynomial.Basic
+public import Mathlib.Algebra.Squarefree.Basic
+
+@[expose] public section
+
 
 /-! Minimal relations and the height of a prime detected by one partial derivative. -/
 noncomputable section

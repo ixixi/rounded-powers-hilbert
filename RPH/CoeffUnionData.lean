@@ -1,4 +1,9 @@
-import RPH.CoeffUnion
+module
+
+public import RPH.CoeffUnion
+
+@[expose] public section
+
 
 /-! From a single real-valued Laurent polynomial to the place-indexed
 input. Only the coefficients in the distinguished embedding are given. -/

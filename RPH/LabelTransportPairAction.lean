@@ -1,5 +1,10 @@
-import RPH.LabelTransportPair
-import Mathlib.Algebra.Group.Subgroup.Pointwise
+module
+
+public import RPH.LabelTransportPair
+public import Mathlib.Algebra.Group.Subgroup.Pointwise
+
+@[expose] public section
+
 
 /-! Regular deck action on each ordinary reciprocal fiber. -/
 noncomputable section

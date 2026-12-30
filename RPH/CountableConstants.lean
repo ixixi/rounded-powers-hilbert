@@ -1,4 +1,9 @@
-import RPH.ConstantMove
+module
+
+public import RPH.ConstantMove
+
+@[expose] public section
+
 
 /-! The countable constant field can include independent affine variables.
 The scalar argument of ConstantMove only needs characteristic zero. -/

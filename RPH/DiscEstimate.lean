@@ -1,7 +1,12 @@
-import RPH.DiscIndex
-import RPH.SimplePrimeRad
-import RPH.Diagonal
-import RPH.RadicalFull
+module
+
+public import RPH.DiscIndex
+public import RPH.SimplePrimeRad
+public import RPH.Diagonal
+public import RPH.RadicalFull
+
+@[expose] public section
+
 
 /-! Transfer to the field discriminant, retaining the full index. -/
 

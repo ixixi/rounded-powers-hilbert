@@ -1,4 +1,9 @@
-import RPH.LogChart
+module
+
+public import RPH.LogChart
+
+@[expose] public section
+
 
 /-! Evaluation of regular sections in the model frames outside the chosen
 places, and in the generator metric on the projective lines inside. -/

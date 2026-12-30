@@ -1,5 +1,10 @@
-import RPH.BoxObservation
-import RPH.FixedSpecialization
+module
+
+public import RPH.BoxObservation
+public import RPH.FixedSpecialization
+
+@[expose] public section
+
 
 /-! Exact local logarithmic growth in the translated Laurent coordinates. -/
 noncomputable section

@@ -1,5 +1,10 @@
-import RPH.MovingTotalBases
-import RPH.FixedSpecialization
+module
+
+public import RPH.MovingTotalBases
+public import RPH.FixedSpecialization
+
+@[expose] public section
+
 
 /-! The numerical liminf for moving bases. The upper bound for the
 individual rows ensures that this is an ordinary real liminf. -/

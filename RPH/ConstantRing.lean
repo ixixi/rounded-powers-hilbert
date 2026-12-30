@@ -1,4 +1,9 @@
-import RPH.ConstantFields
+module
+
+public import RPH.ConstantFields
+
+@[expose] public section
+
 
 /-! Denominators can be chosen over the smaller field. Integrality
 over a localization of a polynomial ring supplies this fact without

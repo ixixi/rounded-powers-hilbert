@@ -1,4 +1,9 @@
-import RPH.LogVolume
+module
+
+public import RPH.LogVolume
+
+@[expose] public section
+
 
 /-! Coefficients of the parameter volume form and the ordinary
 Jacobian of the product chart. All rows use the fixed ground field. -/

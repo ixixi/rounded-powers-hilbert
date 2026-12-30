@@ -1,4 +1,9 @@
-import RPH.ModelHeightApply
+module
+
+public import RPH.ModelHeightApply
+
+@[expose] public section
+
 
 /-! Generation on an integral model implies the finite-place supremum
 bound. Compare a generator at the closed point with a frame on an open

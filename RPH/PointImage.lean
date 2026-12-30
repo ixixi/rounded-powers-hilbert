@@ -1,5 +1,10 @@
-import RPH.PointNormalization
-import RPH.PointDescent
+module
+
+public import RPH.PointNormalization
+public import RPH.PointDescent
+
+@[expose] public section
+
 
 /-! A failed regularity test gives a thin image of all points of a
 normal affine source, also on descent to any finite separable subfield. -/

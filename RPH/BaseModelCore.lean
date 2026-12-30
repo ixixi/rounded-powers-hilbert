@@ -1,4 +1,9 @@
-import RPH.ProjectiveModel
+module
+
+public import RPH.ProjectiveModel
+
+@[expose] public section
+
 
 /-! A smooth projective model of the parameter field and a morphism
 from a resolved covering model, with the prescribed map of fields. -/

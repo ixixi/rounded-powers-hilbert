@@ -1,7 +1,12 @@
-import RPH.NoSmallPole
-import RPH.IntegralObservation
-import RPH.PrimePower
-import Mathlib.RingTheory.Etale.Locus
+module
+
+public import RPH.NoSmallPole
+public import RPH.IntegralObservation
+public import RPH.PrimePower
+public import Mathlib.RingTheory.Etale.Locus
+
+@[expose] public section
+
 
 /-! Purity and the pole estimate are separate geometric inputs. The residue
 sequence and the ring over which the height-one prime is taken are fixed. -/

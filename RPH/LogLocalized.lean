@@ -1,5 +1,10 @@
-import RPH.LogApply
-import RPH.ModelHeightLogInput
+module
+
+public import RPH.LogApply
+public import RPH.ModelHeightLogInput
+
+@[expose] public section
+
 
 /-! The open chart may be shrunk after the polar equations have been
 chosen. The integral frames and continuous norms involve just the

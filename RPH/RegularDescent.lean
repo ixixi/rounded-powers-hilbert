@@ -1,5 +1,10 @@
-import RPH.RegularUniversal
-import RPH.RegularFinite
+module
+
+public import RPH.RegularUniversal
+public import RPH.RegularFinite
+
+@[expose] public section
+
 
 /-! Descent of rational membership under a change of complex constants. -/
 noncomputable section

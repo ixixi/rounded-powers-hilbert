@@ -1,6 +1,11 @@
-import RPH.ModelHeightCriterion
-import Mathlib.AlgebraicGeometry.ProjectiveSpectrum.Proper
-import Mathlib.AlgebraicGeometry.Morphisms.Immersion
+module
+
+public import RPH.ModelHeightCriterion
+public import Mathlib.AlgebraicGeometry.ProjectiveSpectrum.Proper
+public import Mathlib.AlgebraicGeometry.Morphisms.Immersion
+
+@[expose] public section
+
 
 /-! Projective closures of an affine model and finitely many maps. The
 extensions of the maps are constructed by successive projective graphs. -/

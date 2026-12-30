@@ -1,4 +1,9 @@
-import RPH.BoxCost
+module
+
+public import RPH.BoxCost
+
+@[expose] public section
+
 
 /-! Bounds for the height and the outside cost of a root of a monic equation. -/
 noncomputable section

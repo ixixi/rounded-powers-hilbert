@@ -1,7 +1,12 @@
-import RPH.GroupStage
-import RPH.GroupEarlier
-import RPH.GroupInduction
-import RPH.GroupUnchanged
+module
+
+public import RPH.GroupStage
+public import RPH.GroupEarlier
+public import RPH.GroupInduction
+public import RPH.GroupUnchanged
+
+@[expose] public section
+
 
 /-! The geometric proof for a finite family of shifted polynomials.
 The other parameters may be retained as independent constants at

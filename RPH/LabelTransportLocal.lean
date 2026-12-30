@@ -1,4 +1,9 @@
-import RPH.LabelTransportMap
+module
+
+public import RPH.LabelTransportMap
+
+@[expose] public section
+
 /-! A two-block involution determines its own crossing bijection.
 A permutation fixing the complement of one block is a local loop. -/
 noncomputable section

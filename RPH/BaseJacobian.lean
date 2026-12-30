@@ -1,6 +1,11 @@
-import RPH.BaseJacobianEquations
-import RPH.BasePullLog
-import RPH.BasePullPole
+module
+
+public import RPH.BaseJacobianEquations
+public import RPH.BasePullLog
+public import RPH.BasePullPole
+
+@[expose] public section
+
 
 /-! Applying the Jacobian decomposition and the vertical correction
 to the same logarithmic frames, before any power of the pole is used. -/

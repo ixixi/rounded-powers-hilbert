@@ -1,5 +1,10 @@
-import RPH.LogEffective
-import RPH.PureParameter
+module
+
+public import RPH.LogEffective
+public import RPH.PureParameter
+
+@[expose] public section
+
 
 /-! On the interior the local equation is a multiple of the usual
 Jacobian. The exponent at a ramified divisor and the vanishing at a

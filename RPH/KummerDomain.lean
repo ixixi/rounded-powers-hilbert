@@ -1,4 +1,9 @@
-import RPH.KummerChart
+module
+
+public import RPH.KummerChart
+
+@[expose] public section
+
 
 /-! A finite free root algebra over an integral base is integral
 exactly when adjoining a tuple of roots has maximal degree. -/

@@ -1,6 +1,11 @@
-import RPH.Groups
-import RPH.Regular
-import Mathlib.Algebra.MvPolynomial.Funext
+module
+
+public import RPH.Groups
+public import RPH.Regular
+public import Mathlib.Algebra.MvPolynomial.Funext
+
+@[expose] public section
+
 /-! A polynomial ring in the roots of a single factor and the remaining parameters. -/
 noncomputable section
 open Polynomial Equiv RPH.Groups

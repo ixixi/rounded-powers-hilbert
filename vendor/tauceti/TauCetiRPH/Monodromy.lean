@@ -3,9 +3,14 @@ Copyright (c) 2026 The Tau Ceti contributors. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: The Tau Ceti contributors
 -/
-import Mathlib.Topology.Homotopy.Lifting
-import Mathlib.CategoryTheory.SingleObj
-import Mathlib.CategoryTheory.Equivalence
+module
+
+public import Mathlib.Topology.Homotopy.Lifting
+public import Mathlib.CategoryTheory.SingleObj
+public import Mathlib.CategoryTheory.Equivalence
+
+@[expose] public section
+
 /- Selected declarations from TauCeti 0b489ca4d4c3b3b23a5ae00c01836f9b31f255ba.
    Module headers and import paths adapted for Lean 4.35.0. See the accompanying README. -/
 section

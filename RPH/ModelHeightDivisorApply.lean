@@ -1,4 +1,9 @@
-import RPH.ModelHeightDivisor
+module
+
+public import RPH.ModelHeightDivisor
+
+@[expose] public section
+
 
 /-! The pole estimate using the sections cutting out precisely the
 prescribed effective Cartier divisors on one model. -/

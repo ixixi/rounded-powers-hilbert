@@ -1,5 +1,10 @@
-import RPH.CoeffArithmetic
-import RPH.SimplePrimeRows
+module
+
+public import RPH.CoeffArithmetic
+public import RPH.SimplePrimeRows
+
+@[expose] public section
+
 
 /-! Interpret each of the projected coordinates in the Laurent ring. -/
 noncomputable section

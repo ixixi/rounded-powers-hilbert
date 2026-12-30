@@ -1,5 +1,10 @@
-import RPH.SimplePrimeQuadratic
-import RPH.SimplePrimeRadSqueeze
+module
+
+public import RPH.SimplePrimeQuadratic
+public import RPH.SimplePrimeRadSqueeze
+
+@[expose] public section
+
 
 /-! Even for one coordinate below the threshold, the finite-place
 correction can have linear size. -/

@@ -1,6 +1,11 @@
-import RPH.PointImage
-import RPH.SplitPower
-import RPH.RegularRecovered
+module
+
+public import RPH.PointImage
+public import RPH.SplitPower
+public import RPH.RegularRecovered
+
+@[expose] public section
+
 
 /-! The iterated field of rational functions is the fraction field
 of the Laurent chart with all affine coordinates present. -/

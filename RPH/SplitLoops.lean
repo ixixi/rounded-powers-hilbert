@@ -1,8 +1,13 @@
-import RPH.Powers
-import Mathlib.Analysis.Complex.CoveringMap
-import Mathlib.Analysis.Convex.Contractible
-import Mathlib.Topology.Homotopy.Lifting
-import Mathlib.Topology.Homotopy.Product
+module
+
+public import RPH.Powers
+public import Mathlib.Analysis.Complex.CoveringMap
+public import Mathlib.Analysis.Convex.Contractible
+public import Mathlib.Topology.Homotopy.Lifting
+public import Mathlib.Topology.Homotopy.Product
+
+@[expose] public section
+
 
 /-! The fundamental group of the complex torus times affine space,
 computed by lifting the coordinate loops through the exponential. -/

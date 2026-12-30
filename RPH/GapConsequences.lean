@@ -1,5 +1,10 @@
-import RPH.GapSquarefree
-import RPH.FixedSpecialization
+module
+
+public import RPH.GapSquarefree
+public import RPH.FixedSpecialization
+
+@[expose] public section
+
 
 /-! The squarefree-part exclusion and the consequences of the threshold
 for two consecutive powers. -/

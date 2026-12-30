@@ -1,6 +1,11 @@
-import RPH.GenericBack
-import RPH.ConstantMove
-import Mathlib.Algebra.MvPolynomial.Funext
+module
+
+public import RPH.GenericBack
+public import RPH.ConstantMove
+public import Mathlib.Algebra.MvPolynomial.Funext
+
+@[expose] public section
+
 
 /-! The affine reconstruction is dominant at the generic torus point.
 Only dominance at the first power is used here. -/

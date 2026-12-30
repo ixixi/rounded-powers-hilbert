@@ -1,6 +1,11 @@
-import RPH.SparseEvaluation
-import RPH.SparseDifferentiate
-import RPH.SparseRankBound
+module
+
+public import RPH.SparseEvaluation
+public import RPH.SparseDifferentiate
+public import RPH.SparseRankBound
+
+@[expose] public section
+
 
 /-! Rank on the torus and on its product-one slice at every point
 having at most one additional algebraic relation. -/

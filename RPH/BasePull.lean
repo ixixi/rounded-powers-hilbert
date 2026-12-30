@@ -1,5 +1,10 @@
-import RPH.BasePullDivisor
-import RPH.BasePullLower
+module
+
+public import RPH.BasePullDivisor
+public import RPH.BasePullLower
+
+@[expose] public section
+
 
 /-! The actual correction metrics have small heights on one common chart.
 The parameter sections have the ratios of the projected coordinates. -/

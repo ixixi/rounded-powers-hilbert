@@ -1,5 +1,10 @@
-import RPH.GroupIntegral
-import RPH.JointAction
+module
+
+public import RPH.GroupIntegral
+public import RPH.JointAction
+
+@[expose] public section
+
 
 /-! The orderings satisfying the weighted equations form a coset
 of the simultaneous Galois image. -/

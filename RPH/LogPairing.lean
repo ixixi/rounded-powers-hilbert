@@ -1,4 +1,9 @@
-import RPH.LogCut
+module
+
+public import RPH.LogCut
+
+@[expose] public section
+
 
 /-! Compute the action of a generic functional on the actual canonical
 line tensored with the line cutting the boundary. -/

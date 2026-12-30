@@ -1,5 +1,10 @@
-import RPH.SimplePrimeGapArch
-import RPH.DiscFields
+module
+
+public import RPH.SimplePrimeGapArch
+public import RPH.DiscFields
+
+@[expose] public section
+
 
 /-! The three prime sums for gaps below an infinite threshold. -/
 noncomputable section

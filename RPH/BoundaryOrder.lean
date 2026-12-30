@@ -1,4 +1,9 @@
-import RPH.BoundaryOrderOuter
+module
+
+public import RPH.BoundaryOrderOuter
+
+@[expose] public section
+
 
 /-! A single system of generating positive meridians with prescribed radius
 bounds and a compatible boundary order. In the coordinate at infinity,

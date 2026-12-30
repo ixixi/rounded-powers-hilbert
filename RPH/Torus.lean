@@ -1,7 +1,12 @@
-import RPH.Limits
-import Mathlib.RingTheory.AlgebraicIndependent.Basic
-import Mathlib.Analysis.Complex.Polynomial.Basic
-import Mathlib.FieldTheory.AlgebraicClosure
+module
+
+public import RPH.Limits
+public import Mathlib.RingTheory.AlgebraicIndependent.Basic
+public import Mathlib.Analysis.Complex.Polynomial.Basic
+public import Mathlib.FieldTheory.AlgebraicClosure
+
+@[expose] public section
+
 
 /-! The local difference space, the function-field criterion, and the case in
 which every direction is free. We use multiplicative valuations at finite

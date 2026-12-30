@@ -1,5 +1,10 @@
-import RPH.Torus
-import Mathlib.LinearAlgebra.Matrix.Adjugate
+module
+
+public import RPH.Torus
+public import Mathlib.LinearAlgebra.Matrix.Adjugate
+
+@[expose] public section
+
 
 /-! The common-power argument and the maximal-minor test on a character
 lattice. A divisor valuation never replaces a test at an exceptional prime. -/

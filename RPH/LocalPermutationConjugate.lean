@@ -1,4 +1,9 @@
-import RPH.LocalPermutationFree
+module
+
+public import RPH.LocalPermutationFree
+
+@[expose] public section
+
 
 /-! Conjugating the positive local rotation gives a cycle on each specified
 block, still fixing every other block. -/

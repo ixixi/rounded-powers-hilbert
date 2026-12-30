@@ -1,4 +1,9 @@
-import RPH.BoxSpace
+module
+
+public import RPH.BoxSpace
+
+@[expose] public section
+
 
 /-! The actual field-valued map. The last block is indexed by none. -/
 noncomputable section

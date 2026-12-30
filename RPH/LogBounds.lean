@@ -1,4 +1,9 @@
-import RPH.LogOpen
+module
+
+public import RPH.LogOpen
+
+@[expose] public section
+
 
 /-! A finite family of base sections and one exponent suffice on every
 normal affine open. The specialization uses a common local fraction

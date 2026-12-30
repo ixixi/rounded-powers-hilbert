@@ -1,6 +1,11 @@
-import RPH.FactorCompact
-import RPH.MonicFactor
-import Mathlib.RingTheory.Polynomial.GaussNorm
+module
+
+public import RPH.FactorCompact
+public import RPH.MonicFactor
+public import Mathlib.RingTheory.Polynomial.GaussNorm
+
+@[expose] public section
+
 
 /-! Kronecker substitution preserves the exact local maximum norm at every
 place. The real coefficient norm is the norm of a finite vector. -/

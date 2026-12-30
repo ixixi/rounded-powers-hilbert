@@ -1,4 +1,9 @@
-import RPH.BoxKernel
+module
+
+public import RPH.BoxKernel
+
+@[expose] public section
+
 
 /-! At each place translate back the retained monomials. They give a basis of
 the same image in the extension field. -/

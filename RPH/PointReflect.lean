@@ -1,5 +1,10 @@
-import RPH.PointFraction
-import RPH.ConstantDescent
+module
+
+public import RPH.PointFraction
+public import RPH.ConstantDescent
+
+@[expose] public section
+
 
 /-! Descent to the field of definition in the translated chart. -/
 noncomputable section

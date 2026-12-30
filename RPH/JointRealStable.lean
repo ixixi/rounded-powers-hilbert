@@ -1,4 +1,9 @@
-import RPH.JointRealSplit
+module
+
+public import RPH.JointRealSplit
+
+@[expose] public section
+
 
 /-! Disjoint sign-changing intervals and stability under coefficient perturbations. -/
 noncomputable section

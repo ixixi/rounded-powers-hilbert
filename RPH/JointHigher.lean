@@ -1,4 +1,9 @@
-import RPH.JointLower
+module
+
+public import RPH.JointLower
+
+@[expose] public section
+
 /-! Constant-term translations and separation on a diagonal. -/
 noncomputable section
 open Polynomial Equiv RPH.Groups

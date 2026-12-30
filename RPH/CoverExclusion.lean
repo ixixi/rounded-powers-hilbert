@@ -1,4 +1,9 @@
-import RPH.CoverLattice
+module
+
+public import RPH.CoverLattice
+
+@[expose] public section
+
 
 /-! Exponential avoidance in the extended nonnegative reals. The empty
 intersection has infimum infinity. -/

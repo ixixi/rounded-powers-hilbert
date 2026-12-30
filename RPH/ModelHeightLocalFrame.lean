@@ -1,4 +1,9 @@
-import RPH.ModelHeightSelected
+module
+
+public import RPH.ModelHeightSelected
+
+@[expose] public section
+
 
 /-! Arithmetic generators give local frames with regular coefficients
 and a normalized coefficient equal to one. -/

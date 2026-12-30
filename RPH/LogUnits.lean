@@ -1,4 +1,9 @@
-import RPH.LogLocal
+module
+
+public import RPH.LogLocal
+
+@[expose] public section
+
 
 /-! Equality up to an actual local unit in the function field. -/
 noncomputable section

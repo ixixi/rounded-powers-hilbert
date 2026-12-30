@@ -1,6 +1,11 @@
-import RPH.DiscRounded
-import RPH.AppliedHeights
-import RPH.PowerFamily
+module
+
+public import RPH.DiscRounded
+public import RPH.AppliedHeights
+public import RPH.PowerFamily
+
+@[expose] public section
+
 
 /-! Full coefficient space and the root-field formulation. -/
 

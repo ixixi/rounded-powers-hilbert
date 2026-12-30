@@ -1,4 +1,9 @@
-import RPH.FiniteMatrixData
+module
+
+public import RPH.FiniteMatrixData
+
+@[expose] public section
+
 
 /-! Exact box sizes and the cost of the omitted columns, including empty boxes. -/
 noncomputable section

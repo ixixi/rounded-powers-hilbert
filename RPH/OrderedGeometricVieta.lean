@@ -1,4 +1,9 @@
-import RPH.OrderedGeometricPresentation
+module
+
+public import RPH.OrderedGeometricPresentation
+
+@[expose] public section
+
 
 /-! Universal polynomials for the unrestricted and fixed constant
 term. Coefficient extraction gives uniqueness over arbitrary rings. -/

@@ -1,5 +1,10 @@
-import RPH.EdgeField
-import RPH.EdgeResult
+module
+
+public import RPH.EdgeField
+public import RPH.EdgeResult
+
+@[expose] public section
+
 
 /-! No exceptional powers for the two nonintegral bases. -/
 noncomputable section

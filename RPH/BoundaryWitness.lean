@@ -1,5 +1,10 @@
-import RPH.BoundaryImage
-import RPH.BoundaryTrace
+module
+
+public import RPH.BoundaryImage
+public import RPH.BoundaryTrace
+
+@[expose] public section
+
 
 /-! One translate on an infinite subsequence of the precise even
 progression in the threshold argument. -/

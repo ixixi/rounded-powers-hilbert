@@ -1,5 +1,10 @@
-import RPH.BaseModelExist
-import RPH.BaseModelGraph
+module
+
+public import RPH.BaseModelExist
+public import RPH.BaseModelGraph
+
+@[expose] public section
+
 
 /-! A covering model projecting to the fixed parameter model. The
 finite list of affine generators of the parameter chart is included

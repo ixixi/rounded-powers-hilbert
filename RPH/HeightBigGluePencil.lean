@@ -1,4 +1,9 @@
-import RPH.HeightBigGlueLine
+module
+
+public import RPH.HeightBigGlueLine
+
+@[expose] public section
+
 
 /-! Two regular coordinates which are inverses on the overlap
 give the two generating homogeneous sections. -/

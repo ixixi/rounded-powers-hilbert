@@ -1,4 +1,9 @@
-import RPH.BoxHalfStrip
+module
+
+public import RPH.BoxHalfStrip
+
+@[expose] public section
+
 
 /-! The volume and fixed-width asymptotics with real-valued counts. -/
 noncomputable section

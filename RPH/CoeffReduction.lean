@@ -1,5 +1,10 @@
-import RPH.CoeffClass
-import RPH.CoeffPeriods
+module
+
+public import RPH.CoeffClass
+public import RPH.CoeffPeriods
+
+@[expose] public section
+
 
 /-! Exact local and global criteria in terms of the positive-degree coefficient array. -/
 noncomputable section

@@ -1,5 +1,10 @@
-import RPH.RegularProjection
-import RPH.RootGeometry
+module
+
+public import RPH.RegularProjection
+public import RPH.RootGeometry
+
+@[expose] public section
+
 
 /-! The target field is C(Z)(t). Separate the countability needed for
 the change of constants from the two substitutions. -/

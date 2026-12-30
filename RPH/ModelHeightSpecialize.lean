@@ -1,4 +1,9 @@
-import RPH.ModelHeightApply
+module
+
+public import RPH.ModelHeightApply
+
+@[expose] public section
+
 
 /-! The denominator estimate on the actual germ of the polar function.
 The affine chart and all its geometric data are fixed before the

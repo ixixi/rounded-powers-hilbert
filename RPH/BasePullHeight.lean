@@ -1,5 +1,10 @@
-import RPH.BasePullReach
-import RPH.ModelHeightExact
+module
+
+public import RPH.BasePullReach
+public import RPH.ModelHeightExact
+
+@[expose] public section
+
 
 /-! Specialize the common base projection, including charts shrunk
 for the two correction sections. In the maximum metric the height

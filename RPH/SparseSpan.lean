@@ -1,4 +1,9 @@
-import RPH.SparseRank
+module
+
+public import RPH.SparseRank
+
+@[expose] public section
+
 
 /-! Number of generators for a normalized covector. -/
 noncomputable section

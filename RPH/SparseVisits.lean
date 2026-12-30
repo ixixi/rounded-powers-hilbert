@@ -1,6 +1,11 @@
-import RPH.CoeffDegree
-import RPH.SparseThreshold
-import RPH.Visits
+module
+
+public import RPH.CoeffDegree
+public import RPH.SparseThreshold
+public import RPH.Visits
+
+@[expose] public section
+
 
 /-! The optimal frequency for a sparse list is computed modulo the first
 exceptional exponent, independently of the auxiliary period. -/

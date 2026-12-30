@@ -1,4 +1,9 @@
-import RPH.GenericWeights
+module
+
+public import RPH.GenericWeights
+
+@[expose] public section
+
 
 /-! The affine-degree-zero case of genericity by exchange, with arbitrary
 small moving coefficients in the fixed number field. -/

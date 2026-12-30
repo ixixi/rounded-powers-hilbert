@@ -1,6 +1,11 @@
-import RPH.BaseJacobianForm
-import RPH.BaseJacobianFrames
-import RPH.BasePullSquare
+module
+
+public import RPH.BaseJacobianForm
+public import RPH.BaseJacobianFrames
+public import RPH.BasePullSquare
+
+@[expose] public section
+
 
 /-! The divisor of the fixed parameter volume plus twice the
 coordinate poles is effective on the parameter model itself. Its

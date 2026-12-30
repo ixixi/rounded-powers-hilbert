@@ -1,5 +1,10 @@
-import RPH.PureBranch
-import Pcf.Stacks.Purity.Tag0BMA
+module
+
+public import RPH.PureBranch
+public import Pcf.Stacks.Purity.Tag0BMA
+
+@[expose] public section
+
 
 /-! The affine form of Zariski–Nagata purity (Stacks Tag 0BMB).
 The PCF theorem indexes the points by the prime spectrum and uses heights. -/

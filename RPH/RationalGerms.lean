@@ -1,4 +1,9 @@
-import RPH.SeriesSpec
+module
+
+public import RPH.SeriesSpec
+
+@[expose] public section
+
 
 /-! Restriction to the subfield whose germs have representatives over
 the smaller coefficient field. -/

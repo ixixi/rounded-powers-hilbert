@@ -1,5 +1,10 @@
-import RPH.SparseMonomial
-import RPH.FreeClosureTorus
+module
+
+public import RPH.SparseMonomial
+public import RPH.FreeClosureTorus
+
+@[expose] public section
+
 
 /-! The sparse power sums and the optional product coordinate, in the
 Laurent presentation and in the localized polynomial presentation. -/

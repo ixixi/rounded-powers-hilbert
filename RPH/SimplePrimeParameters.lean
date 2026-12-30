@@ -1,4 +1,9 @@
-import RPH.LogFactors
+module
+
+public import RPH.LogFactors
+
+@[expose] public section
+
 
 /-! A hypersurface whose support is contained in a union of coordinate
 hyperplanes has a reduced equation given by a subproduct. -/

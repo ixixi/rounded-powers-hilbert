@@ -1,7 +1,12 @@
-import RPH.KummerOrder
-import Mathlib.FieldTheory.FinTrdeg
-import Mathlib.RingTheory.DedekindDomain.IntegralClosure
-import Mathlib.RingTheory.Valuation.LocalSubring
+module
+
+public import RPH.KummerOrder
+public import Mathlib.FieldTheory.FinTrdeg
+public import Mathlib.RingTheory.DedekindDomain.IntegralClosure
+public import Mathlib.RingTheory.Valuation.LocalSubring
+
+@[expose] public section
+
 
 /-! Normalize the standard charts of a product of projective lines in
 the given field. The intersection is computed using valuation rings. -/

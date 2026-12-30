@@ -1,4 +1,9 @@
-import RPH.ModelHeightJ
+module
+
+public import RPH.ModelHeightJ
+
+@[expose] public section
+
 
 /-! The archimedean and finite exceptional-place estimate is computed
 on the original affine chart before the auxiliary localization. -/

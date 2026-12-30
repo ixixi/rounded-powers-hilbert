@@ -1,4 +1,9 @@
-import RPH.ConjugateProduct
+module
+
+public import RPH.ConjugateProduct
+
+@[expose] public section
+
 
 /-! Extend a single evaluation to the integral closure. This permits
 lifting a special root simultaneously through every conjugate, even at a

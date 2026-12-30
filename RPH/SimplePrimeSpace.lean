@@ -1,4 +1,9 @@
-import RPH.SimplePrimeFull
+module
+
+public import RPH.SimplePrimeFull
+
+@[expose] public section
+
 
 /-! A full difference space with at least one coordinate forces a
 nontrivial torus. The empty tuple only evaluates constants. -/

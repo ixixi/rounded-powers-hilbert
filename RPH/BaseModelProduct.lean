@@ -1,4 +1,9 @@
-import RPH.BaseModelMap
+module
+
+public import RPH.BaseModelMap
+
+@[expose] public section
+
 
 /-! The compactified targets and their common boundary. Products in
 schemes use the projective lines over the integers. The projection to

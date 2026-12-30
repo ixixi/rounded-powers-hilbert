@@ -1,6 +1,11 @@
-import RPH.HeightBigRatios
-import Mathlib.Data.Finsupp.Multiset
-import Mathlib.Data.Sym.Card
+module
+
+public import RPH.HeightBigRatios
+public import Mathlib.Data.Finsupp.Multiset
+public import Mathlib.Data.Sym.Card
+
+@[expose] public section
+
 
 /-! Sections indexed by all monomials of total degree at most m.
 The unused degree is supplied by the common denominator. -/

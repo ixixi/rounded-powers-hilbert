@@ -1,4 +1,9 @@
-import RPH.Main
+module
+
+public import RPH.Main
+
+@[expose] public section
+
 
 /-! The threshold in terms of the roots of the minimal polynomial
 in the complex plane, independently of any chosen frame. -/

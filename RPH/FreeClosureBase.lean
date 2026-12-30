@@ -1,7 +1,12 @@
-import RPH.ClosedFibres
-import Mathlib.RingTheory.MvPolynomial.Symmetric.FundamentalTheorem
-import Mathlib.RingTheory.Polynomial.UniqueFactorization
-import Mathlib.Algebra.MvPolynomial.Expand
+module
+
+public import RPH.ClosedFibres
+public import Mathlib.RingTheory.MvPolynomial.Symmetric.FundamentalTheorem
+public import Mathlib.RingTheory.Polynomial.UniqueFactorization
+public import Mathlib.Algebra.MvPolynomial.Expand
+
+@[expose] public section
+
 noncomputable section
 open scoped Classical
 open MvPolynomial

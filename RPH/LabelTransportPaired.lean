@@ -1,5 +1,10 @@
-import RPH.LabelTransportCover
-import RPH.RationalCoverPairSheets
+module
+
+public import RPH.LabelTransportCover
+public import RPH.RationalCoverPairSheets
+
+@[expose] public section
+
 
 /-! Transporting a whole ordered tuple in the reciprocal covering. -/
 noncomputable section

@@ -1,5 +1,10 @@
-import RPH.RootPresentation
-import Mathlib.FieldTheory.Galois.Infinite
+module
+
+public import RPH.RootPresentation
+public import Mathlib.FieldTheory.Galois.Infinite
+
+@[expose] public section
+
 
 /-! A constant-field presentation of an intermediate root. Use an
 algebraic closure of the intermediate field to compare all embeddings.

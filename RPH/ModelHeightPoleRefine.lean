@@ -1,5 +1,10 @@
-import RPH.ModelHeightPoleRestrict
-import RPH.ModelHeightPoleEq
+module
+
+public import RPH.ModelHeightPoleRestrict
+public import RPH.ModelHeightPoleEq
+
+@[expose] public section
+
 
 /-! Regular pole equations on a finite refinement by frames of the actual
 arithmetic correction. All opens use the same integral section. -/

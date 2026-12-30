@@ -1,5 +1,10 @@
-import RPH.ModelHeightLimit
-import Mathlib.Analysis.Complex.Basic
+module
+
+public import RPH.ModelHeightLimit
+public import Mathlib.Analysis.Complex.Basic
+
+@[expose] public section
+
 
 /-! Bounded values on one affine open give a complex point on the
 same fibre. This uses the topology of the pointwise evaluations. -/

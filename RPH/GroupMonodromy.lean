@@ -1,5 +1,10 @@
-import RPH.GroupContinuation
-import RPH.GroupPencil
+module
+
+public import RPH.GroupContinuation
+public import RPH.GroupPencil
+
+@[expose] public section
+
 
 /-! For shifted monic families the simultaneous monodromy embeds
 into the generic block action over the complex rational function field. -/

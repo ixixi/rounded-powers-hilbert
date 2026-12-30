@@ -1,4 +1,9 @@
-import RPH.LocalPermutationRootArc
+module
+
+public import RPH.LocalPermutationRootArc
+
+@[expose] public section
+
 
 /-! The two reciprocal branch values really move sheets, including for N=1. -/
 noncomputable section

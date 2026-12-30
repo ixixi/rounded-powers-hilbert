@@ -1,4 +1,9 @@
-import RPH.BasePullStalk
+module
+
+public import RPH.BasePullStalk
+
+@[expose] public section
+
 
 /-! A single effective Cartier divisor on the parameter model and its
 scheme-theoretic inverse image, specified in every local ring. -/

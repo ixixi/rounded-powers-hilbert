@@ -1,4 +1,9 @@
-import RPH.FactorGeneric
+module
+
+public import RPH.FactorGeneric
+
+@[expose] public section
+
 
 /-! A failure of rational nonvanishing supplies normalized polynomials
 whose scalar coefficients have sublinear height in the actual time. -/

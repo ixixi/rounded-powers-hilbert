@@ -1,9 +1,14 @@
-import RPH.SharpTrace
-import RPH.ExactHeight
-import RPH.MonicDegreeRoots
-import RPH.OrbitDivisibility
-import RPH.FactorLabels
-import RPH.FactorCenter
+module
+
+public import RPH.SharpTrace
+public import RPH.ExactHeight
+public import RPH.MonicDegreeRoots
+public import RPH.OrbitDivisibility
+public import RPH.FactorLabels
+public import RPH.FactorCenter
+
+@[expose] public section
+
 
 /-! Bounds in Section 7. The subset resolvent uses one specialization
 of the integral closure for all the specified factors. -/

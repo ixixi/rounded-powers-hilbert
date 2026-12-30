@@ -1,5 +1,10 @@
-import RPH.SparseMixedMap
-import RPH.SparseMixedRows
+module
+
+public import RPH.SparseMixedMap
+public import RPH.SparseMixedRows
+
+@[expose] public section
+
 
 /-! Regularity for mixed positive and negative powers and for product-one families. -/
 noncomputable section

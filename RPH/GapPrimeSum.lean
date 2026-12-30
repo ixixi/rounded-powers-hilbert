@@ -1,5 +1,10 @@
-import RPH.GapGaloisPlace
-import RPH.SimplePrimeTotal
+module
+
+public import RPH.GapGaloisPlace
+public import RPH.SimplePrimeTotal
+
+@[expose] public section
+
 
 /-! Collect the finite-place correction prime by prime. -/
 noncomputable section

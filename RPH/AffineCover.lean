@@ -1,7 +1,12 @@
-import RPH.Descent
-import Mathlib.RingTheory.Polynomial.GaussLemma
-import Mathlib.RingTheory.AdjoinRoot
-import Mathlib.RingTheory.Polynomial.UniqueFactorization
+module
+
+public import RPH.Descent
+public import Mathlib.RingTheory.Polynomial.GaussLemma
+public import Mathlib.RingTheory.AdjoinRoot
+public import Mathlib.RingTheory.Polynomial.UniqueFactorization
+
+@[expose] public section
+
 
 /-! Affine charts of generically finite covers. A non-base regular function
 suffices to bound the image of a chart. Clearing the coefficients in its

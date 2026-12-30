@@ -1,5 +1,10 @@
-import RPH.LogUnits
-import RPH.LogExtend
+module
+
+public import RPH.LogUnits
+public import RPH.LogExtend
+
+@[expose] public section
+
 
 /-! A local equation of the divisor at infinity in either projective
 chart, up to multiplication by a unit. -/

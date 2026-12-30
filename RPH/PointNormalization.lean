@@ -1,6 +1,11 @@
-import RPH.PointComparison
-import RPH.LogNormalize
-import RPH.LaurentNormal
+module
+
+public import RPH.PointComparison
+public import RPH.LogNormalize
+public import RPH.LaurentNormal
+
+@[expose] public section
+
 
 /-! Factorization through the finite normalization on all points,
 without discarding the exceptional fibers of a primitive equation. -/

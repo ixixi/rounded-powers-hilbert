@@ -1,4 +1,9 @@
-import RPH.Resolvent
+module
+
+public import RPH.Resolvent
+
+@[expose] public section
+
 
 /-! Bounded integer labels for orderings and their subsets, simultaneously
 in the generic and the specialized fields. -/

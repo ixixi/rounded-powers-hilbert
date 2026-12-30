@@ -1,7 +1,12 @@
-import RPH.SimplePrimeGapReduced
-import RPH.RobustConjugates
-import RPH.GapProjection
-import RPH.SparseVisits
+module
+
+public import RPH.SimplePrimeGapReduced
+public import RPH.RobustConjugates
+public import RPH.GapProjection
+public import RPH.SparseVisits
+
+@[expose] public section
+
 
 /-! Logarithmic rank of the original consecutive-power rows, in the
 projection onto the coordinates surviving a first exceptional exponent. -/

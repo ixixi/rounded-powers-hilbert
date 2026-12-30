@@ -1,6 +1,11 @@
-import Mathlib.RingTheory.Valuation.LocalSubring
-import Mathlib.FieldTheory.IntermediateField.Adjoin.Basic
-import Mathlib.Analysis.Complex.Basic
+module
+
+public import Mathlib.RingTheory.Valuation.LocalSubring
+public import Mathlib.FieldTheory.IntermediateField.Adjoin.Basic
+public import Mathlib.Analysis.Complex.Basic
+
+@[expose] public section
+
 
 /-! The common value of the polynomial coordinates on a product fibre. -/
 noncomputable section

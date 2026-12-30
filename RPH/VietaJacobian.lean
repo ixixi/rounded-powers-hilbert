@@ -1,7 +1,12 @@
-import Mathlib.Algebra.MvPolynomial.PDeriv
-import Mathlib.LinearAlgebra.Vandermonde
-import Mathlib.RingTheory.MvPolynomial.Symmetric.Defs
-import Mathlib.RingTheory.Polynomial.Vieta
+module
+
+public import Mathlib.Algebra.MvPolynomial.PDeriv
+public import Mathlib.LinearAlgebra.Vandermonde
+public import Mathlib.RingTheory.MvPolynomial.Symmetric.Defs
+public import Mathlib.RingTheory.Polynomial.Vieta
+
+@[expose] public section
+
 
 /-! The Jacobian of the elementary symmetric functions and of the signed
 coefficients of the monic polynomial, in descending order after the leading

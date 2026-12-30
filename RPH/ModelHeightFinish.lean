@@ -1,4 +1,9 @@
-import RPH.ModelHeightReach
+module
+
+public import RPH.ModelHeightReach
+
+@[expose] public section
+
 
 /-! The model comparison for the logarithmic equation is used before
 the branch ideal, pole function, or valuation is used to select an

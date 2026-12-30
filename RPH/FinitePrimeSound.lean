@@ -1,6 +1,11 @@
-import RPH.FinitePrimeKernel
-import RPH.FiniteSquares
-import Mathlib.Algebra.CharP.Frobenius
+module
+
+public import RPH.FinitePrimeKernel
+public import RPH.FiniteSquares
+public import Mathlib.Algebra.CharP.Frobenius
+
+@[expose] public section
+
 
 /-! Correctness of the modular quintic test. Slot bounds are proved
 before reading the packed integers as coefficients in a field. -/

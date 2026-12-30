@@ -1,4 +1,9 @@
-import RPH.IntegralSharp
+module
+
+public import RPH.IntegralSharp
+
+@[expose] public section
+
 
 /-! The monic equation is first evaluated as an identity of germs.
 Only its finitely many terms have to be represented simultaneously. -/

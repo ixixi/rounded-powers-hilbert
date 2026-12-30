@@ -1,5 +1,10 @@
-import RPH.SplitComparison
-import StableAdams.AlgebraicGeometry.Analytification.ComplexPoints.EvaluationTopology
+module
+
+public import RPH.SplitComparison
+public import StableAdams.AlgebraicGeometry.Analytification.ComplexPoints.EvaluationTopology
+
+@[expose] public section
+
 
 noncomputable section
 open StableAdams.AlgebraicPermutativeCategories

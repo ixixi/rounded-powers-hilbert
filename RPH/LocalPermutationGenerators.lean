@@ -1,4 +1,9 @@
-import RPH.LocalPermutationLabels
+module
+
+public import RPH.LocalPermutationLabels
+
+@[expose] public section
+
 
 /-! Choosing the stems simultaneously for all the local permutations. -/
 noncomputable section

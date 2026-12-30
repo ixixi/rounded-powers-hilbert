@@ -1,4 +1,9 @@
-import RPH.ModelHeightPoleChart
+module
+
+public import RPH.ModelHeightPoleChart
+
+@[expose] public section
+
 
 /-! Uniform pole equations expressed in the arithmetic frames. -/
 noncomputable section

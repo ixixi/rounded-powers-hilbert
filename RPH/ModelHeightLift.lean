@@ -1,7 +1,12 @@
-import RPH.ModelHeightAvoid
-import RPH.ModelHeightUnit
-import RPH.HeightBigPower
-import RPH.HeightBigFrame
+module
+
+public import RPH.ModelHeightAvoid
+public import RPH.ModelHeightUnit
+public import RPH.HeightBigPower
+public import RPH.HeightBigFrame
+
+@[expose] public section
+
 
 /-! Lift regular functions locally at points of the generic fibre.
 An integral lift bounds the value at an extended point. -/

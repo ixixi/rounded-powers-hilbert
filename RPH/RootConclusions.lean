@@ -1,8 +1,13 @@
-import RPH.LocalPower
-import RPH.PowerRegularity
-import RPH.RootArithmetic
-import RPH.ClosedFibres
-import RPH.Groups
+module
+
+public import RPH.LocalPower
+public import RPH.PowerRegularity
+public import RPH.RootArithmetic
+public import RPH.ClosedFibres
+public import RPH.Groups
+
+@[expose] public section
+
 
 /-! The specialization and classification implications from the geometric
 and Diophantine inputs, without a rational-root hypothesis. -/

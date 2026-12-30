@@ -1,4 +1,9 @@
-import RPH.GenericApplications
+module
+
+public import RPH.GenericApplications
+
+@[expose] public section
+
 
 /-! Evaluation on the same Laurent ring used for the weight and divisor arguments. -/
 noncomputable section

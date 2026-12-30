@@ -1,6 +1,11 @@
-import RPH.ModelHeightPencil
-import Mathlib.Topology.Sheaves.SheafOfFunctions
-import Mathlib.Algebra.Category.ModuleCat.Sheaf.Submodule
+module
+
+public import RPH.ModelHeightPencil
+public import Mathlib.Topology.Sheaves.SheafOfFunctions
+public import Mathlib.Algebra.Category.ModuleCat.Sheaf.Submodule
+
+@[expose] public section
+
 
 /-! A line bundle from a choice of generating germs on a covering.
 All functions below have values in the local rings, with scalar action

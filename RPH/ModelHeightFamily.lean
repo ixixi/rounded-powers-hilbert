@@ -1,4 +1,9 @@
-import RPH.ModelHeightRatio
+module
+
+public import RPH.ModelHeightRatio
+
+@[expose] public section
+
 
 /-! A generated line with a frame on the affine chart and its coordinates
 at the prescribed field-valued point. The chart need not be open on

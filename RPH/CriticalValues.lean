@@ -1,4 +1,9 @@
-import RPH.Regular
+module
+
+public import RPH.Regular
+
+@[expose] public section
+
 
 /-! An elimination polynomial listing the values of V on the zeros of H. -/
 noncomputable section

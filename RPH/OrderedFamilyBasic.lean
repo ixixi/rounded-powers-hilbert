@@ -1,5 +1,10 @@
-import RPH.OrderedLocus
-import RPH.OrderedComponent
+module
+
+public import RPH.OrderedLocus
+public import RPH.OrderedComponent
+
+@[expose] public section
+
 
 /-! Coordinate descriptions of the ordered covers.  The coefficient map is
 part of the functor of points, also when the target ring is not a field. -/

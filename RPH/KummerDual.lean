@@ -1,6 +1,11 @@
-import RPH.Powers
-import Mathlib.FieldTheory.Galois.Infinite
-import Mathlib.RingTheory.RootsOfUnity.PrimitiveRoots
+module
+
+public import RPH.Powers
+public import Mathlib.FieldTheory.Galois.Infinite
+public import Mathlib.RingTheory.RootsOfUnity.PrimitiveRoots
+
+@[expose] public section
+
 
 /-! A subgroup of a power of the group of roots of unity is full
 if and only if its annihilator consists of the divisible vectors. -/

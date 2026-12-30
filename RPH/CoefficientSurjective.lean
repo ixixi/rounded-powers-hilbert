@@ -1,4 +1,9 @@
-import RPH.CoefficientLift
+module
+
+public import RPH.CoefficientLift
+
+@[expose] public section
+
 
 /-! The entire geometric images over any algebraically closed field. -/
 noncomputable section

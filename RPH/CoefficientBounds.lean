@@ -1,4 +1,9 @@
-import RPH.Regular
+module
+
+public import RPH.Regular
+
+@[expose] public section
+
 
 /-! Heights for fixed polynomial constructions over the integers.  The ordering of
 the quantifiers keeps the constants independent of both the number field and the point. -/

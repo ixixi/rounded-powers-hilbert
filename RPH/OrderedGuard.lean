@@ -1,4 +1,9 @@
-import RPH.OrderedSimple
+module
+
+public import RPH.OrderedSimple
+
+@[expose] public section
+
 
 /-! Freezing every coefficient above the line at an independent
 tuple satisfies the critical-value tests, even when the identification

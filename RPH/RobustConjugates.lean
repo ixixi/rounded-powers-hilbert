@@ -1,5 +1,10 @@
-import RPH.RobustFamily
-import RPH.RobustRows
+module
+
+public import RPH.RobustFamily
+public import RPH.RobustRows
+
+@[expose] public section
+
 
 /-! Full logarithmic rank for every conjugacy type, in the original lattice. -/
 noncomputable section

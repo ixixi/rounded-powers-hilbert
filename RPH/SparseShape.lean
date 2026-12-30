@@ -1,4 +1,9 @@
-import RPH.SparseMixedSystem
+module
+
+public import RPH.SparseMixedSystem
+
+@[expose] public section
+
 
 /-! Laurent formulas in standard coordinates. -/
 noncomputable section

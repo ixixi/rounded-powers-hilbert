@@ -1,5 +1,10 @@
-import RPH.Subsets
-import RPH.Normalize
+module
+
+public import RPH.Subsets
+public import RPH.Normalize
+
+@[expose] public section
+
 
 /-! Combining bounded labels with the specialization and coefficient problems. -/
 noncomputable section

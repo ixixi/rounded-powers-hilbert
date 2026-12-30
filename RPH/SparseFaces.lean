@@ -1,5 +1,10 @@
-import RPH.SparseOmitted
-import RPH.SparseTop
+module
+
+public import RPH.SparseOmitted
+public import RPH.SparseTop
+
+@[expose] public section
+
 
 /-! Laurent bounds along coordinate directions and differences of coordinates. -/
 noncomputable section

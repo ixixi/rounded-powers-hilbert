@@ -1,4 +1,9 @@
-import RPH.GroupRestriction
+module
+
+public import RPH.GroupRestriction
+
+@[expose] public section
+
 
 /-! The splitting field for all earlier degrees embeds into any field
 where those polynomials split. The permutations over that larger field

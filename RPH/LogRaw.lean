@@ -1,5 +1,10 @@
-import RPH.LogDerivation
-import RPH.HeightBigFibre
+module
+
+public import RPH.LogDerivation
+public import RPH.HeightBigFibre
+
+@[expose] public section
+
 
 /-! Pointwise functions as a test sheaf for the two universal properties. -/
 noncomputable section

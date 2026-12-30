@@ -1,5 +1,10 @@
-import RPH.SimplePrimeEval
-import RPH.DiscInject
+module
+
+public import RPH.SimplePrimeEval
+public import RPH.DiscInject
+
+@[expose] public section
+
 
 /-! A finite place uses the zero affine chart. Hence a polynomial in the
 affine variables alone has zero logarithmic slope at every finite place. -/

@@ -1,5 +1,10 @@
-import RPH.BaseJacobianFactor
-import RPH.LogFrames
+module
+
+public import RPH.BaseJacobianFactor
+public import RPH.LogFrames
+
+@[expose] public section
+
 
 /-! Transfer the vanishing order in adapted parameters to the
 ordinary Jacobian when the pulled back base coefficient is a unit. -/

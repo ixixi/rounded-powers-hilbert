@@ -1,5 +1,10 @@
-import RPH.Dominance
-import RPH.LatticeCases
+module
+
+public import RPH.Dominance
+public import RPH.LatticeCases
+
+@[expose] public section
+
 
 /-! Relative algebraic closedness for the three standard coefficient
 families is the only geometric input left in the rank calculation. -/

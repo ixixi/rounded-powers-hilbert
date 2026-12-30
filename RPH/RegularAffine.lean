@@ -1,4 +1,9 @@
-import RPH.RegularTensor
+module
+
+public import RPH.RegularTensor
+
+@[expose] public section
+
 
 /-! Passing between an affine model of a generic fibre and its field.
 Localization in the source of the tensor product detects integrality. -/

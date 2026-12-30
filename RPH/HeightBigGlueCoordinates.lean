@@ -1,5 +1,10 @@
-import RPH.ProjectiveTransition
-import RPH.HeightBigGluePencil
+module
+
+public import RPH.ProjectiveTransition
+public import RPH.HeightBigGluePencil
+
+@[expose] public section
+
 
 /-! The affine coordinates on the two standard opens of the projective
 line over the integers are reciprocal on the intersection. -/

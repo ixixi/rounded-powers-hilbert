@@ -1,4 +1,9 @@
-import RPH.GapDefs
+module
+
+public import RPH.GapDefs
+
+@[expose] public section
+
 
 /-! Expansion of the trace gap using ordered pairs of distinct roots. -/
 noncomputable section

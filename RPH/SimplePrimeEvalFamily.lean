@@ -1,4 +1,9 @@
-import RPH.SimplePrimeEvalGerm
+module
+
+public import RPH.SimplePrimeEvalGerm
+
+@[expose] public section
+
 
 /-! Uniformly bounded integer polynomials and their small coefficients. -/
 noncomputable section

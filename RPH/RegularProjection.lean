@@ -1,6 +1,11 @@
-import RPH.LocalRegularity
-import RPH.RegularConstants
-import RPH.GenericFields
+module
+
+public import RPH.LocalRegularity
+public import RPH.RegularConstants
+public import RPH.GenericFields
+
+@[expose] public section
+
 
 /-! The projected part of every power substitution remains regular over
 each countable field extending the specified number field. -/

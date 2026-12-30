@@ -1,4 +1,9 @@
-import RPH.RootReduction
+module
+
+public import RPH.RootReduction
+
+@[expose] public section
+
 
 /-! What a counterexample to uniformity would give once genericity for
 small parameters is known. It remains to construct a geometric root from

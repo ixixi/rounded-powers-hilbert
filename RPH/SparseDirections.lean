@@ -1,6 +1,11 @@
-import RPH.SparseMixedSystem
-import RPH.SparsePrimitive
-import Mathlib.LinearAlgebra.Dual.Lemmas
+module
+
+public import RPH.SparseMixedSystem
+public import RPH.SparsePrimitive
+public import Mathlib.LinearAlgebra.Dual.Lemmas
+
+@[expose] public section
+
 
 /-! Constant linear combinations and integration in a chosen target direction. -/
 noncomputable section

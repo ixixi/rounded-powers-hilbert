@@ -1,4 +1,9 @@
-import RPH.JointTransport
+module
+
+public import RPH.JointTransport
+
+@[expose] public section
+
 /-! Individual transpositions in a single algebraic closure. -/
 noncomputable section
 open Polynomial Equiv RPH.Groups

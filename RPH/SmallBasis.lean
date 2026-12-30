@@ -1,4 +1,9 @@
-import RPH.TraceReduction
+module
+
+public import RPH.TraceReduction
+
+@[expose] public section
+
 
 /-! A quantitative small power basis.  Minkowski's asymmetric body gives
 a primitive integer with all archimedean conjugates bounded. -/

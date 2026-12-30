@@ -1,5 +1,10 @@
-import RPH.SimplePrimeGapPowers
-import RPH.GapFieldTrace
+module
+
+public import RPH.SimplePrimeGapPowers
+public import RPH.GapFieldTrace
+
+@[expose] public section
+
 
 /-! The two auxiliary trace sequences identify the finite correction
 without choosing a preferred Galois overfield or invoking the height bound. -/

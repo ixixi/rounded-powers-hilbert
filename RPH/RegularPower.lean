@@ -1,5 +1,10 @@
-import RPH.RegularAffine
-import RPH.FreeClosureInv
+module
+
+public import RPH.RegularAffine
+public import RPH.FreeClosureInv
+
+@[expose] public section
+
 
 /-! The common power substitution on a rational function field
 represents adjoining the indicated roots of its coordinates. -/

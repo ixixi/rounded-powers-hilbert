@@ -1,4 +1,19 @@
-import RPHInputs
+module
+
+public import RPHInputs
+import all OAI.NumberTheory.Transcendence.Geo.Smooth.PD
+import all Pcf.Stacks.Purity.Tag0BMA
+import all RPHInputs.CClassification
+import all RPHInputs.CComparison
+import all RPHInputs.CFibres
+import all RPHInputs.CGeometry
+import all RPHInputs.CInterface
+import all StableAdams.Geometry.ComplexAnalytic.RiemannExistence.FullyFaithful.FiniteEtaleCoveringMap
+import all StableAdams.Geometry.ComplexAnalytic.RiemannExistence.FullyFaithful.IsoOfHomeomorph
+import all StableAdams.Geometry.RealAlgebraic.LocalContractibility.ComplexPoints
+import all TauCetiRPH.Monodromy
+
+@[expose] public section
 
 set_option pp.fullNames true
 set_option pp.fieldNotation false

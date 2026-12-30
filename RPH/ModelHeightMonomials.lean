@@ -1,5 +1,10 @@
-import RPH.ModelHeightProduct
-import RPH.ModelHeightHomogeneous
+module
+
+public import RPH.ModelHeightProduct
+public import RPH.ModelHeightHomogeneous
+
+@[expose] public section
+
 
 /-! Simultaneously realize all monomials of bounded multidegree on the
 same proper model. Each line carries an integral generating family. -/

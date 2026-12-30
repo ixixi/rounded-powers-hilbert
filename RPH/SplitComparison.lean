@@ -1,6 +1,11 @@
-import RPH.SplitCharts
-import RPH.SplitDescent
-import Mathlib.RingTheory.Etale.Pi
+module
+
+public import RPH.SplitCharts
+public import RPH.SplitDescent
+public import Mathlib.RingTheory.Etale.Pi
+
+@[expose] public section
+
 
 /-! The comparison input is at the level of isomorphism classes over an
 arbitrary connected complex affine base. The torus calculation and all

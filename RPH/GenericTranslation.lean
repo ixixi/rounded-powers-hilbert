@@ -1,4 +1,9 @@
-import RPH.GenericBox
+module
+
+public import RPH.GenericBox
+
+@[expose] public section
+
 
 /-! Translation in the finite box, proved by converting one affine factor
 at a time. Two or more converted factors contribute only to lower degrees. -/

@@ -1,5 +1,10 @@
-import RPH.SparseLattice
-import RPH.CharacterChange
+module
+
+public import RPH.SparseLattice
+public import RPH.CharacterChange
+
+@[expose] public section
+
 
 /-! Exact coefficients and exponents of the quotient map after every power pullback. -/
 noncomputable section

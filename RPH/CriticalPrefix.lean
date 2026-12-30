@@ -1,5 +1,10 @@
-import RPH.Regular
-import Mathlib.Algebra.MvPolynomial.Funext
+module
+
+public import RPH.Regular
+public import Mathlib.Algebra.MvPolynomial.Funext
+
+@[expose] public section
+
 
 /-! A nonempty coefficient open remains nonempty over prescribed generic top coefficients. -/
 noncomputable section

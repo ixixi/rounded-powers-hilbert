@@ -1,4 +1,9 @@
-import RPH.LabelTransportTranslation
+module
+
+public import RPH.LabelTransportTranslation
+
+@[expose] public section
+
 /-! A connected multigraph with one extra edge gives the balanced group. -/
 noncomputable section
 open Equiv RPH.Product

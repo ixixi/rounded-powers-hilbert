@@ -1,4 +1,9 @@
-import RPH.OrderedOrdinary
+module
+
+public import RPH.OrderedOrdinary
+
+@[expose] public section
+
 
 /-! Moving the linear coefficient while keeping the prescribed
 product. The extra coordinate is recovered all along the path. -/

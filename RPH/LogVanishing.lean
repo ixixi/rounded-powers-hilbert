@@ -1,4 +1,9 @@
-import RPH.LogReduction
+module
+
+public import RPH.LogReduction
+
+@[expose] public section
+
 
 /-! A rational function regular off D has its denominator supported on
 D at every point where its reciprocal is a regular function. -/

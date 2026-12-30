@@ -1,4 +1,9 @@
-import RPH.SparseSolve
+module
+
+public import RPH.SparseSolve
+
+@[expose] public section
+
 
 /-! Control the extremal Laurent exponents without extending scalars. -/
 noncomputable section

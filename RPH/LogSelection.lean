@@ -1,4 +1,9 @@
-import RPH.LogFibre
+module
+
+public import RPH.LogFibre
+
+@[expose] public section
+
 
 /-! A transcendence basis of the parameter field can be chosen regular
 at a given point by using either chart of each generator. -/

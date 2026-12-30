@@ -1,4 +1,9 @@
-import RPH.PoleStepEval
+module
+
+public import RPH.PoleStepEval
+
+@[expose] public section
+
 
 /-! An actual local multiple of the pole divisor belongs to its
 arithmetic ideal near the same point of the generic fibre. -/

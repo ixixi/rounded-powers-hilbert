@@ -1,4 +1,9 @@
-import RPH.OrderedFamilyEquations
+module
+
+public import RPH.OrderedFamilyEquations
+
+@[expose] public section
+
 
 /-! Iterating the finite free étale algebras, with all orderings and
 independent lifts. No field or algebraic closure is needed here. -/

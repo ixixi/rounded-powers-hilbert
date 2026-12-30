@@ -1,7 +1,12 @@
-import RPH.SimplePrimeRefine
-import RPH.SimplePrimeThree
-import RPH.SimplePrimeRegular
-import RPH.LogDiff
+module
+
+public import RPH.SimplePrimeRefine
+public import RPH.SimplePrimeThree
+public import RPH.SimplePrimeRegular
+public import RPH.LogDiff
+
+@[expose] public section
+
 /-! Compare the old rational section to the effective Jacobian and the new
 section to the enlarged boundary, using the same frame on the base. -/
 noncomputable section

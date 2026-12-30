@@ -1,4 +1,9 @@
-import RPH.Laurent
+module
+
+public import RPH.Laurent
+
+@[expose] public section
+
 
 /-! Rigidity from the top and first translated coefficient bounds.
 All torus exponents, including the affine-degree-zero case, are retained. -/

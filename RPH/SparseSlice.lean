@@ -1,6 +1,11 @@
-import RPH.SparseHomogeneous
-import RPH.SparseTransfer
-import RPH.SparsePower
+module
+
+public import RPH.SparseHomogeneous
+public import RPH.SparseTransfer
+public import RPH.SparsePower
+
+@[expose] public section
+
 
 /-! The product-one slice, embedded homogeneously by raising each variable
 to the number of variables and dividing by the product. -/

@@ -1,4 +1,9 @@
-import RPH.LogRatios
+module
+
+public import RPH.LogRatios
+
+@[expose] public section
+
 
 /-! Comparison for the fixed top form used in the logarithmic divisor.
 The chosen frame is independent of the place and the pole order. -/

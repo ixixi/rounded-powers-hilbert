@@ -1,4 +1,9 @@
-import RPH.Regular
+module
+
+public import RPH.Regular
+
+@[expose] public section
+
 
 /-! Monic families with a moving constant or linear coefficient. -/
 noncomputable section

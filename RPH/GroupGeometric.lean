@@ -1,6 +1,11 @@
-import RPH.JointDirect
-import RPH.CriticalForms
-import Mathlib.FieldTheory.RatFunc.AsPolynomial
+module
+
+public import RPH.JointDirect
+public import RPH.CriticalForms
+public import Mathlib.FieldTheory.RatFunc.AsPolynomial
+
+@[expose] public section
+
 
 /-! The geometric input at a single degree, with all its shifts and
 one new variable. -/

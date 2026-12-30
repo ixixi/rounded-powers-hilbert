@@ -1,4 +1,9 @@
-import RPH.BoxDelete
+module
+
+public import RPH.BoxDelete
+
+@[expose] public section
+
 
 /-! The weight and the cost of all retained rows. The original basis is
 taken from unshifted monomials, before the local bases are compared. -/

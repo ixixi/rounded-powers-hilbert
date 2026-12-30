@@ -1,4 +1,9 @@
-import RPH.LocalFrame
+module
+
+public import RPH.LocalFrame
+
+@[expose] public section
+
 
 /-! Restricting the centres to one progression. The resulting local
 frame has period one and the same torus. -/

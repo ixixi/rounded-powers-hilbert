@@ -1,4 +1,9 @@
-import RPH.FiniteMatrixRank
+module
+
+public import RPH.FiniteMatrixRank
+
+@[expose] public section
+
 
 /-! Deletion in the three charts and the full finite range of the appendix. -/
 noncomputable section

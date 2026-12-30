@@ -1,4 +1,9 @@
-import RPH.BoxCost
+module
+
+public import RPH.BoxCost
+
+@[expose] public section
+
 
 /-! Logarithmic estimates on both the untranslated and translated bases. -/
 noncomputable section

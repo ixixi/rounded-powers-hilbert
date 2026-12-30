@@ -1,6 +1,11 @@
-import RPH.ModelHeightExactAuxiliary
-import RPH.ModelHeightUniform
-import RPH.LogExactComparison
+module
+
+public import RPH.ModelHeightExactAuxiliary
+public import RPH.ModelHeightUniform
+public import RPH.LogExactComparison
+
+@[expose] public section
+
 
 /-! The two rational frames give the prescribed divisor of the logarithmic
 form, including the exact multiplicities of the base poles. -/

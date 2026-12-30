@@ -1,5 +1,10 @@
-import RPH.SplitPower
-import RPH.SplitLoops
+module
+
+public import RPH.SplitPower
+public import RPH.SplitLoops
+
+@[expose] public section
+
 
 /-! The actual complex points of the Laurent ring, their topology of
 pointwise convergence and the map of points of the power substitution. -/

@@ -1,5 +1,10 @@
-import RPH.PrimePower
-import Mathlib.RingTheory.RamificationInertia.Ramification
+module
+
+public import RPH.PrimePower
+public import Mathlib.RingTheory.RamificationInertia.Ramification
+
+@[expose] public section
+
 
 /-! The order used in the pole estimates and the length definition of
 the ramification index at the same height-one prime. -/

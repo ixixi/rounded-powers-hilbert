@@ -1,5 +1,10 @@
-import RPH.Meridian
-import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
+module
+
+public import RPH.Meridian
+public import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
+
+@[expose] public section
+
 
 /-! Crossing from one of two simply connected open sets to the other.
 The product convention for the fundamental group is right-to-left. -/

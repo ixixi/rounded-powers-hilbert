@@ -1,5 +1,10 @@
-import RPH.SeriesSpec
-import RPH.RootConstants
+module
+
+public import RPH.SeriesSpec
+public import RPH.RootConstants
+
+@[expose] public section
+
 
 /-! Descent and re-specialization following geometric splitting. -/
 noncomputable section

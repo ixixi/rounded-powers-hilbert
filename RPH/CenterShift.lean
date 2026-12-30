@@ -1,4 +1,9 @@
-import RPH.Center
+module
+
+public import RPH.Center
+
+@[expose] public section
+
 
 /-! Bounded perturbations of the centre and finite unions of time sets. -/
 noncomputable section

@@ -1,4 +1,9 @@
-import RPH.PointEquation
+module
+
+public import RPH.PointEquation
+
+@[expose] public section
+
 
 /-! Compare all points of integral schemes with polynomial tests. -/
 noncomputable section

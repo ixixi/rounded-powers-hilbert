@@ -1,16 +1,21 @@
-import RPH.Product
-import Mathlib.Algebra.Group.Subgroup.Finite
-import RPH.Avoid
-import RPH.RationalFrame
-import RPH.Resolvent
-import Mathlib.RingTheory.Polynomial.Vieta
-import Mathlib.RingTheory.MvPolynomial.Symmetric.FundamentalTheorem
-import Mathlib.GroupTheory.Perm.Closure
-import Mathlib.Algebra.MvPolynomial.Equiv
+module
 
-import Mathlib.Analysis.Polynomial.Basic
-import Mathlib.Topology.Order.IntermediateValue
-import Mathlib.Tactic.FinCases
+public import RPH.Product
+public import Mathlib.Algebra.Group.Subgroup.Finite
+public import RPH.Avoid
+public import RPH.RationalFrame
+public import RPH.Resolvent
+public import Mathlib.RingTheory.Polynomial.Vieta
+public import Mathlib.RingTheory.MvPolynomial.Symmetric.FundamentalTheorem
+public import Mathlib.GroupTheory.Perm.Closure
+public import Mathlib.Algebra.MvPolynomial.Equiv
+
+public import Mathlib.Analysis.Polynomial.Basic
+public import Mathlib.Topology.Order.IntermediateValue
+public import Mathlib.Tactic.FinCases
+
+@[expose] public section
+
 /-! Full permutation actions for independent coefficients and specialization. -/
 noncomputable section
 open Polynomial Equiv Filter

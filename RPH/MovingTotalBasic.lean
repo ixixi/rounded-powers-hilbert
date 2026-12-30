@@ -1,4 +1,9 @@
-import RPH.Moving
+module
+
+public import RPH.Moving
+
+@[expose] public section
+
 
 /-! The total-degree filtration of the coefficient field and the subsequence
 of successive dimensions used for moving bases. -/

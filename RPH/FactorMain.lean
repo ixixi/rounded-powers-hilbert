@@ -1,5 +1,10 @@
-import RPH.Main
-import RPH.FactorApply
+module
+
+public import RPH.Main
+public import RPH.FactorApply
+
+@[expose] public section
+
 
 /-! The second proof in Section 7, with the same five general inputs. -/
 namespace RPH.Main

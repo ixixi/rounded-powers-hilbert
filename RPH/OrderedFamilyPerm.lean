@@ -1,4 +1,9 @@
-import RPH.OrderedFamilyOrbit
+module
+
+public import RPH.OrderedFamilyOrbit
+
+@[expose] public section
+
 
 /-! Realization on the fibres of the representing algebras. Each formula
 for the coordinate change holds at every point of the fibre. -/

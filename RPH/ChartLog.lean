@@ -1,5 +1,10 @@
-import RPH.AppliedCriteria
-import RPH.HeightBigApply
+module
+
+public import RPH.AppliedCriteria
+public import RPH.HeightBigApply
+
+@[expose] public section
+
 
 /-! The conclusions with the resolved cover, its big line, counting
 model and metric constructed before applying the height inequality. -/

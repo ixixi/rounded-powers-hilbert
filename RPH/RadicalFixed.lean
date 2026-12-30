@@ -1,4 +1,9 @@
-import RPH.Groups
+module
+
+public import RPH.Groups
+
+@[expose] public section
+
 
 /-! The fixed field in the independent-root model of the generic quintic. -/
 noncomputable section

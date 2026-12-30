@@ -1,5 +1,10 @@
-import RPH.ModelHeightGenerated
-import RPH.ModelHeightInputs
+module
+
+public import RPH.ModelHeightGenerated
+public import RPH.ModelHeightInputs
+
+@[expose] public section
+
 
 /-! Only the logarithmic and polar equations and their auxiliary lines
 remain. The big line is constructed on the resolved model. -/

@@ -1,7 +1,12 @@
-import RPH.HeightBoundApply
-import RPH.BoundaryPoints
-import RPH.OrderedGeometricConclusion
-import RPH.OrderedMain
+module
+
+public import RPH.HeightBoundApply
+public import RPH.BoundaryPoints
+public import RPH.OrderedGeometricConclusion
+public import RPH.OrderedMain
+
+@[expose] public section
+
 
 /-! The same threshold and simultaneous specialization with the full torus image,
 the comparison of three heights and the local height of the pole divisor. -/

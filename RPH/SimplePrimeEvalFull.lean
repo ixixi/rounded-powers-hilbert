@@ -1,5 +1,10 @@
-import RPH.SimplePrimeEvalClass
-import RPH.SimplePrimeEvalAffine
+module
+
+public import RPH.SimplePrimeEvalClass
+public import RPH.SimplePrimeEvalAffine
+
+@[expose] public section
+
 
 /-! For a full affine chart the power sum disappears from the substitution.
 In particular the moving-polynomial asymptotics use the ordinary logarithm. -/

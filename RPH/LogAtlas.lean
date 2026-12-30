@@ -1,6 +1,11 @@
-import RPH.LogBoundary
-import RPH.LogBase
-import Mathlib.AlgebraicGeometry.Noetherian
+module
+
+public import RPH.LogBoundary
+public import RPH.LogBase
+public import Mathlib.AlgebraicGeometry.Noetherian
+
+@[expose] public section
+
 
 /-! A finite cover by affine opens on which the boundary, the parameter
 line and the rational equation of the top form have common frames. -/

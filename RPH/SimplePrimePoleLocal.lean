@@ -1,5 +1,10 @@
-import RPH.LogCenter
-import Mathlib.RingTheory.Ideal.UFD
+module
+
+public import RPH.LogCenter
+public import Mathlib.RingTheory.Ideal.UFD
+
+@[expose] public section
+
 
 /-! A squarefree denominator gives at most a simple pole on a
 birational model whenever the center has height one. -/

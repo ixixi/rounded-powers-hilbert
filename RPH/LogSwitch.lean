@@ -1,4 +1,9 @@
-import RPH.LogAgreement
+module
+
+public import RPH.LogAgreement
+
+@[expose] public section
+
 
 /-! Keep one fixed transcendence basis on the base and switch chart
 only where required. The square of each local infinity equation clears

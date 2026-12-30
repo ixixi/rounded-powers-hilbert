@@ -1,4 +1,9 @@
-import RPH.LocalPermutationPairDeck
+module
+
+public import RPH.LocalPermutationPairDeck
+
+@[expose] public section
+
 
 /-! At either additional puncture of the reciprocal pencil, the support
 is the whole of exactly one block. -/

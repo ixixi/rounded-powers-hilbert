@@ -1,4 +1,9 @@
-import RPH.LocalPermutationCycle
+module
+
+public import RPH.LocalPermutationCycle
+
+@[expose] public section
+
 
 /-! The positive meridian over f(0) acts by a full cycle on one block. -/
 noncomputable section

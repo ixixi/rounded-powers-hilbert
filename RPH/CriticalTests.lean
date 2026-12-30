@@ -1,4 +1,9 @@
-import RPH.CriticalValues
+module
+
+public import RPH.CriticalValues
+
+@[expose] public section
+
 
 /-! Polynomial tests for simplicity, marked values and translated branch sets. -/
 noncomputable section

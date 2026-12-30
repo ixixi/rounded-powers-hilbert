@@ -1,5 +1,10 @@
-import RPH.BoundaryPointsDegree
-import RPH.BoundaryFull
+module
+
+public import RPH.BoundaryPointsDegree
+public import RPH.BoundaryFull
+
+@[expose] public section
+
 
 /-! The same translated and squared map on the generic point, ordinary
 torus coordinates and characters of the lattice. -/

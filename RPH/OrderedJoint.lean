@@ -1,5 +1,10 @@
-import RPH.GroupComparison
-import RPH.Joint
+module
+
+public import RPH.GroupComparison
+public import RPH.Joint
+
+@[expose] public section
+
 
 /-! Feed the comparison via based loops into the moving-height argument. -/
 noncomputable section

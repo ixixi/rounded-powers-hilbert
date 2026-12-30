@@ -1,4 +1,9 @@
-import RPH.MovingTotalBasic
+module
+
+public import RPH.MovingTotalBasic
+
+@[expose] public section
+
 
 /-! Fixed forms attached to consecutive total-degree spaces. The bound
 for a completing coordinate is chosen before the auxiliary degree. -/

@@ -1,8 +1,13 @@
-import RPH.Ordering
-import RPH.SymmetricEstimate
-import RPH.Nonvanishing
-import RPH.FrameChoice
-import RPH.Groups
+module
+
+public import RPH.Ordering
+public import RPH.SymmetricEstimate
+public import RPH.Nonvanishing
+public import RPH.FrameChoice
+public import RPH.Groups
+
+@[expose] public section
+
 
 /-! Equivalence between moving root exclusion and full preservation.
 This does not assert moving root exclusion for any particular frame. -/

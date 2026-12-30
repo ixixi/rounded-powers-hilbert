@@ -1,7 +1,12 @@
-import RPH.ModelHeightFamily
-import RPH.ModelHeightArithmetic
-import RPH.HeightBigHermitian
-import RPH.HeightBigFrameApply
+module
+
+public import RPH.ModelHeightFamily
+public import RPH.ModelHeightArithmetic
+public import RPH.HeightBigHermitian
+public import RPH.HeightBigFrameApply
+
+@[expose] public section
+
 
 /-! The integral sections on the common model yield a normalized
 metric and the prescribed section ratios on the original variety. -/

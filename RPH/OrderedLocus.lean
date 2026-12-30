@@ -1,5 +1,10 @@
-import RPH.OrderedExistence
-import RPH.OrderedLifts
+module
+
+public import RPH.OrderedExistence
+public import RPH.OrderedLifts
+
+@[expose] public section
+
 
 /-! Conditions on the full coefficient space and the equations for the
 two successive lifts from a reciprocal pair. -/

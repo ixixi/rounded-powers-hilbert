@@ -1,5 +1,10 @@
-import RPH.SparseRankMap
-import RPH.SparseMixedDefs
+module
+
+public import RPH.SparseRankMap
+public import RPH.SparseMixedDefs
+
+@[expose] public section
+
 
 /-! Averaging the ranks on the whole Galois orbit, before any
 identification of reciprocal pairs. -/

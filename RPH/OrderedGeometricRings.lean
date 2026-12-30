@@ -1,4 +1,9 @@
-import RPH.OrderedGeometricChart
+module
+
+public import RPH.OrderedGeometricChart
+
+@[expose] public section
+
 
 /-! Keep the same coordinate algebra through the three steps:
 localize the source over the generic point, extend scalars,

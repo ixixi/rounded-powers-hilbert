@@ -1,8 +1,13 @@
-import RPH.Threshold
-import Mathlib.NumberTheory.Real.GoldenRatio
-import Mathlib.Algebra.Polynomial.SpecificDegree
-import Mathlib.Tactic.ComputeDegree
-import Mathlib.RingTheory.Norm.Transitivity
+module
+
+public import RPH.Threshold
+public import Mathlib.NumberTheory.Real.GoldenRatio
+public import Mathlib.Algebra.Polynomial.SpecificDegree
+public import Mathlib.Tactic.ComputeDegree
+public import Mathlib.RingTheory.Norm.Transitivity
+
+@[expose] public section
+
 
 /-! Real quadratic generators, minimal polynomials and their norms. -/
 noncomputable section

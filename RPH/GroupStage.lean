@@ -1,4 +1,9 @@
-import RPH.GroupLine
+module
+
+public import RPH.GroupLine
+
+@[expose] public section
+
 
 /-! At each occurring degree, a common field splits all earlier
 polynomials and realizes the prescribed geometric group on the new ones. -/

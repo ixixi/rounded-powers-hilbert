@@ -1,4 +1,9 @@
-import RPH.SimplePrimeTotal
+module
+
+public import RPH.SimplePrimeTotal
+
+@[expose] public section
+
 
 /-! Reassemble the finitely many trace errors. The subsequences may be
 arbitrarily sparse, and their indices are measured before extraction. -/

@@ -1,4 +1,9 @@
-import RPH.CoefficientElementary
+module
+
+public import RPH.CoefficientElementary
+
+@[expose] public section
+
 
 /-! Integrality of all roots, their inverses and their power lifts.
 No discriminant is inverted. -/

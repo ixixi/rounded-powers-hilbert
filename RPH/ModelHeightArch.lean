@@ -1,5 +1,10 @@
-import RPH.ModelHeightComplex
-import RPH.ModelHeightJ
+module
+
+public import RPH.ModelHeightComplex
+public import RPH.ModelHeightJ
+
+@[expose] public section
+
 
 /-! Uniform control in a frame near the centre of a sequence of points
 at an archimedean place follows from the given Hermitian continuity. -/

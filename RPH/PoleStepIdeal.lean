@@ -1,5 +1,10 @@
-import RPH.BasePullPole
-import Mathlib.RingTheory.Localization.NumDen
+module
+
+public import RPH.BasePullPole
+public import Mathlib.RingTheory.Localization.NumDen
+
+@[expose] public section
+
 
 /-! Denominator ideals of rational functions, including on arithmetic models.
 Localization commutes with taking this ideal even when the map into the

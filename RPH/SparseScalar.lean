@@ -1,4 +1,9 @@
-import RPH.SparseMixedSystem
+module
+
+public import RPH.SparseMixedSystem
+
+@[expose] public section
+
 
 /-! Scalarizing a separated logarithmic derivative. -/
 noncomputable section

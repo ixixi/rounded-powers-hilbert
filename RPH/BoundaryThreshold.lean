@@ -1,4 +1,9 @@
-import RPH.BoundaryWitness
+module
+
+public import RPH.BoundaryWitness
+
+@[expose] public section
+
 
 /-! The rational thin set of square times at and above the finite threshold. -/
 noncomputable section

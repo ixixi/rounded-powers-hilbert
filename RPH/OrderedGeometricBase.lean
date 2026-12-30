@@ -1,4 +1,9 @@
-import RPH.OrderedGeometricResidual
+module
+
+public import RPH.OrderedGeometricResidual
+
+@[expose] public section
+
 
 /-! The base after removing the forbidden locus is normal and has
 a faithful complex point. Coefficient paths lift with fixed endpoints. -/

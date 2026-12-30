@@ -1,4 +1,9 @@
-import RPH.OrderedRoot
+module
+
+public import RPH.OrderedRoot
+
+@[expose] public section
+
 
 /-! Independent choices of one root of each monic polynomial. -/
 noncomputable section

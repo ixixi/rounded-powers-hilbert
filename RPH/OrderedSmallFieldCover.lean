@@ -1,4 +1,9 @@
-import RPH.OrderedSmallFieldTransfer
+module
+
+public import RPH.OrderedSmallFieldTransfer
+
+@[expose] public section
+
 
 /-! Pull back any represented ordered-lift problem on the descended open.
 The elements representing the individual lifts are carried along by the map. -/

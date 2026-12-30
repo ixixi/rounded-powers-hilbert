@@ -1,5 +1,10 @@
-import RPH.TraceEstimate
-import RPH.Nonvanishing
+module
+
+public import RPH.TraceEstimate
+public import RPH.Nonvanishing
+
+@[expose] public section
+
 
 /-! Coefficientwise descent of the full product of conjugates. The
 integer zero used in specialization is preserved under descent. -/

@@ -1,4 +1,9 @@
-import RPH.OrderedRoot
+module
+
+public import RPH.OrderedRoot
+
+@[expose] public section
+
 
 /-! A prescribed product of lifts cuts out a union of connected
 components, with the required functor of points. -/

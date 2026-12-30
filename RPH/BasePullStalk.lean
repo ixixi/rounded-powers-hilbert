@@ -1,5 +1,10 @@
-import RPH.BaseModelScalar
-import RPH.ModelHeightDivisorApply
+module
+
+public import RPH.BaseModelScalar
+public import RPH.ModelHeightDivisorApply
+
+@[expose] public section
+
 
 /-! Local coordinates on the parameter model and compatibility of the
 map of stalks with the prescribed inclusion of function fields. -/

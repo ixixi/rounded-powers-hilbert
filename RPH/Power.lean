@@ -1,9 +1,14 @@
-import RPH.Laurent
-import Mathlib.RingTheory.DedekindDomain.IntegralClosure
-import Mathlib.RingTheory.FiniteType
-import Mathlib.RingTheory.UniqueFactorizationDomain.Multiplicity
-import Mathlib.RingTheory.Noetherian.UniqueFactorizationDomain
-import Mathlib.RingTheory.Valuation.Basic
+module
+
+public import RPH.Laurent
+public import Mathlib.RingTheory.DedekindDomain.IntegralClosure
+public import Mathlib.RingTheory.FiniteType
+public import Mathlib.RingTheory.UniqueFactorizationDomain.Multiplicity
+public import Mathlib.RingTheory.Noetherian.UniqueFactorizationDomain
+public import Mathlib.RingTheory.Valuation.Basic
+
+@[expose] public section
+
 
 /-! A single denominator at a prime in a Laurent polynomial ring. -/
 noncomputable section

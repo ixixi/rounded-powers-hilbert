@@ -1,6 +1,11 @@
-import RPH.FixedSpecialization
-import RPH.JointApplication
-import RPH.JointRealFive
+module
+
+public import RPH.FixedSpecialization
+public import RPH.JointApplication
+public import RPH.JointRealFive
+
+@[expose] public section
+
 
 /-! Simultaneous application to all the individually rounded products,
 over the frame supplied by the threshold theorem. -/

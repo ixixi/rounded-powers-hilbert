@@ -1,5 +1,10 @@
-import RPH.GenericLinear
-import RPH.GenericJet
+module
+
+public import RPH.GenericLinear
+public import RPH.GenericJet
+
+@[expose] public section
+
 
 /-! Exchange on an image of a finite box, followed by the first lower
 layer of the missing row. The field and the free coordinates are fixed

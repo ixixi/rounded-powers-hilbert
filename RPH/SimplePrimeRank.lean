@@ -1,6 +1,11 @@
-import RPH.SimplePrimeRows
-import RPH.SparseRobust
-import Mathlib.Algebra.MvPolynomial.PDeriv
+module
+
+public import RPH.SimplePrimeRows
+public import RPH.SparseRobust
+public import Mathlib.Algebra.MvPolynomial.PDeriv
+
+@[expose] public section
+
 
 /-! Extension of the height-one rank test by free affine coordinates. -/
 noncomputable section

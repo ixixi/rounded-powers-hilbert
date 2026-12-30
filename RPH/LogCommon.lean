@@ -1,5 +1,10 @@
-import RPH.LogAtlas
-import RPH.LogGluing
+module
+
+public import RPH.LogAtlas
+public import RPH.LogGluing
+
+@[expose] public section
+
 
 /-! The numerator and denominator of each base coordinate are taken
 from one prescribed family of global sections. -/

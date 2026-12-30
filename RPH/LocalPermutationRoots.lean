@@ -1,4 +1,9 @@
-import RPH.LocalPermutationChart
+module
+
+public import RPH.LocalPermutationChart
+
+@[expose] public section
+
 
 /-! Removing the unique double point leaves exactly d-2 simple roots. -/
 noncomputable section

@@ -1,4 +1,9 @@
-import RPH.RegularTest
+module
+
+public import RPH.RegularTest
+
+@[expose] public section
+
 
 /-! The equal-dimension endpoint of the Newton examples. -/
 noncomputable section

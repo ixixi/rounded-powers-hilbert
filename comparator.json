@@ -1,0 +1,16 @@
+{
+  "challenge_module": "PalomarRPH.Challenge",
+  "solution_module": "PalomarRPH.Solution",
+  "theorem_names": [
+    "PalomarRPH.threshold",
+    "PalomarRPH.multiplicative_rank",
+    "PalomarRPH.geometric_quintic",
+    "PalomarRPH.split_quintic",
+    "PalomarRPH.decimal_quintic"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

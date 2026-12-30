@@ -1,5 +1,10 @@
-import RPH.BaseModelCore
-import RPH.ModelHeightRefine
+module
+
+public import RPH.BaseModelCore
+public import RPH.ModelHeightRefine
+
+@[expose] public section
+
 
 /-! The common projection is dominant and proper. Parameters extend
 by composition with this projection, also after chart restriction. -/

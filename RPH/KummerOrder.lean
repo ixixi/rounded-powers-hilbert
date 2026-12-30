@@ -1,5 +1,10 @@
-import RPH.KummerNorm
-import RPH.LogGlobal
+module
+
+public import RPH.KummerNorm
+public import RPH.LogGlobal
+
+@[expose] public section
+
 
 /-! Orders at prime divisors in a finite affine atlas. A prime may occur
 in several charts. Repetitions do not change the divisibility test. -/

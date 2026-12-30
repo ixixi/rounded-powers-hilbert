@@ -1,4 +1,9 @@
-import RPH.SeriesSpec
+module
+
+public import RPH.SeriesSpec
+
+@[expose] public section
+
 
 /-! A root in a ring of germs may land on several factors at different
 indices. Select a factor with nonunit evaluation and then pass to a

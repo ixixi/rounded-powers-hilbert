@@ -1,4 +1,9 @@
-import RPH.RobustRank
+module
+
+public import RPH.RobustRank
+
+@[expose] public section
+
 
 /-! Apply the column rank estimates in arbitrary torus coordinates. -/
 noncomputable section

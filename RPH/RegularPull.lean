@@ -1,5 +1,10 @@
-import RPH.RegularChange
-import RPH.RegularPower
+module
+
+public import RPH.RegularChange
+public import RPH.RegularPower
+
+@[expose] public section
+
 
 /-! The geometric field of the first chart detects every relative
 closedness test after the torus power maps. -/

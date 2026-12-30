@@ -1,5 +1,10 @@
-import RPH.Coeff
-import RPH.LocalProjection
+module
+
+public import RPH.Coeff
+public import RPH.LocalProjection
+
+@[expose] public section
+
 
 /-! Simultaneous lifting of all coefficients and construction of the local charts. -/
 noncomputable section

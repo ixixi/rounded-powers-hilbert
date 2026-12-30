@@ -1,6 +1,11 @@
-import RPH.HeightBoundBundle
-import RPH.HeightBoundGrowth
-import RPH.BasePoints
+module
+
+public import RPH.HeightBoundBundle
+public import RPH.HeightBoundGrowth
+public import RPH.BasePoints
+
+@[expose] public section
+
 
 /-! The three heights along the actual sequence of lifts. Arbitrary
 fixed projective coordinates on the parameter model are allowed. -/

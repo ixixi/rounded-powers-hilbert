@@ -1,4 +1,9 @@
-import RPH.JointLift
+module
+
+public import RPH.JointLift
+
+@[expose] public section
+
 
 /-! Integral weighted sums test simultaneous conjugacy. -/
 noncomputable section

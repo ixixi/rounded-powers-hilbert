@@ -1,4 +1,9 @@
-import RPH.Basic
+module
+
+public import RPH.Basic
+
+@[expose] public section
+
 
 /-! Normalize by one nonzero coefficient of the leading term, before
 multiplying any root by a leading coefficient. -/

@@ -1,4 +1,9 @@
-import RPH.GapConjugates
+module
+
+public import RPH.GapConjugates
+
+@[expose] public section
+
 
 /-! Separation of the characters of every nonconstant mixed product. -/
 noncomputable section

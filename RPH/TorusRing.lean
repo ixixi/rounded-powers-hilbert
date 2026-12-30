@@ -1,4 +1,9 @@
-import RPH.FreeClosureAll
+module
+
+public import RPH.FreeClosureAll
+
+@[expose] public section
+
 
 /-! Keep the first integral multiple throughout descent, all the way to
 the polynomial ring in the specified initial coefficients. -/

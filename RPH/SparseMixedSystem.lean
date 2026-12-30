@@ -1,6 +1,11 @@
-import RPH.SparseMixedDefs
-import RPH.SparseCurl
-import RPH.SparseWidth
+module
+
+public import RPH.SparseMixedDefs
+public import RPH.SparseCurl
+public import RPH.SparseWidth
+
+@[expose] public section
+
 
 /-! Row-rank conditions and constant linear combinations for the general separated family. -/
 noncomputable section

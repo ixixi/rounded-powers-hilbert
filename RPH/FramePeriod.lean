@@ -1,6 +1,11 @@
-import RPH.FrameChoice
-import Mathlib.GroupTheory.Exponent
-import Mathlib.GroupTheory.Torsion
+module
+
+public import RPH.FrameChoice
+public import Mathlib.GroupTheory.Exponent
+public import Mathlib.GroupTheory.Torsion
+
+@[expose] public section
+
 
 /-! The progression may use any positive multiple of the exponent
 of the torsion, with the chosen period unchanged. -/

@@ -1,4 +1,9 @@
-import RPH.BoundaryOrderChart
+module
+
+public import RPH.BoundaryOrderChart
+
+@[expose] public section
+
 
 /-! The crossing class depends only on the gap between consecutive rays.
 The ordered product of the successive differences telescopes. -/

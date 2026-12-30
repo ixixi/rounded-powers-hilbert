@@ -1,4 +1,9 @@
-import RPH.IntegralObservation
+module
+
+public import RPH.IntegralObservation
+
+@[expose] public section
+
 
 /-! The Cauchy bound with a constant independent of the degree, using each
 exponent once. The modulus at an infinite place precedes its multiplicity. -/

@@ -1,5 +1,10 @@
-import RPH.BasisPacking
-import RPH.BasisCube
+module
+
+public import RPH.BasisPacking
+public import RPH.BasisCube
+
+@[expose] public section
+
 
 /-! The mixed real embedding, with complex coordinates retained once. -/
 noncomputable section

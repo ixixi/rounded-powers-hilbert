@@ -1,7 +1,12 @@
-import RPH.Construction
-import Mathlib.RingTheory.IntegralClosure.IntegralRestrict
-import Mathlib.RingTheory.Polynomial.IntegralNormalization
-import Mathlib.RingTheory.Ideal.GoingUp
+module
+
+public import RPH.Construction
+public import Mathlib.RingTheory.IntegralClosure.IntegralRestrict
+public import Mathlib.RingTheory.Polynomial.IntegralNormalization
+public import Mathlib.RingTheory.Ideal.GoingUp
+
+@[expose] public section
+
 
 /-! Comparison of root permutations under specialization, using integral
 closures and a single scalar separating the orderings of the special roots. -/

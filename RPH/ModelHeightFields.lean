@@ -1,6 +1,11 @@
-import RPH.ModelHeightCoordinates
-import RPH.LiftCriterion
-import Mathlib.FieldTheory.IntermediateField.Adjoin.Algebra
+module
+
+public import RPH.ModelHeightCoordinates
+public import RPH.LiftCriterion
+public import Mathlib.FieldTheory.IntermediateField.Adjoin.Algebra
+
+@[expose] public section
+
 
 /-! An affine model of the given covering field can include any finite
 family of functions. In particular it can include the pole, the coordinate

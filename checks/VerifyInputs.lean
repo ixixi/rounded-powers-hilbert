@@ -1,4 +1,12 @@
+module
+
 import RPHInputs
+import all OAI.NumberTheory.Vojta.Main
+import all RPHInputs.Applications
+import all RPHInputs.CComparison
+import all RPHInputs.Factorial
+import all RPHInputs.Purity
+import all RPHInputs.Results
 
 set_option pp.fullNames true
 set_option maxHeartbeats 4000000

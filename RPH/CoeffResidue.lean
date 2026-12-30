@@ -1,4 +1,9 @@
-import RPH.CoeffDegree
+module
+
+public import RPH.CoeffDegree
+
+@[expose] public section
+
 
 /-! Only degrees j with h not dividing j*c impose a condition
 on rational rows at the residue c. -/

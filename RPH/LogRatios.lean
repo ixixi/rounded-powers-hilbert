@@ -1,4 +1,9 @@
-import RPH.LogPairing
+module
+
+public import RPH.LogPairing
+
+@[expose] public section
+
 
 /-! The rational top form gives one frame on a dense open. Every local
 ratio to that frame is the determinant times a multiple of the boundary. -/

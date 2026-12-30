@@ -1,5 +1,10 @@
-import RPH.LogExactCut
-import RPH.LogExactCanonical
+module
+
+public import RPH.LogExactCut
+public import RPH.LogExactCanonical
+
+@[expose] public section
+
 
 /-! The local ratio in the log canonical bundle has precisely the
 order of the differential determinant with the boundary correction. -/

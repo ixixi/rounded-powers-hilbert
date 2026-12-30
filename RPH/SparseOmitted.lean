@@ -1,6 +1,11 @@
-import RPH.SparseDifferentiate
-import RPH.SparseEvaluation
-import RPH.SparseRankBound
+module
+
+public import RPH.SparseDifferentiate
+public import RPH.SparseEvaluation
+public import RPH.SparseRankBound
+
+@[expose] public section
+
 
 /-! Row independence survives the removal of any one column on the respective torus. -/
 noncomputable section

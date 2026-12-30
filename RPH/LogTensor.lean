@@ -1,5 +1,10 @@
-import RPH.LogRational
-import RPH.HeightBigTensor
+module
+
+public import RPH.LogRational
+public import RPH.HeightBigTensor
+
+@[expose] public section
+
 
 /-! Evaluation on the tensor product identified with the log canonical
 line. Both factors may be local sections. -/

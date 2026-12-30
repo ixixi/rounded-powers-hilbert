@@ -1,4 +1,9 @@
-import RPH.RealThreshold
+module
+
+public import RPH.RealThreshold
+
+@[expose] public section
+
 
 /-! The positive-degree coefficient matrix and the rational row space at a residue.
 Column j represents degree j + 1. -/

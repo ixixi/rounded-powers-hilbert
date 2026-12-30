@@ -1,5 +1,10 @@
-import RPH.CriticalForms
-import RPH.CriticalValues
+module
+
+public import RPH.CriticalForms
+public import RPH.CriticalValues
+
+@[expose] public section
+
 
 /-! The two binomial witnesses and the formulas for their critical values. -/
 noncomputable section

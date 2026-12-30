@@ -1,4 +1,9 @@
-import RPH.RegularPull
+module
+
+public import RPH.RegularPull
+
+@[expose] public section
+
 
 /-! A finite test for the power pullbacks in the tuple criterion. -/
 noncomputable section

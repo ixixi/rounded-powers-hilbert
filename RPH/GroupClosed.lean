@@ -1,4 +1,9 @@
-import RPH.GroupWeights
+module
+
+public import RPH.GroupWeights
+
+@[expose] public section
+
 
 /-! An orbit recognized by polynomial tests cannot change along a path
 of ordered fibres. Its complement is a finite union of closed tests. -/

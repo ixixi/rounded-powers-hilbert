@@ -1,5 +1,10 @@
-import RPH.ModelPoints
-import Mathlib.AlgebraicGeometry.FunctionField
+module
+
+public import RPH.ModelPoints
+public import Mathlib.AlgebraicGeometry.FunctionField
+
+@[expose] public section
+
 
 /-! The points on an affine open eventually avoid each proper closed
 subset of the ambient integral scheme. Extension of the point field

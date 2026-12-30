@@ -1,5 +1,10 @@
-import RPH.LogSections
-import RPH.ModelHeightCover
+module
+
+public import RPH.LogSections
+public import RPH.ModelHeightCover
+
+@[expose] public section
+
 
 /-! The local differential calculation on the smooth projective cover.
 The hypotheses record local parameters, bases, and the charts of the

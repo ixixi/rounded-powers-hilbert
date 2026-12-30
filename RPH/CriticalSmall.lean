@@ -1,5 +1,10 @@
-import RPH.CriticalOpen
-import RPH.CriticalSpecial
+module
+
+public import RPH.CriticalOpen
+public import RPH.CriticalSpecial
+
+@[expose] public section
+
 
 /-! Quantitative bounds on the critical values of w^d - a w as a tends to zero. -/
 noncomputable section

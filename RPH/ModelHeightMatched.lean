@@ -1,5 +1,10 @@
-import RPH.ModelHeightPair
-import RPH.ModelHeightOver
+module
+
+public import RPH.ModelHeightPair
+public import RPH.ModelHeightOver
+
+@[expose] public section
+
 
 /-! The same arithmetic neighbourhood controls both integral equations,
 the regular correction and the reduced boundary. -/

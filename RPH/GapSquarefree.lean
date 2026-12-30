@@ -1,4 +1,9 @@
-import RPH.GapHeight
+module
+
+public import RPH.GapHeight
+
+@[expose] public section
+
 
 /-! A squarefree factor and a uniform exponent cutoff. -/
 noncomputable section

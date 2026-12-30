@@ -1,5 +1,10 @@
-import RPH.ModelHeightAvoid
-import RPH.ModelHeightUnit
+module
+
+public import RPH.ModelHeightAvoid
+public import RPH.ModelHeightUnit
+
+@[expose] public section
+
 
 /-! The reduction of a rational point avoids the discarded arithmetic
 fibres at every place outside a fixed finite set. -/

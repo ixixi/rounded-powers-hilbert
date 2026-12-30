@@ -1,5 +1,10 @@
-import RPH.GroupIntegral
-import RPH.GroupPaths
+module
+
+public import RPH.GroupIntegral
+public import RPH.GroupPaths
+
+@[expose] public section
+
 
 /-! The integral model of a shifted monic polynomial, including
 the identification of every specialized root with its actual sheet. -/

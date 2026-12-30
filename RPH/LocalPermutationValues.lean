@@ -1,5 +1,10 @@
-import RPH.LocalPermutationRoots
-import RPH.RationalCoverGroup
+module
+
+public import RPH.LocalPermutationRoots
+public import RPH.RationalCoverGroup
+
+@[expose] public section
+
 
 /-! Branch tests for the three coefficient pencils and the shifted copies. -/
 noncomputable section

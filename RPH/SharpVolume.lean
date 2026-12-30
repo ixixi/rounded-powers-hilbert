@@ -1,4 +1,9 @@
-import RPH.BasisVolume
+module
+
+public import RPH.BasisVolume
+
+@[expose] public section
+
 
 /-! The intermediate packing estimate in Section 7.2 before rounding
 the ratio of radii up to 5T. We keep this ratio in the span argument. -/

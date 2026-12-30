@@ -1,5 +1,10 @@
-import RPH.CenterShift
-import RPH.CoverLattice
+module
+
+public import RPH.CenterShift
+public import RPH.CoverLattice
+
+@[expose] public section
+
 
 /-! Uniform specialization on a set of times excludes every fixed thin set
 in an exponentially expanding window on that same set of times. -/

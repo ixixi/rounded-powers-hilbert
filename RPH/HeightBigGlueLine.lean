@@ -1,5 +1,10 @@
-import RPH.HeightBigGlue
-import RPH.HeightBigGlueFrame
+module
+
+public import RPH.HeightBigGlue
+public import RPH.HeightBigGlueFrame
+
+@[expose] public section
+
 
 /-! A family of regular sections generating on a two-open cover. -/
 noncomputable section

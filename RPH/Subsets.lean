@@ -1,5 +1,10 @@
-import RPH.Separation
-import Mathlib.FieldTheory.Galois.Infinite
+module
+
+public import RPH.Separation
+public import Mathlib.FieldTheory.Galois.Infinite
+
+@[expose] public section
+
 
 /-! The roots of the actual subset product correspond to stable subsets.
 Only the comparison of the two ordering torsors and the descent with height

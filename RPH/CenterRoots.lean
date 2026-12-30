@@ -1,5 +1,10 @@
-import RPH.IrreducibleRoots
-import RPH.Center
+module
+
+public import RPH.IrreducibleRoots
+public import RPH.Center
+
+@[expose] public section
+
 
 /-! Moving roots over variable number fields for an arbitrary sequence
 of centres. The template, trace and small basis bounds are independent of

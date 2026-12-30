@@ -1,5 +1,10 @@
-import RPH.PointGerm
-import RPH.PointComparison
+module
+
+public import RPH.PointGerm
+public import RPH.PointComparison
+
+@[expose] public section
+
 
 /-! Descent along any finite separable extension on the whole of affine
 space. Trace-dual coordinates descend every possible algebraic lift. -/

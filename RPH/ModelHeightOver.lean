@@ -1,4 +1,9 @@
-import RPH.ModelHeightRational
+module
+
+public import RPH.ModelHeightRational
+
+@[expose] public section
+
 
 /-! Local arithmetic frames and their equations on a common model. -/
 noncomputable section

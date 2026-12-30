@@ -1,4 +1,9 @@
-import RPH.OrderedFamilyLabels
+module
+
+public import RPH.OrderedFamilyLabels
+
+@[expose] public section
+
 
 /-! Transitivity from actual complex loops on the fibres of the three
 finite étale algebras, with the coefficient map held fixed at the base point. -/

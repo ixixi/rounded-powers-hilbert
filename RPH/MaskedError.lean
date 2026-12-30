@@ -1,6 +1,11 @@
-import RPH.CenterShift
-import RPH.Limits
-import RPH.PrimeSupplement
+module
+
+public import RPH.CenterShift
+public import RPH.Limits
+public import RPH.PrimeSupplement
+
+@[expose] public section
+
 
 /-! A bounded change of center preserves the small-error hypothesis on any
 set of observation times. Apply this before extending the prime-divisor data. -/

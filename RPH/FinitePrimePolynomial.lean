@@ -1,8 +1,13 @@
-import RPH.FinitePrimeTests
-import RPH.Groups
-import Mathlib.FieldTheory.Finite.Extension
-import Mathlib.Algebra.Polynomial.SpecificDegree
-import Mathlib.Tactic.ComputeDegree
+module
+
+public import RPH.FinitePrimeTests
+public import RPH.Groups
+public import Mathlib.FieldTheory.Finite.Extension
+public import Mathlib.Algebra.Polynomial.SpecificDegree
+public import Mathlib.Tactic.ComputeDegree
+
+@[expose] public section
+
 
 /-! Relate the exact modular arithmetic to divisibility in the
 polynomial ring, using the quotient even for a reducible quintic. -/

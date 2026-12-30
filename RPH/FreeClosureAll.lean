@@ -1,5 +1,10 @@
-import RPH.FreeClosureProductAction
-import RPH.FreeClosurePair
+module
+
+public import RPH.FreeClosureProductAction
+public import RPH.FreeClosurePair
+
+@[expose] public section
+
 
 /-! All three relative algebraic closure tests, with their transfers to
 the corresponding power sums. -/

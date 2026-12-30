@@ -1,5 +1,10 @@
-import RPH.JointModel
-import RPH.Examples
+module
+
+public import RPH.JointModel
+public import RPH.Examples
+
+@[expose] public section
+
 
 /-! The geometric-series polynomial before rounding. -/
 noncomputable section

@@ -1,4 +1,9 @@
-import RPH.BasePullCorrection
+module
+
+public import RPH.BasePullCorrection
+
+@[expose] public section
+
 
 /-! One vertical correction for all opens.  The stalk equations use the
 powers fixed by the pole calculation, including multiplicities. -/

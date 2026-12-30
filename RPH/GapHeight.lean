@@ -1,6 +1,11 @@
-import RPH.Applications
-import RPH.CoefficientBounds
-import Mathlib.Data.Nat.Squarefree
+module
+
+public import RPH.Applications
+public import RPH.CoefficientBounds
+public import Mathlib.Data.Nat.Squarefree
+
+@[expose] public section
+
 
 /-! Exact heights and the squarefree-part proof of the exponent bound. -/
 noncomputable section

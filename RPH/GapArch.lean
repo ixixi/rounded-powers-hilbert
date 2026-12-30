@@ -1,5 +1,10 @@
-import RPH.GapScale
-import RPH.GapSupport
+module
+
+public import RPH.GapScale
+public import RPH.GapSupport
+
+@[expose] public section
+
 
 /-! Weights of the trace gap at the infinite places. -/
 noncomputable section

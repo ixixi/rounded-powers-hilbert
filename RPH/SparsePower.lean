@@ -1,4 +1,9 @@
-import RPH.FreeClosureTorus
+module
+
+public import RPH.FreeClosureTorus
+
+@[expose] public section
+
 
 /-! Injectivity of the common power substitution on the localized torus. -/
 noncomputable section

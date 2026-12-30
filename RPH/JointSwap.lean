@@ -1,4 +1,9 @@
-import RPH.JointModel
+module
+
+public import RPH.JointModel
+
+@[expose] public section
+
 /-! The target factor splits in independent roots. Their transposition fixes every coefficient. -/
 noncomputable section
 open Polynomial Equiv RPH.Groups

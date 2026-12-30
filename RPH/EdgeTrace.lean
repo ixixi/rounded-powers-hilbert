@@ -1,5 +1,10 @@
-import RPH.EdgeQuadratic
-import RPH.Applications
+module
+
+public import RPH.EdgeQuadratic
+public import RPH.Applications
+
+@[expose] public section
+
 
 /-! The fixed thin sets containing all the indicated positive times. -/
 noncomputable section

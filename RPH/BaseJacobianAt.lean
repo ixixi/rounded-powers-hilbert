@@ -1,6 +1,11 @@
-import RPH.BaseJacobianDivisor
-import RPH.BaseJacobianChart
-import RPH.BaseJacobianFactor
+module
+
+public import RPH.BaseJacobianDivisor
+public import RPH.BaseJacobianChart
+public import RPH.BaseJacobianFactor
+
+@[expose] public section
+
 
 /-! The ordinary determinant in local product coordinates on the
 interior, compared to the very equation used for E₀. -/

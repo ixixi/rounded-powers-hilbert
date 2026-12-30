@@ -1,4 +1,9 @@
-import RPH.LogJacobian
+module
+
+public import RPH.LogJacobian
+
+@[expose] public section
+
 
 /-! A change of differential basis downstairs acts on the rows of the
 Jacobian by a matrix of unit determinant, including after pullback. -/

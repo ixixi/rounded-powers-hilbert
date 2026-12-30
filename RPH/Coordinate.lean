@@ -1,6 +1,11 @@
-import RPH.Survivors
-import Mathlib.RingTheory.AlgebraicIndependent.AlgebraicClosure
-import Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis
+module
+
+public import RPH.Survivors
+public import Mathlib.RingTheory.AlgebraicIndependent.AlgebraicClosure
+public import Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis
+
+@[expose] public section
+
 
 /-! The character substitution associated with a spanning family of rank s
 and nonzero scalars is an automorphism of the rational function field. -/

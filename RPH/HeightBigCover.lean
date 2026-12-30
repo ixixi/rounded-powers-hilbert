@@ -1,6 +1,11 @@
-import RPH.HeightBigGeneric
-import RPH.ModelHeightCover
-import RPH.ModelHeightFrame
+module
+
+public import RPH.HeightBigGeneric
+public import RPH.ModelHeightCover
+public import RPH.ModelHeightFrame
+
+@[expose] public section
+
 
 /-! Choosing field generators before the resolution and using the same
 family of sections for bigness and for the upper bound on the height. -/

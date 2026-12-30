@@ -1,5 +1,10 @@
-import RPH.RationalCover
-import Mathlib.Analysis.Complex.SqrtDeriv
+module
+
+public import RPH.RationalCover
+public import Mathlib.Analysis.Complex.SqrtDeriv
+
+@[expose] public section
+
 
 /-! Inverse charts for simple roots and for ordinary double points. -/
 noncomputable section

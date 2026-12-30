@@ -1,5 +1,10 @@
-import RPH.MovingTotalExpansion
-import RPH.MovingTotalSlope
+module
+
+public import RPH.MovingTotalExpansion
+public import RPH.MovingTotalSlope
+
+@[expose] public section
+
 
 /-! Moving bases via the total-degree filtration, with eventual scalar
 compatibility. The scalar case uses the product formula directly. -/

@@ -1,6 +1,11 @@
-import RPH.LogCover
-import RPH.LogJacobian
-import RPH.LogGlobal
+module
+
+public import RPH.LogCover
+public import RPH.LogJacobian
+public import RPH.LogGlobal
+
+@[expose] public section
+
 
 /-! Compare the equations in the stalk with equations in the function
 field in frames on normal affine opens. -/

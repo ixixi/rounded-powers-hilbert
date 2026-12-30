@@ -1,4 +1,9 @@
-import RPH.ConstantEquations
+module
+
+public import RPH.ConstantEquations
+
+@[expose] public section
+
 
 /-! A fraction with a least-support denominator is canonical after choosing
 one nonzero denominator coefficient to be one. Its presentation is fixed

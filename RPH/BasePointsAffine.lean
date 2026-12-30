@@ -1,6 +1,11 @@
-import RPH.BasePointsCore
-import RPH.ModelHeightAffineLimit
-import RPH.ModelHeightBounds
+module
+
+public import RPH.BasePointsCore
+public import RPH.ModelHeightAffineLimit
+public import RPH.ModelHeightBounds
+
+@[expose] public section
+
 
 /-! Simultaneous specialization on a prescribed target affine open.
 All functions regular on that open have the prescribed germs. -/

@@ -1,5 +1,10 @@
-import RPH.KummerChart
-import RPH.RegularEtale
+module
+
+public import RPH.KummerChart
+public import RPH.RegularEtale
+
+@[expose] public section
+
 
 /-! A monic separable polynomial defines a finite étale algebra even over
 an arbitrary coefficient ring. -/

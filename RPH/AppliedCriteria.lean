@@ -1,8 +1,13 @@
-import RPH.LinearSpecialization
-import RPH.SplitGeneric
-import RPH.PureParameter
-import RPH.JointThreshold
-import RPH.GapConsequences
+module
+
+public import RPH.LinearSpecialization
+public import RPH.SplitGeneric
+public import RPH.PureParameter
+public import RPH.JointThreshold
+public import RPH.GapConsequences
+
+@[expose] public section
+
 
 /-! The two comparison inputs are uniform across all frames, fields and
 dimensions. The remaining height estimate is local to a single frame. -/

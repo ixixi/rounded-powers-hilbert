@@ -1,12 +1,17 @@
-import RPHInputs.CInterface
-import Mathlib.AlgebraicGeometry.Morphisms.Finite
-import Mathlib.AlgebraicGeometry.Morphisms.Etale
-import Mathlib.Topology.Homotopy.LocallyContractible
-import StableAdams.AlgebraicGeometry.Analytification.ComplexPoints.AffineScheme
-import StableAdams.AlgebraicGeometry.Analytification.SimplicialScheme.SingularBisimplicialSet
-import StableAdams.Geometry.ComplexAnalytic.RiemannExistence.FullyFaithful.FiniteEtaleCoveringMap
-import StableAdams.Geometry.ComplexAnalytic.RiemannExistence.FullyFaithful.IsoOfHomeomorph
-import StableAdams.Geometry.RealAlgebraic.LocalContractibility.ComplexPoints
+module
+
+public import RPHInputs.CInterface
+public import Mathlib.AlgebraicGeometry.Morphisms.Finite
+public import Mathlib.AlgebraicGeometry.Morphisms.Etale
+public import Mathlib.Topology.Homotopy.LocallyContractible
+public import StableAdams.AlgebraicGeometry.Analytification.ComplexPoints.AffineScheme
+public import StableAdams.AlgebraicGeometry.Analytification.SimplicialScheme.SingularBisimplicialSet
+public import StableAdams.Geometry.ComplexAnalytic.RiemannExistence.FullyFaithful.FiniteEtaleCoveringMap
+public import StableAdams.Geometry.ComplexAnalytic.RiemannExistence.FullyFaithful.IsoOfHomeomorph
+public import StableAdams.Geometry.RealAlgebraic.LocalContractibility.ComplexPoints
+
+@[expose] public section
+
 
 /-! Complex points of finite étale algebras over an affine complex base. -/
 noncomputable section

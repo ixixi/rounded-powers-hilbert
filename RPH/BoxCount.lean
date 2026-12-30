@@ -1,6 +1,11 @@
-import RPH.Box
-import Mathlib.Data.Int.Interval
-import Mathlib.Data.Fintype.BigOperators
+module
+
+public import RPH.Box
+public import Mathlib.Data.Int.Interval
+public import Mathlib.Data.Fintype.BigOperators
+
+@[expose] public section
+
 
 /-! The full Laurent box. Its affine degrees have no separate cutoff. -/
 noncomputable section

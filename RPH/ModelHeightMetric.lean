@@ -1,4 +1,9 @@
-import RPH.ModelHeightSpread
+module
+
+public import RPH.ModelHeightSpread
+
+@[expose] public section
+
 
 /-! Use the original arithmetic setup to compute both heights on K itself.
 The counting model may be chosen separately from the integral line models. -/

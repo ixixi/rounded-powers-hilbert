@@ -1,4 +1,9 @@
-import RPH.ModelHeightSegreUnits
+module
+
+public import RPH.ModelHeightSegreUnits
+
+@[expose] public section
+
 
 /-! One generated integral line supplies the square correction in all
 stalks, simultaneously for all choices of the infinity parameters. -/

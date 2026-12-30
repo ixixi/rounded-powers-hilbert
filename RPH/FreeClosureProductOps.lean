@@ -1,5 +1,10 @@
-import RPH.FreeClosureAction
-import RPH.FreeClosurePairSpec
+module
+
+public import RPH.FreeClosureAction
+public import RPH.FreeClosurePairSpec
+
+@[expose] public section
+
 
 /-! Ordered lifts with prescribed product and twisted exchanges. -/
 noncomputable section

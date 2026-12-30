@@ -1,4 +1,9 @@
-import RPH.GroupCoset
+module
+
+public import RPH.GroupCoset
+
+@[expose] public section
+
 
 /-! Permutations obtained by continuous motion of a complete list
 of distinct roots are induced by a single generic automorphism. -/

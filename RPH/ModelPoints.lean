@@ -1,5 +1,10 @@
-import RPH.GenericGerms
-import Mathlib.RingTheory.FinitePresentation
+module
+
+public import RPH.GenericGerms
+public import Mathlib.RingTheory.FinitePresentation
+
+@[expose] public section
+
 
 /-! Passing from a field of germs to points on an arbitrary affine model.
 The defining ideal has a finite generating set. We specialize that set

@@ -1,5 +1,10 @@
-import RPH.SimplePrimeRank
-import RPH.WeightedTranslation
+module
+
+public import RPH.SimplePrimeRank
+public import RPH.WeightedTranslation
+
+@[expose] public section
+
 
 /-! Splitting off the affine variables and descending units through a scalar extension. -/
 noncomputable section

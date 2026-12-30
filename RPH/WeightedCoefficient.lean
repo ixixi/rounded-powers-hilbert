@@ -1,5 +1,10 @@
-import RPH.WeightedTranslation
-import RPH.Weight
+module
+
+public import RPH.WeightedTranslation
+public import RPH.Weight
+
+@[expose] public section
+
 
 /-! The two largest affine degrees of a translated Laurent polynomial. -/
 noncomputable section

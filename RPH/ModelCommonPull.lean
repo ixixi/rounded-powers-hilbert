@@ -1,5 +1,10 @@
-import RPH.ModelCommonSegre
-import RPH.BaseModel
+module
+
+public import RPH.ModelCommonSegre
+public import RPH.BaseModel
+
+@[expose] public section
+
 /-! Retain the line on the arithmetic model through normalization
 and identify the resulting line with the pullback of a Segre product. -/
 noncomputable section

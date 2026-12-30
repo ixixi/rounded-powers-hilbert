@@ -1,5 +1,10 @@
-import RPH.SimplePrimeRadLoss
-import RPH.Limits
+module
+
+public import RPH.SimplePrimeRadLoss
+public import RPH.Limits
+
+@[expose] public section
+
 
 /-! One upper bound on the untruncated sum implies all three
 asymptotic equalities and the estimate for repeated prime powers. -/

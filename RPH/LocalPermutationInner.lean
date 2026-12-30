@@ -1,5 +1,10 @@
-import RPH.RationalCoverPairSheets
-import Mathlib.Topology.Connected.TotallyDisconnected
+module
+
+public import RPH.RationalCoverPairSheets
+public import Mathlib.Topology.Connected.TotallyDisconnected
+
+@[expose] public section
+
 
 /-! Local labels for a second covering. The arcs may cross points removed
 from the intermediate line when defining the composite covering. -/

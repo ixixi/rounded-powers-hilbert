@@ -1,5 +1,10 @@
-import RPH.SparsePair
-import RPH.SparseSlice
+module
+
+public import RPH.SparsePair
+public import RPH.SparseSlice
+
+@[expose] public section
+
 
 /-! The fixed-product version in the rational function field. -/
 noncomputable section

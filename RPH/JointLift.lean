@@ -1,4 +1,9 @@
-import RPH.Ordering
+module
+
+public import RPH.Ordering
+
+@[expose] public section
+
 /-! Simultaneous comparison of integral roots along a diagonal. -/
 noncomputable section
 open Polynomial Equiv RPH.Labels RPH.Ordering

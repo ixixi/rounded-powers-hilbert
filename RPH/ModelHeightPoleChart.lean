@@ -1,5 +1,10 @@
-import RPH.ModelHeightAuxOpen
-import RPH.LogBranch
+module
+
+public import RPH.ModelHeightAuxOpen
+public import RPH.LogBranch
+
+@[expose] public section
+
 
 /-! Affine frames from the same generating family as the arithmetic
 pole correction. This family is fixed before the pole orders are known. -/

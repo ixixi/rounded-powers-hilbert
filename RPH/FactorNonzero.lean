@@ -1,5 +1,10 @@
-import RPH.FactorRational
-import RPH.FactorTemplate
+module
+
+public import RPH.FactorRational
+public import RPH.FactorTemplate
+
+@[expose] public section
+
 
 /-! Transfer of nonvanishing to arbitrary coefficient fields of bounded
 degree. The discriminant plays no role in this step. -/

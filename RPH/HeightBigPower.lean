@@ -1,4 +1,9 @@
-import RPH.HeightBigFibre
+module
+
+public import RPH.HeightBigFibre
+
+@[expose] public section
+
 
 /-! Products with prescribed values in each tensor degree. -/
 noncomputable section

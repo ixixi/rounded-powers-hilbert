@@ -1,6 +1,11 @@
-import RPH.SimplePrimeRadPlaces
-import RPH.SimplePrimeRadSqueeze
-import RPH.Moving
+module
+
+public import RPH.SimplePrimeRadPlaces
+public import RPH.SimplePrimeRadSqueeze
+public import RPH.Moving
+
+@[expose] public section
+
 
 /-! From the number-field estimate to the rational-prime formula.
 Only the places added to the original excluded set need small local

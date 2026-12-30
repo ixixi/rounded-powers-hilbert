@@ -1,5 +1,10 @@
-import RPH.ModelHeightFinite
-import RPH.ModelHeightRatioEval
+module
+
+public import RPH.ModelHeightFinite
+public import RPH.ModelHeightRatioEval
+
+@[expose] public section
+
 
 /-! At any chosen place, two metric frames and the coefficient of the
 translated logarithmic equation are controlled on a common neighbourhood. -/

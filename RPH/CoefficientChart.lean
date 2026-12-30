@@ -1,4 +1,9 @@
-import RPH.CoefficientIntegral
+module
+
+public import RPH.CoefficientIntegral
+
+@[expose] public section
+
 
 /-! Laurent generators and the three full coefficient subalgebras. -/
 noncomputable section

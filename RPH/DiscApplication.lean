@@ -1,4 +1,9 @@
-import RPH.DiscFamily
+module
+
+public import RPH.DiscFamily
+
+@[expose] public section
+
 
 /-! The discriminant application of a fixed-polynomial theorem. -/
 

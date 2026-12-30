@@ -1,5 +1,10 @@
-import RPH.JointSwap
-import RPH.FreeClosureSpec
+module
+
+public import RPH.JointSwap
+public import RPH.FreeClosureSpec
+
+@[expose] public section
+
 /-! The diagonal of two roots dominates every lower-degree parameter space. -/
 noncomputable section
 open Polynomial Equiv RPH.Groups

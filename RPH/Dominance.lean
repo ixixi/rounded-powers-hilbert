@@ -1,5 +1,10 @@
-import RPH.StandardSums
-import RPH.Groups
+module
+
+public import RPH.StandardSums
+public import RPH.Groups
+
+@[expose] public section
+
 
 /-! All three coefficient maps are dominant. The full coefficient field
 has a finite set of algebraic generators for the ambient function field,

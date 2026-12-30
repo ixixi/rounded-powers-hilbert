@@ -1,4 +1,9 @@
-import RPH.OrderedGeometricEtale
+module
+
+public import RPH.OrderedGeometricEtale
+
+@[expose] public section
+
 
 /-! §8.3. A common field of definition for the generic leading coefficients,
 the fixed product and the sign change in the lift equations. -/

@@ -1,4 +1,9 @@
-import RPH.ParameterRationalModel
+module
+
+public import RPH.ParameterRationalModel
+
+@[expose] public section
+
 
 /-! The actual parameter list contains the rational shifts and every
 coefficient in the fixed degree box. Only the rational list is used

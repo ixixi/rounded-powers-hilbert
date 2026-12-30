@@ -1,6 +1,11 @@
-import RPH.CoeffSums
-import RPH.SparseCoordinates
-import RPH.SparseMixedDefs
+module
+
+public import RPH.CoeffSums
+public import RPH.SparseCoordinates
+public import RPH.SparseMixedDefs
+
+@[expose] public section
+
 
 /-! Changing from the character lattice of the monomials to independent variables. -/
 noncomputable section

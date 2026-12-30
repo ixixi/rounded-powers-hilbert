@@ -1,5 +1,10 @@
-import RPH.BoxInequality
-import RPH.WeightedObservation
+module
+
+public import RPH.BoxInequality
+public import RPH.WeightedObservation
+
+@[expose] public section
+
 
 /-! A field observation supplies moving evaluations on every finite-dimensional
 subspace. All multiplication identities are required only in the ring of germs. -/

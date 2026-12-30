@@ -1,5 +1,10 @@
-import RPH.ModelHeightLocal
-import RPH.Small
+module
+
+public import RPH.ModelHeightLocal
+public import RPH.Small
+
+@[expose] public section
+
 
 /-! The growth estimates used on the projective model. Rational
 coordinates belong to the corresponding subfield of the germs. -/

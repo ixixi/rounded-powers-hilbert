@@ -1,4 +1,9 @@
-import RPH.JointRealStable
+module
+
+public import RPH.JointRealStable
+
+@[expose] public section
+
 
 /-! Uniform reality of the roots after rounding and constant shifts. -/
 noncomputable section

@@ -1,6 +1,11 @@
-import RPH.GroupGeometric
-import RPH.CriticalAffine
-import RPH.ConstantMove
+module
+
+public import RPH.GroupGeometric
+public import RPH.CriticalAffine
+public import RPH.ConstantMove
+
+@[expose] public section
+
 
 /-! A parameter line in a larger rational function field. All parameters
 except the one being varied remain independent constants. -/

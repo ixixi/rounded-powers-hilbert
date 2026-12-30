@@ -1,4 +1,9 @@
-import RPH.SimplePrimeEvalFamily
+module
+
+public import RPH.SimplePrimeEvalFamily
+
+@[expose] public section
+
 
 /-! Select one minimal parameter closure for the shift and all coefficients.
 The resulting polynomial represents the full value after Laurent substitution. -/

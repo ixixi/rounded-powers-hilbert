@@ -1,5 +1,10 @@
-import RPH.CenterUniform
-import RPH.IrreducibleRoots
+module
+
+public import RPH.CenterUniform
+public import RPH.IrreducibleRoots
+
+@[expose] public section
+
 
 /-! The negation of the uniform bound for irreducible rational equations
 produces an actual increasing sequence. Scalar normalization preserves

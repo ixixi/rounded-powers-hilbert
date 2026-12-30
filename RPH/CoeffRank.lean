@@ -1,4 +1,9 @@
-import RPH.CoeffRows
+module
+
+public import RPH.CoeffRows
+
+@[expose] public section
+
 
 /-! Dimension of the rational row space of a local projection. -/
 noncomputable section

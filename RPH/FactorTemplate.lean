@@ -1,4 +1,9 @@
-import RPH.FactorConjugates
+module
+
+public import RPH.FactorConjugates
+
+@[expose] public section
+
 
 /-! A finite list of integral products bounds the degree and height of
 the norm of a normalized polynomial, uniformly in its coefficient field. -/

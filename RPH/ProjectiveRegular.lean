@@ -1,5 +1,10 @@
-import RPH.ProjectiveBoundary
-import RPH.WeightedTranslation
+module
+
+public import RPH.ProjectiveBoundary
+public import RPH.WeightedTranslation
+
+@[expose] public section
+
 
 /-! Membership of an affine coordinate in the ring of regular functions
 on an open chart. The two signed directions generate all characters. -/

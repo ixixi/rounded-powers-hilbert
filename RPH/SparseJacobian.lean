@@ -1,4 +1,9 @@
-import RPH.SparseJacMinor
+module
+
+public import RPH.SparseJacMinor
+
+@[expose] public section
+
 
 /-! Solve the Jacobian system after omitting any chosen column. The
 determinant and all numerators lie in the subring independent of that

@@ -1,4 +1,9 @@
-import RPH.FreeClosureBase
+module
+
+public import RPH.FreeClosureBase
+
+@[expose] public section
+
 
 /-! Dominance on a coordinate hyperplane and on a diagonal. A collision
 determines the omitted constant term algebraically, by differentiation. -/

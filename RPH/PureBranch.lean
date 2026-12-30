@@ -1,9 +1,14 @@
-import RPH.LiftCriterion
-import RPH.PureIndex
-import Mathlib.RingTheory.Etale.Field
-import Mathlib.RingTheory.QuasiFinite.Basic
-import Mathlib.RingTheory.RegularLocalRing.Polynomial
-import Mathlib.RingTheory.RamificationInertia.Ramification
+module
+
+public import RPH.LiftCriterion
+public import RPH.PureIndex
+public import Mathlib.RingTheory.Etale.Field
+public import Mathlib.RingTheory.QuasiFinite.Basic
+public import Mathlib.RingTheory.RegularLocalRing.Polynomial
+public import Mathlib.RingTheory.RamificationInertia.Ramification
+
+@[expose] public section
+
 
 /-! Application of purity of the branch locus to the normalized Laurent cover.
 The external input is local, contains no Laurent ring or normalization,

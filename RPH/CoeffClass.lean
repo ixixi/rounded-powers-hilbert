@@ -1,5 +1,10 @@
-import RPH.CoeffCoordinates
-import RPH.SparseRankRoots
+module
+
+public import RPH.CoeffCoordinates
+public import RPH.SparseRankRoots
+
+@[expose] public section
+
 
 /-! Conjugate orbits in the three rank cases. -/
 noncomputable section

@@ -1,8 +1,13 @@
-import RPHInputs.Applications
-import RPHInputs.Purity
-import RPHInputs.Factorial
-import OAI.NumberTheory.Vojta.Main
-import RPHInputs.CComparison
+module
+
+public import RPHInputs.Applications
+public import RPHInputs.Purity
+public import RPHInputs.Factorial
+public import OAI.NumberTheory.Vojta.Main
+public import RPHInputs.CComparison
+
+@[expose] public section
+
 
 /-! The entries below supply the five proofs to the original declarations.
 The original parameterized declarations are available through `import RPH`. -/

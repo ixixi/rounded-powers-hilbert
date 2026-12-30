@@ -1,4 +1,9 @@
-import RPH.BoundaryFullMap
+module
+
+public import RPH.BoundaryFullMap
+
+@[expose] public section
+
 
 /-! The translated image from the infinite subsequence, with an actual
 finite extension of complex function fields and its degree bound. -/

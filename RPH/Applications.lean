@@ -1,16 +1,21 @@
-import RPH.Avoid
-import RPH.Examples
-import Mathlib.RingTheory.Polynomial.Eisenstein.Basic
-import Mathlib.RingTheory.Polynomial.GaussLemma
-import Mathlib.Algebra.MvPolynomial.Division
-import Mathlib.RingTheory.MvPolynomial.Basic
-import Mathlib.Data.Nat.Fib.Basic
-import Mathlib.RingTheory.Prime
-import Mathlib.FieldTheory.KummerPolynomial
-import Mathlib.Algebra.Polynomial.Eval.Irreducible
-import Mathlib.Tactic.NormNum.IsSquare
-import Mathlib.Algebra.MvPolynomial.Equiv
-import Mathlib.Tactic.FinCases
+module
+
+public import RPH.Avoid
+public import RPH.Examples
+public import Mathlib.RingTheory.Polynomial.Eisenstein.Basic
+public import Mathlib.RingTheory.Polynomial.GaussLemma
+public import Mathlib.Algebra.MvPolynomial.Division
+public import Mathlib.RingTheory.MvPolynomial.Basic
+public import Mathlib.Data.Nat.Fib.Basic
+public import Mathlib.RingTheory.Prime
+public import Mathlib.FieldTheory.KummerPolynomial
+public import Mathlib.Algebra.Polynomial.Eval.Irreducible
+public import Mathlib.Tactic.NormNum.IsSquare
+public import Mathlib.Algebra.MvPolynomial.Equiv
+public import Mathlib.Tactic.FinCases
+
+@[expose] public section
+
 
 /-! Specializations at two consecutive powers and exact exceptional subsequences. -/
 noncomputable section

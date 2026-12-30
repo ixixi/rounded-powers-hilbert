@@ -1,5 +1,10 @@
-import RPH.SimplePrimePoleInterior
-import RPH.BaseJacobianPole
+module
+
+public import RPH.SimplePrimePoleInterior
+public import RPH.BaseJacobianPole
+
+@[expose] public section
+
 
 /-! A horizontal interior pole of a reciprocal with squarefree
 denominator becomes regular after multiplication by a vanishing

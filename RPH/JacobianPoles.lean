@@ -1,7 +1,12 @@
-import RPH.PoleStep
-import RPH.BaseJacobianEquations
-import RPH.BasePullLog
-import RPH.BasePullPole
+module
+
+public import RPH.PoleStep
+public import RPH.BaseJacobianEquations
+public import RPH.BasePullLog
+public import RPH.BasePullPole
+
+@[expose] public section
+
 
 /-! Applying the Jacobian decomposition and the vertical correction
 to the same logarithmic frames, using the local height of the pole divisor at the same centers. -/

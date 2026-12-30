@@ -1,8 +1,13 @@
-import Mathlib.RingTheory.Smooth.IntegralClosure
-import Mathlib.RingTheory.Unramified.LocalRing
-import Mathlib.RingTheory.Artinian.Ring
-import Mathlib.RingTheory.Spectrum.Prime.Topology
-import RPH.RegularAffine
+module
+
+public import Mathlib.RingTheory.Smooth.IntegralClosure
+public import Mathlib.RingTheory.Unramified.LocalRing
+public import Mathlib.RingTheory.Artinian.Ring
+public import Mathlib.RingTheory.Spectrum.Prime.Topology
+public import RPH.RegularAffine
+
+@[expose] public section
+
 
 /-! Connected finite étale covers of an integrally closed affine
 domain are integral. Idempotents of the generic fibre descend by

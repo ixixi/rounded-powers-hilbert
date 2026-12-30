@@ -1,6 +1,11 @@
-import RPH.ModelHeightFrame
-import Mathlib.Topology.Order.Lattice
-import Mathlib.Basic.Real.Pointwise
+module
+
+public import RPH.ModelHeightFrame
+public import Mathlib.Topology.Order.Lattice
+public import Mathlib.Basic.Real.Pointwise
+
+@[expose] public section
+
 
 /-! The maximum metric from generating sections. In an affine frame the
 metric is computed by a finite maximum of regular coordinate functions. -/

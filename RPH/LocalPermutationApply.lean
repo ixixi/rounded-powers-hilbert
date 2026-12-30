@@ -1,4 +1,9 @@
-import RPH.LocalPermutationGenerators
+module
+
+public import RPH.LocalPermutationGenerators
+
+@[expose] public section
+
 
 /-! Simultaneous transport over the actual three lines of coefficients. -/
 noncomputable section

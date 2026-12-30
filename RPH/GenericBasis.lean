@@ -1,5 +1,10 @@
-import RPH.GenericWeights
-import RPH.Weight
+module
+
+public import RPH.GenericWeights
+public import RPH.Weight
+
+@[expose] public section
+
 
 /-! Global and local image bases for a relation of least affine degree.
 All changes of coordinates take place after passing to the image. -/

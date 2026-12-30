@@ -1,5 +1,10 @@
-import RPH.SimplePrimeGoal
-import RPH.DiscInject
+module
+
+public import RPH.SimplePrimeGoal
+public import RPH.DiscInject
+
+@[expose] public section
+
 
 /-! In the full affine chart there are no parameters. A fixed integral
 polynomial can be observed over the original number field. -/

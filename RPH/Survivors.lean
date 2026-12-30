@@ -1,4 +1,9 @@
-import RPH.RankLink
+module
+
+public import RPH.RankLink
+
+@[expose] public section
+
 
 /-! The coordinate quotient selecting precisely the surviving powers. -/
 noncomputable section

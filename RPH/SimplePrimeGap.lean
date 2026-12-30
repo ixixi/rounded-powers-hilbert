@@ -1,5 +1,10 @@
-import RPH.SimplePrimeFull
-import RPH.Applications
+module
+
+public import RPH.SimplePrimeFull
+public import RPH.Applications
+
+@[expose] public section
+
 
 /-! The polynomial for the gap of two consecutive powers. -/
 noncomputable section

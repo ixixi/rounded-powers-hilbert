@@ -1,5 +1,10 @@
-import RPH.Split
-import Mathlib.RingTheory.TensorProduct.Pi
+module
+
+public import RPH.Split
+public import Mathlib.RingTheory.TensorProduct.Pi
+
+@[expose] public section
+
 
 /-! The image subgroup of the power map and the resulting splitting
 over the generic point, with the same sheets as on the affine base. -/

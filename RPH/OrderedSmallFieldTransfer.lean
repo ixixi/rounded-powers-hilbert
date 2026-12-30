@@ -1,4 +1,9 @@
-import RPH.OrderedSmallFieldOpen
+module
+
+public import RPH.OrderedSmallFieldOpen
+
+@[expose] public section
+
 
 /-! The represented cover pulls back with its distinguished coordinates.
 Connectedness and integrality descend from the complex scalar extension. -/

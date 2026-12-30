@@ -1,6 +1,11 @@
-import RPH.ModelCommonPull
-import RPH.HeightBigCoordinates
-import RPH.HeightBigTotal
+module
+
+public import RPH.ModelCommonPull
+public import RPH.HeightBigCoordinates
+public import RPH.HeightBigTotal
+
+@[expose] public section
+
 /-! Use only the coordinates of the fixed parameter model, the torus
 and the affine factor to produce the big line. -/
 noncomputable section

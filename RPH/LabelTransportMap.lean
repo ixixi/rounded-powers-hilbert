@@ -1,5 +1,10 @@
-import RPH.LabelTransportTree
-import Mathlib.Algebra.Group.Subgroup.Map
+module
+
+public import RPH.LabelTransportTree
+public import Mathlib.Algebra.Group.Subgroup.Map
+
+@[expose] public section
+
 /-! Coordinate changes on arbitrary sets of sheets. -/
 noncomputable section
 open Equiv RPH.Product

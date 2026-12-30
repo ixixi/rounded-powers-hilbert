@@ -1,4 +1,9 @@
-import RPH.BoxObservation
+module
+
+public import RPH.BoxObservation
+
+@[expose] public section
+
 
 /-! Outside costs pass from the field generators to every member of the
 untranslated monomial basis. Local costs are measured before fixing the width. -/

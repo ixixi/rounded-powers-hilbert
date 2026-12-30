@@ -1,5 +1,10 @@
-import RPH.Joint
-import RPH.JointRealProduct
+module
+
+public import RPH.Joint
+public import RPH.JointRealProduct
+
+@[expose] public section
+
 /-! Real-root and coefficientwise floor specializations of the product theorem. -/
 noncomputable section
 open Polynomial RPH.Groups Filter

@@ -1,6 +1,11 @@
-import RPH.ModelHeightLocalFrame
-import RPH.ModelHeightVertical
-import RPH.HeightBigGlueCoordinates
+module
+
+public import RPH.ModelHeightLocalFrame
+public import RPH.ModelHeightVertical
+public import RPH.HeightBigGlueCoordinates
+
+@[expose] public section
+
 
 /-! A vertical pole correction on the original integral model. The
 section has norm at most one and a multiple of the required local

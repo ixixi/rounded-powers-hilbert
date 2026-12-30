@@ -1,5 +1,10 @@
-import RPH.Kronecker
-import RPH.Mignotte
+module
+
+public import RPH.Kronecker
+public import RPH.Mignotte
+
+@[expose] public section
+
 
 /-! Specialization through a monic irreducible divisor and a degree-uniform
 bound for its projective coefficient height. -/

@@ -1,5 +1,10 @@
-import RPH.ProjectiveTransition
-import RPH.ProjectiveCount
+module
+
+public import RPH.ProjectiveTransition
+public import RPH.ProjectiveCount
+
+@[expose] public section
+
 
 /-! On an integral model the use of two coordinates t, t⁻¹ in the
 counting model gives precisely the zero and infinity boundary for t.

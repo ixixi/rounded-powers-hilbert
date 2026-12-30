@@ -1,4 +1,9 @@
-import RPH.BoundaryOrderCover
+module
+
+public import RPH.BoundaryOrderCover
+
+@[expose] public section
+
 
 /-! Choose an oblique projection which separates the punctures. Removing the
 downward or upward rays along its fibres gives the two simply connected sets. -/

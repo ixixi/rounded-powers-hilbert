@@ -1,6 +1,11 @@
-import RPH.Survivors
-import Mathlib.RingTheory.MvPolynomial.Symmetric.NewtonIdentities
-import Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis
+module
+
+public import RPH.Survivors
+public import Mathlib.RingTheory.MvPolynomial.Symmetric.NewtonIdentities
+public import Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis
+
+@[expose] public section
+
 
 /-! The first d positive power sums and the first d elementary symmetric
 functions generate the same algebra. This suffices to transfer both

@@ -1,10 +1,15 @@
-import Mathlib.Algebra.MvPolynomial.Basic
-import Mathlib.NumberTheory.Height.NumberField
-import Mathlib.NumberTheory.NumberField.Discriminant.Basic
-import Mathlib.FieldTheory.PolynomialGaloisGroup
-import Mathlib.FieldTheory.RatFunc.Basic
-import Mathlib.Tactic.Linarith
-import Mathlib.Tactic.Positivity
+module
+
+public import Mathlib.Algebra.MvPolynomial.Basic
+public import Mathlib.NumberTheory.Height.NumberField
+public import Mathlib.NumberTheory.NumberField.Discriminant.Basic
+public import Mathlib.FieldTheory.PolynomialGaloisGroup
+public import Mathlib.FieldTheory.RatFunc.Basic
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Tactic.Positivity
+
+@[expose] public section
+
 
 /-!
 Definitions of the moving specialization problem. Number fields vary after

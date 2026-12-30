@@ -1,4 +1,9 @@
-import RPH.AffineCover
+module
+
+public import RPH.AffineCover
+
+@[expose] public section
+
 
 /-! A primitive equation gives an integral affine source of the right
 generic degree. The discarded locus is just the zero locus of the

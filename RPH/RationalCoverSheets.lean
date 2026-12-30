@@ -1,6 +1,11 @@
-import RPH.RationalCoverPower
-import RPH.RationalCoverAction
-import RPH.LabelTransportRoots
+module
+
+public import RPH.RationalCoverPower
+public import RPH.RationalCoverAction
+public import RPH.LabelTransportRoots
+
+@[expose] public section
+
 
 /-! The power composite has the sheets indexed by a root and a choice of its lift.
 The multiplication by a root of unity acts over the base and commutes with transport. -/

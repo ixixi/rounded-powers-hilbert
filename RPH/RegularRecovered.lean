@@ -1,4 +1,9 @@
-import RPH.RegularReflect
+module
+
+public import RPH.RegularReflect
+
+@[expose] public section
+
 
 /-! Equivalence of the condition in a residue class with the recovered
 chart criterion for any prescribed translation. -/

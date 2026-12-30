@@ -1,4 +1,9 @@
-import RPH.SparseTorus
+module
+
+public import RPH.SparseTorus
+
+@[expose] public section
+
 
 /-! Recovering the unscaled family by taking the product coordinate to one. -/
 noncomputable section

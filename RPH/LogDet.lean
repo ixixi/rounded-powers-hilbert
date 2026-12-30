@@ -1,4 +1,9 @@
-import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
+module
+
+public import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
+
+@[expose] public section
+
 
 /-! In a top wedge of logarithmic differentials, the product of the
 distinct local boundary equations clears all denominators. -/

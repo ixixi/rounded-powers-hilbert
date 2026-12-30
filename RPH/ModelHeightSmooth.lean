@@ -1,6 +1,11 @@
-import RPH.ModelHeightResolve
-import RPH.ModelHeightClosure
-import Mathlib.RingTheory.Localization.Away.AdjoinRoot
+module
+
+public import RPH.ModelHeightResolve
+public import RPH.ModelHeightClosure
+public import Mathlib.RingTheory.Localization.Away.AdjoinRoot
+
+@[expose] public section
+
 
 /-! A single smooth projective model extending all of the given coordinates,
 with the reduced inverse image of their infinity loci as its SNC boundary. -/

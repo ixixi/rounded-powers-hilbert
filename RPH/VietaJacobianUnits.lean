@@ -1,5 +1,10 @@
-import RPH.VietaJacobian
-import Mathlib.FieldTheory.Separable
+module
+
+public import RPH.VietaJacobian
+public import Mathlib.FieldTheory.Separable
+
+@[expose] public section
+
 
 /-! The invertibility criterion uses units of all pairwise differences,
 so it also applies to coefficient algebras with zero divisors. -/

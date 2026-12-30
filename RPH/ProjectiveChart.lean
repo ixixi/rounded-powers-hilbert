@@ -1,5 +1,10 @@
-import RPH.ProjectiveLine
-import Mathlib.Algebra.MvPolynomial.Equiv
+module
+
+public import RPH.ProjectiveLine
+public import Mathlib.Algebra.MvPolynomial.Equiv
+
+@[expose] public section
+
 
 /-! The standard open X₀ ≠ 0 in projective space over the integers.
 The coordinates are Xᵢ/X₀, so the chart works integrally, including

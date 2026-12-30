@@ -1,7 +1,12 @@
-import RPH.BaseModelField
-import RPH.ModelHeightApply
-import RPH.ModelHeightGermMap
-import RPH.ModelGeneric
+module
+
+public import RPH.BaseModelField
+public import RPH.ModelHeightApply
+public import RPH.ModelHeightGermMap
+public import RPH.ModelGeneric
+
+@[expose] public section
+
 
 /-! A single sequence of parameter points, independent of the cover or
 the projective coordinates. Agreement as germs implies eventual agreement

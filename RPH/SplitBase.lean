@@ -1,6 +1,11 @@
-import RPH.RootGeometry
-import Mathlib.RingTheory.TensorProduct.Nontrivial
-import Mathlib.RingTheory.TensorProduct.Maps
+module
+
+public import RPH.RootGeometry
+public import Mathlib.RingTheory.TensorProduct.Nontrivial
+public import Mathlib.RingTheory.TensorProduct.Maps
+
+@[expose] public section
+
 
 /-! Descent of a trivialization given descent of its sections and a
 module retraction on the scalar extension. No inverse map is assumed

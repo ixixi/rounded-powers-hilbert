@@ -1,4 +1,9 @@
-import RPH.ModelHeightAdjoin
+module
+
+public import RPH.ModelHeightAdjoin
+
+@[expose] public section
+
 
 /-! Local coefficients of the generated systems in frames taken from
 the same integral sections as the maximum metric. -/

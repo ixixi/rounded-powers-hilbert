@@ -1,4 +1,9 @@
-import RPH.GenericGerms
+module
+
+public import RPH.GenericGerms
+
+@[expose] public section
+
 
 /-! A family over a field of germs can be read as a germ of polynomial
 families. The indeterminate is retained throughout this construction. -/

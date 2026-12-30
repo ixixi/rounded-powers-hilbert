@@ -1,4 +1,9 @@
-import RPH.GroupRestriction
+module
+
+public import RPH.GroupRestriction
+
+@[expose] public section
+
 
 /-! The kernels over the earlier factors contain all permutations of
 the next degree. These kernels suffice for a simultaneous action. -/

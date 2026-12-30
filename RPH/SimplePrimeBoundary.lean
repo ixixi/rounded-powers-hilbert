@@ -1,6 +1,11 @@
-import RPH.SimplePrimeParameters
-import RPH.HeightBigGlueCoordinates
-import RPH.LogBoundary
+module
+
+public import RPH.SimplePrimeParameters
+public import RPH.HeightBigGlueCoordinates
+public import RPH.LogBoundary
+
+@[expose] public section
+
 
 /-! On a smooth model resolving the enlarged boundary, the reduced common
 infinity locus of any subfamily of projective coordinates is also SNC. -/

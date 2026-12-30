@@ -1,5 +1,10 @@
-import RPH.GroupEarlier
-import RPH.GroupLine
+module
+
+public import RPH.GroupEarlier
+public import RPH.GroupLine
+
+@[expose] public section
+
 
 /-! Passage from the complex line to the algebraic closure of the
 preceding rational function field. The new indeterminate is unchanged. -/

@@ -1,6 +1,11 @@
-import RPH.FactorGeneric
-import RPH.FactorTemplate
-import RPH.FixedSpecialization
+module
+
+public import RPH.FactorGeneric
+public import RPH.FactorTemplate
+public import RPH.FixedSpecialization
+
+@[expose] public section
+
 
 /-! Nonvanishing for general centres. The rational argument uses small
 parameters and dominance. The transfer to a varying coefficient field

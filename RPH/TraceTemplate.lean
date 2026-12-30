@@ -1,4 +1,9 @@
-import RPH.TraceExpression
+module
+
+public import RPH.TraceExpression
+
+@[expose] public section
+
 
 /-! The same integral template produces the trace polynomial for every
 admissible input of the specified degree and rank. -/

@@ -1,4 +1,9 @@
-import RPH.RobustConjugates
+module
+
+public import RPH.RobustConjugates
+
+@[expose] public section
+
 
 /-! At any passing residue the original, unmodified projection has full
 logarithmic rank at every field-valued point with at most one relation. -/

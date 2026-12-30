@@ -1,4 +1,9 @@
-import RPH.FactorCenter
+module
+
+public import RPH.FactorCenter
+
+@[expose] public section
+
 
 /-! The sequential statements for the three steps of Section 7.
 The denominator in each height estimate is the time m j. -/

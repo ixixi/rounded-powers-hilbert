@@ -1,4 +1,9 @@
-import RPH.SparseShape
+module
+
+public import RPH.SparseShape
+
+@[expose] public section
+
 
 /-! Columns of the logarithmic derivative of a separated family. -/
 noncomputable section

@@ -1,4 +1,9 @@
-import RPH.PointReflect
+module
+
+public import RPH.PointReflect
+
+@[expose] public section
+
 
 /-! The whole translated Laurent image, with all free coordinates.
 The exceptional set includes all of the bad progression. -/

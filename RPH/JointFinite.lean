@@ -1,5 +1,10 @@
-import RPH.JointSingle
-import RPH.PointFraction
+module
+
+public import RPH.JointSingle
+public import RPH.PointFraction
+
+@[expose] public section
+
 
 /-! The extension used for a single transposition.  The two copies of the
 rational function field are related by the chosen coefficient substitution. -/

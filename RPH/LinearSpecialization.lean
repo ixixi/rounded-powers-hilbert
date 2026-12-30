@@ -1,5 +1,10 @@
-import RPH.FixedSpecialization
-import RPH.Linear
+module
+
+public import RPH.FixedSpecialization
+public import RPH.Linear
+
+@[expose] public section
+
 
 /-! Applications to rounded linear combinations. The initial values at
 the poles of rational functions may be chosen arbitrarily. -/

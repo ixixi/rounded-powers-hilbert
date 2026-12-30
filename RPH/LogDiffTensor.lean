@@ -1,4 +1,9 @@
-import RPH.ModelHeightExactPair
+module
+
+public import RPH.ModelHeightExactPair
+
+@[expose] public section
+
 
 /-! Comparing two twists of one line. The scalar at the generic point is
 fixed before choosing the local equations and the local frames. -/

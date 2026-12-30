@@ -1,5 +1,10 @@
-import RPH.GenericTorus
-import RPH.Parameters
+module
+
+public import RPH.GenericTorus
+public import RPH.Parameters
+
+@[expose] public section
+
 
 /-! A one-place upper bound forces all growing coefficients to vanish. -/
 noncomputable section

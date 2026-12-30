@@ -1,5 +1,10 @@
-import RPH.LogPole
-import Mathlib.RingTheory.Ideal.MinimalPrime.Noetherian
+module
+
+public import RPH.LogPole
+public import Mathlib.RingTheory.Ideal.MinimalPrime.Noetherian
+
+@[expose] public section
+
 
 /-! A common pole bound across finitely many normal affine charts.
 A section chosen for a vertical prime contributes its equation in every

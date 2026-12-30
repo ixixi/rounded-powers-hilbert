@@ -1,5 +1,10 @@
-import RPH.StandardSums
-import RPH.IrreducibleRoots
+module
+
+public import RPH.StandardSums
+public import RPH.IrreducibleRoots
+
+@[expose] public section
+
 
 /-! Connect the three standard coefficient maps to the threshold. -/
 noncomputable section

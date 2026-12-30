@@ -1,4 +1,9 @@
-import RPH.CoefficientChart
+module
+
+public import RPH.CoefficientChart
+
+@[expose] public section
+
 
 /-! Finite modules over the full coefficient rings, also on the
 discriminant and on reciprocal branch points. -/

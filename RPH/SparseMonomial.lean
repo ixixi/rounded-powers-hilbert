@@ -1,4 +1,9 @@
-import RPH.Laurent
+module
+
+public import RPH.Laurent
+
+@[expose] public section
+
 
 /-! Laurent coordinates and the rows of the logarithmic Jacobian. -/
 noncomputable section

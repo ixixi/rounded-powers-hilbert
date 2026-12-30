@@ -1,4 +1,9 @@
-import RPH.RationalCover
+module
+
+public import RPH.RationalCover
+
+@[expose] public section
+
 
 /-! Naturality of parallel transport, including a test for deck permutations in coordinates. -/
 noncomputable section

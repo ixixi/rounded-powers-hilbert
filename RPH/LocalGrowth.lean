@@ -1,4 +1,9 @@
-import RPH.LocalFrame
+module
+
+public import RPH.LocalFrame
+
+@[expose] public section
+
 
 /-! Linear logarithmic growth follows from each fixed local Laurent tuple. -/
 noncomputable section

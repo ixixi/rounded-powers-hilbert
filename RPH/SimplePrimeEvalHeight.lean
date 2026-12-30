@@ -1,5 +1,10 @@
-import RPH.SimplePrimeEvalFamily
-import RPH.ModelHeightBounds
+module
+
+public import RPH.SimplePrimeEvalFamily
+public import RPH.ModelHeightBounds
+
+@[expose] public section
+
 
 /-! For bounded total degree the coefficientwise height hypothesis is
 equivalent to the estimate on the largest absolute coefficient. -/

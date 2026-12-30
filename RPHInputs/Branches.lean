@@ -1,5 +1,11 @@
-import RPHInputs.Results
-import Lean
+module
+
+public import RPHInputs.Results
+public import Lean
+public meta import Lean
+
+@[expose] public section
+
 
 /-! Check applications without editing the source declarations.
 For each constant, retain the original binder or supply the named proof.
@@ -9,7 +15,7 @@ Every specialization is separately elaborated as a theorem. -/
 open Lean Meta Elab Term
 namespace RPH.Recheck
 
-private def evidence (d : Expr) : MetaM (Option Expr) := do
+private meta def evidence (d : Expr) : MetaM (Option Expr) := do
   if d.isAppOfArity ``RPH.Moving.FixedST 3 then
     return some (mkAppN (mkConst ``RPH.Specialization.fixed) d.getAppArgs)
   if d.isConstOf ``RPH.Series.BranchPurity then return some (mkConst ``RPH.Final.proofP)
@@ -19,7 +25,7 @@ private def evidence (d : Expr) : MetaM (Option Expr) := do
   if d.isConstOf ``RPH.LogForm.RegularFactorial then return some (mkConst ``RPH.Final.proofF)
   return none
 
-private partial def applyInputs (term type : Expr) : MetaM (Expr × Expr) := do
+private meta partial def applyInputs (term type : Expr) : MetaM (Expr × Expr) := do
   match type with
   | .forallE nm domain body info =>
     if let some pf ← evidence domain then
@@ -29,7 +35,7 @@ private partial def applyInputs (term type : Expr) : MetaM (Expr × Expr) := do
       return (← mkLambdaFVars #[x] value, ← mkForallFVars #[x] target)
   | _ => return (term, type)
 
-private def specialize (n : Name) : MetaM (Expr × Expr) := do
+private meta def specialize (n : Name) : MetaM (Expr × Expr) := do
   let c ← mkConstWithFreshMVarLevels n
   applyInputs c (← inferType c)
 

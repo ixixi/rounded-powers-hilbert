@@ -1,5 +1,10 @@
-import RPH.VojtaUse
-import RPH.IntegralObservation
+module
+
+public import RPH.VojtaUse
+public import RPH.IntegralObservation
+
+@[expose] public section
+
 
 /-! Specialization to the base number field, and subsequent use of the
 two height comparisons on the fixed model. -/

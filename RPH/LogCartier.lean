@@ -1,4 +1,9 @@
-import RPH.LogPrincipal
+module
+
+public import RPH.LogPrincipal
+
+@[expose] public section
+
 
 /-! Passage from local equations differing by units to an effective
 Cartier divisor in the sense used by the height theorem. -/

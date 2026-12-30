@@ -1,5 +1,10 @@
-import RPH.LogHeads
-import RPH.LogPivot
+module
+
+public import RPH.LogHeads
+public import RPH.LogPivot
+
+@[expose] public section
+
 
 /-! The determinant coefficient of the fixed rational top form in a
 basis of differentials. Integral changes of basis give unit multiples. -/

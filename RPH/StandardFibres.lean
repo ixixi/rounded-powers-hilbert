@@ -1,6 +1,11 @@
-import RPH.RegularField
-import RPH.RegularTest
-import RPH.FreeClosureAll
+module
+
+public import RPH.RegularField
+public import RPH.RegularTest
+public import RPH.FreeClosureAll
+
+@[expose] public section
+
 
 /-! The three power-sum maps over arbitrary characteristic-zero constants.
 For a prescribed product c the last variable is c divided by the product

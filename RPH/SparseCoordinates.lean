@@ -1,5 +1,10 @@
-import RPH.SparseSums
-import RPH.LatticeCases
+module
+
+public import RPH.SparseSums
+public import RPH.LatticeCases
+
+@[expose] public section
+
 
 /-! Identification of the three coordinate systems for sparse power maps. -/
 noncomputable section

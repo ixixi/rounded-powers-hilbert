@@ -1,6 +1,11 @@
-import RPH.GapHalf
-import RPH.SimplePrimeEvalClass
-import RPH.SimplePrimeTotal
+module
+
+public import RPH.GapHalf
+public import RPH.SimplePrimeEvalClass
+public import RPH.SimplePrimeTotal
+
+@[expose] public section
+
 
 /-! Evaluation on a chart with one free coordinate.  The finite list of
 shifts allows a constant coefficient field on each further subsequence. -/

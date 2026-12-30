@@ -1,4 +1,9 @@
-import RPH.OrderedGeometricOpen
+module
+
+public import RPH.OrderedGeometricOpen
+
+@[expose] public section
+
 
 /-! A generic complex point. Its field isomorphism need not fix the old constants. -/
 noncomputable section

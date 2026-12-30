@@ -1,4 +1,9 @@
-import RPH.OrderedSmallFieldSquare
+module
+
+public import RPH.OrderedSmallFieldSquare
+
+@[expose] public section
+
 
 /-! The generic point of the residual coefficient space remains faithful
 over the smaller algebraically closed field. -/

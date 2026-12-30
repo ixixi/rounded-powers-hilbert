@@ -1,6 +1,11 @@
-import RPH.Projection
-import RPH.Limits
-import RPH.CoefficientBounds
+module
+
+public import RPH.Projection
+public import RPH.Limits
+public import RPH.CoefficientBounds
+
+@[expose] public section
+
 
 /-! Rational shifts along a residue class, including the empty tuple. -/
 noncomputable section

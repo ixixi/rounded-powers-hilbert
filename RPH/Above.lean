@@ -1,5 +1,10 @@
-import RPH.Classification
-import Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis
+module
+
+public import RPH.Classification
+public import Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis
+
+@[expose] public section
+
 
 /-! A common square cannot satisfy the geometric test in dimension at least
 the rank. Sign change fixes the pulled-back field but moves a free variable. -/

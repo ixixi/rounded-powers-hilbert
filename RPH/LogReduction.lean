@@ -1,4 +1,9 @@
-import RPH.LogBranch
+module
+
+public import RPH.LogBranch
+
+@[expose] public section
+
 
 /-! Remaining inputs to the logarithmic argument. Smooth normality
 is a general algebraic statement. The compatible frames and spreading

@@ -1,4 +1,9 @@
-import RPH.KummerAtlas
+module
+
+public import RPH.KummerAtlas
+
+@[expose] public section
+
 
 /-! A fully finite set of prime divisors and residue vectors for the
 chosen normalized charts, including the rank-deficient case. -/

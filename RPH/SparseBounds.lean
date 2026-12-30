@@ -1,4 +1,9 @@
-import RPH.SparseFaces
+module
+
+public import RPH.SparseFaces
+
+@[expose] public section
+
 
 /-! Bounds for the coefficients of a logarithmic primitive and its chosen column. -/
 noncomputable section

@@ -1,6 +1,11 @@
-import RPH.RationalCoverPower
-import RPH.CriticalFreeProd
-import RPH.CriticalPair
+module
+
+public import RPH.RationalCoverPower
+public import RPH.CriticalFreeProd
+public import RPH.CriticalPair
+
+@[expose] public section
+
 
 /-! The actual sets removed on the three lines of coefficients. -/
 noncomputable section

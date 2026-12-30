@@ -1,5 +1,10 @@
-import RPH.BasePullSegre
-import RPH.BasePullEquations
+module
+
+public import RPH.BasePullSegre
+public import RPH.BasePullEquations
+
+@[expose] public section
+
 
 /-! The selected integral generator defines the very same local
 principal ideal as the pullback of the homogeneous base equation. -/

@@ -1,6 +1,11 @@
-import RPH.KummerNorm
-import Mathlib.RingTheory.AdjoinRoot
-import Mathlib.LinearAlgebra.Dimension.OrzechProperty
+module
+
+public import RPH.KummerNorm
+public import Mathlib.RingTheory.AdjoinRoot
+public import Mathlib.LinearAlgebra.Dimension.OrzechProperty
+
+@[expose] public section
+
 
 /-! The ring representing all choices of roots is finite free. -/
 noncomputable section

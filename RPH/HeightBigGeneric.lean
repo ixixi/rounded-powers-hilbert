@@ -1,6 +1,11 @@
-import RPH.HeightBigDimension
-import RPH.HeightBigRatios
-import Mathlib.AlgebraicGeometry.FunctionField
+module
+
+public import RPH.HeightBigDimension
+public import RPH.HeightBigRatios
+public import Mathlib.AlgebraicGeometry.FunctionField
+
+@[expose] public section
+
 
 /-! An Ω-valued generic point embeds each affine coordinate ring in Ω.
 This bounds the dimension of the whole scheme, including points outside

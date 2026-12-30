@@ -1,5 +1,10 @@
-import RPH.ModelHeightFamily
-import RPH.HeightBigTensor
+module
+
+public import RPH.ModelHeightFamily
+public import RPH.HeightBigTensor
+
+@[expose] public section
+
 
 /-! Segre coordinates for a finite product of projective lines,
 including the empty product. -/

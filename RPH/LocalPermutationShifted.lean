@@ -1,4 +1,9 @@
-import RPH.LocalPermutationGroup
+module
+
+public import RPH.LocalPermutationGroup
+
+@[expose] public section
+
 
 /-! The simultaneous action for all shifts of one degree. -/
 noncomputable section

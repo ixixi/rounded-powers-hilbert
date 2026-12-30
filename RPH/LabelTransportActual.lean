@@ -1,6 +1,11 @@
-import RPH.LabelTransportLocal
-import RPH.LabelTransportIndependent
-import RPH.LabelTransportCycle
+module
+
+public import RPH.LabelTransportLocal
+public import RPH.LabelTransportIndependent
+public import RPH.LabelTransportCycle
+
+@[expose] public section
+
 /-! Pass from indexed local permutations of the actual sheets to the
 finite models and then return the ordered choices to those same sheets. -/
 noncomputable section

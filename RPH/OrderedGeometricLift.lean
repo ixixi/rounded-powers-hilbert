@@ -1,5 +1,10 @@
-import RPH.OrderedGeometricVieta
-import RPH.OrderedGeometricTorus
+module
+
+public import RPH.OrderedGeometricVieta
+public import RPH.OrderedGeometricTorus
+
+@[expose] public section
+
 
 /-! The equations of the lifted ordered points are the equations of
 the Laurent morphism after the indicated rescaling. -/

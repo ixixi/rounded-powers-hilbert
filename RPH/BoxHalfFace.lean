@@ -1,4 +1,9 @@
-import RPH.BoxHalfVolume
+module
+
+public import RPH.BoxHalfVolume
+
+@[expose] public section
+
 
 /-! §6.2. Count a signed strip by fixing every coordinate except the indicated one. -/
 noncomputable section

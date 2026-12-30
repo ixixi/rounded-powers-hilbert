@@ -1,7 +1,12 @@
-import RPH.RegularTest
-import RPH.RegularEtale
-import RPH.ProjectionChange
-import RPH.Projection
+module
+
+public import RPH.RegularTest
+public import RPH.RegularEtale
+public import RPH.ProjectionChange
+public import RPH.Projection
+
+@[expose] public section
+
 
 /-! A single rational quotient in each residue class suffices.
 The finite list of primes is chosen before testing any of the residue vectors. -/

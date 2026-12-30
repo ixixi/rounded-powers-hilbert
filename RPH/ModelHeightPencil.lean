@@ -1,5 +1,10 @@
-import RPH.ProjectiveChart
-import RPH.ModelHeightFrame
+module
+
+public import RPH.ProjectiveChart
+public import RPH.ModelHeightFrame
+
+@[expose] public section
+
 
 /-! The two integral homogeneous coordinates on the projective line. -/
 noncomputable section

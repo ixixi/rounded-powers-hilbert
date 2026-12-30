@@ -1,4 +1,9 @@
-import RPH.PointExtension
+module
+
+public import RPH.PointExtension
+
+@[expose] public section
+
 
 /-! Ramification is excluded for arbitrary finite field extensions.
 No rationality condition is needed on the parameter values. -/

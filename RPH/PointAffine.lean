@@ -1,5 +1,10 @@
-import RPH.PointAffineField
-import RPH.PointComparison
+module
+
+public import RPH.PointAffineField
+public import RPH.PointComparison
+
+@[expose] public section
+
 
 /-! Thin inverse images under surjective affine maps on all field-valued points. -/
 noncomputable section

@@ -1,4 +1,9 @@
-import RPH.BoxRows
+module
+
+public import RPH.BoxRows
+
+@[expose] public section
+
 
 /-! All places and all widths in the arithmetic setting of the lifting problem. -/
 noncomputable section

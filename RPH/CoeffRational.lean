@@ -1,5 +1,10 @@
-import RPH.Coeff
-import RPH.Linear
+module
+
+public import RPH.Coeff
+public import RPH.Linear
+
+@[expose] public section
+
 
 /-! Rational coefficients and integer bases. -/
 noncomputable section

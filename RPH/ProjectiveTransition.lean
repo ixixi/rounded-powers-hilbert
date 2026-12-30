@@ -1,5 +1,10 @@
-import RPH.ProjectiveChart
-import RPH.ModelHeightReduction
+module
+
+public import RPH.ProjectiveChart
+public import RPH.ModelHeightReduction
+
+@[expose] public section
+
 
 /-! On the overlap of the two affine charts, interchanging the
 homogeneous coordinates realizes inversion. -/

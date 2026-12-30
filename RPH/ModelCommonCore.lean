@@ -1,5 +1,10 @@
-import RPH.ModelCommonBig
-import RPH.BasePullReach
+module
+
+public import RPH.ModelCommonBig
+public import RPH.BasePullReach
+
+@[expose] public section
+
 
 /-! Keep the base, chart and projection through shrinking. -/
 noncomputable section

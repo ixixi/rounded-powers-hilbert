@@ -1,5 +1,10 @@
-import RPH.JointReal
-import RPH.JointPoint
+module
+
+public import RPH.JointReal
+public import RPH.JointPoint
+
+@[expose] public section
+
 
 /-! A common cutoff for real roots in the full finite product. -/
 noncomputable section

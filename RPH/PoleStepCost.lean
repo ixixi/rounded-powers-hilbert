@@ -1,5 +1,10 @@
-import RPH.PoleStepMatched
-import RPH.ModelHeightOutside
+module
+
+public import RPH.PoleStepMatched
+public import RPH.ModelHeightOutside
+
+@[expose] public section
+
 
 /-! The two local inequalities with a common intermediate norm.
 The evaluated rational function may vanish. -/

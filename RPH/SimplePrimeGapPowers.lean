@@ -1,5 +1,10 @@
-import RPH.SimplePrimeGapRates
-import RPH.GapTotal
+module
+
+public import RPH.SimplePrimeGapRates
+public import RPH.GapTotal
+
+@[expose] public section
+
 
 /-! Three prime sums at every power of a Pisot or Salem base.
 The chosen lift is arbitrary in any Galois number field. -/

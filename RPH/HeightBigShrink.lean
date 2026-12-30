@@ -1,5 +1,10 @@
-import RPH.HeightBigFrameApply
-import RPH.ModelHeightRefine
+module
+
+public import RPH.HeightBigFrameApply
+public import RPH.ModelHeightRefine
+
+@[expose] public section
+
 
 /-! A frame need only be specified at the generic point. We can shrink
 the affine chart once for any finite number of line bundles. -/

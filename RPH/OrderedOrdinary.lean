@@ -1,4 +1,9 @@
-import RPH.OrderedTransfer
+module
+
+public import RPH.OrderedTransfer
+
+@[expose] public section
+
 
 /-! The two pencils with moving constant coefficient. A root is
 identified with minus the value of a power or a reciprocal sum. -/

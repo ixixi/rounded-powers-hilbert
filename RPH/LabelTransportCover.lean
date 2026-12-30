@@ -1,5 +1,10 @@
-import RPH.LabelTransport
-import RPH.RationalCoverSheets
+module
+
+public import RPH.LabelTransport
+public import RPH.RationalCoverSheets
+
+@[expose] public section
+
 
 /-! From loops on a punctured line to the simultaneous permutations of lifts. -/
 noncomputable section

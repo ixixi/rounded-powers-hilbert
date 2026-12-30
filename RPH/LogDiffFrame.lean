@@ -1,4 +1,9 @@
-import RPH.LogDiffTensor
+module
+
+public import RPH.LogDiffTensor
+
+@[expose] public section
+
 
 /-! Transfer a prescribed rational frame between two log canonical lines
 on one smooth proper variety, using the same canonical factor. -/

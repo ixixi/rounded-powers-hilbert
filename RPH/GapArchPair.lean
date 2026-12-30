@@ -1,4 +1,9 @@
-import RPH.GapRadius
+module
+
+public import RPH.GapRadius
+
+@[expose] public section
+
 
 /-! Maximal weights at each archimedean place. -/
 noncomputable section

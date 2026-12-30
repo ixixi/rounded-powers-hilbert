@@ -1,6 +1,11 @@
-import RPH.ModelHeightSmooth
-import RPH.ModelHeightFields
-import RPH.ProjectiveEmbedding
+module
+
+public import RPH.ModelHeightSmooth
+public import RPH.ModelHeightFields
+public import RPH.ProjectiveEmbedding
+
+@[expose] public section
+
 
 /-! Construct the smooth model for the actual finite covering field. The
 simultaneous graph includes every archimedean translate. At finite places

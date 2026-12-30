@@ -1,5 +1,10 @@
-import RPH.BaseModel
-import RPH.BasePullStalk
+module
+
+public import RPH.BaseModel
+public import RPH.BasePullStalk
+
+@[expose] public section
+
 
 /-! The untranslated chart, with its projective coordinate functions
 pulled back along the specified morphism on actual stalks. -/

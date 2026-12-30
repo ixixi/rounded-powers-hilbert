@@ -1,6 +1,11 @@
-import RPH.BasePullAggregate
-import RPH.BasePullIdeal
-import RPH.BasePullHeight
+module
+
+public import RPH.BasePullAggregate
+public import RPH.BasePullIdeal
+public import RPH.BasePullHeight
+
+@[expose] public section
+
 
 /-! The base divisors and the actual equations used in the proof of
 the pole inequality, related by the canonical pullback of ideal sheaves. -/

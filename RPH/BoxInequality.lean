@@ -1,4 +1,9 @@
-import RPH.BoxCharge
+module
+
+public import RPH.BoxCharge
+
+@[expose] public section
+
 
 /-! The moving lower bound on the common image implies the precise normalized
 cost inequality, with a separate cost for the final block. -/

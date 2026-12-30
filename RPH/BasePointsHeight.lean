@@ -1,5 +1,10 @@
-import RPH.BasePointsAffine
-import RPH.BasePointsProjective
+module
+
+public import RPH.BasePointsAffine
+public import RPH.BasePointsProjective
+
+@[expose] public section
+
 
 /-! Every fixed projective embedding has small height on the same
 sequence, even if the generic point lies on some coordinate hyperplanes. -/

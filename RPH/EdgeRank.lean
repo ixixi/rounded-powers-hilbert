@@ -1,4 +1,9 @@
-import RPH.Threshold
+module
+
+public import RPH.Threshold
+
+@[expose] public section
+
 
 /-! Degrees, units and the types of exceptional powers. -/
 noncomputable section

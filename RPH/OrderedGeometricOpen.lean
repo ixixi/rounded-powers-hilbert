@@ -1,4 +1,9 @@
-import RPH.OrderedGeometricBase
+module
+
+public import RPH.OrderedGeometricBase
+
+@[expose] public section
+
 
 /-! The localization of the actual geometric generic fibre, as an
 affine pullback of the three maps to coefficient space. -/

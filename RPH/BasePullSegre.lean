@@ -1,5 +1,10 @@
-import RPH.BasePullFamily
-import RPH.BaseModelMap
+module
+
+public import RPH.BasePullFamily
+public import RPH.BaseModelMap
+
+@[expose] public section
+
 
 /-! A Segre system retaining the given parameters and the exact
 product of local infinity parameters in its frames. -/

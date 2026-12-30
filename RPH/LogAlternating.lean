@@ -1,5 +1,10 @@
-import RPH.LogUniversal
-import Mathlib.LinearAlgebra.Determinant
+module
+
+public import RPH.LogUniversal
+public import Mathlib.LinearAlgebra.Determinant
+
+@[expose] public section
+
 
 /-! A family of alternating maps on stalks gives a sheaf alternating
 map into pointwise functions. -/

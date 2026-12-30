@@ -1,5 +1,10 @@
-import RPH.CountableConstants
-import RPH.RootPresentation
+module
+
+public import RPH.CountableConstants
+public import RPH.RootPresentation
+
+@[expose] public section
+
 
 /-! Descent of relative algebraic closedness from the complex torus to
 a countable coefficient field. -/

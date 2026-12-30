@@ -1,4 +1,9 @@
-import RPH.CriticalSmall
+module
+
+public import RPH.CriticalSmall
+
+@[expose] public section
+
 
 /-! A separating polynomial for the reciprocal-pair case, defined over ℚ. -/
 noncomputable section

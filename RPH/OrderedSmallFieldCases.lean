@@ -1,5 +1,10 @@
-import RPH.OrderedSmallFieldReduction
-import RPH.OrderedGeometricPrescribed
+module
+
+public import RPH.OrderedSmallFieldReduction
+public import RPH.OrderedGeometricPrescribed
+
+@[expose] public section
+
 
 /-! All coefficient tuples are the actual elementary symmetric functions.
 The forbidden factors are certified nonzero at the same complex point. -/

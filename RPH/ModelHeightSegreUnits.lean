@@ -1,4 +1,9 @@
-import RPH.ModelHeightSegre
+module
+
+public import RPH.ModelHeightSegre
+
+@[expose] public section
+
 
 /-! When the scaled weights generate the unit ideal, the divisibility
 of the rational frame by the specified equation is an equality up to a unit. -/

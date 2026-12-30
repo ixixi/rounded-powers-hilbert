@@ -1,5 +1,10 @@
-import RPH.SmallBasis
-import Mathlib.MeasureTheory.Group.Pointwise
+module
+
+public import RPH.SmallBasis
+public import Mathlib.MeasureTheory.Group.Pointwise
+
+@[expose] public section
+
 
 /-! Averaging lattice translates over a fundamental region. -/
 noncomputable section

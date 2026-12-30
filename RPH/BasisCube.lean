@@ -1,4 +1,9 @@
-import RPH.BasisDensity
+module
+
+public import RPH.BasisDensity
+
+@[expose] public section
+
 
 /-! The real cube in the mixed embedding, measured in real and imaginary
 coordinates for one embedding in each complex pair. -/

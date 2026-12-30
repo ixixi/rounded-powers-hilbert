@@ -1,5 +1,10 @@
-import RPH.Shift
-import RPH.LocalFrame
+module
+
+public import RPH.Shift
+public import RPH.LocalFrame
+
+@[expose] public section
+
 
 /-! Projected shifts for the local Laurent charts. -/
 noncomputable section

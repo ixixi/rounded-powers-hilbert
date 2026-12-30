@@ -1,5 +1,10 @@
-import RPH.CoeffRank
-import RPH.SparseRankMap
+module
+
+public import RPH.CoeffRank
+public import RPH.SparseRankMap
+
+@[expose] public section
+
 
 /-! Rank of the conjugated coefficient vectors over the complex numbers. -/
 noncomputable section

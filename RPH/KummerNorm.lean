@@ -1,9 +1,14 @@
-import RPH.KummerDivisor
-import Mathlib.RingTheory.AlgebraicIndependent.AlgebraicClosure
-import Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis
-import Mathlib.FieldTheory.RatFunc.IntermediateField
-import Mathlib.FieldTheory.RatFunc.Degree
-import Mathlib.RingTheory.Norm.Basic
+module
+
+public import RPH.KummerDivisor
+public import Mathlib.RingTheory.AlgebraicIndependent.AlgebraicClosure
+public import Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis
+public import Mathlib.FieldTheory.RatFunc.IntermediateField
+public import Mathlib.FieldTheory.RatFunc.Degree
+public import Mathlib.RingTheory.Norm.Basic
+
+@[expose] public section
+
 
 /-! A model-free way to obtain separating integer-valued homomorphisms
 on a finitely generated function field, using the norm to a rational

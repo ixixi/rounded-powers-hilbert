@@ -1,4 +1,9 @@
-import RPH.GenericImage
+module
+
+public import RPH.GenericImage
+
+@[expose] public section
+
 
 /-! Simultaneous stabilization of countably many relations. Only the
 germ of each coefficient is needed, even for moving denominators. -/

@@ -1,5 +1,10 @@
-import RPH.CriticalTests
-import RPH.CriticalForms
+module
+
+public import RPH.CriticalTests
+public import RPH.CriticalForms
+
+@[expose] public section
+
 
 /-! Nonvanishing tests over the coefficient ring for the three pencils. -/
 noncomputable section

@@ -1,6 +1,11 @@
-import RPH.GroupApply
-import RPH.GroupConstants
-import RPH.GroupSeparate
+module
+
+public import RPH.GroupApply
+public import RPH.GroupConstants
+public import RPH.GroupSeparate
+
+@[expose] public section
+
 
 /-! Specialization of the geometric generic group under preservation
 of the action on the roots of the entire product. -/

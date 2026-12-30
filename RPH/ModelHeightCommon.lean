@@ -1,4 +1,9 @@
-import RPH.ModelHeightArithmetic
+module
+
+public import RPH.ModelHeightArithmetic
+
+@[expose] public section
+
 
 /-! One common proper model for two arbitrary integral line models
 and finitely many prescribed maps to the projective line. -/

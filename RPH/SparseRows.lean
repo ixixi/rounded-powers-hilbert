@@ -1,5 +1,10 @@
-import RPH.SparseDiagonal
-import RPH.SparseJacobian
+module
+
+public import RPH.SparseDiagonal
+public import RPH.SparseJacobian
+
+@[expose] public section
+
 
 /-! Relative algebraic closure for separated powers, with an optional product row. -/
 noncomputable section

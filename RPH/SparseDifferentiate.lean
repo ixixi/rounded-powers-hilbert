@@ -1,6 +1,11 @@
-import RPH.SparseColumns
-import RPH.SparseDescent
-import RPH.SparseRobust
+module
+
+public import RPH.SparseColumns
+public import RPH.SparseDescent
+public import RPH.SparseRobust
+
+@[expose] public section
+
 
 /-! The Euler equations in the two charts and the descent criterion. -/
 noncomputable section

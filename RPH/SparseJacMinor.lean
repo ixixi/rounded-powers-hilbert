@@ -1,5 +1,10 @@
-import RPH.SparseMonomial
-import Mathlib.LinearAlgebra.Matrix.Adjugate
+module
+
+public import RPH.SparseMonomial
+public import Mathlib.LinearAlgebra.Matrix.Adjugate
+
+@[expose] public section
+
 
 /-! Every maximal minor of the separated logarithmic Jacobian has a
 distinguished monomial. Only the identity permutation and the positive

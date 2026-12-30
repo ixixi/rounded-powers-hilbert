@@ -1,6 +1,11 @@
-import RPH.GapTrace
-import RPH.LocalPower
-import RPH.Survivors
+module
+
+public import RPH.GapTrace
+public import RPH.LocalPower
+public import RPH.Survivors
+
+@[expose] public section
+
 
 /-! The trace projection on a two-coordinate frame. -/
 noncomputable section

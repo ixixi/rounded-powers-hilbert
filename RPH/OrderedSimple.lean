@@ -1,4 +1,9 @@
-import RPH.OrderedVieta
+module
+
+public import RPH.OrderedVieta
+
+@[expose] public section
+
 
 /-! The moving parameter at the generic tuple is an ordinary
 value, including for the pencil with fixed constant coefficient. -/

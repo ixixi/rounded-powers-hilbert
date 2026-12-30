@@ -1,5 +1,10 @@
-import RPH.CoeffOrbit
-import RPH.CharacterChange
+module
+
+public import RPH.CoeffOrbit
+public import RPH.CharacterChange
+
+@[expose] public section
+
 
 /-! The projected map as a sum of one term per conjugate and degree. -/
 noncomputable section

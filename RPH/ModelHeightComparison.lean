@@ -1,7 +1,12 @@
-import RPH.ModelHeightUniform
-import RPH.ModelHeightAuxiliaryFrame
-import RPH.ModelHeightFinish
-import RPH.LogComparison
+module
+
+public import RPH.ModelHeightUniform
+public import RPH.ModelHeightAuxiliaryFrame
+public import RPH.ModelHeightFinish
+public import RPH.LogComparison
+
+@[expose] public section
+
 
 /-! The logarithmic volume and the first auxiliary section realize
 the same corrected Jacobian at every point. This removes the model

@@ -1,6 +1,11 @@
-import RPH.LogTower
-import RPH.LogLaurent
-import RPH.LogCotangent
+module
+
+public import RPH.LogTower
+public import RPH.LogLaurent
+public import RPH.LogCotangent
+
+@[expose] public section
+
 
 /-! The actual target stalk is a localization of a polynomial algebra
 over the parameter field. Its ordinary differential basis is given by

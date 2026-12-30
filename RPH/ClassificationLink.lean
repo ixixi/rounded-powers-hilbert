@@ -1,5 +1,10 @@
-import RPH.TraceEstimate
-import RPH.Failure
+module
+
+public import RPH.TraceEstimate
+public import RPH.Failure
+
+@[expose] public section
+
 
 /-! Reduced inputs for the threshold and tuple statements.  Arithmetic descent to the
 rational root problem is now unconditional. -/

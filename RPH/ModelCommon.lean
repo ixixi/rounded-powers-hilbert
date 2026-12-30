@@ -1,6 +1,11 @@
-import RPH.ModelCommonCore
-import RPH.BaseModelParameter
-import RPH.BaseJacobian
+module
+
+public import RPH.ModelCommonCore
+public import RPH.BaseModelParameter
+public import RPH.BaseJacobian
+
+@[expose] public section
+
 /-! The fixed-parameter construction using the sections cutting out precisely the
 prescribed effective Cartier divisors on one model. -/
 noncomputable section

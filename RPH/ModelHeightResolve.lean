@@ -1,4 +1,9 @@
-import RPH.ModelHeightCriterion
+module
+
+public import RPH.ModelHeightCriterion
+
+@[expose] public section
+
 
 /-! Resolving the projective graph along the common boundary. On the
 source of the resolution each prescribed coordinate survives after a

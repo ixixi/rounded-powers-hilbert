@@ -1,5 +1,10 @@
-import RPH.OrderedFamilyCharts
-import RPH.OrderedFibre
+module
+
+public import RPH.OrderedFamilyCharts
+public import RPH.OrderedFibre
+
+@[expose] public section
+
 
 /-! The fibres of the algebraic covers over a point of the complex
 line agree with the labellings used in path lifting. -/

@@ -1,5 +1,10 @@
-import RPH.Above
-import RPH.Rank
+module
+
+public import RPH.Above
+public import RPH.Rank
+
+@[expose] public section
+
 
 /-! Exceptional powers, the arithmetic rank formula and the two sides of the
 threshold. The remaining inputs include the identification of the group rank

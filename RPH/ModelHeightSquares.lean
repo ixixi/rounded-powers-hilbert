@@ -1,5 +1,10 @@
-import RPH.ModelHeightJ
-import RPH.LogRational
+module
+
+public import RPH.ModelHeightJ
+public import RPH.LogRational
+
+@[expose] public section
+
 
 /-! The first auxiliary line uses all choices of denominator coordinates
 with exponent zero or two. The section with all exponents zero is divisible

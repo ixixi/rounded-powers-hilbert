@@ -1,6 +1,11 @@
-import RPH.ProjectiveChart
-import Mathlib.AlgebraicGeometry.AffineSpace
-import Mathlib.AlgebraicGeometry.Morphisms.Immersion
+module
+
+public import RPH.ProjectiveChart
+public import Mathlib.AlgebraicGeometry.AffineSpace
+public import Mathlib.AlgebraicGeometry.Morphisms.Immersion
+
+@[expose] public section
+
 
 /-! Embedding a chosen finite type affine model into projective space.
 The first projection of the immersion is the specified structure map. -/

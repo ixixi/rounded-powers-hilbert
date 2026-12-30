@@ -1,5 +1,10 @@
-import RPH.GenericIndependence
-import Mathlib.LinearAlgebra.Countable
+module
+
+public import RPH.GenericIndependence
+public import Mathlib.LinearAlgebra.Countable
+
+@[expose] public section
+
 
 /-! Genericity for all Laurent monomials with affine factors.
 A single nonzero coefficient must be preserved on every subsequence;

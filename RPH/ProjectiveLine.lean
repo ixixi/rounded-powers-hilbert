@@ -1,5 +1,10 @@
-import Mathlib.AlgebraicGeometry.ProjectiveSpectrum.Proper
-import Mathlib.RingTheory.MvPolynomial.Homogeneous
+module
+
+public import Mathlib.AlgebraicGeometry.ProjectiveSpectrum.Proper
+public import Mathlib.RingTheory.MvPolynomial.Homogeneous
+
+@[expose] public section
+
 
 /-! The projective spaces over the integers used to compactify the affine
 chart and its individual coordinates. -/

@@ -1,4 +1,9 @@
-import RPH.LogProjective
+module
+
+public import RPH.LogProjective
+
+@[expose] public section
+
 
 /-! Construction of the local differential data from the resolved
 graph. The normalization of the rational top form can be specified

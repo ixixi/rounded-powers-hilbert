@@ -1,8 +1,13 @@
-import RPH.OrderedGeometricAvoid
-import RPH.OrderedGeometricCharts
-import RPH.OrderedPath
-import RPH.OrderedConnected
-import Mathlib.Topology.ContinuousMap.Units
+module
+
+public import RPH.OrderedGeometricAvoid
+public import RPH.OrderedGeometricCharts
+public import RPH.OrderedPath
+public import RPH.OrderedConnected
+public import Mathlib.Topology.ContinuousMap.Units
+
+@[expose] public section
+
 
 /-! A path of the remaining coefficients lifts to the actual localized
 coordinate ring. Its endpoints induce the original embedding on all

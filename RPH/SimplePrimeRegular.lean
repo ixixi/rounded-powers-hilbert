@@ -1,4 +1,9 @@
-import RPH.ModelHeightConclude
+module
+
+public import RPH.ModelHeightConclude
+
+@[expose] public section
+
 
 /-! Local equations of both logarithmic bundles around a common reduction. -/
 noncomputable section

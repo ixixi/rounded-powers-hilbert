@@ -1,5 +1,10 @@
-import RPH.SimplePrimePoleLocal
-import RPH.LogHorizontal
+module
+
+public import RPH.SimplePrimePoleLocal
+public import RPH.LogHorizontal
+
+@[expose] public section
+
 
 /-! If a reciprocal of a squarefree Laurent polynomial has a pole of
 order at least two, its center has codimension at least two. The

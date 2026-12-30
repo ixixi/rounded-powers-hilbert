@@ -1,4 +1,9 @@
-import RPH.SparseBounds
+module
+
+public import RPH.SparseBounds
+
+@[expose] public section
+
 
 /-! A largest coefficient outside the directions already killed gives strict contraction. -/
 noncomputable section

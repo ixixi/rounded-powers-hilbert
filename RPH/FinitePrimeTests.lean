@@ -1,5 +1,10 @@
-import RPH.FinitePrimeSound
-import Mathlib.FieldTheory.Finite.Basic
+module
+
+public import RPH.FinitePrimeSound
+public import Mathlib.FieldTheory.Finite.Basic
+
+@[expose] public section
+
 
 /-! The first primes selected by the checker and the implications for
 all roots in every extension of the prime field. -/

@@ -1,6 +1,11 @@
-import RPH.LogStalk
-import RPH.LogHorizontal
-import RPH.LogConnect
+module
+
+public import RPH.LogStalk
+public import RPH.LogHorizontal
+public import RPH.LogConnect
+
+@[expose] public section
+
 
 /-! The hypotheses on the affine frames make no reference to a pole, a
 Jacobian zero, or an adapted system of parameters. -/

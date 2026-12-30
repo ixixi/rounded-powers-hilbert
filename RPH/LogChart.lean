@@ -1,6 +1,11 @@
-import RPH.LogEffective
-import RPH.LogLaurent
-import RPH.ModelHeightApply
+module
+
+public import RPH.LogEffective
+public import RPH.LogLaurent
+public import RPH.ModelHeightApply
+
+@[expose] public section
+
 
 /-! The chart functions used in the height argument, viewed in the function
 field. The same equation for J works at every place and in the zero chart. -/

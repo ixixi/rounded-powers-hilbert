@@ -1,5 +1,10 @@
-import RPH.AlgebraicImage
-import RPH.ConstantMove
+module
+
+public import RPH.AlgebraicImage
+public import RPH.ConstantMove
+
+@[expose] public section
+
 
 /-! Changes of constants on rational function fields. -/
 noncomputable section

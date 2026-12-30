@@ -1,5 +1,10 @@
-import RPH.Laurent
-import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
+module
+
+public import RPH.Laurent
+public import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
+
+@[expose] public section
+
 
 /-! The kernel after clearing the denominator, and the effect of deleting pivots. -/
 noncomputable section

@@ -1,4 +1,9 @@
-import RPH.BaseJacobianPole
+module
+
+public import RPH.BaseJacobianPole
+
+@[expose] public section
+
 
 /-! Simultaneous polar equations on the affine cover. The horizontal
 case uses the ordinary Jacobian of the given untranslated morphism. -/

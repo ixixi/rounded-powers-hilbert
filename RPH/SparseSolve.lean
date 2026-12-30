@@ -1,5 +1,10 @@
-import RPH.SparseEuler
-import RPH.LaurentNormal
+module
+
+public import RPH.SparseEuler
+public import RPH.LaurentNormal
+
+@[expose] public section
+
 
 /-! Clearing the logarithmic Jacobian denominators without local coordinates. -/
 noncomputable section

@@ -1,5 +1,10 @@
-import RPH.SparseShape
-import RPH.SparseTorusEquiv
+module
+
+public import RPH.SparseShape
+public import RPH.SparseTorusEquiv
+
+@[expose] public section
+
 
 /-! Transfer the Laurent-ring conclusion for a separated family to its
 function field, in both the free and product-one coordinates. -/

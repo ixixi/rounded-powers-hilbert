@@ -1,7 +1,12 @@
-import RPH.CoeffCriterion
-import RPH.CoeffExample
-import RPH.CoeffAffine
-import RPH.DigitQuintic
+module
+
+public import RPH.CoeffCriterion
+public import RPH.CoeffExample
+public import RPH.CoeffAffine
+public import RPH.DigitQuintic
+
+@[expose] public section
+
 
 /-! Specializing the coefficient criterion without any additional input. -/
 noncomputable section

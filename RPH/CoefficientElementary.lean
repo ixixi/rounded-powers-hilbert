@@ -1,5 +1,10 @@
-import RPH.FreeClosureAll
-import RPH.JointModel
+module
+
+public import RPH.FreeClosureAll
+public import RPH.JointModel
+
+@[expose] public section
+
 
 /-! Elementary coefficients over an arbitrary ring. The polynomial with
 coefficients E has roots -x, which avoids alternating signs throughout. -/

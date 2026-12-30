@@ -1,6 +1,11 @@
-import RPH.JacobianPoles
-import RPH.HeightBoundCount
-import RPH.ModelCommon
+module
+
+public import RPH.JacobianPoles
+public import RPH.HeightBoundCount
+public import RPH.ModelCommon
+
+@[expose] public section
+
 
 /-! The pole bound on the simultaneous resolution, now through the
 three heights. A height-one prime forces positive torus rank. -/

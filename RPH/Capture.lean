@@ -1,6 +1,11 @@
-import RPH.LocalResidue
-import RPH.PointChart
-import RPH.CharacterChange
+module
+
+public import RPH.LocalResidue
+public import RPH.PointChart
+public import RPH.CharacterChange
+
+@[expose] public section
+
 
 /-! A bad test at one residue captures the entire bounded window on that residue.
 The multiplication of a torus point by a fixed character is absorbed over ℂ

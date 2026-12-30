@@ -1,6 +1,11 @@
-import RPH.ModelHeightGraph
-import RPH.ModelHeightCount
-import Mathlib.Algebra.Category.Ring.Instances
+module
+
+public import RPH.ModelHeightGraph
+public import RPH.ModelHeightCount
+public import Mathlib.Algebra.Category.Ring.Instances
+
+@[expose] public section
+
 
 /-! Choose one counting model carrying all the given proper coordinate maps. -/
 noncomputable section

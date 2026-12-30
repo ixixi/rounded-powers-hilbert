@@ -1,5 +1,10 @@
-import RPH.LogAll
-import RPH.ModelHeightRational
+module
+
+public import RPH.LogAll
+public import RPH.ModelHeightRational
+
+@[expose] public section
+
 
 /-! A rational frame with prescribed nonzero generic value. -/
 noncomputable section

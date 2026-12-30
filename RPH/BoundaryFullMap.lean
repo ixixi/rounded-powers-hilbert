@@ -1,5 +1,10 @@
-import RPH.BoundaryFullSums
-import RPH.BoundaryThreshold
+module
+
+public import RPH.BoundaryFullSums
+public import RPH.BoundaryThreshold
+
+@[expose] public section
+
 
 /-! Dominance on the actual frame, before and after the translation
 selected by the rounded sequence. -/

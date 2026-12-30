@@ -1,5 +1,10 @@
-import RPH.LogRows
-import Mathlib.RingTheory.Ideal.Operations
+module
+
+public import RPH.LogRows
+public import Mathlib.RingTheory.Ideal.Operations
+
+@[expose] public section
+
 
 /-! Monomial pullbacks follow from the support containment for the
 boundary and primality of its local components. -/

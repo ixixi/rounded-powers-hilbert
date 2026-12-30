@@ -1,5 +1,10 @@
-import RPH.SparsePrimitive
-import RPH.SparseTorus
+module
+
+public import RPH.SparsePrimitive
+public import RPH.SparseTorus
+
+@[expose] public section
+
 
 /-! The constants after the positive rows have been removed. -/
 noncomputable section

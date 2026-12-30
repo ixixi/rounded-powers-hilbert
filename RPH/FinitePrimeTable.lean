@@ -1,5 +1,10 @@
-import RPH.FinitePrimeTests
-import RPH.FinitePrimeBlocks
+module
+
+public import RPH.FinitePrimeTests
+public import RPH.FinitePrimeBlocks
+
+@[expose] public section
+
 
 /-! Recover the two least witnesses for every index in the closed interval,
 including the location of the largest witness. -/

@@ -1,5 +1,10 @@
-import RPH.HeightBigFibre
-import RPH.ModelHeightRatio
+module
+
+public import RPH.HeightBigFibre
+public import RPH.ModelHeightRatio
+
+@[expose] public section
+
 
 /-! The ordinary tensor product of two global sections generates wherever
 both factors do, and their scalar relations multiply on every stalk. -/

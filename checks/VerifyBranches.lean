@@ -1,4 +1,7 @@
+module
+
 import RPHInputs
+import all RPHInputs.Branches
 
 set_option pp.fullNames true
 set_option maxHeartbeats 4000000

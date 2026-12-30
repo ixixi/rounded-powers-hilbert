@@ -1,5 +1,10 @@
-import RPH.SparseCoordinates
-import RPH.RealThreshold
+module
+
+public import RPH.SparseCoordinates
+public import RPH.RealThreshold
+
+@[expose] public section
+
 
 /-! Sparse thresholds and the arithmetic of each residue at finite rank. -/
 noncomputable section

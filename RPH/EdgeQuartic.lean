@@ -1,4 +1,9 @@
-import RPH.EdgeTraceRoot
+module
+
+public import RPH.EdgeTraceRoot
+
+@[expose] public section
+
 
 /-! The largest real root and irreducibility of the reciprocal quartic. -/
 noncomputable section

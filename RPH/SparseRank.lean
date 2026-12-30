@@ -1,8 +1,13 @@
-import RPH.Laurent
-import Mathlib.GroupTheory.GroupAction.Basic
-import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
-import Mathlib.Algebra.Group.Action.Pointwise.Finset
-import Mathlib.Tactic.Linarith
+module
+
+public import RPH.Laurent
+public import Mathlib.GroupTheory.GroupAction.Basic
+public import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
+public import Mathlib.Algebra.Group.Action.Pointwise.Finset
+public import Mathlib.Tactic.Linarith
+
+@[expose] public section
+
 
 /-! Submodularity and averaging for a transitive family of coefficient
 spaces. The action need only preserve the rank function. -/

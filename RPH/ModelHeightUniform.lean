@@ -1,4 +1,9 @@
-import RPH.ModelHeightLocalBound
+module
+
+public import RPH.ModelHeightLocalBound
+
+@[expose] public section
+
 
 /-! Uniformity over all rational points and all principal subcharts.
 A sequence violating the bound would contradict the local estimate

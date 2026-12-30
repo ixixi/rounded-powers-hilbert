@@ -1,5 +1,10 @@
-import RPH.LogFactors
-import OAI.NumberTheory.Transcendence.Geo.Smooth.PD
+module
+
+public import RPH.LogFactors
+public import OAI.NumberTheory.Transcendence.Geo.Smooth.PD
+
+@[expose] public section
+
 
 /-- Factoriality for each regular local domain in the logarithmic charts. -/
 theorem RPH.LogForm.regularFactorial : RPH.LogForm.RegularFactorial :=

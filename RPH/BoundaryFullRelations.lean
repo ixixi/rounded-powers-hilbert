@@ -1,5 +1,10 @@
-import RPH.ConstantEquations
-import RPH.RegularConstants
+module
+
+public import RPH.ConstantEquations
+public import RPH.RegularConstants
+
+@[expose] public section
+
 
 /-! Descent of equations with a bound on the degree in the algebraic
 variable. This bound lets us compare degrees before and after the change

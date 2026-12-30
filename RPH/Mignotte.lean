@@ -1,5 +1,10 @@
-import RPH.TraceScalar
-import Mathlib.Analysis.Polynomial.MahlerMeasure
+module
+
+public import RPH.TraceScalar
+public import Mathlib.Analysis.Polynomial.MahlerMeasure
+
+@[expose] public section
+
 
 /-! Heights of monic factors over the rationals. The archimedean bound is
 Mignotte's coefficient estimate. Scaling the roots by one common denominator

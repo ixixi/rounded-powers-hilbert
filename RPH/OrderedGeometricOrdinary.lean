@@ -1,5 +1,10 @@
-import RPH.OrderedSmallFieldReduction
-import RPH.OrderedGeometricChart
+module
+
+public import RPH.OrderedSmallFieldReduction
+public import RPH.OrderedGeometricChart
+
+@[expose] public section
+
 
 /-! The unrestricted and reciprocal cases of the geometric comparison. -/
 noncomputable section

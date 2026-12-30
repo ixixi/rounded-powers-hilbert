@@ -1,4 +1,9 @@
-import RPH.PoleStepLift
+module
+
+public import RPH.PoleStepLift
+
+@[expose] public section
+
 
 /-! Extend the matches of the logarithmic and correction frames to
 include the pole ideal at the same centre of reduction. -/

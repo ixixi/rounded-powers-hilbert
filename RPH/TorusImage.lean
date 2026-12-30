@@ -1,6 +1,11 @@
-import RPH.ProjectionImage
-import Mathlib.RingTheory.Localization.AsSubring
-import Mathlib.RingTheory.IntegralClosure.IntegrallyClosed
+module
+
+public import RPH.ProjectionImage
+public import Mathlib.RingTheory.Localization.AsSubring
+public import Mathlib.RingTheory.IntegralClosure.IntegrallyClosed
+
+@[expose] public section
+
 
 /-! Evaluate a Laurent tuple without any restriction on the torus point.
 The localized ring consists of rational functions admitting a denominator

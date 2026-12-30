@@ -1,4 +1,9 @@
-import RPH.ModelHeightPull
+module
+
+public import RPH.ModelHeightPull
+
+@[expose] public section
+
 
 /-! Integral sections of the extended line have norm at most one at
 all finite places. For the normalized metric the chosen generators

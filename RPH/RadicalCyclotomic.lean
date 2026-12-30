@@ -1,6 +1,11 @@
-import RPH.RadicalGeom
-import Mathlib.NumberTheory.Cyclotomic.PrimitiveRoots
-import Mathlib.RingTheory.RootsOfUnity.AlgebraicallyClosed
+module
+
+public import RPH.RadicalGeom
+public import Mathlib.NumberTheory.Cyclotomic.PrimitiveRoots
+public import Mathlib.RingTheory.RootsOfUnity.AlgebraicallyClosed
+
+@[expose] public section
+
 
 /-! The splitting field of the unrounded geometric series, in all degrees. -/
 noncomputable section

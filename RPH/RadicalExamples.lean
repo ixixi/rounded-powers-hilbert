@@ -1,8 +1,13 @@
-import RPH.RadicalSix
-import RPH.RadicalFull
-import RPH.RadicalFixed
-import RPH.JointRealFive
-import RPH.EdgeInfinite
+module
+
+public import RPH.RadicalSix
+public import RPH.RadicalFull
+public import RPH.RadicalFixed
+public import RPH.JointRealFive
+public import RPH.EdgeInfinite
+
+@[expose] public section
+
 
 /-! The two quintics at q = (3/2)^m. -/
 noncomputable section

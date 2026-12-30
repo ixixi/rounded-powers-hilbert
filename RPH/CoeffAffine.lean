@@ -1,4 +1,9 @@
-import RPH.CoeffApply
+module
+
+public import RPH.CoeffApply
+
+@[expose] public section
+
 
 /-! Blocks of equal slopes in the time indices d_i*m+b_i.
 Slope d_i is represented by (D i).val+1, with signed shifts B i. -/

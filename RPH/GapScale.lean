@@ -1,5 +1,10 @@
-import RPH.GapArchPair
-import RPH.Weighted
+module
+
+public import RPH.GapArchPair
+public import RPH.Weighted
+
+@[expose] public section
+
 
 /-! Computing a maximal local weight on a torus with no free coordinates. -/
 noncomputable section

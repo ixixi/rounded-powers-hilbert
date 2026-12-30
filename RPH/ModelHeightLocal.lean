@@ -1,4 +1,9 @@
-import RPH.ModelHeightCoordinates
+module
+
+public import RPH.ModelHeightCoordinates
+
+@[expose] public section
+
 
 /-! Outside contributions of the local equations. The reduced boundary
 contributes exactly zero when the coordinate reductions are interior. -/

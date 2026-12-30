@@ -1,6 +1,11 @@
-import RPH.ModelHeightGerm
-import RPH.ModelHeightResolve
-import Mathlib.AlgebraicGeometry.ValuativeCriterion
+module
+
+public import RPH.ModelHeightGerm
+public import RPH.ModelHeightResolve
+public import Mathlib.AlgebraicGeometry.ValuativeCriterion
+
+@[expose] public section
+
 
 /-! Passage from the point over the ultrapower to an affine neighbourhood
 by shrinking the given chart to one principal open. -/

@@ -1,4 +1,9 @@
-import RPH.SplitDescent
+module
+
+public import RPH.SplitDescent
+
+@[expose] public section
+
 
 /-! A coordinate projection of a product decomposition gives an embedding
 of the function field. It is unnecessary for the chosen root to be

@@ -1,4 +1,9 @@
-import RPH.JointDirect
+module
+
+public import RPH.JointDirect
+
+@[expose] public section
+
 
 /-! Simultaneous restriction from a larger ground field. A polynomial
 which splits over that field is fixed pointwise on restriction. -/

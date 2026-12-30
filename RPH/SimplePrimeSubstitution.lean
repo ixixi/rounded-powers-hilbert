@@ -1,7 +1,12 @@
-import RPH.SimplePrimeCriterion
-import RPH.SimplePrimeExtension
-import RPH.SimplePrimeRecover
-import RPH.GenericFields
+module
+
+public import RPH.SimplePrimeCriterion
+public import RPH.SimplePrimeExtension
+public import RPH.SimplePrimeRecover
+public import RPH.GenericFields
+
+@[expose] public section
+
 
 /-! Squarefreeness of the actual Laurent substitution for arbitrary moving parameters. -/
 noncomputable section

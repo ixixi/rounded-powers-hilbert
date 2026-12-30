@@ -1,5 +1,10 @@
-import RPH.PointEquation
-import Mathlib.FieldTheory.PrimitiveElement
+module
+
+public import RPH.PointEquation
+public import Mathlib.FieldTheory.PrimitiveElement
+
+@[expose] public section
+
 
 /-! Primitive equations for finite Galois extensions, with both
 inclusions of the regular permutation image at good specializations. -/

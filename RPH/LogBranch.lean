@@ -1,5 +1,10 @@
-import RPH.LogLocalized
-import RPH.HeightBigGlueCoordinates
+module
+
+public import RPH.LogLocalized
+public import RPH.HeightBigGlueCoordinates
+
+@[expose] public section
+
 
 /-! Choose the parameter coordinates before the resolution, the finite
 affine cover on the resolved model, and the open chart of the lift

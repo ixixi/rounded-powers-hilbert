@@ -1,5 +1,10 @@
-import RPH.CriticalOpen
-import RPH.CriticalSpecial
+module
+
+public import RPH.CriticalOpen
+public import RPH.CriticalSpecial
+
+@[expose] public section
+
 
 /-! The free and fixed-product families on explicit nonempty open subsets. -/
 noncomputable section

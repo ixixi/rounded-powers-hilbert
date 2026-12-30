@@ -1,5 +1,10 @@
-import RPH.Applications
-import Mathlib.Algebra.Order.Floor.Semifield
+module
+
+public import RPH.Applications
+public import Mathlib.Algebra.Order.Floor.Semifield
+
+@[expose] public section
+
 
 /-! Complete square table for the discrepancy at 3/2, 1 ≤ m ≤ 10000. -/
 namespace RPH.FiniteSquares

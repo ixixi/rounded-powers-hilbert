@@ -1,4 +1,9 @@
-import RPH.BaseModelGeneric
+module
+
+public import RPH.BaseModelGeneric
+
+@[expose] public section
+
 
 /-! The parameter basis and the untranslated coordinates give an
 algebraic extension of the function field of the simultaneous graph. -/

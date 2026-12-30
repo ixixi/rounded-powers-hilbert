@@ -1,5 +1,10 @@
-import RPH.ModelHeightRatio
-import RPH.HeightBigPower
+module
+
+public import RPH.ModelHeightRatio
+public import RPH.HeightBigPower
+
+@[expose] public section
+
 
 /-! Linear combinations of sections and scalar evaluations over the
 ring of integers, before restriction to the generic fibre. -/

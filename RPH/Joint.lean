@@ -1,5 +1,10 @@
-import RPH.JointHeight
-import RPH.JointDisjoint
+module
+
+public import RPH.JointHeight
+public import RPH.JointDisjoint
+
+@[expose] public section
+
 /-! The simultaneous symmetric-group theorem with moving coefficients. -/
 noncomputable section
 open Polynomial RPH.Groups Filter Height

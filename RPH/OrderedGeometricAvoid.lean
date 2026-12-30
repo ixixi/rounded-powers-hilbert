@@ -1,4 +1,9 @@
-import RPH.OrderedGeometricVieta
+module
+
+public import RPH.OrderedGeometricVieta
+
+@[expose] public section
+
 
 /-! A single equation for the complement of the simple, unmarked locus. -/
 noncomputable section

@@ -1,4 +1,9 @@
-import RPH.Basic
+module
+
+public import RPH.Basic
+
+@[expose] public section
+
 
 /-! Consequences of the moving statement for all fixed polynomial thin sets. -/
 noncomputable section

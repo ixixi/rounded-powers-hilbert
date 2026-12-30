@@ -1,7 +1,12 @@
-import RPH.ResultantEstimate
-import RPH.TraceEstimate
-import RPH.Limits
-import Mathlib.RingTheory.Polynomial.IntegralNormalization
+module
+
+public import RPH.ResultantEstimate
+public import RPH.TraceEstimate
+public import RPH.Limits
+public import Mathlib.RingTheory.Polynomial.IntegralNormalization
+
+@[expose] public section
+
 
 /-! Total degree and scalar heights for the monic model of Section 7.2. -/
 noncomputable section

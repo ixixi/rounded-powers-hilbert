@@ -1,6 +1,11 @@
-import RPH.SimplePrimeEval
-import RPH.GenericDominance
-import Mathlib.Algebra.MvPolynomial.Nilpotent
+module
+
+public import RPH.SimplePrimeEval
+public import RPH.GenericDominance
+public import Mathlib.Algebra.MvPolynomial.Nilpotent
+
+@[expose] public section
+
 
 /-! Specialization of a putative repeated factor, keeping the polynomial
 variables formal. No extension of the coefficient field is needed. -/

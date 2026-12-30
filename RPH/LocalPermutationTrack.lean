@@ -1,5 +1,10 @@
-import RPH.LocalPermutationFamily
-import RPH.Meridian
+module
+
+public import RPH.LocalPermutationFamily
+public import RPH.Meridian
+
+@[expose] public section
+
 
 /-! The complete set of lifts of a sufficiently small positive circle. -/
 noncomputable section

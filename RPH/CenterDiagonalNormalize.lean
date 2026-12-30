@@ -1,6 +1,11 @@
-import RPH.CenterDiagonal
-import RPH.RootSpecialization
-import RPH.ResultantEstimate
+module
+
+public import RPH.CenterDiagonal
+public import RPH.RootSpecialization
+public import RPH.ResultantEstimate
+
+@[expose] public section
+
 
 /-! Choose one leading coefficient position on a subsequence, while
 keeping the original failed equations and all three sublinear bounds. -/

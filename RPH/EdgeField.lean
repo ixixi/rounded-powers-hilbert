@@ -1,4 +1,9 @@
-import RPH.EdgeRank
+module
+
+public import RPH.EdgeRank
+
+@[expose] public section
+
 
 /-! The two possibilities for the failure of a single coordinate. -/
 noncomputable section

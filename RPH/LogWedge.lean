@@ -1,4 +1,9 @@
-import RPH.LogRows
+module
+
+public import RPH.LogRows
+
+@[expose] public section
+
 
 /-! Local equation for div(ω) + D + π* A₀ + H, keeping the entire pullback
 of infinity at each affine coordinate. -/

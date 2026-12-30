@@ -1,4 +1,9 @@
-import RPH.OrderedSmallFieldGeneric
+module
+
+public import RPH.OrderedSmallFieldGeneric
+
+@[expose] public section
+
 
 /-! The leading coefficients, remaining variables, prescribed constant
 term and product of lifts in a single coefficient ring. -/

@@ -1,4 +1,9 @@
-import RPH.ModelCommonSegre
+module
+
+public import RPH.ModelCommonSegre
+
+@[expose] public section
+
 
 /-! Keep all the homogeneous coordinates in the Segre construction,
 so that its maximum metric has an explicit height on the affine chart. -/

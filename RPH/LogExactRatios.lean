@@ -1,4 +1,9 @@
-import RPH.LogExactPairing
+module
+
+public import RPH.LogExactPairing
+
+@[expose] public section
+
 
 /-! The top form realizes the claimed divisor exactly in the log line. -/
 noncomputable section

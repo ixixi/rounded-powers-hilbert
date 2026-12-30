@@ -1,4 +1,9 @@
-import RPH.JointModel
+module
+
+public import RPH.JointModel
+
+@[expose] public section
+
 
 /-! The signed elementary symmetric coefficients and the real root model. -/
 noncomputable section

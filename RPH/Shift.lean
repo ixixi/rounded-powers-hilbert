@@ -1,4 +1,9 @@
-import RPH.Torus
+module
+
+public import RPH.Torus
+
+@[expose] public section
+
 
 /-! Bounded rounding gives only finitely many projected shifts.
 The proof uses all complex embeddings and does not require rationality of π. -/

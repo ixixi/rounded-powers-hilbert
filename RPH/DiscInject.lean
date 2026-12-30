@@ -1,5 +1,10 @@
-import RPH.WeightedTranslation
-import Mathlib.Algebra.Squarefree.Basic
+module
+
+public import RPH.WeightedTranslation
+public import Mathlib.Algebra.Squarefree.Basic
+
+@[expose] public section
+
 
 /-! A polynomial in just the affine variables stays squarefree after
 adjoining independent Laurent variables. The coordinate bounds on the

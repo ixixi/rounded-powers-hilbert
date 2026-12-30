@@ -1,4 +1,9 @@
-import RPH.LogComparison
+module
+
+public import RPH.LogComparison
+
+@[expose] public section
+
 
 /-! Simultaneous normalizations of local exterior products in the stalk
 and in the function field. Both changes of basis are invertible. -/

@@ -1,4 +1,9 @@
-import RPH.LogMetric
+module
+
+public import RPH.LogMetric
+
+@[expose] public section
+
 
 /-! From continuous norms of the two regular sections on compact sets
 and integral evaluations on the good models to the uniform chart bounds. -/

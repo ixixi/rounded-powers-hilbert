@@ -1,4 +1,9 @@
-import RPH.LocalPermutationPairArc
+module
+
+public import RPH.LocalPermutationPairArc
+
+@[expose] public section
+
 
 /-! Every regular deck permutation on a reciprocal block is induced by
 a continuous symmetry of the actual composite. -/

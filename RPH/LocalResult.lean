@@ -1,5 +1,10 @@
-import RPH.CaptureAll
-import RPH.LocalThreshold
+module
+
+public import RPH.CaptureAll
+public import RPH.LocalThreshold
+
+@[expose] public section
+
 
 /-! Transfer the complete criterion and the optimal rate along a bounded error. -/
 noncomputable section

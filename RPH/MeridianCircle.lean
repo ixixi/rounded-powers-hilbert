@@ -1,6 +1,11 @@
-import RPH.MeridianRegions
-import RPH.SplitLoops
-import Mathlib.Analysis.Normed.Module.Normalize
+module
+
+public import RPH.MeridianRegions
+public import RPH.SplitLoops
+public import Mathlib.Analysis.Normed.Module.Normalize
+
+@[expose] public section
+
 
 /-! Positive meridians in a punctured plane. Their radii may be prescribed
 up to any positive upper bounds, before a choice of stems is made. -/

@@ -1,5 +1,10 @@
-import RPH.Small
-import RPH.LocalProjection
+module
+
+public import RPH.Small
+public import RPH.LocalProjection
+
+@[expose] public section
+
 
 /-! A uniform bound on shift heights, stable under arbitrary subsequences. -/
 noncomputable section

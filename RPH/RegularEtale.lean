@@ -1,5 +1,10 @@
-import RPH.RegularChange
-import Mathlib.RingTheory.Etale.StandardEtale
+module
+
+public import RPH.RegularChange
+public import Mathlib.RingTheory.Etale.StandardEtale
+
+@[expose] public section
+
 
 /-! The power pullback of a torus is finite étale when the exponent is
 a unit on the base. This includes every characteristic-zero field. -/

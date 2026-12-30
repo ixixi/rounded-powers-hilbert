@@ -1,4 +1,9 @@
-import RPH.BaseModelResolution
+module
+
+public import RPH.BaseModelResolution
+
+@[expose] public section
+
 
 /-! A projective resolution of the normalized simultaneous graph,
 with the boundary pulled back from any chosen compactification. -/

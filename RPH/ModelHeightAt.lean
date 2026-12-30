@@ -1,6 +1,11 @@
-import RPH.ModelHeightLift
-import RPH.ModelHeightCentre
-import RPH.LogBoundary
+module
+
+public import RPH.ModelHeightLift
+public import RPH.ModelHeightCentre
+public import RPH.LogBoundary
+
+@[expose] public section
+
 
 /-! Integral values at the reduction in a prescribed affine frame.
 The boundary equation is a unit wherever the centre lies in the interior. -/

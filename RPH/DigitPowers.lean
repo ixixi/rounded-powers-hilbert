@@ -1,5 +1,10 @@
-import RPH.CenterRoots
-import RPH.Applications
+module
+
+public import RPH.CenterRoots
+public import RPH.Applications
+
+@[expose] public section
+
 
 /-! The integer formed by the initial digits of a positive algebraic
 irrational eventually avoids perfect powers of every exponent. -/

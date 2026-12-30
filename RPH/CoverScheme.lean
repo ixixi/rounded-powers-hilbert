@@ -1,7 +1,12 @@
-import RPH.CoverEquation
-import Mathlib.AlgebraicGeometry.FunctionField
-import Mathlib.AlgebraicGeometry.Morphisms.FiniteType
-import Mathlib.AlgebraicGeometry.Morphisms.Separated
+module
+
+public import RPH.CoverEquation
+public import Mathlib.AlgebraicGeometry.FunctionField
+public import Mathlib.AlgebraicGeometry.Morphisms.FiniteType
+public import Mathlib.AlgebraicGeometry.Morphisms.Separated
+
+@[expose] public section
+
 
 /-! Thinness for arbitrary integral varieties over the coordinate space.
 The degree condition uses the field homomorphism induced by the actual

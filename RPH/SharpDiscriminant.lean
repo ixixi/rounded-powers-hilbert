@@ -1,5 +1,10 @@
-import RPH.MonicDegree
-import RPH.FactorCenterSamples
+module
+
+public import RPH.MonicDegree
+public import RPH.FactorCenterSamples
+
+@[expose] public section
+
 
 /-! A bounded template for the discriminant itself, including the
 division of the signed resultant by the leading coefficient. -/

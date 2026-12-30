@@ -1,3 +1,6 @@
+module
+
+@[expose] public section
 /-! The modular checker uses fixed-size base-2^32 slots. Each slot of
 a reduced power is bounded by 5*300^2+1. A Frobenius step forms a
 linear combination with five scalar coefficients below 300, so no

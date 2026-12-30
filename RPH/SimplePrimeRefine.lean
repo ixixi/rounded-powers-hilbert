@@ -1,4 +1,9 @@
-import RPH.SimplePrimeEq
+module
+
+public import RPH.SimplePrimeEq
+
+@[expose] public section
+
 
 /-! Refine the paired equations by arithmetic frames. -/
 noncomputable section

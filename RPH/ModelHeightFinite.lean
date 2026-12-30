@@ -1,5 +1,10 @@
-import RPH.ModelHeightArch
-import RPH.ModelHeightExtension
+module
+
+public import RPH.ModelHeightArch
+public import RPH.ModelHeightExtension
+
+@[expose] public section
+
 
 /-! The integral frames on a common model control both metrics at a
 fixed finite place on the same open of the generic fibre. -/

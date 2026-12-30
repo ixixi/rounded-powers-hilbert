@@ -1,4 +1,9 @@
-import RPH.LogFactors
+module
+
+public import RPH.LogFactors
+
+@[expose] public section
+
 
 /-! The actual SNC stalks are regular. The relative differentials
 are free, with rank computed in the common fraction field. -/

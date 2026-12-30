@@ -1,4 +1,9 @@
-import RPH.ParameterRationalField
+module
+
+public import RPH.ParameterRationalField
+
+@[expose] public section
+
 
 /-! Coefficientwise expansion and the exact ideal of the closure
 after change of constants. -/

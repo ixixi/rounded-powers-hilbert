@@ -1,4 +1,9 @@
-import RPH.CriticalSpecial
+module
+
+public import RPH.CriticalSpecial
+
+@[expose] public section
+
 
 /-! A change of scale avoiding all prescribed nonzero critical-value differences. -/
 noncomputable section

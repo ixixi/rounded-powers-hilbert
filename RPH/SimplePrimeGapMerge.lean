@@ -1,4 +1,9 @@
-import RPH.SimplePrimeGapRates
+module
+
+public import RPH.SimplePrimeGapRates
+
+@[expose] public section
+
 
 /-! Passing back from powers of the exceptional base to the original
 time variable. -/

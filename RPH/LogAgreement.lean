@@ -1,4 +1,9 @@
-import RPH.LogVolume
+module
+
+public import RPH.LogVolume
+
+@[expose] public section
+
 
 /-! Compare the rational coefficients of the same logarithmic form on
 a neighborhood using an arbitrary local generator of the boundary. -/

@@ -1,5 +1,10 @@
-import RPH.CoverExclusion
-import RPH.FreeClosureAll
+module
+
+public import RPH.CoverExclusion
+public import RPH.FreeClosureAll
+
+@[expose] public section
+
 
 /-! Specialization and threshold for the geometric definition, using
 the three relative closedness tests and the height-one criterion. -/

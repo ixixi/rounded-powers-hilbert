@@ -1,5 +1,10 @@
-import RPH.GapDefs
-import RPH.SimplePrimeRadPlaces
+module
+
+public import RPH.GapDefs
+public import RPH.SimplePrimeRadPlaces
+
+@[expose] public section
+
 
 /-! The finite-place correction for the trace polynomial of the gap. -/
 noncomputable section

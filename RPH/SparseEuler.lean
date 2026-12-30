@@ -1,6 +1,11 @@
-import RPH.SparseMonomial
-import Mathlib.RingTheory.AlgebraicIndependent.Transcendental
-import Mathlib.Algebra.Polynomial.Derivative
+module
+
+public import RPH.SparseMonomial
+public import Mathlib.RingTheory.AlgebraicIndependent.Transcendental
+public import Mathlib.Algebra.Polynomial.Derivative
+
+@[expose] public section
+
 
 /-! Logarithmic gradients in the Laurent ring. -/
 noncomputable section

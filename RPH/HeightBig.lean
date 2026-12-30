@@ -1,5 +1,10 @@
-import OAI.NumberTheory.Vojta.Statements
-import Mathlib.RingTheory.AlgebraicIndependent.Basic
+module
+
+public import OAI.NumberTheory.Vojta.Statements
+public import Mathlib.RingTheory.AlgebraicIndependent.Basic
+
+@[expose] public section
+
 
 /-! Bigness in the normalization of the truncated height inequality.
 The number of independent sections is allowed to vary with the degree. -/

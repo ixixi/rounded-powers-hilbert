@@ -1,6 +1,11 @@
-import RPH.LocalRegularity
-import RPH.RegularField
-import RPH.GenericCoordinate
+module
+
+public import RPH.LocalRegularity
+public import RPH.RegularField
+public import RPH.GenericCoordinate
+
+@[expose] public section
+
 
 /-! Every extension of the coefficient field and the free coordinates of
 the source can be introduced before translating and recovering the target. -/

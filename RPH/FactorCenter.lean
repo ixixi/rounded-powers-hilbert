@@ -1,8 +1,13 @@
-import RPH.FactorCenterNonzero
-import RPH.FactorAdditive
-import RPH.ParameterRational
-import RPH.HeightBoundApply
-import RPH.Split
+module
+
+public import RPH.FactorCenterNonzero
+public import RPH.FactorAdditive
+public import RPH.ParameterRational
+public import RPH.HeightBoundApply
+public import RPH.Split
+
+@[expose] public section
+
 
 /-! The proof of uniform specialization by conjugates for Laurent
 centres. The trace argument uses the volume estimate for a short

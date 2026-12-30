@@ -1,4 +1,9 @@
-import RPH.LogCanonical
+module
+
+public import RPH.LogCanonical
+
+@[expose] public section
+
 
 /-! Ratios at the generic point computed by local coordinates and
 simultaneous representatives for finitely many exact differentials. -/

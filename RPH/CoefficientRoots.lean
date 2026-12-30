@@ -1,4 +1,9 @@
-import RPH.CoefficientElementary
+module
+
+public import RPH.CoefficientElementary
+
+@[expose] public section
+
 
 /-! Full lists with multiplicities. In particular, no separability
 or avoidance of special values is imposed on the target. -/

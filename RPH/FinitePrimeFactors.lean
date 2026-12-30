@@ -1,5 +1,10 @@
-import RPH.FinitePrimePolynomial
-import RPH.FinitePrimeTable
+module
+
+public import RPH.FinitePrimePolynomial
+public import RPH.FinitePrimeTable
+
+@[expose] public section
+
 
 /-! A monic quintic without a linear factor has just two possible
 factorization types. The two tests in the table characterize them,

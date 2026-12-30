@@ -1,5 +1,10 @@
-import RPH.BaseModelNormalization
-import RPH.BaseModelSeparated
+module
+
+public import RPH.BaseModelNormalization
+public import RPH.BaseModelSeparated
+
+@[expose] public section
+
 
 /-! The closure of the simultaneous graph is the scheme-theoretic
 image of the covering field point in the product of the charts.

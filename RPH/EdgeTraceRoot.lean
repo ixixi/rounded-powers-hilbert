@@ -1,4 +1,9 @@
-import RPH.EdgeBase
+module
+
+public import RPH.EdgeBase
+
+@[expose] public section
+
 
 /-! The quadratic field of the trace of the reciprocal quartic. -/
 noncomputable section

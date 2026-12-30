@@ -1,4 +1,9 @@
-import RPH.ConstantFields
+module
+
+public import RPH.ConstantFields
+
+@[expose] public section
+
 
 /-! Descending a nonzero polynomial relation on a tuple of rational functions. -/
 noncomputable section

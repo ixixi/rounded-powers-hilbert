@@ -1,4 +1,9 @@
-import RPH.Threshold
+module
+
+public import RPH.Threshold
+
+@[expose] public section
+
 
 /-! Identify the number of basis characters of an actual frame with the
 degree-based rank of the least exceptional power. -/

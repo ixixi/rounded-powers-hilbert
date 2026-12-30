@@ -1,4 +1,9 @@
-import RPH.HeightBigGlue
+module
+
+public import RPH.HeightBigGlue
+
+@[expose] public section
+
 
 /-! The stalk map of a relative sheaf derivation. -/
 noncomputable section

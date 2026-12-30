@@ -1,5 +1,10 @@
-import RPH.SeriesField
-import Mathlib.RingTheory.AdjoinRoot
+module
+
+public import RPH.SeriesField
+public import Mathlib.RingTheory.AdjoinRoot
+
+@[expose] public section
+
 
 /-! Distinguishing substitution of the integer point from the fresh
 indeterminates that must survive specialization of the coefficients. -/

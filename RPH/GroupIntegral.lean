@@ -1,6 +1,11 @@
-import RPH.GroupClosed
-import Mathlib.RingTheory.Polynomial.Resultant.Basic
-import Mathlib.FieldTheory.RatFunc.AsPolynomial
+module
+
+public import RPH.GroupClosed
+public import Mathlib.RingTheory.Polynomial.Resultant.Basic
+public import Mathlib.FieldTheory.RatFunc.AsPolynomial
+
+@[expose] public section
+
 
 /-! At every regular point of the parameter line one evaluation
 specializes all integral roots, preserving their distinctness. -/

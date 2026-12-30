@@ -1,5 +1,10 @@
-import RPH.LinearSpecialization
-import Mathlib.FieldTheory.RatFunc.AsPolynomial
+module
+
+public import RPH.LinearSpecialization
+public import Mathlib.FieldTheory.RatFunc.AsPolynomial
+
+@[expose] public section
+
 
 /-! Rational independence before taking polynomial parts in the last example. -/
 noncomputable section

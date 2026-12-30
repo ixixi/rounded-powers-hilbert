@@ -1,4 +1,9 @@
-import RPH.LogLocal
+module
+
+public import RPH.LogLocal
+
+@[expose] public section
+
 
 /-! On a scheme of finite type, a rational derivation preserving a
 given local ring preserves the local rings on a neighborhood. -/

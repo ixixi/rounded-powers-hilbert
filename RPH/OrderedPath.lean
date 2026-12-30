@@ -1,6 +1,11 @@
-import RPH.OrderedFamilyEquations
-import Mathlib.Analysis.Complex.Basic
-import Mathlib.Topology.UnitInterval
+module
+
+public import RPH.OrderedFamilyEquations
+public import Mathlib.Analysis.Complex.Basic
+public import Mathlib.Topology.UnitInterval
+
+@[expose] public section
+
 
 /-! Evaluation along a path of labelled lifts. The subalgebra of elements
 with continuous evaluation is closed under inversion of ambient units.

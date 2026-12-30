@@ -1,4 +1,9 @@
-import RPH.ModelHeightCover
+module
+
+public import RPH.ModelHeightCover
+
+@[expose] public section
+
 
 /-! Shrink the affine chart without changing the smooth model, the
 boundary, the projection maps, or the covering field. -/

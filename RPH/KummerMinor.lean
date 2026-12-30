@@ -1,4 +1,9 @@
-import RPH.KummerField
+module
+
+public import RPH.KummerField
+
+@[expose] public section
+
 
 /-! Selection of a nonzero maximal minor over the integers, or
 a primitive integral relation when there is no such minor. -/

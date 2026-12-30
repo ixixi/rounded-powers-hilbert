@@ -1,5 +1,10 @@
-import RPH.LogUniversal
-import RPH.LogFibre
+module
+
+public import RPH.LogUniversal
+public import RPH.LogFibre
+
+@[expose] public section
+
 
 /-! Identify the stalks of the sheaf in the canonical bundle definition
 with the algebraic differentials used for the determinant computation. -/

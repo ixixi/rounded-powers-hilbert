@@ -1,5 +1,10 @@
-import RPH.SimplePrimePrincipal
-import Mathlib.Tactic.Ring
+module
+
+public import RPH.SimplePrimePrincipal
+public import Mathlib.Tactic.Ring
+
+@[expose] public section
+
 
 /-! A height-one Jacobian test for reduced inverse images in a factorial domain. -/
 noncomputable section

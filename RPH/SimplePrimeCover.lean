@@ -1,5 +1,10 @@
-import RPH.SimplePrimeBoundary
-import RPH.BaseModelCover
+module
+
+public import RPH.SimplePrimeBoundary
+public import RPH.BaseModelCover
+
+@[expose] public section
+
 
 /-! Resolve both boundaries on the same model over the fixed parameter space. -/
 noncomputable section

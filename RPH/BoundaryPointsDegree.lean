@@ -1,5 +1,10 @@
-import RPH.PointNormalization
-import RPH.AlgebraicImage
+module
+
+public import RPH.PointNormalization
+public import RPH.AlgebraicImage
+
+@[expose] public section
+
 
 /-! A dominant Laurent tuple of degree at least two has thin image on all
 torus points. We normalize in the actual source function field. -/

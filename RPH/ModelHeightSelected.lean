@@ -1,6 +1,11 @@
-import RPH.ModelHeightFrames
-import RPH.ModelHeightUnit
-import RPH.HeightBigShrink
+module
+
+public import RPH.ModelHeightFrames
+public import RPH.ModelHeightUnit
+public import RPH.HeightBigShrink
+
+@[expose] public section
+
 
 /-! A specified polynomial section has norm at most one everywhere
 it is nonzero, for the normalized metric on the augmented family. -/

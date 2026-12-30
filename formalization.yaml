@@ -1,0 +1,228 @@
+version: v0.4
+project:
+  name: Universal Hilbert sets from rounded algebraic powers
+  description: >-
+    Let X > 1 be real algebraic and let D₁, …, Dₖ be distinct positive
+    integers, with k ≥ 1. Round X^(Dᵢm) to integers with bounded errors.
+    When does the resulting sequence visit each fixed thin set over each
+    number field only finitely often? This happens exactly when k is
+    strictly below a threshold r(X). If no positive power of X is Pisot
+    or Salem, every k works. Otherwise let d be the degree of the first
+    such power. The threshold is d for a Pisot nonunit, d − 1 for a Pisot
+    unit and d/2 for a Salem number. When finite, this threshold equals
+    the multiplicative rank of the conjugates of that first power. The
+    same criterion governs uniform
+    preservation of Galois actions under specialization with bounded
+    degrees and a common budget for height, log discriminant and log error.
+    We also prove that three families of monic quintics eventually have
+    Galois group S₅ over the rationals. Two arise by rounding coefficients
+    involving powers of (3/2)^m, and the third uses the first m digits
+    after the decimal point in the expansions of √2 and √3.
+  authors: [YURI ODAGIRI]
+  responsible_maintainers: [YURI ODAGIRI]
+  license: Apache-2.0
+classification:
+  arxiv: [math.NT, math.AG]
+  msc2020: [11R09, 11G50, 11R32]
+sources:
+  - title: Universal Hilbert sets from rounded algebraic powers
+    authors: [YURI ODAGIRI]
+    type: paper
+    id: https://doi.org/10.5281/zenodo.25785667
+    location: Theorem I, Sections 9.1 and 9.6
+    relationship: formalizes
+    license: CC-BY-4.0
+    note: >-
+      The preprint and formalization were developed together. The source
+      and paper in this repository correspond to the DOI above. See also
+      https://hexagonmath.org/abs/2612.12131v1 for the AI disclosure.
+  - title: Multiscale rigidity and congruence transfer for integer parts of rational powers
+    authors: [YURI ODAGIRI]
+    type: paper
+    id: https://doi.org/10.5281/zenodo.25584540
+    location: Corollary 3.1 and the local change of basis
+    relationship: adapts
+    note: The proof adapts the change of basis to different approximations at different places.
+  - title: Universal Hilbert subsets
+    authors: [P. Dèbes, U. Zannier]
+    type: paper
+    id: https://doi.org/10.1017/S0305004197001849
+    location: Theorems 1 and 2
+    relationship: background
+    note: Earlier examples of universal Hilbert sets from exponential sequences.
+  - title: Diophantine equations with power sums and universal Hilbert sets
+    authors: [P. Corvaja, U. Zannier]
+    type: paper
+    id: https://doi.org/10.1016/S0019-3577(98)80001-3
+    location: Theorem 4 and Corollary 3
+    relationship: background
+    note: The earlier criterion concerns integral power sums with positive integral bases.
+  - title: Recovery from Power Sums
+    authors: [H. Melánová, B. Sturmfels, R. Winter]
+    type: paper
+    id: https://arxiv.org/abs/2106.13981v1
+    location: Proposition 3
+    relationship: background
+    note: The argument here needs geometric integrality of the generic fiber in the strict dimension range.
+  - title: Vojta's conjecture and strong Bombieri–Lang
+    authors: [OpenAI]
+    type: paper
+    id: https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Vojtas-conjecture-and-strong-Bombieri-Lang-December-11-2026/paper.pdf
+    location: Theorem A
+    relationship: background
+    note: The proof applies the truncated inequality on a fixed model via the Lean development below.
+related_formalizations:
+  - id: https://github.com/ixixi/rounded-powers-hilbert/tree/800d00483b5eb44dcd5a10b0ae6efb3dd6ef716b
+    relationship: builds-on
+    note: >-
+      This revision contains the substantive RPH proofs. The current
+      repository adapts module headers and verification files and adds
+      standalone statements and proofs for the five Comparator targets.
+  - id: https://github.com/tdupu/pcfawd-formalization/tree/92d22a96518a840f6ea3323f407c86798c40e101/library
+    relationship: builds-on
+    note: Uses the proof of purity of the branch locus.
+  - id: https://github.com/AxiomMath/StableAdams/tree/7c47f828a35db6ba4bb49c7835e50ae1480ba35c
+    relationship: builds-on
+    note: Ports results on complex points, finite étale maps, local contractibility and finite products.
+  - id: https://github.com/TauCetiProject/TauCeti/tree/0b489ca4d4c3b3b23a5ae00c01836f9b31f255ba
+    relationship: builds-on
+    note: Adapts results on monodromy of covering spaces and relative tensor products.
+  - id: https://github.com/rwst/Subspace-Theorems/tree/e345643c2531c6902c38d316c3490f5b55b182cc
+    relationship: builds-on
+    note: Uses Ralf Stephan's fixed-form Subspace Theorem.
+  - id: https://github.com/openai/math/tree/d8a83e95f2784780115951f4e26343f0de305676/lean
+    relationship: builds-on
+    note: >-
+      Ports the setup and truncated height inequality for Vojta's
+      conjecture and a proof of factoriality of regular local rings.
+  - id: https://github.com/leanprover-community/mathlib4/tree/56a005855ea17e0b0958f73ec801ae140b0a1679
+    relationship: builds-on
+    note: The two-segment argument in RPH.MeridianRegions adapts Mathlib.Analysis.Normed.Module.Connected.
+status:
+  scope: >-
+    Comparator selects the five statements below from the development in
+    the README. The proofs supply all five general inputs P, C, S, V and F
+    from RPH.Final. Counts refer to the selected proofs, excluding the five
+    deliberate placeholders in PalomarRPH.Challenge. The preprint discusses
+    related work in Section 1. Overall priority remains unknown.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: [propext, Quot.sound, Classical.choice]
+  main_results:
+    - declaration: PalomarRPH.threshold
+      file: PalomarRPH/Solution.lean
+      comparator_config: comparator.json
+      sorry_count: 0
+      axioms: [propext, Quot.sound, Classical.choice]
+    - declaration: PalomarRPH.multiplicative_rank
+      file: PalomarRPH/Solution.lean
+      comparator_config: comparator.json
+      sorry_count: 0
+      axioms: [propext, Quot.sound, Classical.choice]
+    - declaration: PalomarRPH.geometric_quintic
+      file: PalomarRPH/Solution.lean
+      comparator_config: comparator.json
+      sorry_count: 0
+      axioms: [propext, Quot.sound, Classical.choice]
+    - declaration: PalomarRPH.split_quintic
+      file: PalomarRPH/Solution.lean
+      comparator_config: comparator.json
+      sorry_count: 0
+      axioms: [propext, Quot.sound, Classical.choice]
+    - declaration: PalomarRPH.decimal_quintic
+      file: PalomarRPH/Solution.lean
+      comparator_config: comparator.json
+      sorry_count: 0
+      axioms: [propext, Quot.sound, Classical.choice]
+automation:
+  methods:
+    - method: agent
+      framework: OpenAI Codex
+      models: [GPT-6]
+      tool_setup: Lean 4.35.0, Lake and mathlib at 56a005855ea17e0b0958f73ec801ae140b0a1679.
+    - method: other
+      framework: OpenAI ChatGPT
+      tool_setup: Review of an earlier draft and proposals for extensions.
+  notes: >-
+    YURI ODAGIRI directed the project. AI systems generated most of the
+    work. ChatGPT proposed extensions including the case of arbitrary
+    distinct positive exponents. Codex agents developed and checked proofs,
+    prepared the English manuscript, formalized the mathematics in Lean,
+    performed finite computations and prepared the comparison files.
+review:
+  status: agent-reviewed
+  reviewers: [OpenAI Codex (GPT-6)]
+  notes: >-
+    Only AI agents reviewed the Lean code. The human contributor checked
+    and understood some parts of the work. The review of the paper and the
+    RPH development preceded preparation of the comparison files.
+fidelity:
+  divergences: >-
+    The comparison takes the explicit threshold from equation (1).
+    Lean expresses multiplicative rank by taking a common positive power
+    of the conjugates to remove torsion and identifying the resulting
+    group with a free abelian group. Lean uses natural-number indices.
+    Including index zero in a bounded-error condition and a finite-visit
+    condition leaves both unchanged. The quintic statements concern
+    sufficiently large indices. They supply no numerical cutoff or check
+    of the finite range in Appendix A. Theorems II–IV and other applications
+    in the repository are outside the comparison.
+acknowledgements: >-
+  The third-party developments and license notices are listed in
+  THIRD_PARTY_NOTICES.md. The paper and its LaTeX source are under CC BY 4.0.
+alignment:
+  namespace: PalomarRPH
+  statements:
+    - source: Theorem I, conditions (i)–(iv)
+      lean: PalomarRPH.threshold
+      module: PalomarRPH.Solution
+      status: proved
+      note: >-
+        For every real algebraic X > 1, k ≥ 1, injective list of k positive
+        exponents and bounded-error integer rounding, k < r(X) is equivalent
+        to finitely many visits to each fixed thin set over ℚ, to the same
+        property over every number field, and to uniform specialization.
+        A thin set lies in a finite union of proper closed loci and images
+        on rational points of dominant generically finite maps of degree
+        at least two from integral varieties. With field and total degree
+        bounded, one positive budget rate and one starting index suffice
+        to preserve degree, separability and the permutation action on the
+        roots for all admissible families of positive generic degree and
+        all integer vectors whose combined cost is at most that rate times m.
+    - source: Theorem I, multiplicative rank
+      lean: PalomarRPH.multiplicative_rank
+      module: PalomarRPH.Solution
+      status: proved
+      note: >-
+        For real algebraic X > 1 let h be the least positive exponent
+        for which β = X^h is Pisot or Salem. There are a Galois number
+        field containing β and a
+        positive integer q such that the subgroup generated by the q-th
+        powers of all conjugates of β is isomorphic to ℤ^r(X). Taking
+        a common power removes torsion and preserves rank.
+    - source: Section 9.1, geometric series
+      lean: PalomarRPH.geometric_quintic
+      module: PalomarRPH.Solution
+      status: proved
+      note: >-
+        For q = (3/2)^m round down the five coefficients q, …, q⁵ in
+        descending order after the leading one. The quintic over ℚ is
+        separable with Galois group S₅ for all sufficiently large m.
+    - source: Section 9.1, split polynomial
+      lean: PalomarRPH.split_quintic
+      module: PalomarRPH.Solution
+      status: proved
+      note: >-
+        For q = (3/2)^m start with the monic polynomial with roots q,
+        2q, 3q, 4q and 5q. Round each coefficient down, including the
+        negative ones. Eventually the quintic over ℚ is separable with
+        Galois group S₅.
+    - source: Section 9.6, decimal digits
+      lean: PalomarRPH.decimal_quintic
+      module: PalomarRPH.Solution
+      status: proved
+      note: >-
+        Let a and b be the integers given by the first m fractional
+        decimal digits of √2 and √3 respectively. For all sufficiently
+        large m the polynomial x⁵ + ax + b over ℚ is separable with
+        Galois group S₅.

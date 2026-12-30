@@ -1,6 +1,11 @@
-import RPHInputs.CClassification
-import RPHInputs.CGeometry
-import RPHInputs.CFibres
+module
+
+public import RPHInputs.CClassification
+public import RPHInputs.CGeometry
+public import RPHInputs.CFibres
+
+@[expose] public section
+
 
 /-! The comparison input for every connected complex affine base. -/
 noncomputable section

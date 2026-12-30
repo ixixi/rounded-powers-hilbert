@@ -1,4 +1,9 @@
-import RPH.WeightedCoefficient
+module
+
+public import RPH.WeightedCoefficient
+
+@[expose] public section
+
 
 /-! Positive weight for the actual projections and local charts. -/
 noncomputable section

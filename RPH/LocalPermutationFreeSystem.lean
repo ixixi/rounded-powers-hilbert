@@ -1,5 +1,10 @@
-import RPH.LocalPermutationConjugate
-import RPH.LocalPermutationGroup
+module
+
+public import RPH.LocalPermutationConjugate
+public import RPH.LocalPermutationGroup
+
+@[expose] public section
+
 
 /-! The same system supplies independent rotations and generates the
 symmetric group downstairs using only its critical meridians. -/

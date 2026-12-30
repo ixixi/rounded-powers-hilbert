@@ -1,4 +1,9 @@
-import RPH.TorusRing
+module
+
+public import RPH.TorusRing
+
+@[expose] public section
+
 
 /-! Polynomial representatives of each fixed integral multiple in the
 product and reciprocal models. -/

@@ -1,4 +1,9 @@
-import RPH.BasePullVertical
+module
+
+public import RPH.BasePullVertical
+
+@[expose] public section
+
 
 /-! The base equation is the product of the prescribed factors,
 raised to exactly the common exponent from the pole estimate. -/

@@ -1,6 +1,11 @@
-import RPH.ModelHeightLinear
-import RPH.ModelHeightMonomials
-import Mathlib.RingTheory.Localization.Integer
+module
+
+public import RPH.ModelHeightLinear
+public import RPH.ModelHeightMonomials
+public import Mathlib.RingTheory.Localization.Integer
+
+@[expose] public section
+
 
 /-! Clearing the coefficients of the homogeneous polynomial by one
 constant produces an actual section of a generated arithmetic line. -/

@@ -1,5 +1,10 @@
-import RPH.LogStalk
-import RPH.LogField
+module
+
+public import RPH.LogStalk
+public import RPH.LogField
+
+@[expose] public section
+
 
 /-! On an affine open of the actual integral cover, the same function
 field comparison gives the fractions in every stalk. -/

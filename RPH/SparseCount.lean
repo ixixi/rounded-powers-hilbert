@@ -1,4 +1,9 @@
-import RPH.SparseVisits
+module
+
+public import RPH.SparseVisits
+
+@[expose] public section
+
 
 /-! The row count for consecutive positive exponents. -/
 noncomputable section

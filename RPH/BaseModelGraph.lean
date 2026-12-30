@@ -1,4 +1,9 @@
-import RPH.BaseModelCore
+module
+
+public import RPH.BaseModelCore
+
+@[expose] public section
+
 
 /-! Adding a map to a projective parameter model to the simultaneous
 graph before resolving. The defining ideal vanishes on the whole graph

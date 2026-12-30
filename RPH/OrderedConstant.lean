@@ -1,5 +1,10 @@
-import RPH.OrderedOrbit
-import RPH.LocalPermutationApply
+module
+
+public import RPH.OrderedOrbit
+public import RPH.LocalPermutationApply
+
+@[expose] public section
+
 
 /-! An algebraic Laurent function over a fixed prefix has constant
 value on every path along which that prefix is fixed. -/

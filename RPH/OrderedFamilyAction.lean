@@ -1,4 +1,9 @@
-import RPH.OrderedFamilyTail
+module
+
+public import RPH.OrderedFamilyTail
+
+@[expose] public section
+
 
 /-! Natural coordinate operations on the covers act on the representing
 algebra by substitution. Over a field one can also use roots of unity in

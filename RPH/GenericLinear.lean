@@ -1,6 +1,11 @@
-import RPH.LocalSmall
-import RPH.GenericLocal
-import RPH.Small
+module
+
+public import RPH.LocalSmall
+public import RPH.GenericLocal
+public import RPH.Small
+
+@[expose] public section
+
 
 /-! The linear-in-free-coordinates case. The Laurent part and the
 coefficients of the free coordinates may both move. -/

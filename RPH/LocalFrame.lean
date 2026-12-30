@@ -1,6 +1,11 @@
-import RPH.Center
-import RPH.Torus
-import Mathlib.Tactic.LinearCombination
+module
+
+public import RPH.Center
+public import RPH.Torus
+public import Mathlib.Tactic.LinearCombination
+
+@[expose] public section
+
 
 /-! Equivariant local Laurent approximants to a real sequence.
 A finite family of coefficients at the distinguished embedding determines

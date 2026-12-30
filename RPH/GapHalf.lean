@@ -1,7 +1,12 @@
-import RPH.GapDelta
-import RPH.SimplePrimeGap
-import RPH.SimplePrimeSubstitution
-import RPH.Survivors
+module
+
+public import RPH.GapDelta
+public import RPH.SimplePrimeGap
+public import RPH.SimplePrimeSubstitution
+public import RPH.Survivors
+
+@[expose] public section
+
 
 /-! One free coordinate and one projected coordinate.  The square of the
 free variable has coefficient -1 for every shift. -/

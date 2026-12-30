@@ -1,8 +1,13 @@
-import RPH.SimplePrimeEvalGlobal
-import RPH.SimplePrimeEvalHeight
-import RPH.CoeffRobust
-import RPH.CoeffCriterion
-import RPH.DiscFamily
+module
+
+public import RPH.SimplePrimeEvalGlobal
+public import RPH.SimplePrimeEvalHeight
+public import RPH.CoeffRobust
+public import RPH.CoeffCriterion
+public import RPH.DiscFamily
+
+@[expose] public section
+
 
 /-! The multiplicity-one estimate for exactly the admissible times of a
 coefficient array. The mask is constant on each progression of the frame. -/

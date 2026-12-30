@@ -1,6 +1,11 @@
-import RPH.LogIdentification
-import RPH.LogAlternating
-import RPH.LogRational
+module
+
+public import RPH.LogIdentification
+public import RPH.LogAlternating
+public import RPH.LogRational
+
+@[expose] public section
+
 
 /-! Generic values of actual canonical sections, with the same
 normalization and the same orientation on every open. -/

@@ -1,4 +1,9 @@
-import RPH.GapDefs
+module
+
+public import RPH.GapDefs
+
+@[expose] public section
+
 
 /-! Integer traces and the finite set of floor errors. -/
 noncomputable section

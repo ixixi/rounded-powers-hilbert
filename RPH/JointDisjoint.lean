@@ -1,5 +1,10 @@
-import RPH.JointDirect
-import Mathlib.FieldTheory.LinearDisjoint
+module
+
+public import RPH.JointDirect
+public import Mathlib.FieldTheory.LinearDisjoint
+
+@[expose] public section
+
 /-! Linear disjointness inside the common splitting field. -/
 noncomputable section
 open Polynomial IntermediateField Module

@@ -1,4 +1,9 @@
-import RPH.ParameterRationalField
+module
+
+public import RPH.ParameterRationalField
+
+@[expose] public section
+
 
 /-! A quotient of functions over K taking rational values at the
 parameter germs comes from the rational function field of the closure.

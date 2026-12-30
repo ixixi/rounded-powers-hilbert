@@ -1,6 +1,11 @@
-import RPH.GapSplit
-import RPH.SimplePrimeGapRobust
-import RPH.SimplePrimeFixed
+module
+
+public import RPH.GapSplit
+public import RPH.SimplePrimeGapRobust
+public import RPH.SimplePrimeFixed
+
+@[expose] public section
+
 
 /-! All residue classes outside the first exceptional progression. -/
 noncomputable section

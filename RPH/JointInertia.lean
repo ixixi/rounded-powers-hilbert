@@ -1,4 +1,9 @@
-import RPH.JointLift
+module
+
+public import RPH.JointLift
+
+@[expose] public section
+
 /-! A lift of a root permutation fixing each separably specialized factor. -/
 noncomputable section
 open Polynomial Equiv RPH.Labels RPH.Ordering

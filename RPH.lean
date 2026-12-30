@@ -1,1126 +1,1128 @@
-import RPH.Above
-import RPH.AdditiveResultant
-import RPH.AffineCover
-import RPH.AlgebraicImage
-import RPH.Applications
-import RPH.AppliedCriteria
-import RPH.AppliedHeights
-import RPH.AppliedRational
-import RPH.Avoid
-import RPH.BaseJacobian
-import RPH.BaseJacobianAt
-import RPH.BaseJacobianChart
-import RPH.BaseJacobianDivisor
-import RPH.BaseJacobianEquations
-import RPH.BaseJacobianFactor
-import RPH.BaseJacobianForm
-import RPH.BaseJacobianFrames
-import RPH.BaseJacobianInterior
-import RPH.BaseJacobianOrder
-import RPH.BaseJacobianPole
-import RPH.BaseModel
-import RPH.BaseModelAlgebraic
-import RPH.BaseModelBirational
-import RPH.BaseModelCharts
-import RPH.BaseModelCore
-import RPH.BaseModelCover
-import RPH.BaseModelExist
-import RPH.BaseModelField
-import RPH.BaseModelGeneric
-import RPH.BaseModelGraph
-import RPH.BaseModelGraphClosure
-import RPH.BaseModelMap
-import RPH.BaseModelNormalization
-import RPH.BaseModelParameter
-import RPH.BaseModelProduct
-import RPH.BaseModelResolution
-import RPH.BaseModelScalar
-import RPH.BaseModelSeparated
-import RPH.BaseModelSimultaneous
-import RPH.BasePoints
-import RPH.BasePointsAffine
-import RPH.BasePointsCore
-import RPH.BasePointsHeight
-import RPH.BasePointsProjective
-import RPH.BasePull
-import RPH.BasePullAggregate
-import RPH.BasePullCartier
-import RPH.BasePullCorrection
-import RPH.BasePullDivisor
-import RPH.BasePullEquations
-import RPH.BasePullFamily
-import RPH.BasePullHeight
-import RPH.BasePullIdeal
-import RPH.BasePullLog
-import RPH.BasePullLower
-import RPH.BasePullPole
-import RPH.BasePullReach
-import RPH.BasePullSegre
-import RPH.BasePullSquare
-import RPH.BasePullStalk
-import RPH.BasePullVertical
-import RPH.Basic
-import RPH.BasisCube
-import RPH.BasisDensity
-import RPH.BasisMixed
-import RPH.BasisPacking
-import RPH.BasisVolume
-import RPH.BoundaryDegree
-import RPH.BoundaryFull
-import RPH.BoundaryFullComplex
-import RPH.BoundaryFullDegree
-import RPH.BoundaryFullMap
-import RPH.BoundaryFullRelations
-import RPH.BoundaryFullSums
-import RPH.BoundaryImage
-import RPH.BoundaryOrder
-import RPH.BoundaryOrderChart
-import RPH.BoundaryOrderCircle
-import RPH.BoundaryOrderCover
-import RPH.BoundaryOrderGaps
-import RPH.BoundaryOrderOuter
-import RPH.BoundaryPoints
-import RPH.BoundaryPointsDegree
-import RPH.BoundaryPointsImage
-import RPH.BoundaryPullbacks
-import RPH.BoundaryThreshold
-import RPH.BoundaryTrace
-import RPH.BoundaryWitness
-import RPH.Box
-import RPH.BoxCharge
-import RPH.BoxCost
-import RPH.BoxCount
-import RPH.BoxDelete
-import RPH.BoxHalf
-import RPH.BoxHalfAsymptotic
-import RPH.BoxHalfFace
-import RPH.BoxHalfKernel
-import RPH.BoxHalfStrip
-import RPH.BoxHalfVolume
-import RPH.BoxInequality
-import RPH.BoxKernel
-import RPH.BoxMap
-import RPH.BoxObservation
-import RPH.BoxRatio
-import RPH.BoxRows
-import RPH.BoxSpace
-import RPH.BoxWeighted
-import RPH.BoxWidth
-import RPH.BranchCriterion
-import RPH.Capture
-import RPH.CaptureAll
-import RPH.Center
-import RPH.CenterDiagonal
-import RPH.CenterDiagonalNormalize
-import RPH.CenterDistance
-import RPH.CenterExclusion
-import RPH.CenterNonzero
-import RPH.CenterRoots
-import RPH.CenterShift
-import RPH.CenterTests
-import RPH.CenterUniform
-import RPH.CharacterChange
-import RPH.ChartComparison
-import RPH.ChartCriteria
-import RPH.ChartLog
-import RPH.Classification
-import RPH.ClassificationLink
-import RPH.ClosedFibres
-import RPH.Coeff
-import RPH.CoeffAdjacent
-import RPH.CoeffAffine
-import RPH.CoeffApply
-import RPH.CoeffArithmetic
-import RPH.CoeffClass
-import RPH.CoeffCoordinates
-import RPH.CoeffCorollaries
-import RPH.CoeffCriterion
-import RPH.CoeffDegree
-import RPH.CoeffExample
-import RPH.CoeffFractions
-import RPH.CoeffFrame
-import RPH.CoeffOrbit
-import RPH.CoeffPeriods
-import RPH.CoeffPrimes
-import RPH.CoeffRank
-import RPH.CoeffRational
-import RPH.CoeffReduction
-import RPH.CoeffResidue
-import RPH.CoeffRobust
-import RPH.CoeffRows
-import RPH.CoeffSums
-import RPH.CoeffUnion
-import RPH.CoeffUnionData
-import RPH.CoeffUnionFinite
-import RPH.CoeffWindows
-import RPH.CoefficientApplication
-import RPH.CoefficientBounds
-import RPH.CoefficientChart
-import RPH.CoefficientElementary
-import RPH.CoefficientFinite
-import RPH.CoefficientIntegral
-import RPH.CoefficientLaurent
-import RPH.CoefficientLift
-import RPH.CoefficientRoots
-import RPH.CoefficientSurjective
-import RPH.CoefficientTorus
-import RPH.ConjugateProduct
-import RPH.ConjugateRoots
-import RPH.ConjugateSums
-import RPH.ConstantDescent
-import RPH.ConstantEquations
-import RPH.ConstantFields
-import RPH.ConstantMove
-import RPH.ConstantRing
-import RPH.Construction
-import RPH.Coordinate
-import RPH.CountableConstants
-import RPH.CoverComparison
-import RPH.CoverEquation
-import RPH.CoverExclusion
-import RPH.CoverLattice
-import RPH.CoverScheme
-import RPH.CriticalAffine
-import RPH.CriticalChoice
-import RPH.CriticalForms
-import RPH.CriticalFreeProd
-import RPH.CriticalGroup
-import RPH.CriticalJoint
-import RPH.CriticalOpen
-import RPH.CriticalPair
-import RPH.CriticalPrefix
-import RPH.CriticalScale
-import RPH.CriticalSmall
-import RPH.CriticalSpecial
-import RPH.CriticalTests
-import RPH.CriticalValues
-import RPH.Descent
-import RPH.Diagonal
-import RPH.DigitPowers
-import RPH.DigitQuintic
-import RPH.DiscApplication
-import RPH.DiscEstimate
-import RPH.DiscFamily
-import RPH.DiscFields
-import RPH.DiscIndex
-import RPH.DiscInject
-import RPH.DiscPolynomial
-import RPH.DiscReduced
-import RPH.DiscRounded
-import RPH.DiscScale
-import RPH.DivisorOrder
-import RPH.Dominance
-import RPH.EdgeBase
-import RPH.EdgeCharts
-import RPH.EdgeField
-import RPH.EdgeInfinite
-import RPH.EdgeOne
-import RPH.EdgeQuadratic
-import RPH.EdgeQuartic
-import RPH.EdgeRank
-import RPH.EdgeResult
-import RPH.EdgeSalem
-import RPH.EdgeTrace
-import RPH.EdgeTraceRoot
-import RPH.ExactHeight
-import RPH.ExampleSupplement
-import RPH.Examples
-import RPH.Exchange
-import RPH.FactorAdditive
-import RPH.FactorApply
-import RPH.FactorCenter
-import RPH.FactorCenterNonzero
-import RPH.FactorCenterSamples
-import RPH.FactorCompact
-import RPH.FactorConjugates
-import RPH.FactorGeneric
-import RPH.FactorLabels
-import RPH.FactorLocal
-import RPH.FactorMain
-import RPH.FactorNonzero
-import RPH.FactorPlaces
-import RPH.FactorRational
-import RPH.FactorTemplate
-import RPH.Failure
-import RPH.FiniteMatrix
-import RPH.FiniteMatrixBoxes
-import RPH.FiniteMatrixData
-import RPH.FiniteMatrixRank
-import RPH.FinitePrimeBlock00
-import RPH.FinitePrimeBlock01
-import RPH.FinitePrimeBlock02
-import RPH.FinitePrimeBlock03
-import RPH.FinitePrimeBlock04
-import RPH.FinitePrimeBlock05
-import RPH.FinitePrimeBlock06
-import RPH.FinitePrimeBlock07
-import RPH.FinitePrimeBlock08
-import RPH.FinitePrimeBlock09
-import RPH.FinitePrimeBlock10
-import RPH.FinitePrimeBlock11
-import RPH.FinitePrimeBlock12
-import RPH.FinitePrimeBlock13
-import RPH.FinitePrimeBlock14
-import RPH.FinitePrimeBlock15
-import RPH.FinitePrimeBlock16
-import RPH.FinitePrimeBlock17
-import RPH.FinitePrimeBlock18
-import RPH.FinitePrimeBlock19
-import RPH.FinitePrimeBlock20
-import RPH.FinitePrimeBlock21
-import RPH.FinitePrimeBlock22
-import RPH.FinitePrimeBlock23
-import RPH.FinitePrimeBlock24
-import RPH.FinitePrimeBlock25
-import RPH.FinitePrimeBlock26
-import RPH.FinitePrimeBlock27
-import RPH.FinitePrimeBlock28
-import RPH.FinitePrimeBlock29
-import RPH.FinitePrimeBlock30
-import RPH.FinitePrimeBlock31
-import RPH.FinitePrimeBlock32
-import RPH.FinitePrimeBlock33
-import RPH.FinitePrimeBlock34
-import RPH.FinitePrimeBlock35
-import RPH.FinitePrimeBlock36
-import RPH.FinitePrimeBlock37
-import RPH.FinitePrimeBlock38
-import RPH.FinitePrimeBlock39
-import RPH.FinitePrimeBlock40
-import RPH.FinitePrimeBlock41
-import RPH.FinitePrimeBlock42
-import RPH.FinitePrimeBlock43
-import RPH.FinitePrimeBlock44
-import RPH.FinitePrimeBlock45
-import RPH.FinitePrimeBlock46
-import RPH.FinitePrimeBlock47
-import RPH.FinitePrimeBlock48
-import RPH.FinitePrimeBlock49
-import RPH.FinitePrimeBlocks
-import RPH.FinitePrimeFactors
-import RPH.FinitePrimeGroup
-import RPH.FinitePrimeKernel
-import RPH.FinitePrimePolynomial
-import RPH.FinitePrimeResidue
-import RPH.FinitePrimeSound
-import RPH.FinitePrimeTable
-import RPH.FinitePrimeTests
-import RPH.FiniteProduct
-import RPH.FiniteSquares
-import RPH.FixedSpecialization
-import RPH.FrameChoice
-import RPH.FramePeriod
-import RPH.FreeClosure
-import RPH.FreeClosureAction
-import RPH.FreeClosureAll
-import RPH.FreeClosureBase
-import RPH.FreeClosureDescent
-import RPH.FreeClosureInv
-import RPH.FreeClosureOrbit
-import RPH.FreeClosurePair
-import RPH.FreeClosurePairAction
-import RPH.FreeClosurePairSpec
-import RPH.FreeClosureProductAction
-import RPH.FreeClosureProductChart
-import RPH.FreeClosureProductChoice
-import RPH.FreeClosureProductOps
-import RPH.FreeClosureProductSpec
-import RPH.FreeClosureSpec
-import RPH.FreeClosureTorus
-import RPH.GapArch
-import RPH.GapArchPair
-import RPH.GapBinet
-import RPH.GapBinetBasic
-import RPH.GapConjugates
-import RPH.GapConsequences
-import RPH.GapDefs
-import RPH.GapDelta
-import RPH.GapExpansion
-import RPH.GapFieldTrace
-import RPH.GapFinite
-import RPH.GapGaloisPlace
-import RPH.GapHalf
-import RPH.GapHalfEval
-import RPH.GapHeight
-import RPH.GapObserve
-import RPH.GapOffClasses
-import RPH.GapOffMultiples
-import RPH.GapPolygon
-import RPH.GapPrimeSum
-import RPH.GapProjection
-import RPH.GapRadius
-import RPH.GapResidue
-import RPH.GapScale
-import RPH.GapSeparation
-import RPH.GapSplit
-import RPH.GapSquarefree
-import RPH.GapSupport
-import RPH.GapTotal
-import RPH.GapTrace
-import RPH.GenericAlgebraic
-import RPH.GenericApplications
-import RPH.GenericBack
-import RPH.GenericBasis
-import RPH.GenericBounds
-import RPH.GenericBox
-import RPH.GenericCoordinate
-import RPH.GenericDominance
-import RPH.GenericFields
-import RPH.GenericGerms
-import RPH.GenericImage
-import RPH.GenericIndependence
-import RPH.GenericJet
-import RPH.GenericLaurent
-import RPH.GenericLinear
-import RPH.GenericLocal
-import RPH.GenericObservations
-import RPH.GenericPositive
-import RPH.GenericTorus
-import RPH.GenericTranslation
-import RPH.GenericWeights
-import RPH.Genericity
-import RPH.GeometricConclusions
-import RPH.GroupApply
-import RPH.GroupClosed
-import RPH.GroupComparison
-import RPH.GroupConstants
-import RPH.GroupContinuation
-import RPH.GroupCoprime
-import RPH.GroupCoset
-import RPH.GroupEarlier
-import RPH.GroupGeometric
-import RPH.GroupGeometry
-import RPH.GroupInduction
-import RPH.GroupIntegral
-import RPH.GroupLine
-import RPH.GroupMonodromy
-import RPH.GroupPaths
-import RPH.GroupPencil
-import RPH.GroupProjection
-import RPH.GroupRestriction
-import RPH.GroupSeparate
-import RPH.GroupStage
-import RPH.GroupUnchanged
-import RPH.GroupWeights
-import RPH.Groups
-import RPH.HeightBig
-import RPH.HeightBigApply
-import RPH.HeightBigCoordinates
-import RPH.HeightBigCover
-import RPH.HeightBigDimension
-import RPH.HeightBigFibre
-import RPH.HeightBigFrame
-import RPH.HeightBigFrameApply
-import RPH.HeightBigGeneric
-import RPH.HeightBigGlue
-import RPH.HeightBigGlueCoordinates
-import RPH.HeightBigGlueFrame
-import RPH.HeightBigGlueLine
-import RPH.HeightBigGluePencil
-import RPH.HeightBigHermitian
-import RPH.HeightBigPower
-import RPH.HeightBigRatios
-import RPH.HeightBigShrink
-import RPH.HeightBigTensor
-import RPH.HeightBigTotal
-import RPH.HeightBound
-import RPH.HeightBoundApply
-import RPH.HeightBoundBundle
-import RPH.HeightBoundCount
-import RPH.HeightBoundGrowth
-import RPH.HeightBoundSegre
-import RPH.HeightBoundSequence
-import RPH.IntegralCost
-import RPH.IntegralLift
-import RPH.IntegralObservation
-import RPH.IntegralSharp
-import RPH.IntegralSharpCosts
-import RPH.IrreducibleRoots
-import RPH.JacobianPoles
-import RPH.Joint
-import RPH.JointAction
-import RPH.JointApplication
-import RPH.JointDirect
-import RPH.JointDisjoint
-import RPH.JointFinite
-import RPH.JointHeight
-import RPH.JointHigher
-import RPH.JointImage
-import RPH.JointInertia
-import RPH.JointLift
-import RPH.JointLower
-import RPH.JointModel
-import RPH.JointPoint
-import RPH.JointReal
-import RPH.JointRealFive
-import RPH.JointRealProduct
-import RPH.JointRealSplit
-import RPH.JointRealStable
-import RPH.JointSingle
-import RPH.JointSwap
-import RPH.JointThreshold
-import RPH.JointTransport
-import RPH.Kronecker
-import RPH.KummerAction
-import RPH.KummerAtlas
-import RPH.KummerChart
-import RPH.KummerDivisor
-import RPH.KummerDomain
-import RPH.KummerDual
-import RPH.KummerField
-import RPH.KummerMinor
-import RPH.KummerModel
-import RPH.KummerNorm
-import RPH.KummerOrder
-import RPH.KummerPrincipal
-import RPH.KummerReduction
-import RPH.LabelTransport
-import RPH.LabelTransportActual
-import RPH.LabelTransportCover
-import RPH.LabelTransportCycle
-import RPH.LabelTransportGraph
-import RPH.LabelTransportIndependent
-import RPH.LabelTransportLocal
-import RPH.LabelTransportMap
-import RPH.LabelTransportPair
-import RPH.LabelTransportPairAction
-import RPH.LabelTransportPaired
-import RPH.LabelTransportRoots
-import RPH.LabelTransportTranslation
-import RPH.LabelTransportTree
-import RPH.LatticeCases
-import RPH.Laurent
-import RPH.LaurentNormal
-import RPH.LiftCriterion
-import RPH.Limits
-import RPH.Linear
-import RPH.LinearExample
-import RPH.LinearSpecialization
-import RPH.LocalCriteria
-import RPH.LocalFinite
-import RPH.LocalFrame
-import RPH.LocalGrowth
-import RPH.LocalInput
-import RPH.LocalPermutationApply
-import RPH.LocalPermutationBranch
-import RPH.LocalPermutationChart
-import RPH.LocalPermutationConjugate
-import RPH.LocalPermutationCycle
-import RPH.LocalPermutationFamily
-import RPH.LocalPermutationFree
-import RPH.LocalPermutationFreeSystem
-import RPH.LocalPermutationGenerators
-import RPH.LocalPermutationGroup
-import RPH.LocalPermutationInner
-import RPH.LocalPermutationLabels
-import RPH.LocalPermutationPair
-import RPH.LocalPermutationPairArc
-import RPH.LocalPermutationPairDeck
-import RPH.LocalPermutationPattern
-import RPH.LocalPermutationRootArc
-import RPH.LocalPermutationRoots
-import RPH.LocalPermutationShifted
-import RPH.LocalPermutationStem
-import RPH.LocalPermutationTrack
-import RPH.LocalPermutationValues
-import RPH.LocalPower
-import RPH.LocalProjection
-import RPH.LocalRegularity
-import RPH.LocalResidue
-import RPH.LocalResult
-import RPH.LocalShift
-import RPH.LocalSmall
-import RPH.LocalThreshold
-import RPH.LocalWindow
-import RPH.LogAdapt
-import RPH.LogAffine
-import RPH.LogAgreement
-import RPH.LogAll
-import RPH.LogAlternating
-import RPH.LogApply
-import RPH.LogAtlas
-import RPH.LogBase
-import RPH.LogBoundary
-import RPH.LogBounds
-import RPH.LogBranch
-import RPH.LogCanonical
-import RPH.LogCartier
-import RPH.LogCenter
-import RPH.LogChange
-import RPH.LogChart
-import RPH.LogCoherent
-import RPH.LogCommon
-import RPH.LogComparison
-import RPH.LogConnect
-import RPH.LogCoordinate
-import RPH.LogCotangent
-import RPH.LogCover
-import RPH.LogCut
-import RPH.LogDerivation
-import RPH.LogDet
-import RPH.LogDiff
-import RPH.LogDiffFrame
-import RPH.LogDiffTensor
-import RPH.LogDivisor
-import RPH.LogEffective
-import RPH.LogExactCanonical
-import RPH.LogExactComparison
-import RPH.LogExactCut
-import RPH.LogExactDivisor
-import RPH.LogExactPairing
-import RPH.LogExactRatios
-import RPH.LogExactStalk
-import RPH.LogExactTensor
-import RPH.LogExtend
-import RPH.LogFactors
-import RPH.LogFibre
-import RPH.LogField
-import RPH.LogFinite
-import RPH.LogFrames
-import RPH.LogGeneric
-import RPH.LogGlobal
-import RPH.LogGluing
-import RPH.LogHeads
-import RPH.LogHorizontal
-import RPH.LogIdentification
-import RPH.LogInterior
-import RPH.LogJacobian
-import RPH.LogLaurent
-import RPH.LogLocal
-import RPH.LogLocalized
-import RPH.LogMetric
-import RPH.LogNeighbours
-import RPH.LogNormalize
-import RPH.LogOpen
-import RPH.LogPairing
-import RPH.LogPivot
-import RPH.LogPole
-import RPH.LogPrincipal
-import RPH.LogProjective
-import RPH.LogRamified
-import RPH.LogRational
-import RPH.LogRatios
-import RPH.LogRaw
-import RPH.LogReduction
-import RPH.LogRows
-import RPH.LogSections
-import RPH.LogSelection
-import RPH.LogSmooth
-import RPH.LogSpread
-import RPH.LogStalk
-import RPH.LogSupport
-import RPH.LogSwitch
-import RPH.LogTarget
-import RPH.LogTensor
-import RPH.LogTower
-import RPH.LogTranslation
-import RPH.LogUniform
-import RPH.LogUnits
-import RPH.LogUniversal
-import RPH.LogVanishing
-import RPH.LogVolume
-import RPH.LogWedge
-import RPH.Main
-import RPH.MainEtale
-import RPH.MaskedError
-import RPH.Meridian
-import RPH.MeridianCircle
-import RPH.MeridianRegions
-import RPH.MeridianSubdivision
-import RPH.Mignotte
-import RPH.ModelCommon
-import RPH.ModelCommonBig
-import RPH.ModelCommonCore
-import RPH.ModelCommonPull
-import RPH.ModelCommonSegre
-import RPH.ModelGeneric
-import RPH.ModelHeightAdjoin
-import RPH.ModelHeightAffineLimit
-import RPH.ModelHeightAll
-import RPH.ModelHeightApply
-import RPH.ModelHeightArch
-import RPH.ModelHeightArithmetic
-import RPH.ModelHeightAt
-import RPH.ModelHeightAuxOpen
-import RPH.ModelHeightAuxiliary
-import RPH.ModelHeightAuxiliaryFrame
-import RPH.ModelHeightAvoid
-import RPH.ModelHeightBounds
-import RPH.ModelHeightCentre
-import RPH.ModelHeightClosure
-import RPH.ModelHeightCommon
-import RPH.ModelHeightComparison
-import RPH.ModelHeightComplex
-import RPH.ModelHeightConclude
-import RPH.ModelHeightCoordinates
-import RPH.ModelHeightCorrection
-import RPH.ModelHeightCount
-import RPH.ModelHeightCover
-import RPH.ModelHeightCriterion
-import RPH.ModelHeightDivisor
-import RPH.ModelHeightDivisorApply
-import RPH.ModelHeightEstimate
-import RPH.ModelHeightExact
-import RPH.ModelHeightExactAuxiliary
-import RPH.ModelHeightExactPair
-import RPH.ModelHeightExtension
-import RPH.ModelHeightFamily
-import RPH.ModelHeightFields
-import RPH.ModelHeightFinish
-import RPH.ModelHeightFinite
-import RPH.ModelHeightForms
-import RPH.ModelHeightFrame
-import RPH.ModelHeightFrames
-import RPH.ModelHeightGenerated
-import RPH.ModelHeightGenerators
-import RPH.ModelHeightGerm
-import RPH.ModelHeightGermMap
-import RPH.ModelHeightGood
-import RPH.ModelHeightGraph
-import RPH.ModelHeightHermitian
-import RPH.ModelHeightHomogeneous
-import RPH.ModelHeightInputs
-import RPH.ModelHeightInside
-import RPH.ModelHeightInterior
-import RPH.ModelHeightJ
-import RPH.ModelHeightLattice
-import RPH.ModelHeightLift
-import RPH.ModelHeightLimit
-import RPH.ModelHeightLinear
-import RPH.ModelHeightLocal
-import RPH.ModelHeightLocalBound
-import RPH.ModelHeightLocalFrame
-import RPH.ModelHeightLogInput
-import RPH.ModelHeightMatched
-import RPH.ModelHeightMetric
-import RPH.ModelHeightMonomials
-import RPH.ModelHeightNormalize
-import RPH.ModelHeightOrder
-import RPH.ModelHeightOutside
-import RPH.ModelHeightOver
-import RPH.ModelHeightPair
-import RPH.ModelHeightPencil
-import RPH.ModelHeightPole
-import RPH.ModelHeightPoleChart
-import RPH.ModelHeightPoleCost
-import RPH.ModelHeightPoleEq
-import RPH.ModelHeightPoleEval
-import RPH.ModelHeightPoleRefine
-import RPH.ModelHeightPoleRestrict
-import RPH.ModelHeightPolynomial
-import RPH.ModelHeightProduct
-import RPH.ModelHeightPull
-import RPH.ModelHeightRatio
-import RPH.ModelHeightRatioEval
-import RPH.ModelHeightRational
-import RPH.ModelHeightReach
-import RPH.ModelHeightReduction
-import RPH.ModelHeightRefine
-import RPH.ModelHeightResolve
-import RPH.ModelHeightSegre
-import RPH.ModelHeightSegreUnits
-import RPH.ModelHeightSelected
-import RPH.ModelHeightSmooth
-import RPH.ModelHeightSpecialize
-import RPH.ModelHeightSpread
-import RPH.ModelHeightSquares
-import RPH.ModelHeightStalk
-import RPH.ModelHeightUniform
-import RPH.ModelHeightUnit
-import RPH.ModelHeightVertical
-import RPH.ModelPoints
-import RPH.MonicDegree
-import RPH.MonicDegreeRoots
-import RPH.MonicFactor
-import RPH.Moving
-import RPH.MovingTotal
-import RPH.MovingTotalBases
-import RPH.MovingTotalBasic
-import RPH.MovingTotalExpansion
-import RPH.MovingTotalSlope
-import RPH.Newton
-import RPH.NoSmallPole
-import RPH.Nonvanishing
-import RPH.Normalize
-import RPH.ObservedCost
-import RPH.OrbitDivisibility
-import RPH.OrderedChart
-import RPH.OrderedClosure
-import RPH.OrderedComplex
-import RPH.OrderedComponent
-import RPH.OrderedConnected
-import RPH.OrderedConstant
-import RPH.OrderedExistence
-import RPH.OrderedFamilyAction
-import RPH.OrderedFamilyAny
-import RPH.OrderedFamilyBasic
-import RPH.OrderedFamilyCharts
-import RPH.OrderedFamilyEquations
-import RPH.OrderedFamilyFlip
-import RPH.OrderedFamilyLabels
-import RPH.OrderedFamilyLoops
-import RPH.OrderedFamilyOrbit
-import RPH.OrderedFamilyPerm
-import RPH.OrderedFamilyPoints
-import RPH.OrderedFamilyProduct
-import RPH.OrderedFamilyScale
-import RPH.OrderedFamilyTail
-import RPH.OrderedFibre
-import RPH.OrderedGeometricAvoid
-import RPH.OrderedGeometricBase
-import RPH.OrderedGeometricChart
-import RPH.OrderedGeometricCharts
-import RPH.OrderedGeometricConclusion
-import RPH.OrderedGeometricConnect
-import RPH.OrderedGeometricEtale
-import RPH.OrderedGeometricGeneric
-import RPH.OrderedGeometricLift
-import RPH.OrderedGeometricOpen
-import RPH.OrderedGeometricOrdinary
-import RPH.OrderedGeometricPath
-import RPH.OrderedGeometricPoint
-import RPH.OrderedGeometricPrescribed
-import RPH.OrderedGeometricPresentation
-import RPH.OrderedGeometricProduct
-import RPH.OrderedGeometricResidual
-import RPH.OrderedGeometricRings
-import RPH.OrderedGeometricSquare
-import RPH.OrderedGeometricTorus
-import RPH.OrderedGeometricTravel
-import RPH.OrderedGeometricVieta
-import RPH.OrderedGuard
-import RPH.OrderedJoint
-import RPH.OrderedLifts
-import RPH.OrderedLines
-import RPH.OrderedLocus
-import RPH.OrderedMain
-import RPH.OrderedOpen
-import RPH.OrderedOrbit
-import RPH.OrderedOrdinary
-import RPH.OrderedPath
-import RPH.OrderedPathBetween
-import RPH.OrderedPathLines
-import RPH.OrderedProduct
-import RPH.OrderedRoot
-import RPH.OrderedSimple
-import RPH.OrderedSmallField
-import RPH.OrderedSmallFieldBase
-import RPH.OrderedSmallFieldCases
-import RPH.OrderedSmallFieldCompare
-import RPH.OrderedSmallFieldCover
-import RPH.OrderedSmallFieldData
-import RPH.OrderedSmallFieldEquation
-import RPH.OrderedSmallFieldGeneric
-import RPH.OrderedSmallFieldOpen
-import RPH.OrderedSmallFieldPoint
-import RPH.OrderedSmallFieldReduction
-import RPH.OrderedSmallFieldSquare
-import RPH.OrderedSmallFieldTransfer
-import RPH.OrderedTrace
-import RPH.OrderedTransfer
-import RPH.OrderedVieta
-import RPH.Ordering
-import RPH.ParameterRational
-import RPH.ParameterRationalComponents
-import RPH.ParameterRationalConstants
-import RPH.ParameterRationalDescent
-import RPH.ParameterRationalExpansion
-import RPH.ParameterRationalField
-import RPH.ParameterRationalModel
-import RPH.ParameterRationalRows
-import RPH.ParameterRationalSample
-import RPH.Parameters
-import RPH.PointAffine
-import RPH.PointAffineField
-import RPH.PointAffineProduct
-import RPH.PointChart
-import RPH.PointComparison
-import RPH.PointDescent
-import RPH.PointEquation
-import RPH.PointExtension
-import RPH.PointFraction
-import RPH.PointGerm
-import RPH.PointImage
-import RPH.PointNormalization
-import RPH.PointReflect
-import RPH.PoleStep
-import RPH.PoleStepCartier
-import RPH.PoleStepChart
-import RPH.PoleStepCost
-import RPH.PoleStepEval
-import RPH.PoleStepHeight
-import RPH.PoleStepIdeal
-import RPH.PoleStepLift
-import RPH.PoleStepMatched
-import RPH.PoleStepSpread
-import RPH.PoleStepStalk
-import RPH.Power
-import RPH.PowerEmbedding
-import RPH.PowerFamily
-import RPH.PowerRegularity
-import RPH.Powers
-import RPH.PrimePower
-import RPH.PrimeSupplement
-import RPH.PrimitiveAction
-import RPH.PrimitiveGalois
-import RPH.Product
-import RPH.Projection
-import RPH.ProjectionChange
-import RPH.ProjectionImage
-import RPH.ProjectiveBoundary
-import RPH.ProjectiveChart
-import RPH.ProjectiveCount
-import RPH.ProjectiveEmbedding
-import RPH.ProjectiveLine
-import RPH.ProjectiveModel
-import RPH.ProjectiveRegular
-import RPH.ProjectiveTransition
-import RPH.PureBranch
-import RPH.PureIndex
-import RPH.PureParameter
-import RPH.RadicalCyclotomic
-import RPH.RadicalExamples
-import RPH.RadicalFixed
-import RPH.RadicalFull
-import RPH.RadicalGeom
-import RPH.RadicalSix
-import RPH.RadicalThreshold
-import RPH.Rank
-import RPH.RankLink
-import RPH.RationalCover
-import RPH.RationalCoverAction
-import RPH.RationalCoverBase
-import RPH.RationalCoverGroup
-import RPH.RationalCoverLines
-import RPH.RationalCoverPair
-import RPH.RationalCoverPairSheets
-import RPH.RationalCoverPower
-import RPH.RationalCoverSheets
-import RPH.RationalCoverTopology
-import RPH.RationalFrame
-import RPH.RationalGerms
-import RPH.RealThreshold
-import RPH.Reciprocal
-import RPH.Regular
-import RPH.RegularAffine
-import RPH.RegularChange
-import RPH.RegularConstants
-import RPH.RegularCoordinates
-import RPH.RegularDescent
-import RPH.RegularEtale
-import RPH.RegularExtract
-import RPH.RegularField
-import RPH.RegularFinite
-import RPH.RegularIndex
-import RPH.RegularPower
-import RPH.RegularProjection
-import RPH.RegularPull
-import RPH.RegularRecovered
-import RPH.RegularReflect
-import RPH.RegularTensor
-import RPH.RegularTest
-import RPH.RegularUniversal
-import RPH.RepeatedLimit
-import RPH.Resolvent
-import RPH.ResultantEstimate
-import RPH.RobustCharacters
-import RPH.RobustConjugates
-import RPH.RobustCoordinates
-import RPH.RobustFamily
-import RPH.RobustRank
-import RPH.RobustRows
-import RPH.RootArithmetic
-import RPH.RootConclusions
-import RPH.RootConstants
-import RPH.RootFactor
-import RPH.RootFamilies
-import RPH.RootGeometry
-import RPH.RootLink
-import RPH.RootObstruction
-import RPH.RootParameters
-import RPH.RootPresentation
-import RPH.RootPullback
-import RPH.RootReduction
-import RPH.RootResidue
-import RPH.RootSeries
-import RPH.RootSpecialization
-import RPH.Separation
-import RPH.Series
-import RPH.SeriesField
-import RPH.SeriesSpec
-import RPH.SharpDiscriminant
-import RPH.SharpModels
-import RPH.SharpTrace
-import RPH.SharpUniform
-import RPH.SharpVolume
-import RPH.Shift
-import RPH.SimplePrimeApply
-import RPH.SimplePrimeBound
-import RPH.SimplePrimeBoundary
-import RPH.SimplePrimeConclude
-import RPH.SimplePrimeCost
-import RPH.SimplePrimeCount
-import RPH.SimplePrimeCounterexample
-import RPH.SimplePrimeCover
-import RPH.SimplePrimeCriterion
-import RPH.SimplePrimeEq
-import RPH.SimplePrimeEval
-import RPH.SimplePrimeEvalAffine
-import RPH.SimplePrimeEvalClass
-import RPH.SimplePrimeEvalFamily
-import RPH.SimplePrimeEvalFull
-import RPH.SimplePrimeEvalGerm
-import RPH.SimplePrimeEvalGlobal
-import RPH.SimplePrimeEvalHeight
-import RPH.SimplePrimeEvalPlaces
-import RPH.SimplePrimeEvalPrepare
-import RPH.SimplePrimeExtension
-import RPH.SimplePrimeFixed
-import RPH.SimplePrimeFull
-import RPH.SimplePrimeGap
-import RPH.SimplePrimeGapAll
-import RPH.SimplePrimeGapArch
-import RPH.SimplePrimeGapInfinite
-import RPH.SimplePrimeGapIntrinsic
-import RPH.SimplePrimeGapMerge
-import RPH.SimplePrimeGapPowers
-import RPH.SimplePrimeGapRates
-import RPH.SimplePrimeGapReduced
-import RPH.SimplePrimeGapRobust
-import RPH.SimplePrimeGapSlices
-import RPH.SimplePrimeGeometric
-import RPH.SimplePrimeGlobal
-import RPH.SimplePrimeGoal
-import RPH.SimplePrimeLocal
-import RPH.SimplePrimeMatch
-import RPH.SimplePrimeModel
-import RPH.SimplePrimeObserve
-import RPH.SimplePrimeOutside
-import RPH.SimplePrimePair
-import RPH.SimplePrimeParameters
-import RPH.SimplePrimePole
-import RPH.SimplePrimePoleInterior
-import RPH.SimplePrimePoleLocal
-import RPH.SimplePrimePrincipal
-import RPH.SimplePrimeQuadratic
-import RPH.SimplePrimeRad
-import RPH.SimplePrimeRadCount
-import RPH.SimplePrimeRadLimit
-import RPH.SimplePrimeRadLoss
-import RPH.SimplePrimeRadPlaces
-import RPH.SimplePrimeRadSqueeze
-import RPH.SimplePrimeRank
-import RPH.SimplePrimeRecover
-import RPH.SimplePrimeRefine
-import RPH.SimplePrimeRegular
-import RPH.SimplePrimeResidue
-import RPH.SimplePrimeRows
-import RPH.SimplePrimeSections
-import RPH.SimplePrimeSpace
-import RPH.SimplePrimeSubstitution
-import RPH.SimplePrimeThree
-import RPH.SimplePrimeTotal
-import RPH.SimplePrimeTwin
-import RPH.SimplePrimeTwinCost
-import RPH.Small
-import RPH.SmallBasis
-import RPH.SmallPower
-import RPH.Sparse
-import RPH.SparseBounds
-import RPH.SparseColumns
-import RPH.SparseContraction
-import RPH.SparseCoordinates
-import RPH.SparseCount
-import RPH.SparseCurl
-import RPH.SparseDescent
-import RPH.SparseDiagonal
-import RPH.SparseDifferentiate
-import RPH.SparseDirections
-import RPH.SparseEnough
-import RPH.SparseEuler
-import RPH.SparseEvaluateRank
-import RPH.SparseEvaluation
-import RPH.SparseFaces
-import RPH.SparseHomogeneous
-import RPH.SparseIntegrate
-import RPH.SparseJacMinor
-import RPH.SparseJacobian
-import RPH.SparseLattice
-import RPH.SparseLeading
-import RPH.SparseMixed
-import RPH.SparseMixedDefs
-import RPH.SparseMixedMap
-import RPH.SparseMixedRows
-import RPH.SparseMixedSystem
-import RPH.SparseMonomial
-import RPH.SparseMu
-import RPH.SparseOmitted
-import RPH.SparsePair
-import RPH.SparsePower
-import RPH.SparsePrimitive
-import RPH.SparseRank
-import RPH.SparseRankBound
-import RPH.SparseRankMap
-import RPH.SparseRankOrbit
-import RPH.SparseRankRoots
-import RPH.SparseReduction
-import RPH.SparseResidue
-import RPH.SparseRobust
-import RPH.SparseRobustClear
-import RPH.SparseRows
-import RPH.SparseScalar
-import RPH.SparseShape
-import RPH.SparseSlice
-import RPH.SparseSolve
-import RPH.SparseSpan
-import RPH.SparseSpare
-import RPH.SparseSums
-import RPH.SparseThreshold
-import RPH.SparseTop
-import RPH.SparseTorus
-import RPH.SparseTorusEquiv
-import RPH.SparseTransfer
-import RPH.SparseVisits
-import RPH.SparseWidth
-import RPH.Split
-import RPH.SplitBase
-import RPH.SplitCharts
-import RPH.SplitComparison
-import RPH.SplitDescent
-import RPH.SplitGeneric
-import RPH.SplitLoops
-import RPH.SplitPower
-import RPH.SplitRoot
-import RPH.StandardDominance
-import RPH.StandardFibres
-import RPH.StandardSums
-import RPH.Subsets
-import RPH.Survivors
-import RPH.SymmetricEstimate
-import RPH.SymmetricProduct
-import RPH.SymmetricVieta
-import RPH.Threshold
-import RPH.Torus
-import RPH.TorusImage
-import RPH.TorusRing
-import RPH.TorusRingCases
-import RPH.TraceDescent
-import RPH.TraceEstimate
-import RPH.TraceExpression
-import RPH.TraceHeight
-import RPH.TraceModel
-import RPH.TraceReduction
-import RPH.TraceScalar
-import RPH.TraceTemplate
-import RPH.Uniform
-import RPH.VietaJacobian
-import RPH.VietaJacobianOrdered
-import RPH.VietaJacobianUnits
-import RPH.Visits
-import RPH.VojtaConsume
-import RPH.VojtaUse
-import RPH.Weight
-import RPH.Weighted
-import RPH.WeightedCoefficient
-import RPH.WeightedObservation
-import RPH.WeightedTranslation
+module
+
+public import RPH.Above
+public import RPH.AdditiveResultant
+public import RPH.AffineCover
+public import RPH.AlgebraicImage
+public import RPH.Applications
+public import RPH.AppliedCriteria
+public import RPH.AppliedHeights
+public import RPH.AppliedRational
+public import RPH.Avoid
+public import RPH.BaseJacobian
+public import RPH.BaseJacobianAt
+public import RPH.BaseJacobianChart
+public import RPH.BaseJacobianDivisor
+public import RPH.BaseJacobianEquations
+public import RPH.BaseJacobianFactor
+public import RPH.BaseJacobianForm
+public import RPH.BaseJacobianFrames
+public import RPH.BaseJacobianInterior
+public import RPH.BaseJacobianOrder
+public import RPH.BaseJacobianPole
+public import RPH.BaseModel
+public import RPH.BaseModelAlgebraic
+public import RPH.BaseModelBirational
+public import RPH.BaseModelCharts
+public import RPH.BaseModelCore
+public import RPH.BaseModelCover
+public import RPH.BaseModelExist
+public import RPH.BaseModelField
+public import RPH.BaseModelGeneric
+public import RPH.BaseModelGraph
+public import RPH.BaseModelGraphClosure
+public import RPH.BaseModelMap
+public import RPH.BaseModelNormalization
+public import RPH.BaseModelParameter
+public import RPH.BaseModelProduct
+public import RPH.BaseModelResolution
+public import RPH.BaseModelScalar
+public import RPH.BaseModelSeparated
+public import RPH.BaseModelSimultaneous
+public import RPH.BasePoints
+public import RPH.BasePointsAffine
+public import RPH.BasePointsCore
+public import RPH.BasePointsHeight
+public import RPH.BasePointsProjective
+public import RPH.BasePull
+public import RPH.BasePullAggregate
+public import RPH.BasePullCartier
+public import RPH.BasePullCorrection
+public import RPH.BasePullDivisor
+public import RPH.BasePullEquations
+public import RPH.BasePullFamily
+public import RPH.BasePullHeight
+public import RPH.BasePullIdeal
+public import RPH.BasePullLog
+public import RPH.BasePullLower
+public import RPH.BasePullPole
+public import RPH.BasePullReach
+public import RPH.BasePullSegre
+public import RPH.BasePullSquare
+public import RPH.BasePullStalk
+public import RPH.BasePullVertical
+public import RPH.Basic
+public import RPH.BasisCube
+public import RPH.BasisDensity
+public import RPH.BasisMixed
+public import RPH.BasisPacking
+public import RPH.BasisVolume
+public import RPH.BoundaryDegree
+public import RPH.BoundaryFull
+public import RPH.BoundaryFullComplex
+public import RPH.BoundaryFullDegree
+public import RPH.BoundaryFullMap
+public import RPH.BoundaryFullRelations
+public import RPH.BoundaryFullSums
+public import RPH.BoundaryImage
+public import RPH.BoundaryOrder
+public import RPH.BoundaryOrderChart
+public import RPH.BoundaryOrderCircle
+public import RPH.BoundaryOrderCover
+public import RPH.BoundaryOrderGaps
+public import RPH.BoundaryOrderOuter
+public import RPH.BoundaryPoints
+public import RPH.BoundaryPointsDegree
+public import RPH.BoundaryPointsImage
+public import RPH.BoundaryPullbacks
+public import RPH.BoundaryThreshold
+public import RPH.BoundaryTrace
+public import RPH.BoundaryWitness
+public import RPH.Box
+public import RPH.BoxCharge
+public import RPH.BoxCost
+public import RPH.BoxCount
+public import RPH.BoxDelete
+public import RPH.BoxHalf
+public import RPH.BoxHalfAsymptotic
+public import RPH.BoxHalfFace
+public import RPH.BoxHalfKernel
+public import RPH.BoxHalfStrip
+public import RPH.BoxHalfVolume
+public import RPH.BoxInequality
+public import RPH.BoxKernel
+public import RPH.BoxMap
+public import RPH.BoxObservation
+public import RPH.BoxRatio
+public import RPH.BoxRows
+public import RPH.BoxSpace
+public import RPH.BoxWeighted
+public import RPH.BoxWidth
+public import RPH.BranchCriterion
+public import RPH.Capture
+public import RPH.CaptureAll
+public import RPH.Center
+public import RPH.CenterDiagonal
+public import RPH.CenterDiagonalNormalize
+public import RPH.CenterDistance
+public import RPH.CenterExclusion
+public import RPH.CenterNonzero
+public import RPH.CenterRoots
+public import RPH.CenterShift
+public import RPH.CenterTests
+public import RPH.CenterUniform
+public import RPH.CharacterChange
+public import RPH.ChartComparison
+public import RPH.ChartCriteria
+public import RPH.ChartLog
+public import RPH.Classification
+public import RPH.ClassificationLink
+public import RPH.ClosedFibres
+public import RPH.Coeff
+public import RPH.CoeffAdjacent
+public import RPH.CoeffAffine
+public import RPH.CoeffApply
+public import RPH.CoeffArithmetic
+public import RPH.CoeffClass
+public import RPH.CoeffCoordinates
+public import RPH.CoeffCorollaries
+public import RPH.CoeffCriterion
+public import RPH.CoeffDegree
+public import RPH.CoeffExample
+public import RPH.CoeffFractions
+public import RPH.CoeffFrame
+public import RPH.CoeffOrbit
+public import RPH.CoeffPeriods
+public import RPH.CoeffPrimes
+public import RPH.CoeffRank
+public import RPH.CoeffRational
+public import RPH.CoeffReduction
+public import RPH.CoeffResidue
+public import RPH.CoeffRobust
+public import RPH.CoeffRows
+public import RPH.CoeffSums
+public import RPH.CoeffUnion
+public import RPH.CoeffUnionData
+public import RPH.CoeffUnionFinite
+public import RPH.CoeffWindows
+public import RPH.CoefficientApplication
+public import RPH.CoefficientBounds
+public import RPH.CoefficientChart
+public import RPH.CoefficientElementary
+public import RPH.CoefficientFinite
+public import RPH.CoefficientIntegral
+public import RPH.CoefficientLaurent
+public import RPH.CoefficientLift
+public import RPH.CoefficientRoots
+public import RPH.CoefficientSurjective
+public import RPH.CoefficientTorus
+public import RPH.ConjugateProduct
+public import RPH.ConjugateRoots
+public import RPH.ConjugateSums
+public import RPH.ConstantDescent
+public import RPH.ConstantEquations
+public import RPH.ConstantFields
+public import RPH.ConstantMove
+public import RPH.ConstantRing
+public import RPH.Construction
+public import RPH.Coordinate
+public import RPH.CountableConstants
+public import RPH.CoverComparison
+public import RPH.CoverEquation
+public import RPH.CoverExclusion
+public import RPH.CoverLattice
+public import RPH.CoverScheme
+public import RPH.CriticalAffine
+public import RPH.CriticalChoice
+public import RPH.CriticalForms
+public import RPH.CriticalFreeProd
+public import RPH.CriticalGroup
+public import RPH.CriticalJoint
+public import RPH.CriticalOpen
+public import RPH.CriticalPair
+public import RPH.CriticalPrefix
+public import RPH.CriticalScale
+public import RPH.CriticalSmall
+public import RPH.CriticalSpecial
+public import RPH.CriticalTests
+public import RPH.CriticalValues
+public import RPH.Descent
+public import RPH.Diagonal
+public import RPH.DigitPowers
+public import RPH.DigitQuintic
+public import RPH.DiscApplication
+public import RPH.DiscEstimate
+public import RPH.DiscFamily
+public import RPH.DiscFields
+public import RPH.DiscIndex
+public import RPH.DiscInject
+public import RPH.DiscPolynomial
+public import RPH.DiscReduced
+public import RPH.DiscRounded
+public import RPH.DiscScale
+public import RPH.DivisorOrder
+public import RPH.Dominance
+public import RPH.EdgeBase
+public import RPH.EdgeCharts
+public import RPH.EdgeField
+public import RPH.EdgeInfinite
+public import RPH.EdgeOne
+public import RPH.EdgeQuadratic
+public import RPH.EdgeQuartic
+public import RPH.EdgeRank
+public import RPH.EdgeResult
+public import RPH.EdgeSalem
+public import RPH.EdgeTrace
+public import RPH.EdgeTraceRoot
+public import RPH.ExactHeight
+public import RPH.ExampleSupplement
+public import RPH.Examples
+public import RPH.Exchange
+public import RPH.FactorAdditive
+public import RPH.FactorApply
+public import RPH.FactorCenter
+public import RPH.FactorCenterNonzero
+public import RPH.FactorCenterSamples
+public import RPH.FactorCompact
+public import RPH.FactorConjugates
+public import RPH.FactorGeneric
+public import RPH.FactorLabels
+public import RPH.FactorLocal
+public import RPH.FactorMain
+public import RPH.FactorNonzero
+public import RPH.FactorPlaces
+public import RPH.FactorRational
+public import RPH.FactorTemplate
+public import RPH.Failure
+public import RPH.FiniteMatrix
+public import RPH.FiniteMatrixBoxes
+public import RPH.FiniteMatrixData
+public import RPH.FiniteMatrixRank
+public import RPH.FinitePrimeBlock00
+public import RPH.FinitePrimeBlock01
+public import RPH.FinitePrimeBlock02
+public import RPH.FinitePrimeBlock03
+public import RPH.FinitePrimeBlock04
+public import RPH.FinitePrimeBlock05
+public import RPH.FinitePrimeBlock06
+public import RPH.FinitePrimeBlock07
+public import RPH.FinitePrimeBlock08
+public import RPH.FinitePrimeBlock09
+public import RPH.FinitePrimeBlock10
+public import RPH.FinitePrimeBlock11
+public import RPH.FinitePrimeBlock12
+public import RPH.FinitePrimeBlock13
+public import RPH.FinitePrimeBlock14
+public import RPH.FinitePrimeBlock15
+public import RPH.FinitePrimeBlock16
+public import RPH.FinitePrimeBlock17
+public import RPH.FinitePrimeBlock18
+public import RPH.FinitePrimeBlock19
+public import RPH.FinitePrimeBlock20
+public import RPH.FinitePrimeBlock21
+public import RPH.FinitePrimeBlock22
+public import RPH.FinitePrimeBlock23
+public import RPH.FinitePrimeBlock24
+public import RPH.FinitePrimeBlock25
+public import RPH.FinitePrimeBlock26
+public import RPH.FinitePrimeBlock27
+public import RPH.FinitePrimeBlock28
+public import RPH.FinitePrimeBlock29
+public import RPH.FinitePrimeBlock30
+public import RPH.FinitePrimeBlock31
+public import RPH.FinitePrimeBlock32
+public import RPH.FinitePrimeBlock33
+public import RPH.FinitePrimeBlock34
+public import RPH.FinitePrimeBlock35
+public import RPH.FinitePrimeBlock36
+public import RPH.FinitePrimeBlock37
+public import RPH.FinitePrimeBlock38
+public import RPH.FinitePrimeBlock39
+public import RPH.FinitePrimeBlock40
+public import RPH.FinitePrimeBlock41
+public import RPH.FinitePrimeBlock42
+public import RPH.FinitePrimeBlock43
+public import RPH.FinitePrimeBlock44
+public import RPH.FinitePrimeBlock45
+public import RPH.FinitePrimeBlock46
+public import RPH.FinitePrimeBlock47
+public import RPH.FinitePrimeBlock48
+public import RPH.FinitePrimeBlock49
+public import RPH.FinitePrimeBlocks
+public import RPH.FinitePrimeFactors
+public import RPH.FinitePrimeGroup
+public import RPH.FinitePrimeKernel
+public import RPH.FinitePrimePolynomial
+public import RPH.FinitePrimeResidue
+public import RPH.FinitePrimeSound
+public import RPH.FinitePrimeTable
+public import RPH.FinitePrimeTests
+public import RPH.FiniteProduct
+public import RPH.FiniteSquares
+public import RPH.FixedSpecialization
+public import RPH.FrameChoice
+public import RPH.FramePeriod
+public import RPH.FreeClosure
+public import RPH.FreeClosureAction
+public import RPH.FreeClosureAll
+public import RPH.FreeClosureBase
+public import RPH.FreeClosureDescent
+public import RPH.FreeClosureInv
+public import RPH.FreeClosureOrbit
+public import RPH.FreeClosurePair
+public import RPH.FreeClosurePairAction
+public import RPH.FreeClosurePairSpec
+public import RPH.FreeClosureProductAction
+public import RPH.FreeClosureProductChart
+public import RPH.FreeClosureProductChoice
+public import RPH.FreeClosureProductOps
+public import RPH.FreeClosureProductSpec
+public import RPH.FreeClosureSpec
+public import RPH.FreeClosureTorus
+public import RPH.GapArch
+public import RPH.GapArchPair
+public import RPH.GapBinet
+public import RPH.GapBinetBasic
+public import RPH.GapConjugates
+public import RPH.GapConsequences
+public import RPH.GapDefs
+public import RPH.GapDelta
+public import RPH.GapExpansion
+public import RPH.GapFieldTrace
+public import RPH.GapFinite
+public import RPH.GapGaloisPlace
+public import RPH.GapHalf
+public import RPH.GapHalfEval
+public import RPH.GapHeight
+public import RPH.GapObserve
+public import RPH.GapOffClasses
+public import RPH.GapOffMultiples
+public import RPH.GapPolygon
+public import RPH.GapPrimeSum
+public import RPH.GapProjection
+public import RPH.GapRadius
+public import RPH.GapResidue
+public import RPH.GapScale
+public import RPH.GapSeparation
+public import RPH.GapSplit
+public import RPH.GapSquarefree
+public import RPH.GapSupport
+public import RPH.GapTotal
+public import RPH.GapTrace
+public import RPH.GenericAlgebraic
+public import RPH.GenericApplications
+public import RPH.GenericBack
+public import RPH.GenericBasis
+public import RPH.GenericBounds
+public import RPH.GenericBox
+public import RPH.GenericCoordinate
+public import RPH.GenericDominance
+public import RPH.GenericFields
+public import RPH.GenericGerms
+public import RPH.GenericImage
+public import RPH.GenericIndependence
+public import RPH.GenericJet
+public import RPH.GenericLaurent
+public import RPH.GenericLinear
+public import RPH.GenericLocal
+public import RPH.GenericObservations
+public import RPH.GenericPositive
+public import RPH.GenericTorus
+public import RPH.GenericTranslation
+public import RPH.GenericWeights
+public import RPH.Genericity
+public import RPH.GeometricConclusions
+public import RPH.GroupApply
+public import RPH.GroupClosed
+public import RPH.GroupComparison
+public import RPH.GroupConstants
+public import RPH.GroupContinuation
+public import RPH.GroupCoprime
+public import RPH.GroupCoset
+public import RPH.GroupEarlier
+public import RPH.GroupGeometric
+public import RPH.GroupGeometry
+public import RPH.GroupInduction
+public import RPH.GroupIntegral
+public import RPH.GroupLine
+public import RPH.GroupMonodromy
+public import RPH.GroupPaths
+public import RPH.GroupPencil
+public import RPH.GroupProjection
+public import RPH.GroupRestriction
+public import RPH.GroupSeparate
+public import RPH.GroupStage
+public import RPH.GroupUnchanged
+public import RPH.GroupWeights
+public import RPH.Groups
+public import RPH.HeightBig
+public import RPH.HeightBigApply
+public import RPH.HeightBigCoordinates
+public import RPH.HeightBigCover
+public import RPH.HeightBigDimension
+public import RPH.HeightBigFibre
+public import RPH.HeightBigFrame
+public import RPH.HeightBigFrameApply
+public import RPH.HeightBigGeneric
+public import RPH.HeightBigGlue
+public import RPH.HeightBigGlueCoordinates
+public import RPH.HeightBigGlueFrame
+public import RPH.HeightBigGlueLine
+public import RPH.HeightBigGluePencil
+public import RPH.HeightBigHermitian
+public import RPH.HeightBigPower
+public import RPH.HeightBigRatios
+public import RPH.HeightBigShrink
+public import RPH.HeightBigTensor
+public import RPH.HeightBigTotal
+public import RPH.HeightBound
+public import RPH.HeightBoundApply
+public import RPH.HeightBoundBundle
+public import RPH.HeightBoundCount
+public import RPH.HeightBoundGrowth
+public import RPH.HeightBoundSegre
+public import RPH.HeightBoundSequence
+public import RPH.IntegralCost
+public import RPH.IntegralLift
+public import RPH.IntegralObservation
+public import RPH.IntegralSharp
+public import RPH.IntegralSharpCosts
+public import RPH.IrreducibleRoots
+public import RPH.JacobianPoles
+public import RPH.Joint
+public import RPH.JointAction
+public import RPH.JointApplication
+public import RPH.JointDirect
+public import RPH.JointDisjoint
+public import RPH.JointFinite
+public import RPH.JointHeight
+public import RPH.JointHigher
+public import RPH.JointImage
+public import RPH.JointInertia
+public import RPH.JointLift
+public import RPH.JointLower
+public import RPH.JointModel
+public import RPH.JointPoint
+public import RPH.JointReal
+public import RPH.JointRealFive
+public import RPH.JointRealProduct
+public import RPH.JointRealSplit
+public import RPH.JointRealStable
+public import RPH.JointSingle
+public import RPH.JointSwap
+public import RPH.JointThreshold
+public import RPH.JointTransport
+public import RPH.Kronecker
+public import RPH.KummerAction
+public import RPH.KummerAtlas
+public import RPH.KummerChart
+public import RPH.KummerDivisor
+public import RPH.KummerDomain
+public import RPH.KummerDual
+public import RPH.KummerField
+public import RPH.KummerMinor
+public import RPH.KummerModel
+public import RPH.KummerNorm
+public import RPH.KummerOrder
+public import RPH.KummerPrincipal
+public import RPH.KummerReduction
+public import RPH.LabelTransport
+public import RPH.LabelTransportActual
+public import RPH.LabelTransportCover
+public import RPH.LabelTransportCycle
+public import RPH.LabelTransportGraph
+public import RPH.LabelTransportIndependent
+public import RPH.LabelTransportLocal
+public import RPH.LabelTransportMap
+public import RPH.LabelTransportPair
+public import RPH.LabelTransportPairAction
+public import RPH.LabelTransportPaired
+public import RPH.LabelTransportRoots
+public import RPH.LabelTransportTranslation
+public import RPH.LabelTransportTree
+public import RPH.LatticeCases
+public import RPH.Laurent
+public import RPH.LaurentNormal
+public import RPH.LiftCriterion
+public import RPH.Limits
+public import RPH.Linear
+public import RPH.LinearExample
+public import RPH.LinearSpecialization
+public import RPH.LocalCriteria
+public import RPH.LocalFinite
+public import RPH.LocalFrame
+public import RPH.LocalGrowth
+public import RPH.LocalInput
+public import RPH.LocalPermutationApply
+public import RPH.LocalPermutationBranch
+public import RPH.LocalPermutationChart
+public import RPH.LocalPermutationConjugate
+public import RPH.LocalPermutationCycle
+public import RPH.LocalPermutationFamily
+public import RPH.LocalPermutationFree
+public import RPH.LocalPermutationFreeSystem
+public import RPH.LocalPermutationGenerators
+public import RPH.LocalPermutationGroup
+public import RPH.LocalPermutationInner
+public import RPH.LocalPermutationLabels
+public import RPH.LocalPermutationPair
+public import RPH.LocalPermutationPairArc
+public import RPH.LocalPermutationPairDeck
+public import RPH.LocalPermutationPattern
+public import RPH.LocalPermutationRootArc
+public import RPH.LocalPermutationRoots
+public import RPH.LocalPermutationShifted
+public import RPH.LocalPermutationStem
+public import RPH.LocalPermutationTrack
+public import RPH.LocalPermutationValues
+public import RPH.LocalPower
+public import RPH.LocalProjection
+public import RPH.LocalRegularity
+public import RPH.LocalResidue
+public import RPH.LocalResult
+public import RPH.LocalShift
+public import RPH.LocalSmall
+public import RPH.LocalThreshold
+public import RPH.LocalWindow
+public import RPH.LogAdapt
+public import RPH.LogAffine
+public import RPH.LogAgreement
+public import RPH.LogAll
+public import RPH.LogAlternating
+public import RPH.LogApply
+public import RPH.LogAtlas
+public import RPH.LogBase
+public import RPH.LogBoundary
+public import RPH.LogBounds
+public import RPH.LogBranch
+public import RPH.LogCanonical
+public import RPH.LogCartier
+public import RPH.LogCenter
+public import RPH.LogChange
+public import RPH.LogChart
+public import RPH.LogCoherent
+public import RPH.LogCommon
+public import RPH.LogComparison
+public import RPH.LogConnect
+public import RPH.LogCoordinate
+public import RPH.LogCotangent
+public import RPH.LogCover
+public import RPH.LogCut
+public import RPH.LogDerivation
+public import RPH.LogDet
+public import RPH.LogDiff
+public import RPH.LogDiffFrame
+public import RPH.LogDiffTensor
+public import RPH.LogDivisor
+public import RPH.LogEffective
+public import RPH.LogExactCanonical
+public import RPH.LogExactComparison
+public import RPH.LogExactCut
+public import RPH.LogExactDivisor
+public import RPH.LogExactPairing
+public import RPH.LogExactRatios
+public import RPH.LogExactStalk
+public import RPH.LogExactTensor
+public import RPH.LogExtend
+public import RPH.LogFactors
+public import RPH.LogFibre
+public import RPH.LogField
+public import RPH.LogFinite
+public import RPH.LogFrames
+public import RPH.LogGeneric
+public import RPH.LogGlobal
+public import RPH.LogGluing
+public import RPH.LogHeads
+public import RPH.LogHorizontal
+public import RPH.LogIdentification
+public import RPH.LogInterior
+public import RPH.LogJacobian
+public import RPH.LogLaurent
+public import RPH.LogLocal
+public import RPH.LogLocalized
+public import RPH.LogMetric
+public import RPH.LogNeighbours
+public import RPH.LogNormalize
+public import RPH.LogOpen
+public import RPH.LogPairing
+public import RPH.LogPivot
+public import RPH.LogPole
+public import RPH.LogPrincipal
+public import RPH.LogProjective
+public import RPH.LogRamified
+public import RPH.LogRational
+public import RPH.LogRatios
+public import RPH.LogRaw
+public import RPH.LogReduction
+public import RPH.LogRows
+public import RPH.LogSections
+public import RPH.LogSelection
+public import RPH.LogSmooth
+public import RPH.LogSpread
+public import RPH.LogStalk
+public import RPH.LogSupport
+public import RPH.LogSwitch
+public import RPH.LogTarget
+public import RPH.LogTensor
+public import RPH.LogTower
+public import RPH.LogTranslation
+public import RPH.LogUniform
+public import RPH.LogUnits
+public import RPH.LogUniversal
+public import RPH.LogVanishing
+public import RPH.LogVolume
+public import RPH.LogWedge
+public import RPH.Main
+public import RPH.MainEtale
+public import RPH.MaskedError
+public import RPH.Meridian
+public import RPH.MeridianCircle
+public import RPH.MeridianRegions
+public import RPH.MeridianSubdivision
+public import RPH.Mignotte
+public import RPH.ModelCommon
+public import RPH.ModelCommonBig
+public import RPH.ModelCommonCore
+public import RPH.ModelCommonPull
+public import RPH.ModelCommonSegre
+public import RPH.ModelGeneric
+public import RPH.ModelHeightAdjoin
+public import RPH.ModelHeightAffineLimit
+public import RPH.ModelHeightAll
+public import RPH.ModelHeightApply
+public import RPH.ModelHeightArch
+public import RPH.ModelHeightArithmetic
+public import RPH.ModelHeightAt
+public import RPH.ModelHeightAuxOpen
+public import RPH.ModelHeightAuxiliary
+public import RPH.ModelHeightAuxiliaryFrame
+public import RPH.ModelHeightAvoid
+public import RPH.ModelHeightBounds
+public import RPH.ModelHeightCentre
+public import RPH.ModelHeightClosure
+public import RPH.ModelHeightCommon
+public import RPH.ModelHeightComparison
+public import RPH.ModelHeightComplex
+public import RPH.ModelHeightConclude
+public import RPH.ModelHeightCoordinates
+public import RPH.ModelHeightCorrection
+public import RPH.ModelHeightCount
+public import RPH.ModelHeightCover
+public import RPH.ModelHeightCriterion
+public import RPH.ModelHeightDivisor
+public import RPH.ModelHeightDivisorApply
+public import RPH.ModelHeightEstimate
+public import RPH.ModelHeightExact
+public import RPH.ModelHeightExactAuxiliary
+public import RPH.ModelHeightExactPair
+public import RPH.ModelHeightExtension
+public import RPH.ModelHeightFamily
+public import RPH.ModelHeightFields
+public import RPH.ModelHeightFinish
+public import RPH.ModelHeightFinite
+public import RPH.ModelHeightForms
+public import RPH.ModelHeightFrame
+public import RPH.ModelHeightFrames
+public import RPH.ModelHeightGenerated
+public import RPH.ModelHeightGenerators
+public import RPH.ModelHeightGerm
+public import RPH.ModelHeightGermMap
+public import RPH.ModelHeightGood
+public import RPH.ModelHeightGraph
+public import RPH.ModelHeightHermitian
+public import RPH.ModelHeightHomogeneous
+public import RPH.ModelHeightInputs
+public import RPH.ModelHeightInside
+public import RPH.ModelHeightInterior
+public import RPH.ModelHeightJ
+public import RPH.ModelHeightLattice
+public import RPH.ModelHeightLift
+public import RPH.ModelHeightLimit
+public import RPH.ModelHeightLinear
+public import RPH.ModelHeightLocal
+public import RPH.ModelHeightLocalBound
+public import RPH.ModelHeightLocalFrame
+public import RPH.ModelHeightLogInput
+public import RPH.ModelHeightMatched
+public import RPH.ModelHeightMetric
+public import RPH.ModelHeightMonomials
+public import RPH.ModelHeightNormalize
+public import RPH.ModelHeightOrder
+public import RPH.ModelHeightOutside
+public import RPH.ModelHeightOver
+public import RPH.ModelHeightPair
+public import RPH.ModelHeightPencil
+public import RPH.ModelHeightPole
+public import RPH.ModelHeightPoleChart
+public import RPH.ModelHeightPoleCost
+public import RPH.ModelHeightPoleEq
+public import RPH.ModelHeightPoleEval
+public import RPH.ModelHeightPoleRefine
+public import RPH.ModelHeightPoleRestrict
+public import RPH.ModelHeightPolynomial
+public import RPH.ModelHeightProduct
+public import RPH.ModelHeightPull
+public import RPH.ModelHeightRatio
+public import RPH.ModelHeightRatioEval
+public import RPH.ModelHeightRational
+public import RPH.ModelHeightReach
+public import RPH.ModelHeightReduction
+public import RPH.ModelHeightRefine
+public import RPH.ModelHeightResolve
+public import RPH.ModelHeightSegre
+public import RPH.ModelHeightSegreUnits
+public import RPH.ModelHeightSelected
+public import RPH.ModelHeightSmooth
+public import RPH.ModelHeightSpecialize
+public import RPH.ModelHeightSpread
+public import RPH.ModelHeightSquares
+public import RPH.ModelHeightStalk
+public import RPH.ModelHeightUniform
+public import RPH.ModelHeightUnit
+public import RPH.ModelHeightVertical
+public import RPH.ModelPoints
+public import RPH.MonicDegree
+public import RPH.MonicDegreeRoots
+public import RPH.MonicFactor
+public import RPH.Moving
+public import RPH.MovingTotal
+public import RPH.MovingTotalBases
+public import RPH.MovingTotalBasic
+public import RPH.MovingTotalExpansion
+public import RPH.MovingTotalSlope
+public import RPH.Newton
+public import RPH.NoSmallPole
+public import RPH.Nonvanishing
+public import RPH.Normalize
+public import RPH.ObservedCost
+public import RPH.OrbitDivisibility
+public import RPH.OrderedChart
+public import RPH.OrderedClosure
+public import RPH.OrderedComplex
+public import RPH.OrderedComponent
+public import RPH.OrderedConnected
+public import RPH.OrderedConstant
+public import RPH.OrderedExistence
+public import RPH.OrderedFamilyAction
+public import RPH.OrderedFamilyAny
+public import RPH.OrderedFamilyBasic
+public import RPH.OrderedFamilyCharts
+public import RPH.OrderedFamilyEquations
+public import RPH.OrderedFamilyFlip
+public import RPH.OrderedFamilyLabels
+public import RPH.OrderedFamilyLoops
+public import RPH.OrderedFamilyOrbit
+public import RPH.OrderedFamilyPerm
+public import RPH.OrderedFamilyPoints
+public import RPH.OrderedFamilyProduct
+public import RPH.OrderedFamilyScale
+public import RPH.OrderedFamilyTail
+public import RPH.OrderedFibre
+public import RPH.OrderedGeometricAvoid
+public import RPH.OrderedGeometricBase
+public import RPH.OrderedGeometricChart
+public import RPH.OrderedGeometricCharts
+public import RPH.OrderedGeometricConclusion
+public import RPH.OrderedGeometricConnect
+public import RPH.OrderedGeometricEtale
+public import RPH.OrderedGeometricGeneric
+public import RPH.OrderedGeometricLift
+public import RPH.OrderedGeometricOpen
+public import RPH.OrderedGeometricOrdinary
+public import RPH.OrderedGeometricPath
+public import RPH.OrderedGeometricPoint
+public import RPH.OrderedGeometricPrescribed
+public import RPH.OrderedGeometricPresentation
+public import RPH.OrderedGeometricProduct
+public import RPH.OrderedGeometricResidual
+public import RPH.OrderedGeometricRings
+public import RPH.OrderedGeometricSquare
+public import RPH.OrderedGeometricTorus
+public import RPH.OrderedGeometricTravel
+public import RPH.OrderedGeometricVieta
+public import RPH.OrderedGuard
+public import RPH.OrderedJoint
+public import RPH.OrderedLifts
+public import RPH.OrderedLines
+public import RPH.OrderedLocus
+public import RPH.OrderedMain
+public import RPH.OrderedOpen
+public import RPH.OrderedOrbit
+public import RPH.OrderedOrdinary
+public import RPH.OrderedPath
+public import RPH.OrderedPathBetween
+public import RPH.OrderedPathLines
+public import RPH.OrderedProduct
+public import RPH.OrderedRoot
+public import RPH.OrderedSimple
+public import RPH.OrderedSmallField
+public import RPH.OrderedSmallFieldBase
+public import RPH.OrderedSmallFieldCases
+public import RPH.OrderedSmallFieldCompare
+public import RPH.OrderedSmallFieldCover
+public import RPH.OrderedSmallFieldData
+public import RPH.OrderedSmallFieldEquation
+public import RPH.OrderedSmallFieldGeneric
+public import RPH.OrderedSmallFieldOpen
+public import RPH.OrderedSmallFieldPoint
+public import RPH.OrderedSmallFieldReduction
+public import RPH.OrderedSmallFieldSquare
+public import RPH.OrderedSmallFieldTransfer
+public import RPH.OrderedTrace
+public import RPH.OrderedTransfer
+public import RPH.OrderedVieta
+public import RPH.Ordering
+public import RPH.ParameterRational
+public import RPH.ParameterRationalComponents
+public import RPH.ParameterRationalConstants
+public import RPH.ParameterRationalDescent
+public import RPH.ParameterRationalExpansion
+public import RPH.ParameterRationalField
+public import RPH.ParameterRationalModel
+public import RPH.ParameterRationalRows
+public import RPH.ParameterRationalSample
+public import RPH.Parameters
+public import RPH.PointAffine
+public import RPH.PointAffineField
+public import RPH.PointAffineProduct
+public import RPH.PointChart
+public import RPH.PointComparison
+public import RPH.PointDescent
+public import RPH.PointEquation
+public import RPH.PointExtension
+public import RPH.PointFraction
+public import RPH.PointGerm
+public import RPH.PointImage
+public import RPH.PointNormalization
+public import RPH.PointReflect
+public import RPH.PoleStep
+public import RPH.PoleStepCartier
+public import RPH.PoleStepChart
+public import RPH.PoleStepCost
+public import RPH.PoleStepEval
+public import RPH.PoleStepHeight
+public import RPH.PoleStepIdeal
+public import RPH.PoleStepLift
+public import RPH.PoleStepMatched
+public import RPH.PoleStepSpread
+public import RPH.PoleStepStalk
+public import RPH.Power
+public import RPH.PowerEmbedding
+public import RPH.PowerFamily
+public import RPH.PowerRegularity
+public import RPH.Powers
+public import RPH.PrimePower
+public import RPH.PrimeSupplement
+public import RPH.PrimitiveAction
+public import RPH.PrimitiveGalois
+public import RPH.Product
+public import RPH.Projection
+public import RPH.ProjectionChange
+public import RPH.ProjectionImage
+public import RPH.ProjectiveBoundary
+public import RPH.ProjectiveChart
+public import RPH.ProjectiveCount
+public import RPH.ProjectiveEmbedding
+public import RPH.ProjectiveLine
+public import RPH.ProjectiveModel
+public import RPH.ProjectiveRegular
+public import RPH.ProjectiveTransition
+public import RPH.PureBranch
+public import RPH.PureIndex
+public import RPH.PureParameter
+public import RPH.RadicalCyclotomic
+public import RPH.RadicalExamples
+public import RPH.RadicalFixed
+public import RPH.RadicalFull
+public import RPH.RadicalGeom
+public import RPH.RadicalSix
+public import RPH.RadicalThreshold
+public import RPH.Rank
+public import RPH.RankLink
+public import RPH.RationalCover
+public import RPH.RationalCoverAction
+public import RPH.RationalCoverBase
+public import RPH.RationalCoverGroup
+public import RPH.RationalCoverLines
+public import RPH.RationalCoverPair
+public import RPH.RationalCoverPairSheets
+public import RPH.RationalCoverPower
+public import RPH.RationalCoverSheets
+public import RPH.RationalCoverTopology
+public import RPH.RationalFrame
+public import RPH.RationalGerms
+public import RPH.RealThreshold
+public import RPH.Reciprocal
+public import RPH.Regular
+public import RPH.RegularAffine
+public import RPH.RegularChange
+public import RPH.RegularConstants
+public import RPH.RegularCoordinates
+public import RPH.RegularDescent
+public import RPH.RegularEtale
+public import RPH.RegularExtract
+public import RPH.RegularField
+public import RPH.RegularFinite
+public import RPH.RegularIndex
+public import RPH.RegularPower
+public import RPH.RegularProjection
+public import RPH.RegularPull
+public import RPH.RegularRecovered
+public import RPH.RegularReflect
+public import RPH.RegularTensor
+public import RPH.RegularTest
+public import RPH.RegularUniversal
+public import RPH.RepeatedLimit
+public import RPH.Resolvent
+public import RPH.ResultantEstimate
+public import RPH.RobustCharacters
+public import RPH.RobustConjugates
+public import RPH.RobustCoordinates
+public import RPH.RobustFamily
+public import RPH.RobustRank
+public import RPH.RobustRows
+public import RPH.RootArithmetic
+public import RPH.RootConclusions
+public import RPH.RootConstants
+public import RPH.RootFactor
+public import RPH.RootFamilies
+public import RPH.RootGeometry
+public import RPH.RootLink
+public import RPH.RootObstruction
+public import RPH.RootParameters
+public import RPH.RootPresentation
+public import RPH.RootPullback
+public import RPH.RootReduction
+public import RPH.RootResidue
+public import RPH.RootSeries
+public import RPH.RootSpecialization
+public import RPH.Separation
+public import RPH.Series
+public import RPH.SeriesField
+public import RPH.SeriesSpec
+public import RPH.SharpDiscriminant
+public import RPH.SharpModels
+public import RPH.SharpTrace
+public import RPH.SharpUniform
+public import RPH.SharpVolume
+public import RPH.Shift
+public import RPH.SimplePrimeApply
+public import RPH.SimplePrimeBound
+public import RPH.SimplePrimeBoundary
+public import RPH.SimplePrimeConclude
+public import RPH.SimplePrimeCost
+public import RPH.SimplePrimeCount
+public import RPH.SimplePrimeCounterexample
+public import RPH.SimplePrimeCover
+public import RPH.SimplePrimeCriterion
+public import RPH.SimplePrimeEq
+public import RPH.SimplePrimeEval
+public import RPH.SimplePrimeEvalAffine
+public import RPH.SimplePrimeEvalClass
+public import RPH.SimplePrimeEvalFamily
+public import RPH.SimplePrimeEvalFull
+public import RPH.SimplePrimeEvalGerm
+public import RPH.SimplePrimeEvalGlobal
+public import RPH.SimplePrimeEvalHeight
+public import RPH.SimplePrimeEvalPlaces
+public import RPH.SimplePrimeEvalPrepare
+public import RPH.SimplePrimeExtension
+public import RPH.SimplePrimeFixed
+public import RPH.SimplePrimeFull
+public import RPH.SimplePrimeGap
+public import RPH.SimplePrimeGapAll
+public import RPH.SimplePrimeGapArch
+public import RPH.SimplePrimeGapInfinite
+public import RPH.SimplePrimeGapIntrinsic
+public import RPH.SimplePrimeGapMerge
+public import RPH.SimplePrimeGapPowers
+public import RPH.SimplePrimeGapRates
+public import RPH.SimplePrimeGapReduced
+public import RPH.SimplePrimeGapRobust
+public import RPH.SimplePrimeGapSlices
+public import RPH.SimplePrimeGeometric
+public import RPH.SimplePrimeGlobal
+public import RPH.SimplePrimeGoal
+public import RPH.SimplePrimeLocal
+public import RPH.SimplePrimeMatch
+public import RPH.SimplePrimeModel
+public import RPH.SimplePrimeObserve
+public import RPH.SimplePrimeOutside
+public import RPH.SimplePrimePair
+public import RPH.SimplePrimeParameters
+public import RPH.SimplePrimePole
+public import RPH.SimplePrimePoleInterior
+public import RPH.SimplePrimePoleLocal
+public import RPH.SimplePrimePrincipal
+public import RPH.SimplePrimeQuadratic
+public import RPH.SimplePrimeRad
+public import RPH.SimplePrimeRadCount
+public import RPH.SimplePrimeRadLimit
+public import RPH.SimplePrimeRadLoss
+public import RPH.SimplePrimeRadPlaces
+public import RPH.SimplePrimeRadSqueeze
+public import RPH.SimplePrimeRank
+public import RPH.SimplePrimeRecover
+public import RPH.SimplePrimeRefine
+public import RPH.SimplePrimeRegular
+public import RPH.SimplePrimeResidue
+public import RPH.SimplePrimeRows
+public import RPH.SimplePrimeSections
+public import RPH.SimplePrimeSpace
+public import RPH.SimplePrimeSubstitution
+public import RPH.SimplePrimeThree
+public import RPH.SimplePrimeTotal
+public import RPH.SimplePrimeTwin
+public import RPH.SimplePrimeTwinCost
+public import RPH.Small
+public import RPH.SmallBasis
+public import RPH.SmallPower
+public import RPH.Sparse
+public import RPH.SparseBounds
+public import RPH.SparseColumns
+public import RPH.SparseContraction
+public import RPH.SparseCoordinates
+public import RPH.SparseCount
+public import RPH.SparseCurl
+public import RPH.SparseDescent
+public import RPH.SparseDiagonal
+public import RPH.SparseDifferentiate
+public import RPH.SparseDirections
+public import RPH.SparseEnough
+public import RPH.SparseEuler
+public import RPH.SparseEvaluateRank
+public import RPH.SparseEvaluation
+public import RPH.SparseFaces
+public import RPH.SparseHomogeneous
+public import RPH.SparseIntegrate
+public import RPH.SparseJacMinor
+public import RPH.SparseJacobian
+public import RPH.SparseLattice
+public import RPH.SparseLeading
+public import RPH.SparseMixed
+public import RPH.SparseMixedDefs
+public import RPH.SparseMixedMap
+public import RPH.SparseMixedRows
+public import RPH.SparseMixedSystem
+public import RPH.SparseMonomial
+public import RPH.SparseMu
+public import RPH.SparseOmitted
+public import RPH.SparsePair
+public import RPH.SparsePower
+public import RPH.SparsePrimitive
+public import RPH.SparseRank
+public import RPH.SparseRankBound
+public import RPH.SparseRankMap
+public import RPH.SparseRankOrbit
+public import RPH.SparseRankRoots
+public import RPH.SparseReduction
+public import RPH.SparseResidue
+public import RPH.SparseRobust
+public import RPH.SparseRobustClear
+public import RPH.SparseRows
+public import RPH.SparseScalar
+public import RPH.SparseShape
+public import RPH.SparseSlice
+public import RPH.SparseSolve
+public import RPH.SparseSpan
+public import RPH.SparseSpare
+public import RPH.SparseSums
+public import RPH.SparseThreshold
+public import RPH.SparseTop
+public import RPH.SparseTorus
+public import RPH.SparseTorusEquiv
+public import RPH.SparseTransfer
+public import RPH.SparseVisits
+public import RPH.SparseWidth
+public import RPH.Split
+public import RPH.SplitBase
+public import RPH.SplitCharts
+public import RPH.SplitComparison
+public import RPH.SplitDescent
+public import RPH.SplitGeneric
+public import RPH.SplitLoops
+public import RPH.SplitPower
+public import RPH.SplitRoot
+public import RPH.StandardDominance
+public import RPH.StandardFibres
+public import RPH.StandardSums
+public import RPH.Subsets
+public import RPH.Survivors
+public import RPH.SymmetricEstimate
+public import RPH.SymmetricProduct
+public import RPH.SymmetricVieta
+public import RPH.Threshold
+public import RPH.Torus
+public import RPH.TorusImage
+public import RPH.TorusRing
+public import RPH.TorusRingCases
+public import RPH.TraceDescent
+public import RPH.TraceEstimate
+public import RPH.TraceExpression
+public import RPH.TraceHeight
+public import RPH.TraceModel
+public import RPH.TraceReduction
+public import RPH.TraceScalar
+public import RPH.TraceTemplate
+public import RPH.Uniform
+public import RPH.VietaJacobian
+public import RPH.VietaJacobianOrdered
+public import RPH.VietaJacobianUnits
+public import RPH.Visits
+public import RPH.VojtaConsume
+public import RPH.VojtaUse
+public import RPH.Weight
+public import RPH.Weighted
+public import RPH.WeightedCoefficient
+public import RPH.WeightedObservation
+public import RPH.WeightedTranslation

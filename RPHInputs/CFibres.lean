@@ -1,6 +1,12 @@
-import RPHInputs.CInterface
-import RPHRelative.Pi
-import RPHRelative.Tensor
+module
+
+import all RPHRelative.Tensor
+public import RPHInputs.CInterface
+public import RPHRelative.Pi
+public import RPHRelative.Tensor
+
+@[expose] public section
+
 
 noncomputable section
 

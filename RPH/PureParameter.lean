@@ -1,6 +1,11 @@
-import RPH.PureBranch
-import Mathlib.RingTheory.Kaehler.Basic
-import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
+module
+
+public import RPH.PureBranch
+public import Mathlib.RingTheory.Kaehler.Basic
+public import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
+
+@[expose] public section
+
 
 /-! The pullback of a local parameter and the order of the Jacobian
 along the strict transform of a ramified divisor. -/

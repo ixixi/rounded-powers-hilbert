@@ -1,5 +1,10 @@
-import RPH.CharacterChange
-import RPH.Reciprocal
+module
+
+public import RPH.CharacterChange
+public import RPH.Reciprocal
+
+@[expose] public section
+
 
 /-! The three remaining generic-fibre tests involve ordinary coefficients
 of the monic polynomials on the free, product and reciprocal tori. -/

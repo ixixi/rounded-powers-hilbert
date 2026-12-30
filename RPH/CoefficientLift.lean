@@ -1,5 +1,10 @@
-import RPH.CoefficientRoots
-import RPH.CoefficientChart
+module
+
+public import RPH.CoefficientRoots
+public import RPH.CoefficientChart
+
+@[expose] public section
+
 
 /-! Lifting any ordered list, including lists with repetitions.
 For the fixed product only the last lift is constrained. -/

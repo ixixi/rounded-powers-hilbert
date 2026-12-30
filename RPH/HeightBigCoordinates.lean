@@ -1,5 +1,10 @@
-import RPH.HeightBigCover
-import RPH.LogLaurent
+module
+
+public import RPH.HeightBigCover
+public import RPH.LogLaurent
+
+@[expose] public section
+
 
 /-! The field generators can be taken on the target: a transcendence
 basis of the parameter field together with t and Z. The finite covering

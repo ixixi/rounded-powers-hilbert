@@ -1,4 +1,9 @@
-import RPH.DiscPolynomial
+module
+
+public import RPH.DiscPolynomial
+
+@[expose] public section
+
 
 /-! Irreducibility of the monic discriminant over every characteristic-zero
 field. A nonconstant symmetric divisor of the squared Vandermonde vanishes

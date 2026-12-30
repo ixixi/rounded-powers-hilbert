@@ -1,5 +1,10 @@
-import OAI.NumberTheory.Vojta.Statements
-import Mathlib.Topology.Sheaves.Sheafify
+module
+
+public import OAI.NumberTheory.Vojta.Statements
+public import Mathlib.Topology.Sheaves.Sheafify
+
+@[expose] public section
+
 
 /-! Evaluation of products of sections. The tensor product in the source
 statement is a sheafification. We construct evaluations on stalks before

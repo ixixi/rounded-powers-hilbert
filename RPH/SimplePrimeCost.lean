@@ -1,4 +1,9 @@
-import RPH.SimplePrimeMatch
+module
+
+public import RPH.SimplePrimeMatch
+
+@[expose] public section
+
 
 /-! At an ordinary finite place the old boundary is a unit. The new boundary
 occurs exactly once, so the coefficient of its weight stays one. -/

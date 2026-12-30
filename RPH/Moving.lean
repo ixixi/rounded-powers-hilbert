@@ -1,6 +1,12 @@
-import RPH.Exchange
-import Mathlib.Analysis.SpecificLimits.Normed
-import Mathlib.LinearAlgebra.Dual.Lemmas
+module
+
+public import Mathlib.Algebra.FiniteSupport.Basic
+public import RPH.Exchange
+public import Mathlib.Analysis.SpecificLimits.Normed
+public import Mathlib.LinearAlgebra.Dual.Lemmas
+
+@[expose] public section
+
 
 /-! Fixed forms use unnormalised local logs. Dividing both sides by the
 absolute degree gives the convention used in the manuscript. -/

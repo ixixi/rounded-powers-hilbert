@@ -1,6 +1,11 @@
-import RPH.SimplePrimeRad
-import RPH.ModelHeightLocal
-import Mathlib.NumberTheory.NumberField.ProductFormula
+module
+
+public import RPH.SimplePrimeRad
+public import RPH.ModelHeightLocal
+public import Mathlib.NumberTheory.NumberField.ProductFormula
+
+@[expose] public section
+
 
 /-! Pull a finite set of rational primes up to every finite place
 of an arbitrary number field, and compute the untruncated total. -/

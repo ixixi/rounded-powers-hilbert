@@ -1,4 +1,9 @@
-import RPH.CriticalAffine
+module
+
+public import RPH.CriticalAffine
+
+@[expose] public section
+
 
 /-! Disjoint branch loci for integer shifts of the same affine pencil. -/
 noncomputable section

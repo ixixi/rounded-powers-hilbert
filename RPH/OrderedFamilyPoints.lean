@@ -1,5 +1,10 @@
-import RPH.OrderedFamilyTail
-import Mathlib.LinearAlgebra.TensorProduct.Basis
+module
+
+public import RPH.OrderedFamilyTail
+public import Mathlib.LinearAlgebra.TensorProduct.Basis
+
+@[expose] public section
+
 
 /-! Every geometric point admits an ordering with lifts. In the product
 case a lift exists for each prescribed product separately. -/

@@ -1,5 +1,10 @@
-import RPH.SparseReduction
-import RPH.Sparse
+module
+
+public import RPH.SparseReduction
+public import RPH.Sparse
+
+@[expose] public section
+
 
 /-! Exact threshold for arbitrary distinct positive integer exponents. -/
 noncomputable section

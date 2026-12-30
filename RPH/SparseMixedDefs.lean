@@ -1,6 +1,11 @@
-import RPH.SparseRank
-import RPH.SparseMonomial
-import Mathlib.FieldTheory.IntermediateField.Adjoin.Basic
+module
+
+public import RPH.SparseRank
+public import RPH.SparseMonomial
+public import Mathlib.FieldTheory.IntermediateField.Adjoin.Basic
+
+@[expose] public section
+
 
 /-! Coefficient spaces for separated, vector-valued Laurent polynomials. -/
 noncomputable section

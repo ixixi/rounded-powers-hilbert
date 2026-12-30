@@ -1,5 +1,10 @@
-import RPH.MonicDegree
-import RPH.Ordering
+module
+
+public import RPH.MonicDegree
+public import RPH.Ordering
+
+@[expose] public section
+
 
 /-! Equivariant root transport for the very same monic model whose total
 degree and heights are estimated in Section 7.2. -/

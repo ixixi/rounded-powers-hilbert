@@ -1,5 +1,10 @@
-import RPH.SparseCurl
-import RPH.SparseWidth
+module
+
+public import RPH.SparseCurl
+public import RPH.SparseWidth
+
+@[expose] public section
+
 
 /-! Integration of the highest row and induction on its width. -/
 noncomputable section

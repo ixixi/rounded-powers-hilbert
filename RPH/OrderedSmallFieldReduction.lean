@@ -1,4 +1,9 @@
-import RPH.OrderedSmallFieldPoint
+module
+
+public import RPH.OrderedSmallFieldPoint
+
+@[expose] public section
+
 
 /-! Construct the comparison and the geometric open with the same initial
 coefficient map, its algebraic closure and its complex embedding. -/

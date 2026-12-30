@@ -1,6 +1,11 @@
-import RPH.Diagonal
-import RPH.CenterExclusion
-import RPH.PrimitiveGalois
+module
+
+public import RPH.Diagonal
+public import RPH.CenterExclusion
+public import RPH.PrimitiveGalois
+
+@[expose] public section
+
 
 /-! Original failed specializations at increasing times in any set.
 The field and equation are retained throughout the extraction. -/

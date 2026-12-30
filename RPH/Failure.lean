@@ -1,5 +1,10 @@
-import RPH.ConstantDescent
-import RPH.FrameChoice
+module
+
+public import RPH.ConstantDescent
+public import RPH.FrameChoice
+
+@[expose] public section
+
 
 /-! Necessity for all bounded roundings. At and above the finite
 threshold no assumption on the smaller generic fibres is needed. -/

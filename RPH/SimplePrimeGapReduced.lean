@@ -1,6 +1,11 @@
-import RPH.GapDefs
-import RPH.SimplePrimeGap
-import RPH.SimplePrimeSubstitution
+module
+
+public import RPH.GapDefs
+public import RPH.SimplePrimeGap
+public import RPH.SimplePrimeSubstitution
+
+@[expose] public section
+
 
 /-! Translation of the two trace rows in the zero difference space. -/
 

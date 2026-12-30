@@ -1,4 +1,9 @@
-import RPH.OrderedSmallFieldBase
+module
+
+public import RPH.OrderedSmallFieldBase
+
+@[expose] public section
+
 
 /-! Scalar extension commutes with the coefficient algebra and the open
 obtained by inverting a single polynomial, including an empty index set. -/

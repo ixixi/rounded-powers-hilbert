@@ -1,4 +1,10 @@
-import RPH.FactorLocal
+module
+
+import all Mathlib.NumberTheory.Height.Basic
+public import RPH.FactorLocal
+
+@[expose] public section
+
 
 /-! Gauss's lemma at all finite places and the compactness bound at
 the unique infinite place of the rationals. -/

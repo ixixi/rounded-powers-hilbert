@@ -1,6 +1,11 @@
-import RPH.CoefficientTorus
-import RPH.CoefficientSurjective
-import Mathlib.RingTheory.Spectrum.Prime.Topology
+module
+
+public import RPH.CoefficientTorus
+public import RPH.CoefficientSurjective
+public import Mathlib.RingTheory.Spectrum.Prime.Topology
+
+@[expose] public section
+
 
 /-! Geometric points and spectra of the coefficient maps on the
 actual complex Laurent torus. -/

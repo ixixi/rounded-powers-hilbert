@@ -1,6 +1,11 @@
-import RPH.SimplePrimeRad
-import Mathlib.NumberTheory.NumberField.ProductFormula
-import OAI.NumberTheory.Vojta.Statements
+module
+
+public import RPH.SimplePrimeRad
+public import Mathlib.NumberTheory.NumberField.ProductFormula
+public import OAI.NumberTheory.Vojta.Statements
+
+@[expose] public section
+
 
 /-! A truncated count of prime ideals above divisors of a nonzero
 integer is bounded by the logarithm of its radical, with absolute

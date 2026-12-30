@@ -1,6 +1,11 @@
-import RPH.Limits
-import Mathlib.RingTheory.Polynomial.Basic
-import Mathlib.Order.Filter.Germ.Basic
+module
+
+public import RPH.Limits
+public import Mathlib.RingTheory.Polynomial.Basic
+public import Mathlib.Order.Filter.Germ.Basic
+
+@[expose] public section
+
 
 /-! A parameter field acts by germs of evaluations, not by maps into the
 ground field at individual times. -/

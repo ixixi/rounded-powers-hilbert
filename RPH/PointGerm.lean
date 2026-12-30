@@ -1,4 +1,9 @@
-import RPH.PointEquation
+module
+
+public import RPH.PointEquation
+
+@[expose] public section
+
 
 /-! A generic ultrafilter on the nonthin locus of a field. -/
 noncomputable section

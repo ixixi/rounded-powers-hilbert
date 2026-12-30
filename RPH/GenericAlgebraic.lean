@@ -1,5 +1,10 @@
-import RPH.GenericDominance
-import RPH.RationalGerms
+module
+
+public import RPH.GenericDominance
+public import RPH.RationalGerms
+
+@[expose] public section
+
 
 /-! With rational parameters the larger field is algebraic over the
 subfield of rational-valued germs. -/

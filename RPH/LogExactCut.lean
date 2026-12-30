@@ -1,5 +1,10 @@
-import RPH.LogExactTensor
-import RPH.LogNeighbours
+module
+
+public import RPH.LogExactTensor
+public import RPH.LogNeighbours
+
+@[expose] public section
+
 
 /-! Coordinates of a generator give exactly the multiplicity of the
 boundary, up to a unit of the local ring. -/

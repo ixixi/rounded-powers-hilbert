@@ -1,4 +1,9 @@
-import RPH.LogExactComparison
+module
+
+public import RPH.LogExactComparison
+
+@[expose] public section
+
 
 /-! The effective ideal sheaves are cut out by the indicated local
 coefficients of the fixed log canonical section. -/

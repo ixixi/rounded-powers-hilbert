@@ -1,6 +1,11 @@
-import RPH.GapScale
-import RPH.GapSupport
-import RPH.GapConjugates
+module
+
+public import RPH.GapScale
+public import RPH.GapSupport
+public import RPH.GapConjugates
+
+@[expose] public section
+
 
 /-! Weights of the trace gap at the finite places. -/
 noncomputable section

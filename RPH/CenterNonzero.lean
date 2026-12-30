@@ -1,4 +1,9 @@
-import RPH.CenterRoots
+module
+
+public import RPH.CenterRoots
+
+@[expose] public section
+
 
 /-! Control of nonzero coefficients and the specialization of the
 resultant for arbitrary centres. -/

@@ -2,12 +2,17 @@
 The two-segment argument below adapts Mathlib.Analysis.Normed.Module.Connected
 (Copyright (c) 2023 Sébastien Gouëzel, Apache 2.0).
 -/
-import Mathlib.Analysis.Normed.Module.Connected
-import Mathlib.Analysis.Normed.Module.Convex
-import Mathlib.Analysis.Convex.Topology
-import Mathlib.Analysis.Complex.Basic
-import Mathlib.LinearAlgebra.Complex.FiniteDimensional
-import RPH.MeridianSubdivision
+module
+
+public import Mathlib.Analysis.Normed.Module.Connected
+public import Mathlib.Analysis.Normed.Module.Convex
+public import Mathlib.Analysis.Convex.Topology
+public import Mathlib.Analysis.Complex.Basic
+public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+public import RPH.MeridianSubdivision
+
+@[expose] public section
+
 
 /-! Splitting a convex region across an unpunctured strip. -/
 noncomputable section

@@ -1,4 +1,9 @@
-import RPH.IntegralCost
+module
+
+public import RPH.IntegralCost
+
+@[expose] public section
+
 
 /-! Evaluation of the Laurent ring has linear height and sublinear
 denominator cost outside any one fixed set of places containing the

@@ -1,4 +1,9 @@
-import RPH.OrderedGeometricGeneric
+module
+
+public import RPH.OrderedGeometricGeneric
+
+@[expose] public section
+
 
 /-! The remaining coefficients are affine coordinates after fixing the
 initial coefficients at a geometric generic point. -/

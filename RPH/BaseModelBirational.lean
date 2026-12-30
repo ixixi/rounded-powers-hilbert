@@ -1,4 +1,9 @@
-import RPH.BaseModelGeneric
+module
+
+public import RPH.BaseModelGeneric
+
+@[expose] public section
+
 
 /-! A dominant section over an open of a separated map identifies
 that open with an open of the source. Spread out the generic section

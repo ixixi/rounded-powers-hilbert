@@ -1,5 +1,10 @@
-import RPH.HeightBigGlueCoordinates
-import RPH.ModelHeightLogInput
+module
+
+public import RPH.HeightBigGlueCoordinates
+public import RPH.ModelHeightLogInput
+
+@[expose] public section
+
 
 /-! The finite covering field admits a resolved model with a big
 metrized line and integral generators. Additional functions may be

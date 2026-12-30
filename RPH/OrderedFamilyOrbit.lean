@@ -1,5 +1,10 @@
-import RPH.OrderedFamilyScale
-import RPH.OrderedFamilyFlip
+module
+
+public import RPH.OrderedFamilyScale
+public import RPH.OrderedFamilyFlip
+
+@[expose] public section
+
 
 /-! Comparing two points of one geometric fibre. The permutation and the
 lift changes here are algebraic relabellings, independent of monodromy. -/

@@ -1,4 +1,9 @@
-import RPH.MovingTotalBasic
+module
+
+public import RPH.MovingTotalBasic
+
+@[expose] public section
+
 
 /-! At a fixed auxiliary degree the extra rows have a uniform leading cost.
 Use the actual observation times on any subsequence of bad observations. -/

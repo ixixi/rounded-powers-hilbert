@@ -1,6 +1,11 @@
-import RPH.GroupMonodromy
-import RPH.GroupGeometry
-import RPH.LocalPermutationShifted
+module
+
+public import RPH.GroupMonodromy
+public import RPH.GroupGeometry
+public import RPH.LocalPermutationShifted
+
+@[expose] public section
+
 
 /-! From the simultaneous complex loops to the entire geometric
 group and then to the direct product over the rational parameters. -/

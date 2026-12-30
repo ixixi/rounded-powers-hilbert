@@ -1,5 +1,10 @@
-import RPH.ProjectiveRegular
-import RPH.ModelHeightCover
+module
+
+public import RPH.ProjectiveRegular
+public import RPH.ModelHeightCover
+
+@[expose] public section
+
 
 /-! The common boundary on the covering model. The original affine
 coordinates and all their translated systems have the same interior,

@@ -1,4 +1,9 @@
-import RPH.FreeClosureOrbit
+module
+
+public import RPH.FreeClosureOrbit
+
+@[expose] public section
+
 
 /-! Descent on a Laurent chart by transitivity on the geometric root choices. -/
 noncomputable section

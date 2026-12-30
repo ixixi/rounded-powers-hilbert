@@ -1,5 +1,10 @@
-import RPH.DiscPolynomial
-import Mathlib.Topology.Algebra.MvPolynomial
+module
+
+public import RPH.DiscPolynomial
+public import Mathlib.Topology.Algebra.MvPolynomial
+
+@[expose] public section
+
 
 /-! Weighted homogeneity and growth under bounded coefficient errors. -/
 

@@ -1,7 +1,12 @@
-import RPH.RootLink
-import RPH.RootParameters
-import RPH.RootPullback
-import Mathlib.RingTheory.Etale.Basic
+module
+
+public import RPH.RootLink
+public import RPH.RootParameters
+public import RPH.RootPullback
+public import Mathlib.RingTheory.Etale.Basic
+
+@[expose] public section
+
 
 /-! Two inputs remain at the geometric step. Splitting concerns a lifted
 cover of a torus times affine space. Relative closedness concerns the

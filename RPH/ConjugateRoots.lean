@@ -1,4 +1,9 @@
-import RPH.ConjugateSums
+module
+
+public import RPH.ConjugateSums
+
+@[expose] public section
+
 
 /-! A separated sum in the base function field forces a root there.
 At a specialization every root gives a rational trace. -/

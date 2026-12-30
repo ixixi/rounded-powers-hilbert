@@ -1,6 +1,11 @@
-import RPH.BoundaryFullRelations
-import RPH.BoundaryDegree
-import Mathlib.FieldTheory.PrimitiveElement
+module
+
+public import RPH.BoundaryFullRelations
+public import RPH.BoundaryDegree
+public import Mathlib.FieldTheory.PrimitiveElement
+
+@[expose] public section
+
 
 /-! The degree of a dominant map of the full dimension over the
 splitting field agrees with its degree over the complex numbers. -/

@@ -1,7 +1,12 @@
-import RPH.CenterExclusion
-import RPH.LocalInput
-import RPH.Capture
-import RPH.Visits
+module
+
+public import RPH.CenterExclusion
+public import RPH.LocalInput
+public import RPH.Capture
+public import RPH.Visits
+
+@[expose] public section
+
 
 /-! The uniform implication is applied to a frame and to each progression. -/
 noncomputable section

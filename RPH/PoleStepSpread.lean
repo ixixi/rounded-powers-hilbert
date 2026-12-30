@@ -1,4 +1,9 @@
-import RPH.PoleStepIdeal
+module
+
+public import RPH.PoleStepIdeal
+
+@[expose] public section
+
 
 /-! Spread a generator of a principal ideal and its regularity on a
 Noetherian scheme. The model itself need not be integral. -/

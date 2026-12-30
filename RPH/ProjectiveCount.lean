@@ -1,5 +1,10 @@
-import RPH.ProjectiveChart
-import RPH.ModelHeightCount
+module
+
+public import RPH.ProjectiveChart
+public import RPH.ModelHeightCount
+
+@[expose] public section
+
 
 /-! The counting bound with the actual infinity loci of the projective
 coordinate lines. The finite index set also includes inverse characters. -/

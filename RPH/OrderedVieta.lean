@@ -1,6 +1,11 @@
-import RPH.OrderedConstant
-import RPH.CriticalChoice
-import RPH.JointModel
+module
+
+public import RPH.OrderedConstant
+public import RPH.CriticalChoice
+public import RPH.JointModel
+
+@[expose] public section
+
 
 /-! On each line the omitted coefficients are precisely the terms of
 degrees zero, or zero and one. The signs below use the roots -wᵢ. -/

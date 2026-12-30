@@ -1,4 +1,9 @@
-import RPH.RegularDescent
+module
+
+public import RPH.RegularDescent
+
+@[expose] public section
+
 
 /-! Recovering the projected test from a translated set of coordinates. -/
 noncomputable section

@@ -1,5 +1,10 @@
-import RPH.OrderedFamilyBasic
-import RPH.OrderedOpen
+module
+
+public import RPH.OrderedFamilyBasic
+public import RPH.OrderedOpen
+
+@[expose] public section
+
 
 /-! A geometric generic fibre detects nontrivial clopen subsets of the
 ordered finite étale cover. -/

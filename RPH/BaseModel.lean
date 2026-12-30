@@ -1,7 +1,12 @@
-import RPH.BaseModelCover
-import RPH.BaseModelCharts
-import RPH.BaseModelScalar
-import RPH.LogSelection
+module
+
+public import RPH.BaseModelCover
+public import RPH.BaseModelCharts
+public import RPH.BaseModelScalar
+public import RPH.LogSelection
+
+@[expose] public section
+
 
 /-! A fixed smooth parameter model for all the simultaneous charts.
 The parameter field, its coordinates and a transcendence basis are

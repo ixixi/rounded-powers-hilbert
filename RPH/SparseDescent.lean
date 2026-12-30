@@ -1,4 +1,9 @@
-import RPH.SparseIntegrate
+module
+
+public import RPH.SparseIntegrate
+
+@[expose] public section
+
 
 /-! The double induction on Laurent width and dimension of the space of killed directions. -/
 noncomputable section

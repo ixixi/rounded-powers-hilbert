@@ -1,4 +1,9 @@
-import RPH.BoxRatio
+module
+
+public import RPH.BoxRatio
+
+@[expose] public section
+
 
 /-! Coordinate spaces cut out by finite supports and the signed row correction. -/
 noncomputable section

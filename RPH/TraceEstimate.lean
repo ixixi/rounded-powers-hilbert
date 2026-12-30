@@ -1,5 +1,10 @@
-import RPH.TraceTemplate
-import RPH.TraceHeight
+module
+
+public import RPH.TraceTemplate
+public import RPH.TraceHeight
+
+@[expose] public section
+
 
 /-! Uniform total-degree and absolute logarithmic height estimates for
 the rational trace polynomial. No field, specialization point, or parameter

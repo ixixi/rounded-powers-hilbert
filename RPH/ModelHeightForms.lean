@@ -1,5 +1,10 @@
-import RPH.ModelHeightHomogeneous
-import RPH.HeightBigPower
+module
+
+public import RPH.ModelHeightHomogeneous
+public import RPH.HeightBigPower
+
+@[expose] public section
+
 
 /-! Polynomials of total degree at most n give global sections in degree
 n, with a common trivialization at the chosen field-valued point. -/

@@ -1,5 +1,10 @@
-import RPH.Torus
-import Mathlib.Data.Set.Card
+module
+
+public import RPH.Torus
+public import Mathlib.Data.Set.Card
+
+@[expose] public section
+
 
 /-! Recovery of the full permutation image by subset resolvents.
 The finite étale comparison and construction/height estimates of the

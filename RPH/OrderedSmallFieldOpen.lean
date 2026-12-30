@@ -1,4 +1,9 @@
-import RPH.OrderedSmallFieldEquation
+module
+
+public import RPH.OrderedSmallFieldEquation
+
+@[expose] public section
+
 
 /-! Compare the open over the field of definition with both the geometric
 generic fibre and its chosen complex realization. -/

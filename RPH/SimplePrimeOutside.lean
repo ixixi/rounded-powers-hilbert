@@ -1,4 +1,9 @@
-import RPH.SimplePrimeCost
+module
+
+public import RPH.SimplePrimeCost
+
+@[expose] public section
+
 
 /-! A single set of exceptional places works on all smaller charts. -/
 noncomputable section

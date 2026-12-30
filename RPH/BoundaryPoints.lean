@@ -1,6 +1,11 @@
-import RPH.BoundaryPointsImage
-import RPH.PointAffine
-import RPH.PointDescent
+module
+
+public import RPH.BoundaryPointsImage
+public import RPH.PointAffine
+public import RPH.PointDescent
+
+@[expose] public section
+
 
 /-! The thin image of all torus points at the finite threshold, its cylinder,
 and the same visits on restriction to rational points. -/

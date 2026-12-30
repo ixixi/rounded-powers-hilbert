@@ -1,5 +1,10 @@
-import RPH.ModelHeightForms
-import RPH.ModelHeightGenerated
+module
+
+public import RPH.ModelHeightForms
+public import RPH.ModelHeightGenerated
+
+@[expose] public section
+
 
 /-! Realize the product of the chosen homogeneous equations of vertical
 poles as a section of one tensor power of the generated base line. -/

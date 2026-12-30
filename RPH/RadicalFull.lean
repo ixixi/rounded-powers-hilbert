@@ -1,6 +1,11 @@
-import RPH.JointImage
-import RPH.JointModel
-import Mathlib.FieldTheory.AbelRuffini
+module
+
+public import RPH.JointImage
+public import RPH.JointModel
+public import Mathlib.FieldTheory.AbelRuffini
+
+@[expose] public section
+
 
 /-! From the full permutation action to irreducibility and Abel–Ruffini. -/
 noncomputable section

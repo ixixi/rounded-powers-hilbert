@@ -1,4 +1,9 @@
-import RPH.FreeClosureTorus
+module
+
+public import RPH.FreeClosureTorus
+
+@[expose] public section
+
 
 /-! Elementary changes of order and of one lift at a time. -/
 noncomputable section

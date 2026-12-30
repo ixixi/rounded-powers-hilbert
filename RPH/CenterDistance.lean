@@ -1,4 +1,9 @@
-import RPH.CenterExclusion
+module
+
+public import RPH.CenterExclusion
+
+@[expose] public section
+
 
 /-! Exponential avoidance in the extended nonnegative reals. The empty
 intersection has infimum infinity. -/

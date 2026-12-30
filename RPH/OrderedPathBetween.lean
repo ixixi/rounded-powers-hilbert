@@ -1,4 +1,9 @@
-import RPH.OrderedPathLines
+module
+
+public import RPH.OrderedPathLines
+
+@[expose] public section
+
 
 /-! Paths between arbitrary ordered lifts above the same generic coefficient
 tuple, with separability and marked-value avoidance at every time. -/

@@ -1,4 +1,9 @@
-import RPH.GroupCoprime
+module
+
+public import RPH.GroupCoprime
+
+@[expose] public section
+
 
 /-! Separation in the full parameter family. -/
 noncomputable section

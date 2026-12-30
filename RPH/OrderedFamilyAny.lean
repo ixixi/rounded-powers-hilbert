@@ -1,4 +1,9 @@
-import RPH.OrderedFamilyProduct
+module
+
+public import RPH.OrderedFamilyProduct
+
+@[expose] public section
+
 
 /-! The same point descriptions and finite étaleness for all commutative
 base rings. In degree zero a prescribed product need not give a nonempty

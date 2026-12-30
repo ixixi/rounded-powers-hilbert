@@ -1,4 +1,9 @@
-import RPH.PoleStepCartier
+module
+
+public import RPH.PoleStepCartier
+
+@[expose] public section
+
 
 /-! A model local height via the ideal at the centre of reduction.
 On a Cartier chart this is minus the log absolute value of any

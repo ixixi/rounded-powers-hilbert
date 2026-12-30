@@ -1,4 +1,9 @@
-import RPH.PoleStepIdeal
+module
+
+public import RPH.PoleStepIdeal
+
+@[expose] public section
+
 
 /-! The pole ideal on the variety is the restriction of the pole ideal on
 each arithmetic model carrying the point of the function field. -/

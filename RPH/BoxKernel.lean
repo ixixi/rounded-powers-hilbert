@@ -1,4 +1,9 @@
-import RPH.BoxMap
+module
+
+public import RPH.BoxMap
+
+@[expose] public section
+
 
 /-! The kernel and the common image of the denominator-clearing presentation. -/
 noncomputable section

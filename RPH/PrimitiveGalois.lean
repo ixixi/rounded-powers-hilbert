@@ -1,4 +1,9 @@
-import RPH.PrimitiveAction
+module
+
+public import RPH.PrimitiveAction
+
+@[expose] public section
+
 
 /-! A single test for a finite Galois extension of the generic field. -/
 noncomputable section

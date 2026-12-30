@@ -1,4 +1,9 @@
-import RPH.SparseEvaluateRank
+module
+
+public import RPH.SparseEvaluateRank
+
+@[expose] public section
+
 
 /-! The number of independent coordinates and logarithmic rank are
 unchanged by a choice of generators of the character lattice. -/

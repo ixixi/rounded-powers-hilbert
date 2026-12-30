@@ -1,5 +1,10 @@
-import RPH.GapExpansion
-import RPH.GapSeparation
+module
+
+public import RPH.GapExpansion
+public import RPH.GapSeparation
+
+@[expose] public section
+
 
 /-! Exact coefficients of the characters used to determine the maximal weights. -/
 noncomputable section

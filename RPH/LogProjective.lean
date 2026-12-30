@@ -1,6 +1,11 @@
-import RPH.LogFinite
-import RPH.LogVanishing
-import RPH.LogSelection
+module
+
+public import RPH.LogFinite
+public import RPH.LogVanishing
+public import RPH.LogSelection
+
+@[expose] public section
+
 
 /-! The rational coordinates of the local logarithmic calculation are
 provided by the given projective maps. -/

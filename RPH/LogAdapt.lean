@@ -1,5 +1,10 @@
-import RPH.LogChange
-import RPH.LogCotangent
+module
+
+public import RPH.LogChange
+public import RPH.LogCotangent
+
+@[expose] public section
+
 
 /-! Construct adapted parameters from the codimension of the center and
 the ramification of a local parameter in codimension one. -/

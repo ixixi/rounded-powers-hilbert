@@ -1,5 +1,10 @@
-import RPH.RootFactor
-import RPH.RationalGerms
+module
+
+public import RPH.RootFactor
+public import RPH.RationalGerms
+
+@[expose] public section
+
 
 /-! An irreducible component of a pullback receives a lift in the ring
 of germs after taking an actual subsequence. -/

@@ -1,4 +1,9 @@
-import RPH.LogSpread
+module
+
+public import RPH.LogSpread
+
+@[expose] public section
+
 
 /-! Extend the integral comparison of differential frames near a given
 point, using finitely many algebra generators of its affine neighborhood. -/

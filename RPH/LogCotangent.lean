@@ -1,8 +1,13 @@
-import RPH.LogGeneric
-import Mathlib.LinearAlgebra.Dimension.OrzechProperty
-import Mathlib.RingTheory.Smooth.Field
-import Mathlib.RingTheory.LocalRing.Module
-import Mathlib.RingTheory.RegularLocalRing.Defs
+module
+
+public import RPH.LogGeneric
+public import Mathlib.LinearAlgebra.Dimension.OrzechProperty
+public import Mathlib.RingTheory.Smooth.Field
+public import Mathlib.RingTheory.LocalRing.Module
+public import Mathlib.RingTheory.RegularLocalRing.Defs
+
+@[expose] public section
+
 
 /-! In characteristic zero the conormal map of a residue field of a
 formally smooth local algebra is injective. Consequently a minimal

@@ -1,6 +1,11 @@
-import RPH.LiftCriterion
-import RPH.SimplePrimeRadLimit
-import RPH.SimplePrimeLocal
+module
+
+public import RPH.LiftCriterion
+public import RPH.SimplePrimeRadLimit
+public import RPH.SimplePrimeLocal
+
+@[expose] public section
+
 
 /-! A bound on a fixed generic parameter sequence, before accounting for
 the slopes at a finite set of places. -/

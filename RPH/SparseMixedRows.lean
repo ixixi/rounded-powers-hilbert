@@ -1,5 +1,10 @@
-import RPH.SparseContraction
-import RPH.SparseEvaluateRank
+module
+
+public import RPH.SparseContraction
+public import RPH.SparseEvaluateRank
+
+@[expose] public section
+
 
 /-! Relative algebraic closure for separated Laurent families of full coefficient rank. -/
 noncomputable section

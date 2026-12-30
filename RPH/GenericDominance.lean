@@ -1,5 +1,10 @@
-import RPH.GenericFields
-import RPH.SeriesSpec
+module
+
+public import RPH.GenericFields
+public import RPH.SeriesSpec
+
+@[expose] public section
+
 
 /-! Genericity at the original integer tuple, used by the root model. -/
 noncomputable section

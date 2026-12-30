@@ -1,5 +1,10 @@
-import RPH.ModelHeightSpecialize
-import RPH.LiftCriterion
+module
+
+public import RPH.ModelHeightSpecialize
+public import RPH.LiftCriterion
+
+@[expose] public section
+
 
 /-! The remaining geometric input for the denominator bound. It makes no
 reference to germs, approximation times, generic sequences, counting

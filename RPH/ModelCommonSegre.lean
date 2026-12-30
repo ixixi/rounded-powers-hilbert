@@ -1,4 +1,9 @@
-import RPH.ModelHeightGenerated
+module
+
+public import RPH.ModelHeightGenerated
+
+@[expose] public section
+
 
 /-! Segre coordinates for a finite product of projective lines,
 including the empty product. -/

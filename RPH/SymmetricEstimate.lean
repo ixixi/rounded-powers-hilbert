@@ -1,4 +1,9 @@
-import RPH.SymmetricVieta
+module
+
+public import RPH.SymmetricVieta
+
+@[expose] public section
+
 
 /-! One finite family of integral templates suffices for every field, every
 admissible polynomial, and every allowed choice of the two labels. -/

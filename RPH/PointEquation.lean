@@ -1,4 +1,9 @@
-import RPH.CoverLattice
+module
+
+public import RPH.CoverLattice
+
+@[expose] public section
+
 
 /-! Polynomial tests on arbitrary rational points over a field.
 The full image comparison keeps points above the content locus. -/

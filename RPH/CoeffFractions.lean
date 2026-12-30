@@ -1,5 +1,10 @@
-import RPH.CoeffRational
-import RPH.CenterShift
+module
+
+public import RPH.CoeffRational
+public import RPH.CenterShift
+
+@[expose] public section
+
 
 /-! Polynomial parts at infinity and arbitrary values at initial poles. -/
 noncomputable section

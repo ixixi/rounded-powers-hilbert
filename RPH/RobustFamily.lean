@@ -1,4 +1,9 @@
-import RPH.RobustCoordinates
+module
+
+public import RPH.RobustCoordinates
+
+@[expose] public section
+
 
 /-! Root indices and their reciprocal pairs as generators of the torus. -/
 noncomputable section

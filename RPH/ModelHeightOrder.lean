@@ -1,5 +1,10 @@
-import RPH.ModelHeightMetric
-import RPH.ModelHeightLocal
+module
+
+public import RPH.ModelHeightMetric
+public import RPH.ModelHeightLocal
+
+@[expose] public section
+
 
 /-! Compare the lattice normalization with local equations on K.
 The common global denominator is the absolute degree of K. -/

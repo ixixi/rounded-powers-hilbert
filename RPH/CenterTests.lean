@@ -1,4 +1,9 @@
-import RPH.CenterUniform
+module
+
+public import RPH.CenterUniform
+
+@[expose] public section
+
 
 /-! The three root tests for general centers. -/
 noncomputable section

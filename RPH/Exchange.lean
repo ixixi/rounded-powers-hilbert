@@ -1,5 +1,10 @@
-import RPH.Diagonal
-import Mathlib.Tactic.Ring
+module
+
+public import RPH.Diagonal
+public import Mathlib.Tactic.Ring
+
+@[expose] public section
+
 
 /-! One-row exchange, equality at the top degree, and the zero-weight test. -/
 noncomputable section

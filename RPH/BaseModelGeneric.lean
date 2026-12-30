@@ -1,7 +1,12 @@
-import RPH.BaseModelGraphClosure
-import RPH.LogNormalize
-import RPH.LogLaurent
-import Mathlib.AlgebraicGeometry.SpreadingOut
+module
+
+public import RPH.BaseModelGraphClosure
+public import RPH.LogNormalize
+public import RPH.LogLaurent
+public import Mathlib.AlgebraicGeometry.SpreadingOut
+
+@[expose] public section
+
 
 /-! A dominant field point evaluates the generic stalk in its field.
 On normalizing in an algebraic extension, that evaluation is bijective. -/

@@ -1,4 +1,9 @@
-import RPH.LogCartier
+module
+
+public import RPH.LogCartier
+
+@[expose] public section
+
 
 /-! The actual effective Cartier divisor for each translate. Its ideal
 is specified in every stalk by the logarithmic determinant with the

@@ -1,5 +1,10 @@
-import RPH.GenericLaurent
-import RPH.Box
+module
+
+public import RPH.GenericLaurent
+public import RPH.Box
+
+@[expose] public section
+
 
 /-! Polynomial changes of the affine variables over the Laurent ring. -/
 noncomputable section

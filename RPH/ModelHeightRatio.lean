@@ -1,5 +1,10 @@
-import RPH.ModelHeightPull
-import RPH.ModelHeightPencil
+module
+
+public import RPH.ModelHeightPull
+public import RPH.ModelHeightPencil
+
+@[expose] public section
+
 
 /-! Section ratios are functorial through the adjunction over an
 arbitrary field-valued point, even on the arithmetic model. -/

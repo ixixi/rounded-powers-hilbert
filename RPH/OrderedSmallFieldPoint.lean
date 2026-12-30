@@ -1,4 +1,9 @@
-import RPH.OrderedSmallFieldData
+module
+
+public import RPH.OrderedSmallFieldData
+
+@[expose] public section
+
 
 /-! Use the actual generic top coefficients. The embedding of their full
 constant field and the embedding of the smaller closure are compatible. -/

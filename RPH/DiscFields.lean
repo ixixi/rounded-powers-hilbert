@@ -1,5 +1,10 @@
-import RPH.DiscApplication
-import RPH.SimplePrimeFull
+module
+
+public import RPH.DiscApplication
+public import RPH.SimplePrimeFull
+
+@[expose] public section
+
 
 /-! Discriminants of the rounded polynomial and of any of its root fields. -/
 

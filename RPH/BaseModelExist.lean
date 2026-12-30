@@ -1,4 +1,9 @@
-import RPH.BaseModelCore
+module
+
+public import RPH.BaseModelCore
+
+@[expose] public section
+
 
 /-! Existence of the parameter model, with an explicit point model
 for the constant field. -/

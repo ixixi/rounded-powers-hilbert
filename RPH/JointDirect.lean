@@ -1,5 +1,10 @@
-import RPH.JointSingle
-import RPH.JointImage
+module
+
+public import RPH.JointSingle
+public import RPH.JointImage
+
+@[expose] public section
+
 /-! A product theorem on the actual blocks of the specialized polynomial. -/
 noncomputable section
 open Polynomial Equiv RPH.Groups

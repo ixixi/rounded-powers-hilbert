@@ -1,8 +1,13 @@
-import RPH.FreeClosure
-import Mathlib.RingTheory.Localization.AsSubring
-import Mathlib.GroupTheory.MonoidLocalization.UniqueFactorization
-import Mathlib.RingTheory.AlgebraicIndependent.Adjoin
-import Mathlib.FieldTheory.Galois.Infinite
+module
+
+public import RPH.FreeClosure
+public import Mathlib.RingTheory.Localization.AsSubring
+public import Mathlib.GroupTheory.MonoidLocalization.UniqueFactorization
+public import Mathlib.RingTheory.AlgebraicIndependent.Adjoin
+public import Mathlib.FieldTheory.Galois.Infinite
+
+@[expose] public section
+
 
 /-! The Laurent ring of the power torus and its universal evaluation. -/
 noncomputable section

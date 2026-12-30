@@ -1,5 +1,10 @@
-import RPH.SimplePrimeRad
-import Mathlib.Tactic.Linarith
+module
+
+public import RPH.SimplePrimeRad
+public import Mathlib.Tactic.Linarith
+
+@[expose] public section
+
 
 /-! The full loss at repeated primes outside a fixed finite set and
 the bounded contribution of the excluded primes to squarefree divisors. -/

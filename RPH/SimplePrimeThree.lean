@@ -1,4 +1,9 @@
-import RPH.ModelHeightCommon
+module
+
+public import RPH.ModelHeightCommon
+
+@[expose] public section
+
 
 /-! Common reduction for two logarithmic metrics and the metric of the base twist. -/
 noncomputable section

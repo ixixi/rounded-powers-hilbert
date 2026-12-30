@@ -1,4 +1,9 @@
-import RPH.GenericLaurent
+module
+
+public import RPH.GenericLaurent
+
+@[expose] public section
+
 
 /-! Reconstructing all coordinates from the projection and the free variables. -/
 noncomputable section

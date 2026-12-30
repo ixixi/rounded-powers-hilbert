@@ -1,4 +1,9 @@
-import RPH.RationalCoverGroup
+module
+
+public import RPH.RationalCoverGroup
+
+@[expose] public section
+
 
 /-! Simultaneous continuous motion of all roots in a regular fibre. -/
 noncomputable section

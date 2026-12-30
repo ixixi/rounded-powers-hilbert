@@ -1,5 +1,10 @@
-import RPH.ModelHeightRational
-import RPH.ModelHeightInterior
+module
+
+public import RPH.ModelHeightRational
+public import RPH.ModelHeightInterior
+
+@[expose] public section
+
 
 /-! Compare the two rational sections with the prescribed equation of the
 logarithmic divisor in arbitrary local frames. -/

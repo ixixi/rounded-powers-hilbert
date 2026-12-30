@@ -1,5 +1,10 @@
-import RPH.LogGlobal
-import Mathlib.RingTheory.Ideal.MinimalPrime.Noetherian
+module
+
+public import RPH.LogGlobal
+public import Mathlib.RingTheory.Ideal.MinimalPrime.Noetherian
+
+@[expose] public section
+
 
 noncomputable section
 open RPH.DivisorOrder

@@ -1,5 +1,10 @@
-import RPH.CoeffExample
-import RPH.CoeffCriterion
+module
+
+public import RPH.CoeffExample
+public import RPH.CoeffCriterion
+
+@[expose] public section
+
 
 /-! The negative conjugate of the quartic base. The norm obstruction
 gives the degree before the first exceptional exponent is known. -/

@@ -1,5 +1,10 @@
-import RPH.BaseJacobianAt
-import RPH.BasePullIdeal
+module
+
+public import RPH.BaseJacobianAt
+public import RPH.BasePullIdeal
+
+@[expose] public section
+
 
 /-! A single effective divisor on the smooth base and its actual
 inverse image. The equality of principal ideals on the interior

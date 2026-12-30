@@ -1,5 +1,10 @@
-import RPH.ModelHeightPoleCost
-import RPH.ModelHeightAt
+module
+
+public import RPH.ModelHeightPoleCost
+public import RPH.ModelHeightAt
+
+@[expose] public section
+
 
 /-! A rational frame is represented by a section on a dense open.
 An identity of its generic ratios specializes wherever the frames

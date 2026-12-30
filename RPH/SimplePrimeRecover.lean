@@ -1,4 +1,9 @@
-import RPH.SimplePrimeRank
+module
+
+public import RPH.SimplePrimeRank
+
+@[expose] public section
+
 
 /-! Row independence under the invertible change back to the original parameters. -/
 noncomputable section

@@ -1,5 +1,10 @@
-import RPH.ModelHeightHermitian
-import Mathlib.Algebra.Category.ModuleCat.Sheaf.Submodule
+module
+
+public import RPH.ModelHeightHermitian
+public import Mathlib.Algebra.Category.ModuleCat.Sheaf.Submodule
+
+@[expose] public section
+
 
 /-! The subsheaf whose germs at one point belong to a given submodule.
 Factoring through this subsheaf detects generation after pullback. -/

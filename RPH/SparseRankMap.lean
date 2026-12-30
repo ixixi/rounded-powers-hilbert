@@ -1,5 +1,10 @@
-import RPH.SparseRank
-import Mathlib.LinearAlgebra.LinearIndependent.BaseChange
+module
+
+public import RPH.SparseRank
+public import Mathlib.LinearAlgebra.LinearIndependent.BaseChange
+
+@[expose] public section
+
 
 /-! Ranks can be measured before or after embedding the coefficients.
 No extension of an automorphism to the whole complex field is required. -/

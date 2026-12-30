@@ -1,5 +1,10 @@
-import RPH.SymmetricProduct
-import RPH.ResultantEstimate
+module
+
+public import RPH.SymmetricProduct
+public import RPH.ResultantEstimate
+
+@[expose] public section
+
 
 /-! Descent and specialization commute for the same universal polynomial.
 Vieta is applied only after multiplying all roots by the normalized leading coefficient. -/

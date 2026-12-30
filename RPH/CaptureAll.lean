@@ -1,5 +1,10 @@
-import RPH.Capture
-import RPH.Visits
+module
+
+public import RPH.Capture
+public import RPH.Visits
+
+@[expose] public section
+
 
 /-! A single thin set captures the whole window, on every failed class. -/
 noncomputable section

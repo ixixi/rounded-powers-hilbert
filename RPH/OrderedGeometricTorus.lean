@@ -1,4 +1,9 @@
-import RPH.OrderedGeometricPresentation
+module
+
+public import RPH.OrderedGeometricPresentation
+
+@[expose] public section
+
 
 /-! The inverse maps on the Laurent coordinates, including the rescaling
 by a fixed N-th root of minus one and the prescribed-product constraint. -/

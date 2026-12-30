@@ -1,5 +1,10 @@
-import RPH.CenterUniform
-import ArithmeticHeights.Duality
+module
+
+public import RPH.CenterUniform
+public import ArithmeticHeights.Duality
+
+@[expose] public section
+
 
 /-! The monic test for zeros preserves projective height exactly. -/
 noncomputable section

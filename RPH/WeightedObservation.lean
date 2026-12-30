@@ -1,4 +1,9 @@
-import RPH.Weighted
+module
+
+public import RPH.Weighted
+
+@[expose] public section
+
 
 /-! Evaluation of an inverse-translated row on an actual integral sequence. -/
 noncomputable section

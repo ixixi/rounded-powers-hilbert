@@ -1,4 +1,9 @@
-import RPH.HeightBigFibre
+module
+
+public import RPH.HeightBigFibre
+
+@[expose] public section
+
 
 /-! A section divided by a frame is regular. We glue the ratios in the
 structure sheaf and then evaluate them at arbitrary field-valued points. -/

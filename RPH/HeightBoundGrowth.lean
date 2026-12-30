@@ -1,4 +1,9 @@
-import RPH.ModelHeightEstimate
+module
+
+public import RPH.ModelHeightEstimate
+
+@[expose] public section
+
 
 /-! Comparing sums of coordinate heights with tuple heights.
 All heights in this file before division by the field degree are

@@ -1,8 +1,13 @@
-import RPH.Torus
-import Mathlib.Analysis.SpecialFunctions.Complex.Log
-import Mathlib.Data.Nat.GCD.Basic
-import Mathlib.FieldTheory.PolynomialGaloisGroup
-import Mathlib.Tactic.Linarith
+module
+
+public import RPH.Torus
+public import Mathlib.Analysis.SpecialFunctions.Complex.Log
+public import Mathlib.Data.Nat.GCD.Basic
+public import Mathlib.FieldTheory.PolynomialGaloisGroup
+public import Mathlib.Tactic.Linarith
+
+@[expose] public section
+
 
 /-! Residue classes in the consecutive-power problem, and the integer
 relations modulo torsion on Pisot and Salem conjugates. -/

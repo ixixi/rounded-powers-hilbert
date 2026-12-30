@@ -1,5 +1,10 @@
-import RPH.CenterShift
-import RPH.LocalResidue
+module
+
+public import RPH.CenterShift
+public import RPH.LocalResidue
+
+@[expose] public section
+
 
 /-! Passing from place-indexed Laurent polynomials on a Galois-stable
 character group to the normalized centre used for specialization. -/

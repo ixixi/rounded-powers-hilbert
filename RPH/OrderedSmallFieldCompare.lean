@@ -1,4 +1,9 @@
-import RPH.OrderedSmallFieldCover
+module
+
+public import RPH.OrderedSmallFieldCover
+
+@[expose] public section
+
 
 /-! Every coefficient comparison gives pullbacks of the represented
 ordered covers on all three sides of the triangle of constants. -/

@@ -1,4 +1,9 @@
-import RPH.BasePull
+module
+
+public import RPH.BasePull
+
+@[expose] public section
+
 
 /-! The same finite charts give the pole inequality in every local ring:
 the middle factor generates the pullback of one fixed base divisor. -/

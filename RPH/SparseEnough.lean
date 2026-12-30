@@ -1,6 +1,11 @@
-import RPH.SparseMixedDefs
-import RPH.SparseSolve
-import RPH.LogLaurent
+module
+
+public import RPH.SparseMixedDefs
+public import RPH.SparseSolve
+public import RPH.LogLaurent
+
+@[expose] public section
+
 
 /-! Transcendence degree bounds at the generic point of the torus
 and at the generic point of a prime divisor. -/

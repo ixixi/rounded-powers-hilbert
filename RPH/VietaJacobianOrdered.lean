@@ -1,6 +1,11 @@
-import RPH.VietaJacobianUnits
-import RPH.OrderedExistence
-import RPH.Newton
+module
+
+public import RPH.VietaJacobianUnits
+public import RPH.OrderedExistence
+public import RPH.Newton
+
+@[expose] public section
+
 
 /-! Coordinates from Newton's identities, and the two Jacobians on the
 finite free chart representing all orderings of the roots. -/

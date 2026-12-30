@@ -1,6 +1,11 @@
-import RPH.LocalFrame
-import RPH.Projection
-import RPH.Moving
+module
+
+public import RPH.LocalFrame
+public import RPH.Projection
+public import RPH.Moving
+
+@[expose] public section
+
 
 /-! Local character weights and the free-coordinate projection. -/
 noncomputable section

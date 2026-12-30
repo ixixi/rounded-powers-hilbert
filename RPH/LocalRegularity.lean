@@ -1,6 +1,11 @@
-import RPH.LocalProjection
-import RPH.ConstantFields
-import RPH.ProjectionChange
+module
+
+public import RPH.LocalProjection
+public import RPH.ConstantFields
+public import RPH.ProjectionChange
+
+@[expose] public section
+
 
 /-! Rational quotient maps and translated Laurent charts for a general
 sequence of centres. -/

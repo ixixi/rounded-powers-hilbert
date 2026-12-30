@@ -1,8 +1,13 @@
-import RPH.Power
-import RPH.RootGeometry
-import Mathlib.Algebra.MonoidAlgebra.MapDomain
-import Mathlib.RingTheory.Polynomial.UniqueFactorization
-import Mathlib.GroupTheory.MonoidLocalization.UniqueFactorization
+module
+
+public import RPH.Power
+public import RPH.RootGeometry
+public import Mathlib.Algebra.MonoidAlgebra.MapDomain
+public import Mathlib.RingTheory.Polynomial.UniqueFactorization
+public import Mathlib.GroupTheory.MonoidLocalization.UniqueFactorization
+
+@[expose] public section
+
 
 /-! The coordinate ring is a localization of a polynomial ring.
 Its normalization in any finite characteristic-zero extension is finite. -/

@@ -1,4 +1,9 @@
-import RPH.GapDelta
+module
+
+public import RPH.GapDelta
+
+@[expose] public section
+
 
 /-! Radius of the non-principal conjugates and positivity after correction. -/
 noncomputable section

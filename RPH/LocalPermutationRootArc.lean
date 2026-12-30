@@ -1,4 +1,9 @@
-import RPH.LocalPermutationApply
+module
+
+public import RPH.LocalPermutationApply
+
+@[expose] public section
+
 
 /-! The single distinguished block of a free pencil. A positive turn of
 the parameter multiplies its Nth roots by exp(2 π i / N). -/

@@ -1,6 +1,11 @@
-import RPH.FactorPlaces
-import RPH.IrreducibleRoots
-import RPH.BasisVolume
+module
+
+public import RPH.FactorPlaces
+public import RPH.IrreducibleRoots
+public import RPH.BasisVolume
+
+@[expose] public section
+
 
 /-! An additive logarithmic bound for each monic factor and its
 application to the trace polynomial, using the volume proof of the

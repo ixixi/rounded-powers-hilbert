@@ -1,4 +1,9 @@
-import RPH.ParameterRationalComponents
+module
+
+public import RPH.ParameterRationalComponents
+
+@[expose] public section
+
 
 /-! Extension of constants on the coordinate rings of the closures
 and on their fields of fractions. -/

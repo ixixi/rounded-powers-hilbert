@@ -1,4 +1,9 @@
-import RPH.BaseModelSimultaneous
+module
+
+public import RPH.BaseModelSimultaneous
+
+@[expose] public section
+
 
 /-! The parameter model resolves the closure of the chosen generators
 in the product of projective lines over the number field. -/

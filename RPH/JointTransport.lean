@@ -1,4 +1,9 @@
-import RPH.JointPoint
+module
+
+public import RPH.JointPoint
+
+@[expose] public section
+
 /-! Restrict permutations in a root model to the original algebraic closure. -/
 noncomputable section
 open Polynomial Equiv RPH.Groups

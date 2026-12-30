@@ -1,5 +1,10 @@
-import RPH.Projection
-import RPH.LocalShift
+module
+
+public import RPH.Projection
+public import RPH.LocalShift
+
+@[expose] public section
+
 
 /-! Local Laurent projections and their rational values. -/
 noncomputable section

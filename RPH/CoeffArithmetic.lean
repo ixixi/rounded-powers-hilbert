@@ -1,5 +1,10 @@
-import RPH.CoeffReduction
-import RPH.SparseMixed
+module
+
+public import RPH.CoeffReduction
+public import RPH.SparseMixed
+
+@[expose] public section
+
 
 /-! The single frame and all residue criteria attached to a coefficient array. -/
 noncomputable section

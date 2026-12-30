@@ -1,4 +1,9 @@
-import RPH.BasePullCartier
+module
+
+public import RPH.BasePullCartier
+
+@[expose] public section
+
 
 /-! The squared infinity parameters give the actual pullback of A₀.
 The same rational frame occurs in the logarithmic comparison. -/

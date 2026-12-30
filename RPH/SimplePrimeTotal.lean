@@ -1,5 +1,10 @@
-import RPH.SimplePrimeEval
-import RPH.SimplePrimeFixed
+module
+
+public import RPH.SimplePrimeEval
+public import RPH.SimplePrimeFixed
+
+@[expose] public section
+
 
 /-! Sum the local slopes to account for every excluded place, including
 the finite places where the leading characters are not units. -/

@@ -1,6 +1,11 @@
-import RPH.FactorAdditive
-import RPH.FactorNonzero
-import RPH.FixedSpecialization
+module
+
+public import RPH.FactorAdditive
+public import RPH.FactorNonzero
+public import RPH.FixedSpecialization
+
+@[expose] public section
+
 
 /-! Combining generic nonvanishing, the product over embeddings,
 the volume bound for a small basis and the local factor estimates. -/

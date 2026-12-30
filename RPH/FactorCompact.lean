@@ -1,6 +1,11 @@
-import Mathlib.Algebra.Polynomial.OfFn
-import Mathlib.Analysis.Normed.Module.FiniteDimension
-import Mathlib.Analysis.Normed.Module.Normalize
+module
+
+public import Mathlib.Algebra.Polynomial.OfFn
+public import Mathlib.Analysis.Normed.Module.FiniteDimension
+public import Mathlib.Analysis.Normed.Module.Normalize
+
+@[expose] public section
+
 
 /-! The coefficient maximum norm of a product is bounded below uniformly
 in bounded degrees, by compactness of two real coefficient spheres. -/

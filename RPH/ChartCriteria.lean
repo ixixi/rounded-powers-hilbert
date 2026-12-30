@@ -1,5 +1,10 @@
-import RPH.AppliedCriteria
-import RPH.ModelHeightCriterion
+module
+
+public import RPH.AppliedCriteria
+public import RPH.ModelHeightCriterion
+
+@[expose] public section
+
 
 /-! Arithmetic specialization from the geometric charts over the ground
 number field, with one counting model per chart. -/

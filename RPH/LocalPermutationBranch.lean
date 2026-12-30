@@ -1,5 +1,10 @@
-import RPH.LocalPermutationPattern
-import RPH.LocalPermutationValues
+module
+
+public import RPH.LocalPermutationPattern
+public import RPH.LocalPermutationValues
+
+@[expose] public section
+
 
 /-! The local permutations in an arbitrary labelling of the original fibre. -/
 noncomputable section

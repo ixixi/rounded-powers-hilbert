@@ -1,5 +1,10 @@
-import RPH.OrderedGeometricSquare
-import RPH.OrderedComplex
+module
+
+public import RPH.OrderedGeometricSquare
+public import RPH.OrderedComplex
+
+@[expose] public section
+
 
 /-! Localizing the source over the generic point of the initial
 coefficients, with its fraction field and its universal property. -/

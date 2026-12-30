@@ -1,7 +1,12 @@
-import RPH.FinitePrimeFactors
-import Mathlib.RingTheory.Frobenius
-import Mathlib.RingTheory.Invariant.Galois
-import Mathlib.RingTheory.Ideal.Int
+module
+
+public import RPH.FinitePrimeFactors
+public import Mathlib.RingTheory.Frobenius
+public import Mathlib.RingTheory.Invariant.Galois
+public import Mathlib.RingTheory.Ideal.Int
+
+@[expose] public section
+
 
 /-! Reduction of a split monic integer polynomial without identifying
 two roots. The Frobenius element acts on the same characteristic-zero

@@ -1,7 +1,12 @@
-import RPH.CoeffApply
-import RPH.Linear
-import RPH.FinitePrimeGroup
-import RPH.Ordering
+module
+
+public import RPH.CoeffApply
+public import RPH.Linear
+public import RPH.FinitePrimeGroup
+public import RPH.Ordering
+
+@[expose] public section
+
 
 /-! The generic trinomial has full group by a single specialization.
 The two finite field certificates use the primes 3 and 2. -/

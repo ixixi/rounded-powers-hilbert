@@ -1,4 +1,9 @@
-import RPH.ModelHeightOutside
+module
+
+public import RPH.ModelHeightOutside
+
+@[expose] public section
+
 
 /-! At the exceptional places only the logarithmic equation needs
 a continuous metric. The arithmetic correction already has norm at most one. -/

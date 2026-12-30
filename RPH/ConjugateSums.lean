@@ -1,5 +1,10 @@
-import RPH.Uniform
-import Mathlib.RingTheory.Trace.Basic
+module
+
+public import RPH.Uniform
+public import Mathlib.RingTheory.Trace.Basic
+
+@[expose] public section
+
 
 /-! A uniform choice of a separating weighted sum of conjugates.  A
 one-parameter integer curve through the basis coordinates suffices. -/

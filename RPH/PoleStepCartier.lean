@@ -1,5 +1,10 @@
-import RPH.PoleStepStalk
-import RPH.PoleStepSpread
+module
+
+public import RPH.PoleStepStalk
+public import RPH.PoleStepSpread
+
+@[expose] public section
+
 
 /-! The reduced denominator gives a Cartier divisor on the covering
 variety. Its arithmetic extension is Cartier near the generic fibre. -/

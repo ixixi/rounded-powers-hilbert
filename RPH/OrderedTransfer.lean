@@ -1,4 +1,9 @@
-import RPH.OrderedLines
+module
+
+public import RPH.OrderedLines
+
+@[expose] public section
+
 
 /-! Transfer from complex paths to equality of the two embeddings on
 every Laurent function algebraic over the fixed prefix. -/

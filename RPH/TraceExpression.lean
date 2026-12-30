@@ -1,5 +1,10 @@
-import RPH.AdditiveResultant
-import RPH.TraceModel
+module
+
+public import RPH.AdditiveResultant
+public import RPH.TraceModel
+
+@[expose] public section
+
 
 /-! Compute the full product by iterating fixed-size Sylvester determinants. -/
 noncomputable section

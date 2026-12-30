@@ -1,4 +1,9 @@
-import RPH.GenericPositive
+module
+
+public import RPH.GenericPositive
+
+@[expose] public section
+
 
 /-! A finite box containing a relation of least affine degree, with a
 uniform supply of lower rows for translating each monomial. -/

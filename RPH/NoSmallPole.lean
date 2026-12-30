@@ -1,5 +1,10 @@
-import RPH.BoxWeighted
-import RPH.Power
+module
+
+public import RPH.BoxWeighted
+public import RPH.Power
+
+@[expose] public section
+
 
 /-! The width tends to infinity before powers are compared. The choice of
 basis, places and the upper bound for its local costs precedes the power. -/

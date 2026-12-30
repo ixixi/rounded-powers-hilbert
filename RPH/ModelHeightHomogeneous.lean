@@ -1,5 +1,10 @@
-import Mathlib.FieldTheory.IntermediateField.Adjoin.Basic
-import Mathlib.Algebra.MvPolynomial.Degrees
+module
+
+public import Mathlib.FieldTheory.IntermediateField.Adjoin.Basic
+public import Mathlib.Algebra.MvPolynomial.Degrees
+
+@[expose] public section
+
 
 /-! Homogeneous base equations in integral frames. All affine opens
 use the same index for the denominator of a given rational function. -/

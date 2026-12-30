@@ -1,4 +1,9 @@
-import RPH.KummerModel
+module
+
+public import RPH.KummerModel
+
+@[expose] public section
+
 
 /-! The principal-divisor version of the finite Kummer criterion. -/
 noncomputable section

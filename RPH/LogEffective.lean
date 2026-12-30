@@ -1,6 +1,11 @@
-import RPH.LogGeneric
-import RPH.LogSupport
-import RPH.LogTranslation
+module
+
+public import RPH.LogGeneric
+public import RPH.LogSupport
+public import RPH.LogTranslation
+
+@[expose] public section
+
 
 /-! Stalk equations in the actual relative cotangent bundle, for any
 smooth model on which the boundary has local prime equations. -/

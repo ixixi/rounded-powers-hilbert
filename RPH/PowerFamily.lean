@@ -1,4 +1,9 @@
-import RPH.ChartLog
+module
+
+public import RPH.ChartLog
+
+@[expose] public section
+
 
 /-! Infinite threshold for an arbitrary finite set of distinct positive
 exponents. The lift and progression are chosen before the rounding. -/

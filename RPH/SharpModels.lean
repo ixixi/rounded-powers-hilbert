@@ -1,6 +1,11 @@
-import RPH.MonicDegreeRoots
-import RPH.SharpDiscriminant
-import RPH.SharpUniform
+module
+
+public import RPH.MonicDegreeRoots
+public import RPH.SharpDiscriminant
+public import RPH.SharpUniform
+
+@[expose] public section
+
 
 open Polynomial Filter
 namespace RPH

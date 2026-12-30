@@ -1,7 +1,12 @@
-import RPH.OrderedGeometricPoint
-import RPH.OrderedFamilyPerm
-import RPH.OrderedFamilyAny
-import RPH.OrderedProduct
+module
+
+public import RPH.OrderedGeometricPoint
+public import RPH.OrderedFamilyPerm
+public import RPH.OrderedFamilyAny
+public import RPH.OrderedProduct
+
+@[expose] public section
+
 
 /-! Transport of the functor of ordered lifts to the prescribed open
 in the torus. The pullback ring is itself the representing algebra. -/

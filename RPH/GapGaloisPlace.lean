@@ -1,5 +1,10 @@
-import RPH.GapDelta
-import Mathlib.NumberTheory.RamificationInertia.Galois
+module
+
+public import RPH.GapDelta
+public import Mathlib.NumberTheory.RamificationInertia.Galois
+
+@[expose] public section
+
 
 /-! The chosen finite place above a rational prime is immaterial.
 Conjugation preserves both the ideal norm and the multiplicity. -/

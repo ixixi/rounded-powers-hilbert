@@ -1,6 +1,11 @@
-import RPH.ModelHeightCentre
-import RPH.ModelHeightLogInput
-import RPH.HeightBigGlueCoordinates
+module
+
+public import RPH.ModelHeightCentre
+public import RPH.ModelHeightLogInput
+public import RPH.HeightBigGlueCoordinates
+
+@[expose] public section
+
 
 /-! Integral coordinates of a lifted point put its centre in the
 specified open of any common arithmetic model. -/

@@ -1,6 +1,11 @@
-import RPH.RadicalExamples
-import RPH.ChartCriteria
-import RPH.FinitePrimeGroup
+module
+
+public import RPH.RadicalExamples
+public import RPH.ChartCriteria
+public import RPH.FinitePrimeGroup
+
+@[expose] public section
+
 
 /-! Specialization of both quintics, with an independent verification
 of all conclusions about the rounded geometric series on the finite interval. -/

@@ -1,4 +1,9 @@
-import RPH.FreeClosureInv
+module
+
+public import RPH.FreeClosureInv
+
+@[expose] public section
+
 
 /-! Algebraic closure of the free coefficient field in the generic
 ordered root field, including every common power substitution. -/

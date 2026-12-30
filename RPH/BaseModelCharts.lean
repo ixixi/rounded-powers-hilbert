@@ -1,4 +1,9 @@
-import RPH.BaseModelProduct
+module
+
+public import RPH.BaseModelProduct
+
+@[expose] public section
+
 
 /-! The map to every compactified chart has the same parameter
 projection. Its reduced inverse boundary is independent of the chart,

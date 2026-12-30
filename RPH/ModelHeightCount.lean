@@ -1,6 +1,11 @@
-import RPH.ModelHeightReduction
-import RPH.ModelHeightCoordinates
-import RPH.VojtaConsume
+module
+
+public import RPH.ModelHeightReduction
+public import RPH.ModelHeightCoordinates
+public import RPH.VojtaConsume
+
+@[expose] public section
+
 
 /-! From good reduction of Laurent and integer coordinates to the counting term
 on the original Vojta definitions. No prime of the field of definition is

@@ -1,5 +1,10 @@
-import RPH.ModelHeightMatched
-import RPH.ModelHeightCommon
+module
+
+public import RPH.ModelHeightMatched
+public import RPH.ModelHeightCommon
+
+@[expose] public section
+
 
 /-! Uniform finite-place pole comparison on every smaller affine chart. -/
 noncomputable section

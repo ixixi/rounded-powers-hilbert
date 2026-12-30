@@ -1,7 +1,12 @@
-import RPH.RootSeries
-import RPH.RootSpecialization
-import RPH.RationalGerms
-import RPH.RootResidue
+module
+
+public import RPH.RootSeries
+public import RPH.RootSpecialization
+public import RPH.RationalGerms
+public import RPH.RootResidue
+
+@[expose] public section
+
 
 /-! The algebraic end of the rational obstruction. The inputs remaining
 for the positive direction are genericity and geometric splitting. -/

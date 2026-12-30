@@ -1,4 +1,9 @@
-import RPH.FreeClosureProductOps
+module
+
+public import RPH.FreeClosureProductOps
+
+@[expose] public section
+
 
 /-! Pure exchanges and one change of lift against the last coordinate
 suffice for transitivity at every prescribed product. -/

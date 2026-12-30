@@ -1,7 +1,12 @@
-import RPH.Product
-import Mathlib.Data.ZMod.Basic
-import Mathlib.Data.Fintype.Perm
-import Mathlib.Algebra.BigOperators.Fin
+module
+
+public import RPH.Product
+public import Mathlib.Data.ZMod.Basic
+public import Mathlib.Data.Fintype.Perm
+public import Mathlib.Algebra.BigOperators.Fin
+
+@[expose] public section
+
 
 /-! The explicit factors underlying the 54 finite tests. Adjacent swaps
 connect the blocks and a shift of one on the end edge generates every

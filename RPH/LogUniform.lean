@@ -1,4 +1,9 @@
-import RPH.LogCoherent
+module
+
+public import RPH.LogCoherent
+
+@[expose] public section
+
 
 /-! The same J works for every projective chart. Its meromorphic
 equations need not be effective before adding the infinity divisor. -/

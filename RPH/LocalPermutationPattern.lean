@@ -1,5 +1,10 @@
-import RPH.LocalPermutationStem
-import RPH.LocalPermutationInner
+module
+
+public import RPH.LocalPermutationStem
+public import RPH.LocalPermutationInner
+
+@[expose] public section
+
 
 /-! The two conclusions on lifts used by the block permutation argument. -/
 noncomputable section

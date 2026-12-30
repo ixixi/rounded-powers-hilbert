@@ -1,4 +1,9 @@
-import RPH.PureParameter
+module
+
+public import RPH.PureParameter
+
+@[expose] public section
+
 
 /-! An interior pole can have only the chosen height-one center, or
 a center of larger codimension, on the normalized affine cover. -/

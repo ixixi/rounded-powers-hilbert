@@ -1,5 +1,10 @@
-import Mathlib.Analysis.Complex.Polynomial.Basic
-import Mathlib.Analysis.Normed.Module.Connected
+module
+
+public import Mathlib.Analysis.Complex.Polynomial.Basic
+public import Mathlib.Analysis.Normed.Module.Connected
+
+@[expose] public section
+
 
 /-! Fibres over the complement of the finite exceptional values of a rational function. -/
 noncomputable section

@@ -1,4 +1,9 @@
-import RPH.OrderedGeometricLift
+module
+
+public import RPH.OrderedGeometricLift
+
+@[expose] public section
+
 
 /-! The three torus charts over the original coefficient ring. -/
 noncomputable section

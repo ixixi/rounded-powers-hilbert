@@ -1,4 +1,9 @@
-import RPH.OrderedSmallFieldOpen
+module
+
+public import RPH.OrderedSmallFieldOpen
+
+@[expose] public section
+
 
 /-! Simultaneous descent of all the data that enter the three ordered covers. -/
 noncomputable section

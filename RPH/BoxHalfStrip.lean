@@ -1,4 +1,9 @@
-import RPH.BoxHalfFace
+module
+
+public import RPH.BoxHalfFace
+
+@[expose] public section
+
 
 /-! §6.2. Cover the boundary by the signed strips and sum their fiber bounds. -/
 noncomputable section

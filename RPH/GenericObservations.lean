@@ -1,5 +1,10 @@
-import RPH.GenericBounds
-import RPH.GenericGerms
+module
+
+public import RPH.GenericBounds
+public import RPH.GenericGerms
+
+@[expose] public section
+
 
 /-! Arithmetic and linear data on the actual image of a monomial box. -/
 noncomputable section

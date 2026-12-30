@@ -1,4 +1,9 @@
-import RPH.TraceModel
+module
+
+public import RPH.TraceModel
+
+@[expose] public section
+
 
 /-! Quantitative reduction. The arithmetic size assertions are kept
 distinct from root exclusion over the rationals. -/

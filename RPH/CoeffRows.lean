@@ -1,4 +1,9 @@
-import RPH.CoeffFrame
+module
+
+public import RPH.CoeffFrame
+
+@[expose] public section
+
 
 /-! Rational linear forms, fixed fields, and the local difference space. -/
 noncomputable section

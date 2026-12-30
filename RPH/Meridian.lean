@@ -1,4 +1,9 @@
-import RPH.MeridianCircle
+module
+
+public import RPH.MeridianCircle
+
+@[expose] public section
+
 
 /-! A simultaneous choice of small positive meridians which generate the
 fundamental group and hence every permutation image. -/

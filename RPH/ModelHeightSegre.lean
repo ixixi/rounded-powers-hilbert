@@ -1,4 +1,9 @@
-import RPH.ModelHeightSquares
+module
+
+public import RPH.ModelHeightSquares
+
+@[expose] public section
+
 
 /-! The full Segre system contains both affine coordinates of each
 projective line. At every stalk, multiplication by the product of the

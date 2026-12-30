@@ -1,4 +1,9 @@
-import RPH.BaseJacobianForm
+module
+
+public import RPH.BaseJacobianForm
+
+@[expose] public section
+
 
 /-! Removing the torus denominators and changing the frames of the
 squared pole divisor only introduces units on the interior. -/

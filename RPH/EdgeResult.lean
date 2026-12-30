@@ -1,4 +1,9 @@
-import RPH.GeometricConclusions
+module
+
+public import RPH.GeometricConclusions
+
+@[expose] public section
+
 
 /-! Evaluation of the threshold in an arbitrary ambient Galois number field. -/
 noncomputable section

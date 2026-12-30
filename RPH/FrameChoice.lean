@@ -1,7 +1,12 @@
-import RPH.RankLink
-import RPH.Descent
-import Mathlib.GroupTheory.FiniteAbelian.Basic
-import Mathlib.FieldTheory.Normal.Closure
+module
+
+public import RPH.RankLink
+public import RPH.Descent
+public import Mathlib.GroupTheory.FiniteAbelian.Basic
+public import Mathlib.FieldTheory.Normal.Closure
+
+@[expose] public section
+
 
 /-! Construct a frame over a common normal field. Its power can be
 required to be divisible by any prescribed positive integer. -/

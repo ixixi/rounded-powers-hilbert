@@ -1,5 +1,10 @@
-import RPH.LogNeighbours
-import RPH.LogTensor
+module
+
+public import RPH.LogNeighbours
+public import RPH.LogTensor
+
+@[expose] public section
+
 
 /-! A single section cutting out the divisor gives the boundary factor
 in the generic value of each local frame. -/

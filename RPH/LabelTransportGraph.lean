@@ -1,4 +1,9 @@
-import RPH.LabelTransportMap
+module
+
+public import RPH.LabelTransportMap
+
+@[expose] public section
+
 /-! Connectivity downstairs follows from transitivity upstairs. -/
 noncomputable section
 open Equiv RPH.Product Relation

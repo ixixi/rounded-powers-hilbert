@@ -1,7 +1,12 @@
-import RPH.DiscScale
-import RPH.DiscEstimate
-import RPH.DiscReduced
-import RPH.JointRealFive
+module
+
+public import RPH.DiscScale
+public import RPH.DiscEstimate
+public import RPH.DiscReduced
+public import RPH.JointRealFive
+
+@[expose] public section
+
 
 /-! Passage from fixed polynomials to bounded integral roundings. -/
 

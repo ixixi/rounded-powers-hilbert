@@ -1,4 +1,9 @@
-import RPH.SimplePrimeObserve
+module
+
+public import RPH.SimplePrimeObserve
+
+@[expose] public section
+
 
 /-! Both uses of the truncated inequality are made on the same K-points. -/
 noncomputable section

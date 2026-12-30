@@ -1,4 +1,9 @@
-import RPH.LocalResult
+module
+
+public import RPH.LocalResult
+
+@[expose] public section
+
 
 /-! A finite list of Laurent models, one for each residue. The input
 requires no coefficients at later origins and no uniform error bound

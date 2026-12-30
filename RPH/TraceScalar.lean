@@ -1,4 +1,9 @@
-import RPH.SmallBasis
+module
+
+public import RPH.SmallBasis
+
+@[expose] public section
+
 
 /-! Scalar estimates for rational outputs of integral polynomial expressions
 in conjugate coefficients. A single complex embedding suffices because a

@@ -1,8 +1,13 @@
-import RPH.Classification
-import RPH.Linear
-import Mathlib.LinearAlgebra.Dual.Lemmas
-import Mathlib.LinearAlgebra.Matrix.Rank
-import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
+module
+
+public import RPH.Classification
+public import RPH.Linear
+public import Mathlib.LinearAlgebra.Dual.Lemmas
+public import Mathlib.LinearAlgebra.Matrix.Rank
+public import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
+
+@[expose] public section
+
 
 /-! Integer points satisfying a complex polynomial relation after a
 surjective affine projection lie on a proper rational hypersurface. -/

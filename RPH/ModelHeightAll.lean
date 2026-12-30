@@ -1,4 +1,9 @@
-import RPH.ModelHeightCorrection
+module
+
+public import RPH.ModelHeightCorrection
+
+@[expose] public section
+
 /-! The finite equation of an arithmetic generator is bounded by its
 regular coefficient in any frame from the generating family. -/
 

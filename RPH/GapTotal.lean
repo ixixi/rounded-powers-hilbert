@@ -1,5 +1,10 @@
-import RPH.GapArch
-import RPH.GapFinite
+module
+
+public import RPH.GapArch
+public import RPH.GapFinite
+
+@[expose] public section
+
 
 /-! The sum of local weights, including the finite-place correction. -/
 noncomputable section

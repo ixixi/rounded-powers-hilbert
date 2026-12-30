@@ -1,5 +1,10 @@
-import RPH.CoeffDegree
-import RPH.GapProjection
+module
+
+public import RPH.CoeffDegree
+public import RPH.GapProjection
+
+@[expose] public section
+
 
 /-! Off the multiples of the exceptional exponent, the free coordinates
 are either both coordinates or the first one alone. -/

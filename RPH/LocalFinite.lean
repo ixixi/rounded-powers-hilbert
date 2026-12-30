@@ -1,5 +1,10 @@
-import RPH.LocalRegularity
-import RPH.RegularFinite
+module
+
+public import RPH.LocalRegularity
+public import RPH.RegularFinite
+
+@[expose] public section
+
 
 /-! One quotient map and a finite set of primes suffice for each local frame. -/
 noncomputable section

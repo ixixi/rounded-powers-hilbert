@@ -1,9 +1,14 @@
-import RPH.AppliedCriteria
-import RPH.ModelHeightComparison
-import RPH.ModelHeightDivisorApply
-import RPH.PowerFamily
-import RPH.EdgeCharts
-import RPH.RadicalExamples
+module
+
+public import RPH.AppliedCriteria
+public import RPH.ModelHeightComparison
+public import RPH.ModelHeightDivisorApply
+public import RPH.PowerFamily
+public import RPH.EdgeCharts
+public import RPH.RadicalExamples
+
+@[expose] public section
+
 
 /-! Main statements. All five inputs are independent of the number field,
 the tuple, the auxiliary frame and the chosen rounding. -/

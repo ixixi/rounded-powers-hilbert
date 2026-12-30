@@ -1,4 +1,9 @@
-import RPH.Main
+module
+
+public import RPH.Main
+
+@[expose] public section
+
 
 /-! Evaluation on an affine chart carrying the chosen lifts determines
 a map on its entire function field. The base and source charts may

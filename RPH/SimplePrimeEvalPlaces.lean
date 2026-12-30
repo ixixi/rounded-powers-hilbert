@@ -1,4 +1,9 @@
-import RPH.SimplePrimeEval
+module
+
+public import RPH.SimplePrimeEval
+
+@[expose] public section
+
 
 /-! Rational primes supporting exceptional finite places. -/
 noncomputable section

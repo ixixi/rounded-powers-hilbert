@@ -1,5 +1,10 @@
-import RPH.LogAffine
-import RPH.LogBase
+module
+
+public import RPH.LogAffine
+public import RPH.LogBase
+
+@[expose] public section
+
 
 /-! The open-set hypotheses needed in the divisor argument follow from
 a choice of local frames on the integral scheme. -/

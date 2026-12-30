@@ -1,4 +1,9 @@
-import RPH.ModelHeightPoleChart
+module
+
+public import RPH.ModelHeightPoleChart
+
+@[expose] public section
+
 
 /-! Arithmetic frame coefficients and equations on smaller affine opens. -/
 noncomputable section

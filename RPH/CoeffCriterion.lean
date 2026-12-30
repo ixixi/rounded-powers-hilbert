@@ -1,7 +1,12 @@
-import RPH.LocalThreshold
-import RPH.CoeffArithmetic
-import RPH.CoeffApply
-import RPH.SparseVisits
+module
+
+public import RPH.LocalThreshold
+public import RPH.CoeffArithmetic
+public import RPH.CoeffApply
+public import RPH.SparseVisits
+
+@[expose] public section
+
 
 /-! The coefficient and exponent criteria, including the frequency of visits
 and the optimal uniform window on each good residue class. -/

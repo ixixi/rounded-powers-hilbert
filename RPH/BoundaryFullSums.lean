@@ -1,5 +1,10 @@
-import RPH.Dominance
-import RPH.LatticeCases
+module
+
+public import RPH.Dominance
+public import RPH.LatticeCases
+
+@[expose] public section
+
 
 /-! Endpoint dominance of conjugate power sums. We only use algebraic
 independence here, including the endpoint where the generic fibre

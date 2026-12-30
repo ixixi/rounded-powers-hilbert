@@ -1,6 +1,11 @@
-import OAI.NumberTheory.Vojta.Statements
-import RPH.ModelGeneric
-import RPH.Limits
+module
+
+public import OAI.NumberTheory.Vojta.Statements
+public import RPH.ModelGeneric
+public import RPH.Limits
+
+@[expose] public section
+
 
 /-! Application interface for the fixed-field case of the truncated
 inequality. The external theorem and the geometric comparisons are

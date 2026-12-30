@@ -1,4 +1,9 @@
-import RPH.FiniteMatrixBoxes
+module
+
+public import RPH.FiniteMatrixBoxes
+
+@[expose] public section
+
 
 /-! Column spaces of the cleared matrices. A vector of entries is represented
 by the Laurent polynomial with those coefficients, including all zero rows. -/

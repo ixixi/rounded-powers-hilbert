@@ -1,5 +1,10 @@
-import RPH.LocalPower
-import RPH.GenericImage
+module
+
+public import RPH.LocalPower
+public import RPH.GenericImage
+
+@[expose] public section
+
 
 noncomputable section
 open Filter NumberField Module RPH.Projection RPH.Moving RPH.GenericBasis

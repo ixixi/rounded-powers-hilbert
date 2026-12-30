@@ -1,5 +1,10 @@
-import RPH.ModelHeightCorrection
-import RPH.ModelHeightLogInput
+module
+
+public import RPH.ModelHeightCorrection
+public import RPH.ModelHeightLogInput
+
+@[expose] public section
+
 
 /-! Shrink the lift once for the prescribed logarithmic frame and
 both base lines. The last section is the selected arithmetic form. -/

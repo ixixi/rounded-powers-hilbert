@@ -1,5 +1,10 @@
-import RPH.LogCenter
-import RPH.LogOpen
+module
+
+public import RPH.LogCenter
+public import RPH.LogOpen
+
+@[expose] public section
+
 
 /-! Transfer of affine equations to the height-one stalk. -/
 noncomputable section

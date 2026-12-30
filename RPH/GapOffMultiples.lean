@@ -1,6 +1,11 @@
-import RPH.GapOffClasses
-import RPH.GapResidue
-import RPH.SimplePrimeBound
+module
+
+public import RPH.GapOffClasses
+public import RPH.GapResidue
+public import RPH.SimplePrimeBound
+
+@[expose] public section
+
 
 /-! The prime sums off the multiples of the exceptional exponent. -/
 noncomputable section

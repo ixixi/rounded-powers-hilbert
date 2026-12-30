@@ -1,4 +1,9 @@
-import RPH.FinitePrimeResidue
+module
+
+public import RPH.FinitePrimeResidue
+
+@[expose] public section
+
 
 /-! The prime table and Frobenius reduction give the full group
 on all five roots at each of the ten thousand indicated times. -/

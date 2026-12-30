@@ -1,4 +1,9 @@
-import RPH.RootParameters
+module
+
+public import RPH.RootParameters
+
+@[expose] public section
+
 
 /-! Rational rows and the rational coefficient components of a
 polynomial over the number field. Genericity transfers without taking

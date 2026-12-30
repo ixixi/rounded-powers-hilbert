@@ -1,4 +1,9 @@
-import RPH.CoverScheme
+module
+
+public import RPH.CoverScheme
+
+@[expose] public section
+
 
 /-! Passage from affine charts to schemes and comparison of the two
 presentations of thin subsets of the integer lattice. -/

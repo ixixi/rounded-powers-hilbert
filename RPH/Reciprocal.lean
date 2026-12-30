@@ -1,5 +1,10 @@
-import RPH.Newton
-import Mathlib.RingTheory.Polynomial.Chebyshev
+module
+
+public import RPH.Newton
+public import Mathlib.RingTheory.Polynomial.Chebyshev
+
+@[expose] public section
+
 
 /-! The corresponding change of coordinates for reciprocal pairs. -/
 noncomputable section

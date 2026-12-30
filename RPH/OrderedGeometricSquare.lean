@@ -1,4 +1,9 @@
-import RPH.OrderedOpen
+module
+
+public import RPH.OrderedOpen
+
+@[expose] public section
+
 
 /-! Universal properties of the affine pullbacks. -/
 noncomputable section

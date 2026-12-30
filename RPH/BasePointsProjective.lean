@@ -1,4 +1,9 @@
-import RPH.BaseModelField
+module
+
+public import RPH.BaseModelField
+
+@[expose] public section
+
 
 /-! Normalized homogeneous coordinates on any standard open of projective
 space. Their logarithmic height is independent of the chosen pivot. -/

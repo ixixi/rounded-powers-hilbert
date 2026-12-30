@@ -1,6 +1,11 @@
-import RPH.ModelHeightMetric
-import RPH.ProjectiveCount
-import RPH.SimplePrimeRadCount
+module
+
+public import RPH.ModelHeightMetric
+public import RPH.ProjectiveCount
+public import RPH.SimplePrimeRadCount
+
+@[expose] public section
+
 
 /-! Specialize the truncated inequality with one additional reciprocal coordinate.
 For an integer value of the original function, a hit forces divisibility in the

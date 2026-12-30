@@ -1,5 +1,10 @@
-import RPH.LogLaurent
-import RPH.LogEffective
+module
+
+public import RPH.LogLaurent
+public import RPH.LogEffective
+
+@[expose] public section
+
 
 /-! On a horizontal interior divisor, all Laurent functions over the
 parameter field are regular. -/

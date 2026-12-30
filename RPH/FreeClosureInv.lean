@@ -1,4 +1,9 @@
-import RPH.FreeClosureSpec
+module
+
+public import RPH.FreeClosureSpec
+
+@[expose] public section
+
 
 /-! Fixed loci of the generating reflections of the power map. -/
 noncomputable section

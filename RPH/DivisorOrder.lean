@@ -1,8 +1,13 @@
-import RPH.LaurentNormal
-import Mathlib.RingTheory.Ideal.UFD
-import Mathlib.RingTheory.DiscreteValuationRing.TFAE
-import Mathlib.RingTheory.KrullDimension.LocalRing
-import Mathlib.RingTheory.Valuation.Discrete.IsDiscreteValuationRing
+module
+
+public import RPH.LaurentNormal
+public import Mathlib.RingTheory.Ideal.UFD
+public import Mathlib.RingTheory.DiscreteValuationRing.TFAE
+public import Mathlib.RingTheory.KrullDimension.LocalRing
+public import Mathlib.RingTheory.Valuation.Discrete.IsDiscreteValuationRing
+
+@[expose] public section
+
 
 /-! A height-one prime on a normal Noetherian domain yields an order function. -/
 noncomputable section

@@ -1,4 +1,9 @@
-import RPH.ModelHeightPencil
+module
+
+public import RPH.ModelHeightPencil
+
+@[expose] public section
+
 
 /-! A global section which freely generates sections over every subopen
 provides a trivialization in the sense of the fixed-field input. -/

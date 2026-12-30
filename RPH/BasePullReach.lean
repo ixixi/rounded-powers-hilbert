@@ -1,5 +1,10 @@
-import RPH.BasePullLog
-import RPH.BasePullVertical
+module
+
+public import RPH.BasePullLog
+public import RPH.BasePullVertical
+
+@[expose] public section
+
 
 /-! Apply the pole equations with one pulled-back vertical correction.
 Its section and the logarithmic frames are fixed before localization. -/

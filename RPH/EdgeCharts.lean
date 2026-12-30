@@ -1,8 +1,13 @@
-import RPH.ChartCriteria
-import RPH.EdgeOne
-import RPH.EdgeTrace
-import RPH.EdgeSalem
-import RPH.EdgeInfinite
+module
+
+public import RPH.ChartCriteria
+public import RPH.EdgeOne
+public import RPH.EdgeTrace
+public import RPH.EdgeSalem
+public import RPH.EdgeInfinite
+
+@[expose] public section
+
 
 /-! Sharp examples using the same geometric inputs as the classification. -/
 noncomputable section

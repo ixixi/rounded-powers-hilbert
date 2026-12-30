@@ -1,4 +1,9 @@
-import RPH.BoxWidth
+module
+
+public import RPH.BoxWidth
+
+@[expose] public section
+
 
 /-! §6.2. The half-width subregion and the containing coordinate box. -/
 noncomputable section

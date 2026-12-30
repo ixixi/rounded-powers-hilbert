@@ -1,4 +1,9 @@
-import RPH.CoefficientLaurent
+module
+
+public import RPH.CoefficientLaurent
+
+@[expose] public section
+
 
 /-! The concrete Laurent rings and the coefficient lists used for
 the relative algebraic closure argument. -/

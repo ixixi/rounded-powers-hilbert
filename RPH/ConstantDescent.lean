@@ -1,5 +1,10 @@
-import RPH.ConstantEquations
-import RPH.ConstantRing
+module
+
+public import RPH.ConstantEquations
+public import RPH.ConstantRing
+
+@[expose] public section
+
 
 /-! Relative algebraic closedness of the torus map is detected over
 its field of definition. The numerator and the polynomial relation

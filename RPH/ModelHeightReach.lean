@@ -1,5 +1,10 @@
-import RPH.ModelHeightInside
-import RPH.LogUniform
+module
+
+public import RPH.ModelHeightInside
+public import RPH.LogUniform
+
+@[expose] public section
+
 
 /-! Assemble all arithmetic inputs on one resolved cover. The chosen
 logarithmic frame and the first base frame are independent of the pole

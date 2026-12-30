@@ -1,5 +1,10 @@
-import RPH.RootObstruction
-import RPH.GenericDominance
+module
+
+public import RPH.RootObstruction
+public import RPH.GenericDominance
+
+@[expose] public section
+
 
 /-! The arithmetic input to the geometric splitting problem. -/
 noncomputable section

@@ -1,5 +1,10 @@
-import RPH.LabelTransportRoots
-import Mathlib.Tactic.LinearCombination
+module
+
+public import RPH.LabelTransportRoots
+public import Mathlib.Tactic.LinearCombination
+
+@[expose] public section
+
 
 /-! The two lifts of the ordinary value of x + 1/x, followed by Nth roots. -/
 noncomputable section

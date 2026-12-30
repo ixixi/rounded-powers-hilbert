@@ -1,4 +1,9 @@
-import RPH.LogReduction
+module
+
+public import RPH.LogReduction
+
+@[expose] public section
+
 
 /-! Read the finite and reciprocal projective coordinates directly in
 the common function field, then pass them to the actual stalks. -/

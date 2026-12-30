@@ -1,6 +1,11 @@
-import RPH.SimplePrimeGoal
-import RPH.SimplePrimeModel
-import RPH.SimplePrimeCount
+module
+
+public import RPH.SimplePrimeGoal
+public import RPH.SimplePrimeModel
+public import RPH.SimplePrimeCount
+
+@[expose] public section
+
 
 /-! Observe the full rational function field in the same ring of germs
 and specialize the reciprocal coordinate to the reciprocal integer. -/

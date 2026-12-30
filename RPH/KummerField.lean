@@ -1,4 +1,9 @@
-import RPH.KummerAction
+module
+
+public import RPH.KummerAction
+
+@[expose] public section
+
 
 /-! Counting embeddings of the actual field of roots. -/
 noncomputable section

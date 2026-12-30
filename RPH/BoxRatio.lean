@@ -1,4 +1,9 @@
-import RPH.BoxWidth
+module
+
+public import RPH.BoxWidth
+
+@[expose] public section
+
 
 /-! A signed correction to every facet. Translating the smaller set of rows
   puts them inside the original box. A fixed-width strip controls the ratio. -/

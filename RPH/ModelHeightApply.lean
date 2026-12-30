@@ -1,4 +1,9 @@
-import RPH.ModelHeightConclude
+module
+
+public import RPH.ModelHeightConclude
+
+@[expose] public section
+
 
 /-! Application on a fixed dense affine chart. All geometric tests are
 stated for points of the chart, independently of the observation times.

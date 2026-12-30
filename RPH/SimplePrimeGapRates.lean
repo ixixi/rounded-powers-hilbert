@@ -1,4 +1,9 @@
-import RPH.SimplePrimeGapSlices
+module
+
+public import RPH.SimplePrimeGapSlices
+
+@[expose] public section
+
 
 /-! Reassembling the residue estimates in the time variable of the
 exceptional base, without any recurrence assumption on the offsets. -/

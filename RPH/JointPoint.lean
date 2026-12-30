@@ -1,5 +1,10 @@
-import RPH.JointHigher
-import RPH.JointInertia
+module
+
+public import RPH.JointHigher
+public import RPH.JointInertia
+
+@[expose] public section
+
 /-! One rational point on the diagonal works simultaneously for all the other factors. -/
 noncomputable section
 open Polynomial Equiv RPH.Groups

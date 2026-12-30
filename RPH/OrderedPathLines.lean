@@ -1,4 +1,9 @@
-import RPH.OrderedLines
+module
+
+public import RPH.OrderedLines
+
+@[expose] public section
+
 
 /-! Keep the actual coefficient loop returned by simultaneous continuation.
 This lets the coefficient map and all the ordered lifts be evaluated at

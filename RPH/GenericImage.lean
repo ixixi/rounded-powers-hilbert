@@ -1,4 +1,9 @@
-import RPH.GenericTranslation
+module
+
+public import RPH.GenericTranslation
+
+@[expose] public section
+
 
 /-! The translated monomials in the same image, including the choice of
 a complex-place representative. -/

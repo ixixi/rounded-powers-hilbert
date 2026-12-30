@@ -1,6 +1,11 @@
-import RPH.BasePointsHeight
-import RPH.BasePullHeight
-import RPH.BaseModel
+module
+
+public import RPH.BasePointsHeight
+public import RPH.BasePullHeight
+public import RPH.BaseModel
+
+@[expose] public section
+
 
 /-! Parameter points on the chosen smooth model. In particular all
 specializations on covering charts project to the same points eventually. -/

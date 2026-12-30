@@ -1,4 +1,9 @@
-import RPH.CoefficientBounds
+module
+
+public import RPH.CoefficientBounds
+
+@[expose] public section
+
 
 /-! The certificate is homogeneous even at the fixed bidegree used in its Sylvester determinant. -/
 noncomputable section

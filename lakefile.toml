@@ -54,3 +54,7 @@ globs = ["TauCetiRPH.+"]
 name = "RPHRelative"
 srcDir = "vendor/relative"
 globs = ["RPHRelative.+"]
+
+[[lean_lib]]
+name = "PalomarRPH"
+globs = ["PalomarRPH.+"]

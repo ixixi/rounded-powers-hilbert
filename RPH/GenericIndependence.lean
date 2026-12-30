@@ -1,4 +1,9 @@
-import RPH.GenericObservations
+module
+
+public import RPH.GenericObservations
+
+@[expose] public section
+
 
 /-! Independence over a field of moving coefficients, first on a stable subsequence. -/
 noncomputable section

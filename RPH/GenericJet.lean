@@ -1,4 +1,9 @@
-import RPH.GenericBasis
+module
+
+public import RPH.GenericBasis
+
+@[expose] public section
+
 
 /-! The degree-one part of the translation in the original, finite box.
 The remainder can be an arbitrary combination two or more degrees lower. -/

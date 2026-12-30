@@ -1,5 +1,10 @@
-import RPH.LocalFinite
-import RPH.BoundaryDegree
+module
+
+public import RPH.LocalFinite
+public import RPH.BoundaryDegree
+
+@[expose] public section
+
 
 /-! The degree obstruction on any residue class and for any projection.
 The dimension inequality is only needed for the first pullback. -/

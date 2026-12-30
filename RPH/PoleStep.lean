@@ -1,4 +1,9 @@
-import RPH.PoleStepChart
+module
+
+public import RPH.PoleStepChart
+
+@[expose] public section
+
 
 /-! The local inequalities through the actual pole divisor, on the
 same model at every good place and before any power is taken. -/

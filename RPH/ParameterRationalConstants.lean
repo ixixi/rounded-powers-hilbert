@@ -1,4 +1,9 @@
-import RPH.ParameterRationalField
+module
+
+public import RPH.ParameterRationalField
+
+@[expose] public section
+
 
 /-! The larger function field is the compositum of the rational
 function field of the closure with the number field. -/

@@ -1,5 +1,10 @@
-import RPH.HeightBigFrame
-import RPH.HeightBigCoordinates
+module
+
+public import RPH.HeightBigFrame
+public import RPH.HeightBigCoordinates
+
+@[expose] public section
+
 
 /-! Recover all coordinates from a nonvanishing section on the affine
 chart. This applies to the same sections used in the height estimate. -/

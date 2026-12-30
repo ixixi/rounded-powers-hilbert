@@ -1,4 +1,9 @@
-import RPH.LogSmooth
+module
+
+public import RPH.LogSmooth
+
+@[expose] public section
+
 
 /-! Rank and scalar maps of the stalk differential basis, determined
 by the generic point and the given finite extension of Laurent fields. -/

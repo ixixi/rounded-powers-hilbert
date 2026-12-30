@@ -1,4 +1,9 @@
-import RPH.PoleStepCost
+module
+
+public import RPH.PoleStepCost
+
+@[expose] public section
+
 
 /-! On a corrected chart, the power clearing the pole is itself a
 multiple of the pole equation. The boundary contributes a unit. -/

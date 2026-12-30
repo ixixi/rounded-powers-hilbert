@@ -1,5 +1,10 @@
-import RPH.SimplePrimeApply
-import RPH.SimplePrimeConclude
+module
+
+public import RPH.SimplePrimeApply
+public import RPH.SimplePrimeConclude
+
+@[expose] public section
+
 
 /-! The parameter sequence is fixed before choosing any initial set of places.
 After enlargement, both applications use precisely the same sections. -/

@@ -1,4 +1,9 @@
-import RPH.OrderedFamilyProduct
+module
+
+public import RPH.OrderedFamilyProduct
+
+@[expose] public section
+
 
 /-! Omitting one independent lift identifies every product component
 with a finite free algebra of rank (s+1)! N^s. -/

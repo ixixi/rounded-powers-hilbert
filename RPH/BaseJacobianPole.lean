@@ -1,5 +1,10 @@
-import RPH.BaseJacobianInterior
-import RPH.BaseJacobianOrder
+module
+
+public import RPH.BaseJacobianInterior
+public import RPH.BaseJacobianOrder
+
+@[expose] public section
+
 
 /-! At a horizontal pole all nonzero elements of the base field are
 units, so the pulled back corrected base factor is a unit. Transfer

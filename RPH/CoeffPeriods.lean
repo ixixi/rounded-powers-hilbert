@@ -1,4 +1,9 @@
-import RPH.CoeffRank
+module
+
+public import RPH.CoeffRank
+
+@[expose] public section
+
 
 /-! Periodicity of the row spaces and identification of the first exceptional exponent. -/
 noncomputable section

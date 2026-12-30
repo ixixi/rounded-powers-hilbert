@@ -1,5 +1,10 @@
-import RPH.SplitComparison
-import RPH.SplitRoot
+module
+
+public import RPH.SplitComparison
+public import RPH.SplitRoot
+
+@[expose] public section
+
 
 /-! Corollary SPLIT and the root input to the moving-field argument. -/
 noncomputable section
