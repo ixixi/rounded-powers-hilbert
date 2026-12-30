@@ -82,6 +82,7 @@ import RPH.BoundaryOrderOuter
 import RPH.BoundaryPoints
 import RPH.BoundaryPointsDegree
 import RPH.BoundaryPointsImage
+import RPH.BoundaryPullbacks
 import RPH.BoundaryThreshold
 import RPH.BoundaryTrace
 import RPH.BoundaryWitness
@@ -109,6 +110,8 @@ import RPH.BranchCriterion
 import RPH.Capture
 import RPH.CaptureAll
 import RPH.Center
+import RPH.CenterDiagonal
+import RPH.CenterDiagonalNormalize
 import RPH.CenterDistance
 import RPH.CenterExclusion
 import RPH.CenterNonzero
@@ -146,6 +149,9 @@ import RPH.CoeffResidue
 import RPH.CoeffRobust
 import RPH.CoeffRows
 import RPH.CoeffSums
+import RPH.CoeffUnion
+import RPH.CoeffUnionData
+import RPH.CoeffUnionFinite
 import RPH.CoeffWindows
 import RPH.CoefficientApplication
 import RPH.CoefficientBounds
@@ -216,10 +222,14 @@ import RPH.EdgeResult
 import RPH.EdgeSalem
 import RPH.EdgeTrace
 import RPH.EdgeTraceRoot
+import RPH.ExampleSupplement
 import RPH.Examples
 import RPH.Exchange
 import RPH.FactorAdditive
 import RPH.FactorApply
+import RPH.FactorCenter
+import RPH.FactorCenterNonzero
+import RPH.FactorCenterSamples
 import RPH.FactorCompact
 import RPH.FactorConjugates
 import RPH.FactorGeneric
@@ -844,6 +854,7 @@ import RPH.PowerFamily
 import RPH.PowerRegularity
 import RPH.Powers
 import RPH.PrimePower
+import RPH.PrimeSupplement
 import RPH.PrimitiveAction
 import RPH.PrimitiveGalois
 import RPH.Product

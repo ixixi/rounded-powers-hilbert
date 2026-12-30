@@ -189,8 +189,8 @@ sufficiently late index of the rounded sequence for each fixed cover.
 
 Bary-Soroker, Garzoni and Matei \cite[Theorem 1.1]{BGM}
 prove density-one irreducibility under GRH and a pullback condition
-for a fixed polynomial specialized at integer bases raised to
-independently varying exponents.
+for a fixed polynomial specialized at integer bases of absolute value
+greater than one, with independently varying exponents.
 
 For ordinary power sums with distinct positive exponents,
 Mel\'anov\'a, Sturmfels and Winter \cite[Proposition 3]{MSW}
@@ -244,8 +244,9 @@ $\alpha_i b^m$, $b$ an integer & independence of $1,\alpha_1,\ldots,\alpha_k$ & 
 Section~\ref{rph:SIMPLE} returns to the height argument of
 Section~\ref{sec:poles}. Adding one divisor lets us estimate prime
 multiplicities for polynomial values at the same integer points.
-The applications include the floor difference above and the
-discriminants of the root fields of the opening quintics.
+We apply the estimate to the floor difference above and to the
+discriminants of the root fields of the two rounded quintics in
+Section~\ref{rph:GROUP}.
 
 
 \begin{figure}[!htbp]
@@ -359,12 +360,13 @@ $m$. Every distance in the infimum then exceeds $\exp(2c_Tm)$,
 giving the strict inequality even after taking the infimum.
 \end{proof}
 
-To prove $\U$ we can work throughout with little-oh bounds.
-If it fails, fix $B,D$ witnessing the failure and choose successively
-$\eta=1/j$ and a lower cutoff greater than the last chosen time.
-The resulting strictly increasing counterexample times satisfy
+To prove $\U_I$ for any centers, we can work with little-oh bounds.
+If it fails, fix $B,D$ witnessing the failure. For $j=1,2,\ldots$
+take $\eta=1/j$ and a cutoff beyond the previous time. Keep the
+field, polynomial and point witnessing failure at the chosen $m\in I$.
+At these strictly increasing times we have
 \begin{equation}\label{eq:small}
- L_m(z)=o(m),\qquad h(F_m)=o(m),\qquad d(K_m)=o(m)
+ L_m(z_m)=o(m),\qquad h(F_m)=o(m),\qquad d(K_m)=o(m)
 \end{equation}
 by nonnegativity. On every subsequence we retain the actual time $m$
 as denominator. Once the degree and a nonzero coefficient position
@@ -410,8 +412,8 @@ Every term of $P_v$ grows at $v$.
 Now allow general centers. The field $\K$ can be any fixed finite
 Galois extension of $\Q$ in $\C$. Use a common $M$ and a free, Galois-stable
 group $\langle g_1,\ldots,g_s\rangle\subset\K^\times$ with the
-displayed elements as basis. For each $c$ suppose that a vector
-$P_*(t)$ of Laurent polynomials over $\K$ satisfies
+displayed elements as basis. For each representative $0\le c<M$
+suppose that a vector $P_*(t)$ of Laurent polynomials over $\K$ satisfies
 \[
              \alpha_{Mn+c}=P_*(t_n)+O(1).
 \]
@@ -431,10 +433,10 @@ Conversely the same formulas apply to any equivariant family at
 infinity, by taking the identity chart as $P_*$.
 
 In this setting the error bounds just proved still hold, since
-$\sigma_v P_v(t_n)=P_*(t_n)$ at infinity. We can work with the exact
-centers $P_*(t_n)$ throughout. In particular the centers have size
-at most $e^{O(n)}$. The new point is that a term may stay bounded
-at its own place. Only the places where it grows enter the comparison.
+$\sigma_v P_v(t_n)=P_*(t_n)$ at infinity. Work on each class
+with the exact centers $P_*(t_n)$, which have size at most
+$e^{O(n)}$. A term may now stay bounded at its own place.
+Only the places where it grows enter the comparison.
 
 Write $P_v(t)=\sum_u p_{v,u}t^u$, filling missing coefficients by zero.
 At places where the same character grows, compare the coefficients by
@@ -598,14 +600,15 @@ For one such $T$ the count is $(b/M)H+O(1)$. Thus $b/M$ is the largest
 upper density of visits to a fixed thin set.
 \end{theorem}
 
-For the last assertion, Proposition~\ref{rph:AVOID} leaves only
-finitely many visits on $I$, and the failed classes contribute at most
-$b$ visits per complete block of $M$ times. Their common thin set
-realizes this bound on each block. We prove the assertion about
-failed classes in Section~\ref{rph:NEC}. For the positive assertion,
-apply the proof of sufficiency to the centers reindexed on each
-successful class and then use the finite union rule. On reindexing,
-the exact model is $P_*(t_n)$ with period one and the same group.
+On a successful class use $n$ as the index and $P_*(t_n)$ as the
+center. This model has period one. Sufficiency on that class and
+the finite union rule give $\U_I(\alpha)$. On each failed class,
+Section~\ref{rph:NEC} gives a thin set containing the entire window
+of width $C$. Their union is thin and accounts for all $b$ failed
+times in every complete block of $M$ times. For any fixed bounded
+rounding, take $C$ to be its error bound. Proposition~\ref{rph:AVOID}
+allows only finitely many visits on $I$ to any fixed thin set,
+including this union. The final incomplete block contributes at most $M$ visits.
 
 \begin{proposition}[Finite test]\label{rph:KUM}
 In each residue class choose one rational projection with kernel $W$.
@@ -1169,16 +1172,18 @@ To compute $h_A$ use all products of one section from each coordinate
 pair. Their maximum norm at each place is the product of the maxima.
 Thus $h_A(y_n)$ is the sum of the heights of the pairs $[1:w]$
 for the individual entries $w$ of $x(b'_n),t_n,Z_n$. The first
-group contributes $o(n)$ by smallness of the parameters. Since
-$g_1$ has infinite order, $h([1:g_1])>0$ by Northcott's theorem, and
-$h([1:t_n])\ge n h([1:g_1])$ eventually dominates this contribution.
-Each other pair has height at most that of its tuple. Put
+group contributes $o(n)$ by smallness of the parameters. Each
+other pair has height at most that of its tuple, so $h_A(y_n)=O(n)$
+even when $s=0$. For a sharper estimate suppose $s>0$. Since $g_1$
+has infinite order, $h([1:g_1])>0$ by Northcott's theorem, and
+$h([1:t_n])\ge n h([1:g_1])$ eventually dominates the first group. Put
 $H_t=h([1:t_n])$ and $H_Z=h([1:Z_n])$. Eventually
 \[
  h_A(y_n)\le (1+s)H_t+lH_Z
       =O\bigl(1+h_{B_0}(b'_n)+H_t+H_Z\bigr)=O(n)
 \]
 for any fixed projective embedding of $B_0$.
+
 \smallskip\noindent\emph{The counting term.}
 In the chosen proper model the count adds
 $\log\#\kappa(v)/[\K:\Q]$ once per prime $v\notin S$ where the reduction
@@ -1643,7 +1648,8 @@ degree and height $o(m)$ is eventually nonzero at $z$. Divide
 by one nonzero scalar coefficient, multiply the resulting polynomials
 over all embeddings of $K_m$ and apply the rational result. The
 product is rational, and each coefficient has height $o(m)$ by
-the bounded number of sums and products.
+the bounded number of sums and products. This argument imposes
+no bound on the discriminants of the fields.
 
 Make the same normalization on the \emph{entire} polynomial $F_m$
 in $Y,H$ before making it monic. Write $F_m/b=\sum_{i=0}^d f_i(Y)H^i$
@@ -2489,8 +2495,10 @@ The rank assertion was proved in Section~\ref{rph:RANK}.
 \end{proof}
 \subsection{Power sums with gaps and with vector coefficients}\label{rph:SPARSE}
 
-We first allow gaps between the surviving exponents and then let
-several powers contribute to each output.
+Lemma~\ref{lem:sparse} allows the gaps between exponents in
+Theorem~\ref{rph:THRESH}. Lemma~\ref{lem:mixed} allows several
+powers in each output and gives the geometric input for
+Section~\ref{rph:COEFFICIENTS}.
 In both cases we verify the field criterion of Section~\ref{rph:GEOM}
 over $\C$. For a map $F$ with source a torus and Laurent ring $R$,
 it suffices to prove algebraic independence of the outputs and
@@ -2798,8 +2806,9 @@ column $a$ preserves both bounds on every entry of $q$, as in
 Figure~\ref{fig:minor}. Also $q C_a=D_a H$ has upper bound $U$.
 
 \smallskip\noindent\emph{Two omitted columns on the product-one torus.}
-In (ii) we can omit a further column $b\ne a$ while retaining rank
-$p$, since $p<n-1$. Give $y_a$ weight $1$, $y_b$ weight $-1$ and
+In (ii) choose $p$ independent columns among the $C_i$ with
+$i\ne a$. Since $p<n-1$, some $b\ne a$ lies outside this choice.
+Give $y_a$ weight $1$, $y_b$ weight $-1$ and
 all other coordinates weight zero. Thus $\omega(y^\nu)=\nu_a-\nu_b$
 is well defined under the product relation. Set $D_n=0$ on the
 Laurent ring in the first $n-1$ variables. For all $i$ we have
@@ -2907,12 +2916,12 @@ several places. The divisibility defining $J_c$ ensures that its
 coefficient agrees at those places.
 
 \paragraph{Exactly which classes pass.}
-If $p_c<r$, choose as coordinates the same three types of bases
-as in Section~\ref{rph:RANK}. For a Pisot nonunit the characters
-in \eqref{eq:sparse} give independent variables. For a Pisot
-unit their product is one. For a Salem number one takes one variable
-per reciprocal pair. All coefficients in the original sum are nonzero
-and the $ND_i/\delta$ are distinct positive integers.
+Suppose $p_c<r$. Write $y_j=t^{v_j}$ in \eqref{eq:sparse}.
+By Section~\ref{rph:RANK} these $y_j$ are independent coordinates
+for a Pisot nonunit. For a Pisot unit their product is one and
+any $d-1$ of them are independent. For a Salem number choose one
+$y_j$ per reciprocal pair. All coefficients in the original sum
+are nonzero and the $ND_i/\delta$ are distinct positive integers.
 Lemma~\ref{lem:sparse} gives \eqref{eq:G} in all three cases.
 If $p_c>r$, the target has larger dimension than the torus.
 If $p_c=r$, either dominance already fails or the dominant map at
@@ -3493,8 +3502,10 @@ ranges:
 \end{corollary}
 \begin{proof}
 There is one block, so independence amounts to the degree bound
-in the first row. Assume it holds and $r<\infty$. Expand in the
-$F$-basis $1,X,\ldots,X^{h-1}$ and project onto its first component.
+in the first row. Now suppose $r<\infty$ and $k\le[\Q(X):\Q]$.
+Multiplication by $X^c$ preserves the $\Q$-independence of
+$1,X,\ldots,X^{k-1}$. Expand in the $F$-basis $1,X,\ldots,X^{h-1}$
+and project onto its first component.
 This projection preserves $X^{c+i}$ if $h\mid c+i$ and kills it
 otherwise. Since the $k$ consecutive powers are independent over
 $\Q$, we get
@@ -3513,8 +3524,9 @@ the two rounding errors.
 
 For $X=\sqrt{1+\sqrt3}$ the square is a Pisot nonunit of degree two.
 Its norm is $-2$, so it cannot be a square in $\Q(\sqrt3)$.
-Thus $X$ has degree four and has $-X$ as a conjugate. Consequently
-$h=r=2$. Two adjacent times pass. For three, the test reads
+Thus $X$ has degree four and $-X$ is a conjugate. Its modulus
+excludes both Pisot and Salem at exponent one, so $h=r=2$.
+Two adjacent times pass. For three, the test reads
 \[
   \begin{array}{@{}cccc@{}}
    \toprule
@@ -3536,8 +3548,10 @@ For the centers $\alpha_i b^m$ the test reduces to
 \]
 Indeed $h=r=1$ and $F=\Q$. For a single column the absence of any
 nonzero rational row with rational value gives both requirements of
-Theorem~\ref{rph:COEFF}. For $0<\alpha_i<1$ the floor records the
-first $m$ digits after the radix point, with leading zeros allowed.
+Theorem~\ref{rph:COEFF}. For $0<\alpha_i<1$ choose the base-$b$
+expansion without a tail of digits $b-1$. Padded on the left with
+zeros to length $m$, the floor records the first $m$ digits after
+the radix point.
 
 \paragraph{One expansion.}
 If $\alpha>0$ is algebraic and irrational, let $D_m=\fl{\alpha b^m}$.
@@ -3588,15 +3602,16 @@ $L_T(a)=\sum_{p\notin T}e_p\log p$.
 
 \begin{mainthm}[Simple prime divisors]\label{rph:S1}
 Take the centers of Section~\ref{rph:COEFFICIENTS} under
-\eqref{eq:independent}. Restrict to the good classes, namely
-$p_c<r(X)$ for finite threshold, and all times for infinite threshold.
-Take $z_m\in\Z^k$ with $L_m(z_m)=o(m)$. Let $G_m\in\Z[Y_1,\ldots,Y_k]$ be nonzero
-and squarefree over $\overline{\Q}$, of bounded total degree and with
-coefficient absolute values at most $e^{o(m)}$.
+\eqref{eq:independent}. Call a time $m$ good if $p_c<r(X)$ for
+$c=m\bmod h$ at finite threshold. At infinite threshold all times
+are good. At the good times take $z_m\in\Z^k$ with $L_m(z_m)=o(m)$
+and nonzero $G_m\in\Z[Y_1,\ldots,Y_k]$ squarefree over
+$\overline{\Q}$, of bounded total degree and with coefficient
+absolute values at most $e^{o(m)}$.
 
 Use the lattice of Section~\ref{rph:COEFFICIENTS}. Include in $T$
 every rational prime below a place at which some $g_j$ is a nonunit.
-Then $a_m=G_m(z_m)$ is eventually nonzero, and
+Along the good times $a_m=G_m(z_m)$ is eventually nonzero and
 \begin{equation}\label{eq:simple}
  \log B(a_m)=L_T(a_m)+o(m)
  \qquad(B=R_1,\operatorname{sf},\operatorname{rad}).
@@ -3842,9 +3857,11 @@ now gives~\eqref{eq:twin}.
 \subsection{Recovering the untruncated sum}\label{rph:PRIMECLASS}
 
 \begin{proof}[Proof of Theorem~\ref{rph:S1}]
+Outside the good classes extend $z_m$ by the floor vector and
+$G_m$ by the constant $1$. This preserves the bounds and squarefreeness.
 Fix a good class $m=Mn+c$ of the lattice period. Start on any
-infinite subsequence of that class. We use the extractions in
-Section~\ref{rph:PARAM} for two sets of parameters together.
+infinite subsequence of that class. Apply Section~\ref{rph:PARAM}
+to two sets of parameters together.
 \[
 \begin{array}{@{}ll@{}}
  \toprule
@@ -3864,9 +3881,9 @@ By Lemma~\ref{lem:reduced} the same properties hold for
 \[
              G=F(\Psi_b(t,Z))\in E[t^{\pm1},Z].
 \]
-Its value is eventually $a_m$. Apply Proposition~\ref{prop:twin}
-starting with $S_0$ consisting of the infinite places and those above
-$T$.
+Its value is eventually $a_m$. Thus the integer sequence in
+Proposition~\ref{prop:twin} is now $a_{Mn+c}$. Start with $S_0$
+consisting of the infinite places and those above $T$.
 
 \paragraph{The places added to $S_0$.}
 At each of the finitely many $v\in S\setminus S_0$, all $g_i$
@@ -3896,7 +3913,9 @@ These estimates hold on a further subsequence of every initial
 subsequence. Any violation would persist with a fixed positive
 margin after division by $m$ on some subsequence, or give infinitely
 many zero values. Both alternatives are impossible. There are only
-finitely many classes to join.
+finitely many classes to join. Applying the displayed bound to the
+resulting estimate for the radical gives the $o(m)$ bound on repeated
+prime factors outside $T$ over all good times.
 \end{proof}
 
 \begin{example}[A prime that must be excluded]\label{rph:NONUNIT}
@@ -3942,18 +3961,18 @@ Put $\rho=\max_{i>1}|\beta_i|$ and
 \]
 We use a finite Galois number field containing $\beta$, with the
 normalization of Section~\ref{rph:TOR}. Only finitely many places
-contribute. For Pisot $\beta$, eventually $b_j\in\{0,-1\}$ since the other conjugates
-have modulus less than one.
-Here is the prediction at each time, irrespective of the frequency
-of the three alternatives.
+contribute. Now suppose that $\beta$ is Pisot. Eventually
+$b_j\in\{0,-1\}$ since the other conjugates have modulus less than
+one. At each multiple $m=hn$ the observed offsets determine the
+main term, regardless of how often each case occurs. We have
+$\log B(D_m)=n\,s(b_1,b_2)+o(m)$, where
 \begin{equation}\label{eq:delta}
- \log B(D_m)=n
+ s(b_1,b_2)=
  \begin{cases}
   \log\beta & b_1=-1,\\
   \log(\beta\rho) & b_1=0,\quad b_2=-1,\\
-  \log(\beta\rho)-\Delta & b_1=b_2=0
+  \log(\beta\rho)-\Delta & b_1=b_2=0.
  \end{cases}
- +o(m).
 \end{equation}
 All displayed slopes are strictly positive. Thus $D_m$ eventually
 has a prime divisor of multiplicity one in every case.
@@ -4113,9 +4132,9 @@ $I_m=[\mathcal O_{K_m}:\Z[\alpha_m]]$. Then
  \log I_m&=o(m).
 \end{aligned}
 \]
-For either of the two quintics in the introduction the logarithm
-of the absolute discriminant of the degree-five root field therefore
-has main term $20m\log(3/2)$.
+For each of the two rounded quintics in Section~\ref{rph:GROUP},
+the logarithm of the absolute discriminant of the degree-five
+root field has main term $20m\log(3/2)$.
 \end{corollary}
 
 \begin{proof}
@@ -4165,8 +4184,9 @@ roots and nonzero coefficients, and $r(3/2)=\infty$.
 \section{Finite checks and scope of verification}\label{app:checks}
 
 \paragraph{The geometric-series quintic.}
-For $1\le m\le 10000$ we tested the first quintic of the introduction
-using the coefficients $\fl{3^{jm}/2^{jm}}$ by exact integer division.
+For $1\le m\le10000$ we tested the rounded geometric-series
+quintic from the introduction, computing $\fl{3^{jm}/2^{jm}}$
+by exact integer division.
 At each index there is a prime giving irreducible reduction and
 another giving squarefree factor degrees $2+3$. At $m=1$ the
 polynomial is $x^5+x^4+2x^3+3x^2+5x+7$ and the two primes are
@@ -4415,7 +4435,7 @@ Whole windows & \texttt{Visits.all\_windows}, \texttt{Coeff.capture\_width}\\
 Adjacent times & \texttt{Coeff.times\_finite\_criterion},
   \texttt{Coeff.times\_infinite\_criterion}\\
 Leading digits & \texttt{Coeff.leading\_digits\_criterion}, \texttt{Digits.decimal}\\
-Simple primes & \texttt{Coeff.simple\_primes}, \texttt{Coeff.simple\_infinite}\\
+Simple primes & \texttt{Coeff.Data.simple\_primes\_on\_good}\\
 Difference of floors & \texttt{SimplePrime.Gap.finite\_threshold}, \texttt{SimplePrime.gap\_infinite}\\
 Root-field discriminants & \texttt{Disc.fields}, \texttt{Disc.quintics}\\
 \bottomrule
@@ -4423,7 +4443,10 @@ Root-field discriminants & \texttt{Disc.fields}, \texttt{Disc.quintics}\\
 \end{center}
 
 The prime estimates use the setup, the truncated inequality and
-factoriality. The assertions on the degree and Galois group of
+factoriality. For each prescribed admissible $T$ see
+\texttt{Coeff.Data.simple\_primes}. The absolute-value formula
+on one full-space class is \texttt{Coeff.Data.simple\_full}.
+The assertions on the degree and Galois group of
 the rounded families also use the two other inputs through
 Hilbert specialization.
 
@@ -4434,10 +4457,13 @@ The three root tests of Section~\ref{rph:UNIFORM} are equivalent to
 $\U$ by \texttt{RPH.uniform\_iff\_root\_exclusion},
 \texttt{RPH.uniform\_iff\_rational} and
 \texttt{RPH.uniform\_iff\_irreducible}. For general centers the
-corresponding four declarations have the suffix \texttt{At}. The proofs treat root orderings, resolvents and traces, including
-the bounds needed for each construction. Both the power basis
-construction and the volume proof (\texttt{RPH.BasisVolume.reduction})
-give the small basis. The code uses Kronecker substitution with
+corresponding four declarations have the suffix \texttt{At}.
+For the diagonal sequence in \eqref{eq:small}, see
+\texttt{RPH.not\_uniformOn\_iff}.
+\par The proofs treat root orderings, resolvents and traces, including
+the bounds for each construction. For the small basis there are
+two proofs. One uses a power basis, the other a volume estimate
+(\texttt{RPH.BasisVolume.reductionAt}). The code uses Kronecker substitution with
 Mignotte's bound for monic factors.
 
 \smallskip\noindent\emph{Thin sets and the boundary.}
@@ -4447,7 +4473,7 @@ of the induced extension of function fields. Descent holds for finite
 separable extensions in \texttt{RPH.Pointwise.Extension.descent}.
 The proofs include exponential avoidance from $\U$
 (\texttt{RPH.Covers.exponential}), the regular action of a Galois
-group through a primitive element (\texttt{RPH.Primitive.specialization})
+group through a primitive element (\texttt{RPH.Primitive.specialization\_on})
 and the necessity argument using the finite normalization
 (\texttt{RPH.Pointwise.necessity}). For surjective affine maps
 \texttt{RPH.PointAffine.thin\_pull} treats all rational points.
@@ -4458,12 +4484,19 @@ infinite subsequence at even times. For the same translate,
 \texttt{RPH.BoundaryPoints.threshold} proves thinness of the full
 image on splitting-field points, its cylinder and the restriction
 to rational points.
+\par For an arbitrary class and a projection to dimension $s>0$,
+the degree calculation is \texttt{GeometricField.pullback\_degree}.
+Its application to squaring gives the obstruction to \eqref{eq:G}
+in \texttt{GeometricField.square\_obstruction}. The classification
+also detects failure directly by a sign change.
 
 \smallskip\noindent\emph{Local models and genericity.}
 The development constructs the Galois field, torus and rational
 projection, allows each prescribed multiple of the torsion exponent
 (\texttt{RPH.Frame.exists\_at}) and bounds the projected shifts.
-The finite criterion \texttt{RPH.GeometricField.finite\_criterion}
+For a finite list of Laurent models, \texttt{RPH.Main.laurent\_result}
+combines the tests, the windows and the visit counts.
+\par The finite criterion \texttt{RPH.GeometricField.finite\_criterion}
 uses the geometric generic fiber, the finite \'etale algebra of roots
 and the norm argument in Proposition~\ref{rph:KUM}.
 The proof with prime divisors is \texttt{RPH.Kummer.principal\_tests}.
@@ -4521,9 +4554,10 @@ the two limits. The local factor two and the estimates for the
 half-width boxes are proved in \texttt{RPH.IntegralSharp.arch\_bound}
 and \texttt{RPH.BoxHalf.middle\_error}. The finite tests are chosen
 before the rounding.
-The proof using the product over embeddings, the short basis from
-volume estimates and the local compactness bound for factors is
-\texttt{RPH.Main.by\_conjugates}.
+For general centers \texttt{RPH.Main.by\_conjugatesAt} combines
+the product over embeddings, the short basis from volume estimates
+and the additive height bound for monic factors obtained by local
+compactness.
 
 \smallskip\noindent\emph{The three power-sum families.}
 The threshold proof includes \eqref{eq:rank}, \eqref{eq:powers}

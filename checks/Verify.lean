@@ -2004,6 +2004,14 @@ import RPH
 #print RPH.BoundaryPoints.thin_image
 #print axioms RPH.BoundaryPoints.thin_image
 
+#check RPH.GeometricField.pullback_degree
+#print RPH.GeometricField.pullback_degree
+#print axioms RPH.GeometricField.pullback_degree
+
+#check RPH.GeometricField.square_obstruction
+#print RPH.GeometricField.square_obstruction
+#print axioms RPH.GeometricField.square_obstruction
+
 #check RPH.Boundary.Occurs
 #print RPH.Boundary.Occurs
 #print axioms RPH.Boundary.Occurs
@@ -2835,6 +2843,46 @@ import RPH
 #check RPH.uniformAt_powers
 #print RPH.uniformAt_powers
 #print axioms RPH.uniformAt_powers
+
+#check RPH.Trial.chargeAt
+#print RPH.Trial.chargeAt
+#print axioms RPH.Trial.chargeAt
+
+#check RPH.Trial.chargeAt_powers
+#print RPH.Trial.chargeAt_powers
+#print axioms RPH.Trial.chargeAt_powers
+
+#check RPH.not_uniformOn_at_degree_iff
+#print RPH.not_uniformOn_at_degree_iff
+#print axioms RPH.not_uniformOn_at_degree_iff
+
+#check RPH.not_uniformOn_iff
+#print RPH.not_uniformOn_iff
+#print axioms RPH.not_uniformOn_iff
+
+#check RPH.not_uniformAt_iff
+#print RPH.not_uniformAt_iff
+#print axioms RPH.not_uniformAt_iff
+
+#check RPH.Primitive.specialization_on
+#print RPH.Primitive.specialization_on
+#print axioms RPH.Primitive.specialization_on
+
+#check RPH.Trial.position
+#print RPH.Trial.position
+#print axioms RPH.Trial.position
+
+#check RPH.Trial.normalized_position
+#print RPH.Trial.normalized_position
+#print axioms RPH.Trial.normalized_position
+
+#check RPH.Trial.sublinear_coeff
+#print RPH.Trial.sublinear_coeff
+#print axioms RPH.Trial.sublinear_coeff
+
+#check RPH.not_uniformOn_normalized
+#print RPH.not_uniformOn_normalized
+#print axioms RPH.not_uniformOn_normalized
 
 #check RPH.Covers.distanceAt
 #print RPH.Covers.distanceAt
@@ -3979,6 +4027,134 @@ import RPH
 #check RPH.Coeff.Data.formula
 #print RPH.Coeff.Data.formula
 #print axioms RPH.Coeff.Data.formula
+
+#check RPH.LocalInput.shifted
+#print RPH.LocalInput.shifted
+#print axioms RPH.LocalInput.shifted
+
+#check RPH.LocalInput.passes
+#print RPH.LocalInput.passes
+#print axioms RPH.LocalInput.passes
+
+#check RPH.LocalInput.passes_mod
+#print RPH.LocalInput.passes_mod
+#print axioms RPH.LocalInput.passes_mod
+
+#check RPH.LocalInput.passes_shift
+#print RPH.LocalInput.passes_shift
+#print axioms RPH.LocalInput.passes_shift
+
+#check RPH.LocalInput.failed_windows
+#print RPH.LocalInput.failed_windows
+#print axioms RPH.LocalInput.failed_windows
+
+#check RPH.Main.laurent_result
+#print RPH.Main.laurent_result
+#print axioms RPH.Main.laurent_result
+
+#check RPH.LaurentSeed
+#print RPH.LaurentSeed
+#print axioms RPH.LaurentSeed
+
+#check RPH.LaurentSeed.mk
+#print RPH.LaurentSeed.mk
+#print axioms RPH.LaurentSeed.mk
+
+#check RPH.LaurentSeed.galois
+#print RPH.LaurentSeed.galois
+#print axioms RPH.LaurentSeed.galois
+
+#check RPH.LaurentSeed.incl
+#print RPH.LaurentSeed.incl
+#print axioms RPH.LaurentSeed.incl
+
+#check RPH.LaurentSeed.s
+#print RPH.LaurentSeed.s
+#print axioms RPH.LaurentSeed.s
+
+#check RPH.LaurentSeed.g
+#print RPH.LaurentSeed.g
+#print axioms RPH.LaurentSeed.g
+
+#check RPH.LaurentSeed.free
+#print RPH.LaurentSeed.free
+#print axioms RPH.LaurentSeed.free
+
+#check RPH.LaurentSeed.stable
+#print RPH.LaurentSeed.stable
+#print axioms RPH.LaurentSeed.stable
+
+#check RPH.LaurentSeed.p
+#print RPH.LaurentSeed.p
+#print axioms RPH.LaurentSeed.p
+
+#check RPH.LaurentSeed.real
+#print RPH.LaurentSeed.real
+#print axioms RPH.LaurentSeed.real
+
+#check RPH.LaurentSeed.value
+#print RPH.LaurentSeed.value
+#print axioms RPH.LaurentSeed.value
+
+#check RPH.LaurentSeed.value_injective
+#print RPH.LaurentSeed.value_injective
+#print axioms RPH.LaurentSeed.value_injective
+
+#check RPH.LaurentSeed.orbit
+#print RPH.LaurentSeed.orbit
+#print axioms RPH.LaurentSeed.orbit
+
+#check RPH.LaurentSeed.seed
+#print RPH.LaurentSeed.seed
+#print axioms RPH.LaurentSeed.seed
+
+#check RPH.LaurentSeed.seed_value
+#print RPH.LaurentSeed.seed_value
+#print axioms RPH.LaurentSeed.seed_value
+
+#check RPH.LaurentSeed.orbit_covers
+#print RPH.LaurentSeed.orbit_covers
+#print axioms RPH.LaurentSeed.orbit_covers
+
+#check RPH.LaurentSeed.evaluate
+#print RPH.LaurentSeed.evaluate
+#print axioms RPH.LaurentSeed.evaluate
+
+#check RPH.LaurentSeed.frame
+#print RPH.LaurentSeed.frame
+#print axioms RPH.LaurentSeed.frame
+
+#check RPH.LaurentSeed.transport
+#print RPH.LaurentSeed.transport
+#print axioms RPH.LaurentSeed.transport
+
+#check RPH.LaurentSeed.identity
+#print RPH.LaurentSeed.identity
+#print axioms RPH.LaurentSeed.identity
+
+#check RPH.LaurentSeed.input
+#print RPH.LaurentSeed.input
+#print axioms RPH.LaurentSeed.input
+
+#check RPH.LaurentSeed.input_center
+#print RPH.LaurentSeed.input_center
+#print axioms RPH.LaurentSeed.input_center
+
+#check RPH.Main.laurent_seed_result
+#print RPH.Main.laurent_seed_result
+#print axioms RPH.Main.laurent_seed_result
+
+#check RPH.LocalInput.finite_tests
+#print RPH.LocalInput.finite_tests
+#print axioms RPH.LocalInput.finite_tests
+
+#check RPH.Main.laurent_finite
+#print RPH.Main.laurent_finite
+#print axioms RPH.Main.laurent_finite
+
+#check RPH.Main.laurent_subunions
+#print RPH.Main.laurent_subunions
+#print axioms RPH.Main.laurent_subunions
 
 #check RPH.Coeff.capture_width
 #print RPH.Coeff.capture_width
@@ -6292,6 +6468,26 @@ import RPH
 #print RPH.Edge.trace_irreducible
 #print axioms RPH.Edge.trace_irreducible
 
+#check RPH.Coeff.quarticBase_minpoly
+#print RPH.Coeff.quarticBase_minpoly
+#print axioms RPH.Coeff.quarticBase_minpoly
+
+#check RPH.Coeff.quarticBase_degree_direct
+#print RPH.Coeff.quarticBase_degree_direct
+#print axioms RPH.Coeff.quarticBase_degree_direct
+
+#check RPH.Coeff.quarticBase_neg_conjugate
+#print RPH.Coeff.quarticBase_neg_conjugate
+#print axioms RPH.Coeff.quarticBase_neg_conjugate
+
+#check RPH.Coeff.quarticBase_first_by_conjugate
+#print RPH.Coeff.quarticBase_first_by_conjugate
+#print axioms RPH.Coeff.quarticBase_first_by_conjugate
+
+#check RPH.Coeff.quartic_frequency_by_conjugate
+#print RPH.Coeff.quartic_frequency_by_conjugate
+#print axioms RPH.Coeff.quartic_frequency_by_conjugate
+
 #check RPH.Examples.integral_trace
 #print RPH.Examples.integral_trace
 #print axioms RPH.Examples.integral_trace
@@ -6379,6 +6575,78 @@ import RPH
 #check RPH.Factor.uniform
 #print RPH.Factor.uniform
 #print axioms RPH.Factor.uniform
+
+#check RPH.BasisVolume.reductionAt
+#print RPH.BasisVolume.reductionAt
+#print axioms RPH.BasisVolume.reductionAt
+
+#check RPH.Factor.rational_rootsAt
+#print RPH.Factor.rational_rootsAt
+#print axioms RPH.Factor.rational_rootsAt
+
+#check RPH.Factor.root_exclusionAt
+#print RPH.Factor.root_exclusionAt
+#print axioms RPH.Factor.root_exclusionAt
+
+#check RPH.Factor.uniform_of_irreducibleAt
+#print RPH.Factor.uniform_of_irreducibleAt
+#print axioms RPH.Factor.uniform_of_irreducibleAt
+
+#check RPH.Factor.uniformAt
+#print RPH.Factor.uniformAt
+#print axioms RPH.Factor.uniformAt
+
+#check RPH.Main.by_conjugatesAt
+#print RPH.Main.by_conjugatesAt
+#print axioms RPH.Main.by_conjugatesAt
+
+#check RPH.Factor.RationalNonzeroAt
+#print RPH.Factor.RationalNonzeroAt
+#print axioms RPH.Factor.RationalNonzeroAt
+
+#check RPH.Factor.nonzero_subsequenceAt
+#print RPH.Factor.nonzero_subsequenceAt
+#print axioms RPH.Factor.nonzero_subsequenceAt
+
+#check RPH.Factor.rational_nonzeroAt
+#print RPH.Factor.rational_nonzeroAt
+#print axioms RPH.Factor.rational_nonzeroAt
+
+#check RPH.Factor.moving_boundAt
+#print RPH.Factor.moving_boundAt
+#print axioms RPH.Factor.moving_boundAt
+
+#check RPH.Factor.moving_nonzeroAt
+#print RPH.Factor.moving_nonzeroAt
+#print axioms RPH.Factor.moving_nonzeroAt
+
+#check RPH.Factor.nonzeroAt
+#print RPH.Factor.nonzeroAt
+#print axioms RPH.Factor.nonzeroAt
+
+#check RPH.Factor.sublinear_budget
+#print RPH.Factor.sublinear_budget
+#print axioms RPH.Factor.sublinear_budget
+
+#check RPH.Factor.moving_eventuallyAt
+#print RPH.Factor.moving_eventuallyAt
+#print axioms RPH.Factor.moving_eventuallyAt
+
+#check RPH.Factor.regular_eventuallyAt
+#print RPH.Factor.regular_eventuallyAt
+#print axioms RPH.Factor.regular_eventuallyAt
+
+#check RPH.Main.by_conjugates_irreducibleAt
+#print RPH.Main.by_conjugates_irreducibleAt
+#print axioms RPH.Main.by_conjugates_irreducibleAt
+
+#check RPH.Main.rational_roots_eventuallyAt
+#print RPH.Main.rational_roots_eventuallyAt
+#print axioms RPH.Main.rational_roots_eventuallyAt
+
+#check RPH.Main.moving_roots_eventuallyAt
+#print RPH.Main.moving_roots_eventuallyAt
+#print axioms RPH.Main.moving_roots_eventuallyAt
 
 #check RPH.Factor.VectorBox
 #print RPH.Factor.VectorBox
@@ -20087,6 +20355,46 @@ import RPH
 #check RPH.PrimePower.all_powers
 #print RPH.PrimePower.all_powers
 #print axioms RPH.PrimePower.all_powers
+
+#check RPH.SimplePrime.R1_dvd_sf
+#print RPH.SimplePrime.R1_dvd_sf
+#print axioms RPH.SimplePrime.R1_dvd_sf
+
+#check RPH.SimplePrime.sf_dvd_rad
+#print RPH.SimplePrime.sf_dvd_rad
+#print axioms RPH.SimplePrime.sf_dvd_rad
+
+#check RPH.SimplePrime.divisibility_int
+#print RPH.SimplePrime.divisibility_int
+#print axioms RPH.SimplePrime.divisibility_int
+
+#check RPH.SimplePrime.prime_data_neg
+#print RPH.SimplePrime.prime_data_neg
+#print axioms RPH.SimplePrime.prime_data_neg
+
+#check RPH.SimplePrime.prime_data_one
+#print RPH.SimplePrime.prime_data_one
+#print axioms RPH.SimplePrime.prime_data_one
+
+#check RPH.SimplePrime.coefficientLog_one
+#print RPH.SimplePrime.coefficientLog_one
+#print axioms RPH.SimplePrime.coefficientLog_one
+
+#check RPH.Coeff.agrees.repeated_small_id
+#print RPH.Coeff.agrees.repeated_small_id
+#print axioms RPH.Coeff.agrees.repeated_small_id
+
+#check RPH.Coeff.repeated_at_excluded
+#print RPH.Coeff.repeated_at_excluded
+#print axioms RPH.Coeff.repeated_at_excluded
+
+#check RPH.Coeff.Data.repeated_primes
+#print RPH.Coeff.Data.repeated_primes
+#print axioms RPH.Coeff.Data.repeated_primes
+
+#check RPH.Coeff.Data.simple_primes_on_good
+#print RPH.Coeff.Data.simple_primes_on_good
+#print axioms RPH.Coeff.Data.simple_primes_on_good
 
 #check RPH.Primitive.Regular
 #print RPH.Primitive.Regular
