@@ -1,6 +1,6 @@
 name = "rounded-powers-hilbert"
 version = "0.1.0"
-defaultTargets = ["RPH"]
+defaultTargets = ["RPH", "RPHInputs"]
 
 [leanOptions]
 autoImplicit = false
@@ -27,3 +27,30 @@ globs = ["DiophantineApproximation.+"]
 name = "OAI"
 srcDir = "vendor/vojta"
 globs = ["OAI.+"]
+
+[[lean_lib]]
+name = "Pcf"
+srcDir = "vendor/pcf"
+globs = ["Pcf.+"]
+[lean_lib.leanOptions]
+autoImplicit = true
+relaxedAutoImplicit = false
+maxSynthPendingDepth = 3
+
+[[lean_lib]]
+name = "RPHInputs"
+
+[[lean_lib]]
+name = "StableAdams"
+srcDir = "vendor/stableadams"
+globs = ["StableAdams.+"]
+
+[[lean_lib]]
+name = "TauCetiRPH"
+srcDir = "vendor/tauceti"
+globs = ["TauCetiRPH.+"]
+
+[[lean_lib]]
+name = "RPHRelative"
+srcDir = "vendor/relative"
+globs = ["RPHRelative.+"]

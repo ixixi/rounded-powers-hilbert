@@ -1,0 +1,58 @@
+/-
+Copyright (c) 2026 Taylor Dupuy, Thomas Tucker, Zhuoran Wang. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Taylor Dupuy, Thomas Tucker, Zhuoran Wang
+-/
+module
+
+public import Mathlib.Algebra.Category.Ring.FinitePresentation
+
+/-!
+# Finite-presentation descent along filtered colimits
+
+The two filtered-colimit mechanisms needed when descending an Abhyankar standard presentation
+from a strict henselization are Mathlib's:
+
+* a homomorphism out of a finitely presented algebra factors through a finite stage
+  (`RingHom.EssFiniteType.exists_eq_comp_ι_app_of_isColimit`);
+* equality of two homomorphisms out of an essentially finite type algebra holds at a later stage
+  (`RingHom.EssFiniteType.exists_comp_map_eq_of_isColimit`).
+
+These are the homomorphism and relation parts underlying Stacks Tag `05N9`, parts (2) and (3).
+This file specializes the second to a finitely presented source
+(`exists_eventual_eq_of_finitePresentation`).
+
+This module does **not** carry `@[stacks 05N9]`: Tag `05N9` also asserts effectivity of objects
+(every finitely presented algebra over the colimit descends to a finite stage), which is not yet
+proved in the pinned library.
+-/
+
+@[expose] public section
+
+open CategoryTheory Limits
+
+universe vJ uJ u
+
+namespace Pcf.Stacks.EtaleDescent
+
+variable {J : Type uJ} [Category.{vJ} J] [IsFiltered J]
+variable (R : CommRingCat.{u}) (F : J ⥤ CommRingCat.{u})
+variable (α : (Functor.const J).obj R ⟶ F)
+variable {S : CommRingCat.{u}} (f : R ⟶ S)
+variable (c : Cocone F) (hc : IsColimit c)
+variable [PreservesColimit F (forget CommRingCat)]
+
+include hc
+
+/-- The equality part of filtered-colimit descent specialized to a finitely presented source. -/
+theorem exists_eventual_eq_of_finitePresentation
+    (hf : f.hom.FinitePresentation)
+    {i : J} (a : S ⟶ F.obj i) (ha : f ≫ a = α.app i)
+    {j : J} (b : S ⟶ F.obj j) (hb : f ≫ b = α.app j)
+    (hab : a ≫ c.ι.app i = b ≫ c.ι.app j) :
+    ∃ (k : J) (hik : i ⟶ k) (hjk : j ⟶ k),
+      a ≫ F.map hik = b ≫ F.map hjk := by
+  exact RingHom.EssFiniteType.exists_comp_map_eq_of_isColimit R F α f c hc
+    (RingHom.FiniteType.of_finitePresentation hf).essFiniteType a ha b hb hab
+
+end Pcf.Stacks.EtaleDescent

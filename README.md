@@ -8,14 +8,29 @@ Which sequences of rounded algebraic powers avoid every fixed thin set after fin
 
 ## Lean
 
-The main theorems use the five general inputs listed below. Use Lean 4.35.0 as specified in `lean-toolchain` and the mathlib revision `56a005855ea17e0b0958f73ec801ae140b0a1679` pinned in `lakefile.toml`. From the project root, run
+This build includes proofs of all five general inputs listed below. Use Lean 4.35.0 as specified in `lean-toolchain` and the mathlib revision `56a005855ea17e0b0958f73ec801ae140b0a1679` pinned in `lakefile.toml`. From the project root, run
 
 ```sh
 lake build
+lake env lean checks/VerifyFinal.lean
 lake env lean checks/Verify.lean
+lake env lean checks/VerifyInputs.lean
+lake env lean checks/VerifyBranches.lean
+lake env lean checks/VerifySupplies.lean
 ```
 
-The root import is `import RPH`. The verification file inspects declarations, proof terms and axioms. Read the hypotheses in the types when using the following results.
+Use `import RPHInputs` for the results with the general inputs supplied. To check these results directly, run `lake env lean checks/VerifyFinal.lean` after the build. It checks each witness against its required proposition, each main declaration against its full statement, and the references to the witnesses in the four proof terms. A witness such as `RPH.Final.proofP` has `RPH.Series.BranchPurity` as its conclusion. The check rejects extra arguments and any axiom outside `propext`, `Classical.choice` and `Quot.sound`.
+
+The other verification files print the types, proof terms and axioms. They cover the original statements, the proofs of the five inputs and their applications, including the individual proof steps.
+
+| Theorem | Declaration | Scope |
+|---|---|---|
+| I | `RPH.Final.entryI` | The four equivalent tests for distinct exponents. |
+| II | `RPH.Final.entryII`, `RPH.Final.entryII_seed` | The local frame and the Laurent data on the individual residue classes, including their unions. |
+| III | `RPH.Final.entryIII`, `RPH.Final.entryIII_shift`, `RPH.Final.entryIII_cases` | The exact polynomial center, a bounded change of center, and the frequency and window statements. |
+| IV | `RPH.Final.entryIV`, `RPH.Final.entryIV_exists` | The prime estimates on the good classes with the given coefficient data or with data obtained from the algebraic coefficients. |
+
+The parameterized statements below remain available through `import RPH`. Their applications are in the `Recheck` namespace inside `RPH`.
 
 | Declaration | Scope |
 | --- | --- |
@@ -94,10 +109,10 @@ The fixed-form Subspace Theorem is included under [vendor/subspace](vendor/subsp
 
 The entry points `RPH.Main.finite_tuple` and `RPH.Main.real_threshold` depend on five general inputs.
 
-- `RPH.LogForm.RegularFactorial` states that regular local rings are factorial. The application to simultaneous effective divisors for all translated coordinates is `RPH.LogForm.all_effective`.
-- `RPH.Series.BranchPurity` is the local purity theorem. The checks for the Laurent normalization give `RPH.Series.purity_of_branch`.
-- `RPH.Splitting.Comparison` describes the comparison of complex finite étale covers with finite permutation actions. The power map on the fundamental group and descent of all projections give `RPH.Splitting.etale_splits`.
-- `Setup` and `RPH.VojtaUse.Truncated` give the geometric and arithmetic setup and the truncated height inequality. This build includes the [original definitions](vendor/vojta/README.md) with their [license](vendor/vojta/LICENSE). It verifies the degree-one application and the vanishing of the truncated term.
+- `RPH.LogForm.RegularFactorial` states that regular local rings are factorial. The proof is in the bundled algebraic geometry library under [vendor/vojta](vendor/vojta/README.md). The application to simultaneous effective divisors for all translated coordinates is `RPH.LogForm.all_effective`.
+- `RPH.Series.BranchPurity` is the local purity theorem. It follows from the [local purity library](vendor/pcf/README.md). The checks for the Laurent normalization give `RPH.Series.purity_of_branch`.
+- `RPH.Splitting.Comparison` describes the comparison of complex finite étale covers with finite permutation actions. We use [complex points of finite étale maps and reflection of isomorphisms](vendor/stableadams/README.md), [fibers under base change](vendor/relative/README.md) and [monodromy of topological covers](vendor/tauceti/README.md). The power map on the fundamental group and descent of all projections give `RPH.Splitting.etale_splits`.
+- `Setup` and `RPH.VojtaUse.Truncated` give the geometric and arithmetic setup and the truncated height inequality. This build includes the [definitions and proofs](vendor/vojta/README.md) with their [license](vendor/vojta/LICENSE). It verifies the degree-one application and the vanishing of the truncated count for the original boundary. For the enlarged boundary the count is bounded by the logarithm of the radical.
 
 The prime estimates in `RPH.Coeff.simple_primes` and the gap asymptotics require only `Setup`, `RPH.VojtaUse.Truncated` and `RPH.LogForm.RegularFactorial`. Two applications on the same model compare the original boundary with its enlargement. The discriminant results also use uniform specialization, which brings in the other two inputs. The appendix distinguishes the separate verification of the truncated inequality from this build.
 

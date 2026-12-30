@@ -3636,6 +3636,7 @@ that no double component is introduced by the change of variables
 $Y=\Psi_b(t,Z)$ of \eqref{eq:Psi}. This is the point where we
 use the specific coefficient model.
 
+Fix a good class $m=Mn+c$ for the centers of Theorem~\ref{rph:S1}.
 In the coordinates $(\pi,J)$ this substitution reads $(P(t)+b,Z)$.
 For any translated parameter $b$, its Jacobian, using logarithmic
 derivatives in $t$, has full row rank both generically and modulo
@@ -3654,9 +3655,9 @@ cannot divide a nonzero minor in the torus variables, and for a
 torus prime the test works coefficient by coefficient.
 
 \begin{lemma}\label{lem:reduced}
-Let $\theta$ substitute $\Psi_b$ over the parameter field $E$ of
-Lemma~\ref{rph:GEN}. If $G\in E[Y]$ is nonzero and squarefree, so
-is $\theta G$ in $E[t^{\pm1},Z]$.
+For such a good class, let $\theta$ substitute $\Psi_b$ over the
+parameter field $E$ of Lemma~\ref{rph:GEN}. If $G\in E[Y]$ is
+nonzero and squarefree, so is $\theta G$ in $E[t^{\pm1},Z]$.
 \end{lemma}
 \begin{proof}
 Embed $E$ in $\C$ as before. It suffices to prove the assertion
@@ -4413,7 +4414,7 @@ case these choices must stay in the prescribed product class.
 Transitivity on single roots alone would give no such conclusion.
 
 \paragraph{Formal verification.}
-The Lean statements expose five general hypotheses. They are
+The parameterized Lean statements expose five general hypotheses. They are
 purity of the branch locus, factoriality of regular local rings
 \cite[Tags 0BMB and 0AG0]{Stacks}, comparison of covers with finite
 permutation actions \cite[Exp.~XII, Theorem 5.1]{SGA}, the general
@@ -4421,8 +4422,11 @@ geometry and height theory in
 \texttt{geometric\_and\_arithmetic\_setup}, and the truncated
 inequality in \texttt{truncated\_height\_inequality}.
 The last two declarations are from \cite{VJTLean}.
-Our build checks their application here. The separate verification
-\cite{Suth} covers the truncated inequality.
+Theorems~\ref{rph:THRESH}--\ref{rph:COEFF} use all five inputs.
+Theorem~\ref{rph:S1} uses only factoriality, the setup and the truncated
+inequality. The module \texttt{RPHInputs} supplies the proofs in this
+build. See~\texttt{RPH.Final.entryI} through \texttt{RPH.Final.entryIV}.
+The separate verification \cite{Suth} covers the truncated inequality.
 
 \smallskip\noindent\emph{Main results.}
 The proof files in the accompanying repository use Lean
@@ -4651,9 +4655,11 @@ ranks and weights of the $108$ matrices are verified in
 The separate verification \cite{Suth} includes the truncated height
 inequality \cite{VJTLean} in Lean 4.34.1 with mathlib revision
 \texttt{d13f23b7}. Our Lean 4.35.0 build uses the original definitions
-and checks the degree-one application, the construction of the counting
-model from coordinate maps and the vanishing of the truncated term.
-The external proof itself is outside this build.
+and checks the degree-one application and the construction of the
+counting model from coordinate maps. In Section~\ref{rph:TWIN} the
+truncated count vanishes for $D$ and is bounded by
+$\log\operatorname{rad}(b_n)$ for $D^+$.
+This build includes the proof of the truncated inequality.
 
 \paragraph{Project and AI assistance.}
 The project repository is
