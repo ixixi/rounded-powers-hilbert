@@ -4,7 +4,51 @@ Yuri Odagiri · Preprint · 30 December 2026
 
 [Paper (PDF)](paper/main.pdf) · [LaTeX source](paper/main.tex) · [Project repository](https://github.com/ixixi/rounded-powers-hilbert)
 
-Which sequences of rounded algebraic powers avoid every fixed thin set after finitely many visits? For distinct positive exponents the answer is a strict inequality involving the first Pisot or Salem power, if one exists. For polynomial centers with algebraic coefficients, the paper determines the maximum upper density of visits and exhibits a thin set attaining it. For general algebraic tuples it gives a criterion using geometric generic fibers and finitely many power tests and proves a uniform specialization statement with varying number fields and polynomials. Section 10 gives estimates for primes of multiplicity one, the gap between two rounded powers and root field discriminants. Appendix A describes the finite computations and the scope of formal verification.
+## From $C_2$ to $S_5$ by rounding down
+
+Take $q=(3/2)^m$. The five roots of
+
+$$
+x^5+qx^4+q^2x^3+q^3x^2+q^4x+q^5
+$$
+
+are $q$ times the sixth roots of unity other than $1$. The splitting field is $\mathbb{Q}(\sqrt{-3})$, with Galois group $C_2$.
+
+Now round each coefficient down **separately**. The relative change in $q^j$ is less than $(2/3)^{jm}$. Yet for every sufficiently large $m$, the polynomial
+
+$$
+x^5+\lfloor q\rfloor x^4+\lfloor q^2\rfloor x^3+\lfloor q^3\rfloor x^2+\lfloor q^4\rfloor x+\lfloor q^5\rfloor
+$$
+
+has Galois group $S_5$ over $\mathbb{Q}$. Its splitting field has degree $120$, and no root is expressible by radicals. [Section 9.1, p. 40](paper/main.pdf#page=40) proves the eventual result. [Appendix A, p. 52](paper/main.pdf#page=52) separately verifies every index $1\le m\le 10{,}000$. The proof gives no cutoff for the last possible exception.
+
+## How many powers can we round at once?
+
+Fix a real algebraic number $X>1$ and distinct positive integers $D_1,\ldots,D_k$. Before rounding, all coordinates are powers of a single parameter. After rounding, can the resulting integer vectors escape **every fixed thin set**?
+
+[Theorem I, p. 2](paper/main.pdf#page=2) gives an exact answer. Choose any sequence of integer vectors with $z_{m,i}=X^{D_i m}+O(1)$. This sequence visits every fixed thin set over every number field only finitely often **if and only if** $k<r(X)$.
+
+If no positive integral power of $X$ is Pisot or Salem, then $r(X)=\infty$. Otherwise take the least such exponent $h$ and put $\beta=X^h$, of degree $d$ over $\mathbb{Q}$.
+
+| First exceptional power $\beta$ | Threshold $r(X)$ |
+| --- | --- |
+| Pisot nonunit | $d$ |
+| Pisot unit | $d-1$ |
+| Salem number | $d/2$ |
+
+For $X=3/2$, every $k$ works. This explains why the rounded quintic eventually retains the full group of a generic monic quintic. For $X=1+\sqrt{3}$, one coordinate works and two already fail, however far apart the exponents are. [Section 8.6, p. 35](paper/main.pdf#page=35) identifies the residue classes responsible for failure.
+
+## A quintic built from the digits of $\sqrt{2}$ and $\sqrt{3}$
+
+Read the first $m$ digits after each decimal point as an integer. Use the two integers as the linear and constant coefficients of
+
+$$
+x^5+\lfloor (\sqrt{2}-1)10^m\rfloor x+\lfloor (\sqrt{3}-1)10^m\rfloor .
+$$
+
+This quintic also has group $S_5$ over $\mathbb{Q}$ for every sufficiently large $m$. The two coefficients now grow at the same rate. The decisive fact is that $1,\sqrt{2}-1,\sqrt{3}-1$ are linearly independent over $\mathbb{Q}$. [Section 9.6, p. 44](paper/main.pdf#page=44) gives the leading-digit criterion and the argument for this family.
+
+The paper also determines the maximum upper density of visits to a thin set for polynomial centers with algebraic coefficients and constructs a thin set attaining it. Its general tuple criterion uses geometric generic fibers and finitely many power tests. The uniform specialization theorem allows the number field and polynomial to vary under degree bounds and a common budget for height, log discriminant and log error. Section 10 studies primes of multiplicity one, the gap between two rounded powers and root field discriminants.
 
 ## Lean
 
