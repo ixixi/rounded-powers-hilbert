@@ -759,7 +759,7 @@ the failed classes gives the asserted set in Theorem~\ref{rph:RATE}.
 Keep $c$ fixed and suppose $L_m(z)=o(m)$. We shall prove that
 $(t_n,Z_n)$ eventually escapes every polynomial relation over a field
 of small parameters. At the same time we will obtain a strictly
-positive weight for every nonunit of the corresponding Laurent ring.
+positive weight for every nonzero nonunit of the corresponding Laurent ring.
 These two conclusions use the full span of the projected differences
 $J(p_{v,u}-p_{w,u})$ in \eqref{eq:W}.
 
@@ -1297,11 +1297,11 @@ of $\Spec R$ in $L'$ is finite \'etale over $\Spec R$.
 \end{theorem}
 
 We continue under the contrary hypothesis of a prime $\mathfrak q$
-as above. Our strategy is to insert a high power of $\xi$ in an
-evaluation space. Its denominator along $F$ forces the removal of
+as above. The prime $F$ forces $s>0$ by Lemma~\ref{rph:WEIGHT},
+since all weights vanish for $s=0$. We insert a high power of $\xi$
+in an evaluation space. Its denominator along $F$ forces us to remove
 many high-weight rows when choosing bases. Almost all rows involving
-that power disappear, so its possibly large local size at $S$ is
-harmless.
+that power disappear, so its possibly large local size at $S$ is harmless.
 
 \subsection{Powers and one denominator}\label{rph:POWER}
 Let $D_0=[L':E(t,Z)]$. Choose a field basis $b_1,\ldots,b_{D_0}$
@@ -1351,7 +1351,7 @@ span over $E$ and $p=s+l$. For integer $B\ge0$,
  d_B=\dim V_B=\sum_{L|I|\le B}(2(B-L|I|)+1)^s,\qquad
  d_B\asymp B^p\quad(B\to\infty).
 \]
-Here $s\ge1$ bounds $|I|$. For the lower bound use $L|I|\le B/2$
+Since $s>0$, the two signs for $j=1$ give $L|I|\le B$. For the lower bound use $L|I|\le B/2$
 and $|u_j|\le B/2$, and for the upper bound each coordinate is $O(B)$.
 For fixed integer $q\ge0$ we have $d_B-d_{B-q}=O_q(B^{p-1})$.
 Indeed some signed form must lie in $(B-q,B]$ and fixing the other
@@ -3901,9 +3901,9 @@ the normalized absolute values over each rational prime gives
 \[
  L_T(a_m)\le\log\operatorname{rad}(a_m)+o(m).
 \]
-If $W=\K^k$, choose $J$ to be the identity. Then $G$ depends only
-on $Z$, and $Q_v=0$ at every finite place. All finite weights are
-zero, so the same argument starts with $T=\varnothing$.
+If $W=\K^k$, take $J$ to be the identity. Then $G$ depends only on $Z$,
+and $Q_v=0$ at every finite place. All finite weights vanish, so we can restore every
+finite place in $S$, even where some $g_i$ is a nonunit. This gives $\log|a_m|$ in place of $L_T(a_m)$.
 
 \paragraph{From distinct to simple primes.}
 Write $C_T=\sum_{p\in T}\log p$. For $a=a_m\ne0$ the entire cost
