@@ -4,6 +4,8 @@ Yuri Odagiri · Preprint · 30 December 2026
 
 [Paper (PDF)](paper/main.pdf) · [LaTeX source](paper/main.tex) · [Project repository](https://github.com/ixixi/rounded-powers-hilbert)
 
+**Lean 4 formalization.** Every theorem, lemma, proposition and corollary in this paper has a Lean proof. This includes the applications and the finite checks in Appendix A. The proofs assume no unproved external theorem. Their transitive axiom dependencies are limited to `propext`, `Classical.choice` and `Quot.sound`. See the [verification guide](#lean) for the proof of each general input.
+
 ## From $C_2$ to $S_5$ by rounding down
 
 Take $q=(3/2)^m$. The five roots of
@@ -52,7 +54,7 @@ The paper also determines the maximum upper density of visits to a thin set for 
 
 ## Lean
 
-The Lean 4 proofs of Theorems I–IV assume no unproved external theorem. [`RPH.Final`](RPHInputs/Results.lean) supplies proofs of all five general inputs for Theorems I–III and of the three needed for Theorem IV. The [final check](checks/VerifyFinal.lean) finds no transitive axiom dependencies beyond the standard axioms `propext`, `Classical.choice` and `Quot.sound`.
+[`RPH.Final`](RPHInputs/Results.lean) supplies proofs of all five general inputs for Theorems I–III and of the three needed for Theorem IV.
 
 Use Lean 4.35.0 as specified in `lean-toolchain` and the mathlib revision `56a005855ea17e0b0958f73ec801ae140b0a1679` pinned in `lakefile.toml`. From the project root, run
 
@@ -65,9 +67,9 @@ lake env lean checks/VerifyBranches.lean
 lake env lean checks/VerifySupplies.lean
 ```
 
-Use `import RPHInputs` for the results with the general inputs supplied. `VerifyFinal.lean` checks each witness against its required proposition, each main declaration against its full statement, and the references to the witnesses in the four proof terms. A witness such as `RPH.Final.proofP` has `RPH.Series.BranchPurity` as its conclusion. The check rejects extra arguments.
+Use `import RPHInputs` for the results with the general inputs supplied. [`VerifyFinal.lean`](checks/VerifyFinal.lean) checks each witness against its required proposition, each main declaration against its full statement, and the references to the witnesses in the four proof terms. A witness such as `RPH.Final.proofP` has `RPH.Series.BranchPurity` as its conclusion. The check rejects extra arguments.
 
-The other verification files print the types, proof terms and axioms. They cover the original statements, the proofs of the five inputs and their applications, including the individual proof steps.
+The other four checks print types, proof terms and axiom dependencies for 7,472 declarations. They cover the [original statements and proof steps](checks/Verify.lean), the [final results and witnesses](checks/VerifyInputs.lean) and their [applications](checks/VerifyBranches.lean), including the [auxiliary constructions](checks/VerifySupplies.lean).
 
 | Theorem | Declaration | Scope |
 |---|---|---|
