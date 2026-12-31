@@ -52,7 +52,9 @@ The paper also determines the maximum upper density of visits to a thin set for 
 
 ## Lean
 
-This build includes proofs of all five general inputs listed below. Use Lean 4.35.0 as specified in `lean-toolchain` and the mathlib revision `56a005855ea17e0b0958f73ec801ae140b0a1679` pinned in `lakefile.toml`. From the project root, run
+The Lean 4 proofs of Theorems I–IV assume no unproved external theorem. [`RPH.Final`](RPHInputs/Results.lean) supplies proofs of all five general inputs for Theorems I–III and of the three needed for Theorem IV. The [final check](checks/VerifyFinal.lean) finds no transitive axiom dependencies beyond the standard axioms `propext`, `Classical.choice` and `Quot.sound`.
+
+Use Lean 4.35.0 as specified in `lean-toolchain` and the mathlib revision `56a005855ea17e0b0958f73ec801ae140b0a1679` pinned in `lakefile.toml`. From the project root, run
 
 ```sh
 lake build
@@ -63,7 +65,7 @@ lake env lean checks/VerifyBranches.lean
 lake env lean checks/VerifySupplies.lean
 ```
 
-Use `import RPHInputs` for the results with the general inputs supplied. To check these results directly, run `lake env lean checks/VerifyFinal.lean` after the build. It checks each witness against its required proposition, each main declaration against its full statement, and the references to the witnesses in the four proof terms. A witness such as `RPH.Final.proofP` has `RPH.Series.BranchPurity` as its conclusion. The check rejects extra arguments and any axiom outside `propext`, `Classical.choice` and `Quot.sound`.
+Use `import RPHInputs` for the results with the general inputs supplied. `VerifyFinal.lean` checks each witness against its required proposition, each main declaration against its full statement, and the references to the witnesses in the four proof terms. A witness such as `RPH.Final.proofP` has `RPH.Series.BranchPurity` as its conclusion. The check rejects extra arguments.
 
 The other verification files print the types, proof terms and axioms. They cover the original statements, the proofs of the five inputs and their applications, including the individual proof steps.
 
